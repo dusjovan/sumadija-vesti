@@ -26,17 +26,14 @@ button { cursor: pointer; }
   }
   [role="table"] [role="row"] > span:nth-child(2) { overflow-wrap: anywhere; }
 
-  /* display type scaled down for small screens */
-  h1 > span[style*="font-size: 84px"] { font-size: 60px !important; }
+  /* display type scaled down for small screens (84/64/44px: see the 640px block below) */
+  h2[style*="font-size: 40px"] { font-size: 32px !important; }
   [style*="font-size: 72px"] { font-size: 52px !important; }
-  [style*="font-size: 64px"] { font-size: 48px !important; }
   [style*="font-size: 56px"] { font-size: 44px !important; }
-  h2[style*="font-size: 44px"], h2[style*="font-size: 40px"] { font-size: 32px !important; }
   h2[style*="font-size: 36px"], h2[style*="font-size: 34px"] { font-size: 30px !important; }
 
-  /* tall photos take less of the screen */
-  img[style*="height: 420px"], img[style*="height: 400px"], img[style*="height: 380px"] { height: 260px !important; }
-  img[style*="height: 340px"] { height: 240px !important; }
+  /* tall photos take less of the screen (420/340px: see the 640px block below) */
+  img[style*="height: 400px"], img[style*="height: 380px"] { height: 260px !important; }
 
   /* side columns drop their left rule when they stack under the main column */
   aside[style*="border-left"], article[style*="border-left"], div[style*="border-left: 1px solid #141414"] {
@@ -49,4 +46,55 @@ button { cursor: pointer; }
     grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
     grid-auto-rows: 150px !important;
   }
+}
+
+/* ---- phone layout (copied from the prototype, Main.dc.html) ------------
+   Classes m-* are set in index.html. Desktop is unaffected. */
+.m-nav::-webkit-scrollbar, .m-bar::-webkit-scrollbar { display: none; }
+
+@media (max-width: 640px) {
+  .m-banner { font-size: 11px !important; padding: 5px 16px !important; }
+  .m-wrap { padding: 0 16px !important; }
+  /* full-width dark bands (economy, old photos) bleed by the page padding */
+  .m-wrap [style*="margin: 0 -24px"] { margin-left: -16px !important; margin-right: -16px !important; padding-left: 16px !important; padding-right: 16px !important; }
+
+  /* header: date + language/script buttons on one line */
+  .m-head { padding-top: 10px !important; gap: 4px !important; border-bottom-width: 3px !important; }
+  .m-top { flex-wrap: nowrap !important; gap: 8px !important; }
+  .m-date { font-size: 10px !important; letter-spacing: 0.5px !important; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+  .m-controls { flex-wrap: nowrap !important; gap: 6px !important; flex: 0 0 auto; }
+  .m-controls button { min-height: 32px !important; min-width: 0 !important; padding: 0 8px !important; font-size: 11px !important; }
+  .m-brand { font-size: 40px !important; letter-spacing: -0.5px !important; }
+  .m-tagline { font-size: 15px !important; }
+
+  /* section menu: one row that scrolls sideways, right edge fades out */
+  .m-nav {
+    flex-wrap: nowrap !important; justify-content: flex-start !important;
+    overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch;
+    margin-top: 2px !important; padding: 0 !important;
+    -webkit-mask-image: linear-gradient(90deg, #000 88%, transparent);
+    mask-image: linear-gradient(90deg, #000 88%, transparent);
+  }
+  .m-nav button { flex: 0 0 auto; padding: 0 10px !important; font-size: 12px !important; letter-spacing: 0.8px !important; white-space: nowrap; }
+
+  /* info tiles: one strip that scrolls sideways */
+  .m-bar { flex-wrap: nowrap !important; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .m-bar > div { flex: 0 0 132px !important; box-sizing: border-box; padding: 8px 10px !important; }
+  .m-bar > div > span:first-child { font-size: 10px !important; }
+  .m-bar span[style*="font-size: 20px"], .m-bar button[style*="font-size: 20px"] { font-size: 16px !important; }
+  .m-bar > button { flex: 0 0 auto !important; font-size: 11px !important; }
+
+  /* everywhere else */
+  img[style*="height: 420px"] { height: 230px !important; }
+  img[style*="height: 340px"] { height: 220px !important; }
+  h2[style*="font-size: 44px"] { font-size: 30px !important; }
+  h3[style*="font-size: 32px"] { font-size: 24px !important; }
+  span[style*="font-size: 64px"] { font-size: 44px !important; }
+  span[style*="font-size: 84px"]:not(.m-brand) { font-size: 56px !important; }
+
+  /* lead story (after the general rules so its 28px headline wins) */
+  .m-lead { padding: 14px 0 20px !important; gap: 20px !important; }
+  .m-lead img[style*="height: 420px"] { height: 230px !important; }
+  .m-lead h2 { font-size: 28px !important; line-height: 1.15 !important; }
+  .m-lead p { font-size: 17px !important; }
 }

@@ -17,14 +17,14 @@
 <template id="page">
 <div style="min-height: 100%; background: #FBF8F1; color: #141414; font-family: 'Source Serif 4', Georgia, serif">
 
-<div style="background: #141414; color: #FBF8F1; font-family: Inter, system-ui, sans-serif; font-size: 12px; line-height: 1.4; padding: 8px 24px; text-align: center">{{L.banner}}</div>
+<div class="m-banner" style="background: #141414; color: #FBF8F1; font-family: Inter, system-ui, sans-serif; font-size: 12px; line-height: 1.4; padding: 8px 24px; text-align: center">{{L.banner}}</div>
 
-<div style="max-width: 1240px; margin: 0 auto; padding: 0 24px">
+<div class="m-wrap" style="max-width: 1240px; margin: 0 auto; padding: 0 24px">
 
-<header style="padding: 22px 0 0; display: flex; flex-direction: column; align-items: center; gap: 10px; border-bottom: 4px double #141414">
-<div style="width: 100%; display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: center; font-family: Inter, system-ui, sans-serif; font-size: 12px; color: #4A463F">
-<span style="text-transform: uppercase; letter-spacing: 1px">{{L.date}}</span>
-<div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center">
+<header class="m-head" style="padding: 22px 0 0; display: flex; flex-direction: column; align-items: center; gap: 10px; border-bottom: 4px double #141414">
+<div class="m-top" style="width: 100%; display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: center; font-family: Inter, system-ui, sans-serif; font-size: 12px; color: #4A463F">
+<span class="m-date" style="text-transform: uppercase; letter-spacing: 1px">{{L.date}}</span>
+<div class="m-controls" style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center">
 <div role="group" aria-label="{{L.langLabel}}" style="display: flex; gap: 2px">
 <sc-for list="{{langs}}" as="g" hint-placeholder-count="3">
 <button type="button" onClick="{{g.pick}}" aria-pressed="{{g.pressed}}" aria-label="{{g.name}}" title="{{g.name}}" style="background: {{g.bg}}; color: {{g.fg}}; border: 1px solid #141414; padding: 0 12px; min-height: 36px; min-width: 44px; font: 700 12px Inter, system-ui, sans-serif; letter-spacing: 1px; cursor: pointer">{{g.code}}</button>
@@ -39,13 +39,13 @@
 </div>
 </div>
 <h1 style="margin: 0; display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center">
-<span style="font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 84px; line-height: 1; letter-spacing: -1px">{{L.brand}}</span>
-<span style="font-family: 'Playfair Display', Georgia, serif; font-weight: 700; font-size: 28px; line-height: 1.1; color: {{accent}}">{{L.tagline}}</span>
+<span class="m-brand" style="font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 84px; line-height: 1; letter-spacing: -1px">{{L.brand}}</span>
+<span class="m-tagline" style="font-family: 'Playfair Display', Georgia, serif; font-weight: 700; font-size: 28px; line-height: 1.1; color: {{accent}}">{{L.tagline}}</span>
 </h1>
 <sc-if value="{{isTranslated}}" hint-placeholder-val="{{ false }}">
 <span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; font-style: italic; color: #4A463F">{{L.translated}}</span>
 </sc-if>
-<nav aria-label="{{L.navLabel}}" style="width: 100%; display: flex; justify-content: center; flex-wrap: wrap; gap: 2px 6px; padding: 6px 0; margin-top: 8px; border-top: 1px solid #141414">
+<nav class="m-nav" aria-label="{{L.navLabel}}" style="width: 100%; display: flex; justify-content: center; flex-wrap: wrap; gap: 2px 6px; padding: 6px 0; margin-top: 8px; border-top: 1px solid #141414">
 <sc-for list="{{tabs}}" as="t" hint-placeholder-count="8">
 <button type="button" onClick="{{t.pick}}" aria-current="{{t.current}}" style="background: transparent; color: {{t.navColor}}; border: 0; border-bottom: 2px solid {{t.navLine}}; padding: 0 12px; min-height: 44px; font: 700 13px Inter, system-ui, sans-serif; text-transform: uppercase; letter-spacing: 1.2px; cursor: pointer">{{t.label}}</button>
 </sc-for>
@@ -53,7 +53,7 @@
 </header>
 
 <sc-if value="{{showServisBar}}" hint-placeholder-val="{{ true }}">
-<section aria-label="{{X.servis}}" style="display: flex; flex-wrap: wrap; border-bottom: 1px solid #141414">
+<section class="m-bar" aria-label="{{X.servis}}" style="display: flex; flex-wrap: wrap; border-bottom: 1px solid #141414">
 <sc-for list="{{X.bar}}" as="b" hint-placeholder-count="6">
 <div style="flex: 1 1 150px; min-width: 0; padding: 12px 14px; border-right: 1px solid #D9D3C4; display: flex; flex-direction: column; gap: 3px">
 <span style="font-family: Inter, system-ui, sans-serif; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: #4A463F">{{b.label}}</span>
@@ -112,7 +112,7 @@
 </sc-if>
 
 <sc-if value="{{hasLead}}" hint-placeholder-val="{{ true }}">
-<section style="display: flex; flex-wrap: wrap; gap: 32px; padding: 28px 0; border-bottom: 1px solid #141414">
+<section class="m-lead" style="display: flex; flex-wrap: wrap; gap: 32px; padding: 28px 0; border-bottom: 1px solid #141414">
 <article style="flex: 2 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
 <figure style="margin: 0; display: flex; flex-direction: column; gap: 6px">
 <img src="{{lead.img}}" alt="{{lead.imgAlt}}" style="width: 100%; height: 420px; object-fit: cover; display: block">
