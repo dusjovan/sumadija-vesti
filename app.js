@@ -48,9 +48,69 @@ class DCLogic {
     try {
       localStorage.setItem('lepenica.prefs', JSON.stringify({ lang: this.state.lang, cyr: this.state.cyr }));
     } catch (e) {}
+    syncHistory();
     queueRender();
   }
 }
+
+/* ---------------------------------------------------------------- history
+ * Each section, town filter and open article gets its own browser-history
+ * entry (and URL, e.g. #tab=kg or #a=n:story-id), so the browser's Back and
+ * Forward buttons move between them and a link can open an article directly.
+ */
+
+var TABS = /^(home|kg|sum|eko|pol|srb|dij|ist|servis|zaj)$/;
+
+function navOf(st) {
+  return { tab: st.tab || 'home', place: st.place || 'all', reader: st.reader || null };
+}
+
+function sameNav(a, b) {
+  return !!a && !!b && a.tab === b.tab && a.place === b.place && a.reader === b.reader;
+}
+
+function navUrl(n) {
+  var p = new URLSearchParams();
+  if (n.tab !== 'home') p.set('tab', n.tab);
+  if (n.place !== 'all') p.set('place', n.place);
+  if (n.reader) p.set('a', n.reader);
+  var q = p.toString();
+  return location.pathname + location.search + (q ? '#' + q : '');
+}
+
+function navFromUrl() {
+  var p = new URLSearchParams(location.hash.slice(1));
+  var tab = p.get('tab');
+  return { tab: tab && TABS.test(tab) ? tab : 'home', place: p.get('place') || 'all', reader: p.get('a') || null };
+}
+
+function syncHistory() {
+  if (!app || !window.history || !history.pushState) return;
+  var cur = history.state || {};
+  var n = navOf(app.state);
+  if (sameNav(n, cur.nav)) return;
+  if (sameNav(n, cur.prev)) {
+    // the page's own "back" (e.g. closing an article): step back in history
+    history.back();
+    return;
+  }
+  history.replaceState(Object.assign({}, cur, { scroll: window.scrollY }), '');
+  history.pushState({ nav: n, prev: cur.nav || null }, '', navUrl(n));
+}
+
+function applyNav(n) {
+  app.state = Object.assign({}, app.state, n, { open: null });
+  // an article link that no longer exists falls back to its section
+  if (app.state.reader && !app.renderVals().reader.title) app.state.reader = null;
+}
+
+window.addEventListener('popstate', function (ev) {
+  if (!app) return;
+  var st = ev.state || {};
+  applyNav(st.nav || navFromUrl());
+  render();
+  window.scrollTo(0, st.scroll || 0);
+});
 
 function queueRender() {
   if (renderQueued) return;
@@ -222,6 +282,9 @@ function start() {
       if (saved && /^(sr|en|ru)$/.test(saved.lang)) app.state.lang = saved.lang;
       if (saved && typeof saved.cyr === 'boolean') app.state.cyr = saved.cyr;
     } catch (e) {}
+    applyNav(navFromUrl());
+    if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+    history.replaceState({ nav: navOf(app.state), prev: null }, '', navUrl(navOf(app.state)));
     render();
   }).catch(function (err) {
     var root = document.getElementById('app');
