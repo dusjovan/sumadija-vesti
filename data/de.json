@@ -1154,7 +1154,14 @@
   "−14° to −6°C": "−14° bis −6 °C",
   "−17°C": "−17°C",
   "−4° to 0°C": "−4° bis 0 °C",
-  "−7° to −3°C": "−7° bis −3 °C"
+  "−7° to −3°C": "−7° bis −3 °C",
+  "Share": "Teilen",
+  "Share this article": "Artikel teilen",
+  "Email": "E-Mail",
+  "Copy link": "Link kopieren",
+  "Other apps…": "Andere Apps …",
+  "Link copied.": "Link kopiert.",
+  "Close": "Schließen"
  },
  "templates": {
   "in {0} days": "in {0} Tagen",

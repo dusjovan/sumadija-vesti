@@ -73,6 +73,29 @@
 <span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; font-weight: 700; color: {{reader.color}}; text-transform: uppercase; letter-spacing: 1.5px">{{reader.kicker}}</span>
 <span style="font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 64px; line-height: 0.95; color: {{reader.color}}">{{reader.big}}</span>
 <h2 id="reader-title" style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 44px; line-height: 1.1">{{reader.title}}</h2>
+<div style="display: flex; flex-direction: column; gap: 10px; font-family: Inter, system-ui, sans-serif">
+<button type="button" onClick="{{SH.toggle}}" aria-expanded="{{SH.expanded}}" aria-controls="share-panel" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; background: transparent; color: #141414; border: 1px solid #141414; padding: 0 16px; min-height: 40px; font: 700 13px Inter, system-ui, sans-serif; text-transform: uppercase; letter-spacing: 1px; cursor: pointer"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"></path></svg>{{SH.label}}</button>
+<sc-if value="{{SH.open}}" hint-placeholder-val="{{ false }}">
+<div id="share-panel" role="group" aria-label="{{SH.title}}" style="border: 2px solid #141414; background: #FFFFFF; padding: 14px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px">
+<strong style="font-size: 14px; text-transform: uppercase; letter-spacing: 1px">{{SH.title}}</strong>
+<button type="button" onClick="{{SH.toggle}}" aria-label="{{SH.closeLabel}}" style="background: transparent; border: 0; min-width: 40px; min-height: 40px; font-size: 22px; line-height: 1; cursor: pointer">×</button>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 8px">
+<sc-for list="{{SH.apps}}" as="sa" hint-placeholder-count="6">
+<button type="button" onClick="{{sa.run}}" style="background: {{sa.bg}}; color: #FFFFFF; border: 0; padding: 0 12px; min-height: 44px; font: 700 14px Inter, system-ui, sans-serif; cursor: pointer">{{sa.name}}</button>
+</sc-for>
+<button type="button" onClick="{{SH.copy}}" style="background: #F3EEE2; color: #141414; border: 1px solid #141414; padding: 0 12px; min-height: 44px; font: 700 14px Inter, system-ui, sans-serif; cursor: pointer">{{SH.copyLabel}}</button>
+<sc-if value="{{SH.hasNative}}" hint-placeholder-val="{{ false }}">
+<button type="button" onClick="{{SH.native}}" style="background: #F3EEE2; color: #141414; border: 1px solid #141414; padding: 0 12px; min-height: 44px; font: 700 14px Inter, system-ui, sans-serif; cursor: pointer">{{SH.nativeLabel}}</button>
+</sc-if>
+</div>
+<sc-if value="{{SH.hasMsg}}" hint-placeholder-val="{{ false }}">
+<span role="status" style="font-size: 13px; font-weight: 700; color: #2F5D3A">✓ {{SH.msg}}</span>
+</sc-if>
+</div>
+</sc-if>
+</div>
 <sc-if value="{{reader.hasImg}}" hint-placeholder-val="{{ true }}">
 <figure style="margin: 8px 0 0; display: flex; flex-direction: column; gap: 6px">
 <img src="{{reader.img}}" alt="{{reader.cap}}" style="width: 100%; max-height: 520px; object-fit: cover; display: block">

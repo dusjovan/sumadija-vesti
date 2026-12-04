@@ -13,6 +13,7 @@ It needs no build step: any static host can serve this folder as it is.
 | `tools/export.py` | Regenerates `data/` and `images/` from a fresh `Main.dc.html` |
 | `tools/de-missing.js` | Lists English text that has no German yet, and merges new German into `data/de.json` |
 | `_headers` | Cache rules for Cloudflare Pages |
+| `functions/clanak/[id].js` | Cloudflare Pages Function: the shareable address of each article (see below) |
 
 ## Data files
 
@@ -72,6 +73,23 @@ uses. Delete `de-todo.json` afterwards; it does not belong in the repository.
 
 The export reads only data. If the prototype's layout or logic changes,
 `index.html` and `app.js` need updating by hand.
+
+## Shared links
+
+The Share button on an article (Viber, WhatsApp, Facebook, Telegram, X, email,
+copy link) shares `/clanak/<id>`, e.g. `/clanak/n.kg-nis-dizel?l=en`. Link
+previews are built by crawlers that run no JavaScript, so
+`functions/clanak/[id].js` serves `index.html` with that article's title,
+summary and photo in the `<meta>` tags (Open Graph and Twitter cards) and then
+opens the article in the app. News stories get their own preview; history,
+village and feast articles get the site's preview. `?l=` sets the preview
+language. It needs no daily step: it reads `data/news.json` on each request.
+
+This runs only on Cloudflare Pages. To try it locally:
+
+```bash
+npx wrangler pages dev .
+```
 
 ## Preview locally
 

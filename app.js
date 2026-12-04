@@ -502,12 +502,67 @@ class Component extends DCLogic {
   }
 
   openReader(id) {
-    this.setState({ reader: id });
+    this.setState({ reader: id, share: false, shareMsg: '' });
     try { window.scrollTo(0, 0); } catch (e) {}
   }
 
   feastData() {
     return DATA.feasts;
+  }
+
+  /* Share an open article: a link straight to it (#a=…), sent through the
+     app the reader picks, copied, or handed to the phone's own share sheet. */
+  shareVals() {
+    var self = this, st = this.state;
+    var L3 = function (a, b, c) { return self.L3(a, b, c); };
+    // /clanak/<id> is served by functions/clanak/[id].js with the article's own
+    // title, summary and photo, so link previews show the article itself
+    var link = function () {
+      var cur = self.state, id = String(cur.reader || '').replace(/^([a-z]+):/, '$1.');
+      return location.origin + '/clanak/' + encodeURIComponent(id) + (cur.lang && cur.lang !== 'sr' ? '?l=' + cur.lang : '');
+    };
+    var title = function () {
+      var h = document.getElementById('reader-title');
+      return (h && h.textContent.trim()) || document.title;
+    };
+    var enc = encodeURIComponent;
+    var openUrl = function (u, sameTab) {
+      return function () {
+        var url = u(link(), title());
+        if (sameTab) location.href = url; else window.open(url, '_blank', 'noopener');
+        self.setState({ share: false, shareMsg: '' });
+      };
+    };
+    var apps = [
+      { name: 'Viber', bg: '#7360F2', run: openUrl(function (l, t) { return 'viber://forward?text=' + enc(t + ' ' + l); }, true) },
+      { name: 'WhatsApp', bg: '#1F8F4E', run: openUrl(function (l, t) { return 'https://wa.me/?text=' + enc(t + ' ' + l); }) },
+      { name: 'Facebook', bg: '#1864D9', run: openUrl(function (l) { return 'https://www.facebook.com/sharer/sharer.php?u=' + enc(l); }) },
+      { name: 'Telegram', bg: '#1E88C7', run: openUrl(function (l, t) { return 'https://t.me/share/url?url=' + enc(l) + '&text=' + enc(t); }) },
+      { name: 'X', bg: '#141414', run: openUrl(function (l, t) { return 'https://x.com/intent/post?url=' + enc(l) + '&text=' + enc(t); }) },
+      { name: L3('E-pošta', 'Email', 'Эл. почта'), bg: '#5A544A', run: openUrl(function (l, t) { return 'mailto:?subject=' + enc(t) + '&body=' + enc(t + '\n\n' + l); }, true) }
+    ];
+    var copied = L3('Link je kopiran.', 'Link copied.', 'Ссылка скопирована.');
+    return {
+      label: L3('Podeli', 'Share', 'Поделиться'),
+      title: L3('Podeli članak', 'Share this article', 'Поделиться статьёй'),
+      open: !!st.share, expanded: st.share ? 'true' : 'false',
+      toggle: function () { self.setState({ share: !st.share, shareMsg: '' }); },
+      apps: apps,
+      copyLabel: L3('Kopiraj link', 'Copy link', 'Копировать ссылку'),
+      copy: function () {
+        var l = link();
+        var done = function () { self.setState({ shareMsg: copied }); };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(l).then(done, function () { window.prompt(copied, l); });
+        else window.prompt(copied, l);
+      },
+      hasNative: typeof navigator !== 'undefined' && !!navigator.share,
+      nativeLabel: L3('Druge aplikacije…', 'Other apps…', 'Другие приложения…'),
+      native: function () {
+        navigator.share({ title: title(), url: link() }).catch(function () {});
+      },
+      msg: st.shareMsg || '', hasMsg: !!st.shareMsg,
+      closeLabel: L3('Zatvori', 'Close', 'Закрыть')
+    };
   }
 
   extraData() {
@@ -1201,7 +1256,8 @@ class Component extends DCLogic {
       showVillage: st.tab === 'home' && !st.reader,
       mainOpen: !st.reader,
       readerOpen: !!st.reader,
-      closeReader: function () { self.setState({ reader: null }); },
+      closeReader: function () { self.setState({ reader: null, share: false, shareMsg: '' }); },
+      SH: self.shareVals(),
       dayH: self.histItems(today, dayNum, iso, accent).daily[0],
       dayC: self.histItems(today, dayNum, iso, accent).daily[1],
       village: self.villageItems(today, dayNum, iso).today,
