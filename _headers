@@ -1,0 +1,13 @@
+# Cloudflare Pages: the content changes every morning, so browsers revalidate it.
+/data/*
+  Cache-Control: no-cache
+/
+  Cache-Control: no-cache
+/index.html
+  Cache-Control: no-cache
+/app.js
+  Cache-Control: no-cache
+/style.css
+  Cache-Control: no-cache
+/images/*
+  Cache-Control: public, max-age=2592000

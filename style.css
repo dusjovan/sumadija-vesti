@@ -1,0 +1,52 @@
+/* Lepenica — global styles. Most layout lives in the inline styles of the
+   template in index.html (as in the prototype); this file adds the base
+   styles and the adjustments for narrow screens. */
+
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: #FBF8F1; color: #141414; }
+a { color: #141414; }
+a:hover { color: #9E1B1B; }
+img { max-width: 100%; }
+button { cursor: pointer; }
+:focus-visible { outline: 3px solid #9E1B1B; outline-offset: 2px; }
+
+.loading, .load-error {
+  max-width: 640px; margin: 80px auto; padding: 0 24px;
+  font: 16px/1.5 'Source Serif 4', Georgia, serif; color: #4A463F; text-align: center;
+}
+
+/* ---- phones ------------------------------------------------------------
+   The template uses inline styles, so these overrides need !important. */
+@media (max-width: 560px) {
+  /* Super liga standings: narrower number columns so the table fits */
+  [role="table"] [role="row"] {
+    grid-template-columns: 20px minmax(0, 1fr) repeat(4, 22px) 30px 28px !important;
+    gap: 2px !important;
+    font-size: 12px;
+  }
+  [role="table"] [role="row"] > span:nth-child(2) { overflow-wrap: anywhere; }
+
+  /* display type scaled down for small screens */
+  h1 > span[style*="font-size: 84px"] { font-size: 60px !important; }
+  [style*="font-size: 72px"] { font-size: 52px !important; }
+  [style*="font-size: 64px"] { font-size: 48px !important; }
+  [style*="font-size: 56px"] { font-size: 44px !important; }
+  h2[style*="font-size: 44px"], h2[style*="font-size: 40px"] { font-size: 32px !important; }
+  h2[style*="font-size: 36px"], h2[style*="font-size: 34px"] { font-size: 30px !important; }
+
+  /* tall photos take less of the screen */
+  img[style*="height: 420px"], img[style*="height: 400px"], img[style*="height: 380px"] { height: 260px !important; }
+  img[style*="height: 340px"] { height: 240px !important; }
+
+  /* side columns drop their left rule when they stack under the main column */
+  aside[style*="border-left"], article[style*="border-left"], div[style*="border-left: 1px solid #141414"] {
+    border-left: 0 !important; padding-left: 0 !important;
+    border-top: 1px solid #141414; padding-top: 16px;
+  }
+
+  /* photo gallery: two columns instead of four */
+  div[style*="grid-template-columns: repeat(4, minmax(0, 1fr))"] {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    grid-auto-rows: 150px !important;
+  }
+}

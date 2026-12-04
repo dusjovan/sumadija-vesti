@@ -1,0 +1,1019 @@
+<!DOCTYPE html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lepenica — Vesti iz Šumadije</title>
+<meta name="description" content="Lepenica — vesti iz Kragujevca i Šumadije, istorija, selo dana i lepota Šumadije. Na srpskom (latinica i ćirilica), engleskom i ruskom.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<div id="app"><p class="loading">Učitavanje…</p></div>
+<noscript><p class="load-error">Lepenica radi uz JavaScript. Uključite ga u pregledaču da biste videli vesti.</p></noscript>
+<template id="page">
+<div style="min-height: 100%; background: #FBF8F1; color: #141414; font-family: 'Source Serif 4', Georgia, serif">
+
+<div style="background: #141414; color: #FBF8F1; font-family: Inter, system-ui, sans-serif; font-size: 12px; line-height: 1.4; padding: 8px 24px; text-align: center">{{L.banner}}</div>
+
+<div style="max-width: 1240px; margin: 0 auto; padding: 0 24px">
+
+<header style="padding: 22px 0 0; display: flex; flex-direction: column; align-items: center; gap: 10px; border-bottom: 4px double #141414">
+<div style="width: 100%; display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: center; font-family: Inter, system-ui, sans-serif; font-size: 12px; color: #4A463F">
+<span style="text-transform: uppercase; letter-spacing: 1px">{{L.date}}</span>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center">
+<div role="group" aria-label="{{L.langLabel}}" style="display: flex; gap: 2px">
+<sc-for list="{{langs}}" as="g" hint-placeholder-count="3">
+<button type="button" onClick="{{g.pick}}" aria-pressed="{{g.pressed}}" aria-label="{{g.name}}" title="{{g.name}}" style="background: {{g.bg}}; color: {{g.fg}}; border: 1px solid #141414; padding: 0 12px; min-height: 36px; min-width: 44px; font: 700 12px Inter, system-ui, sans-serif; letter-spacing: 1px; cursor: pointer">{{g.code}}</button>
+</sc-for>
+</div>
+<sc-if value="{{showScript}}" hint-placeholder-val="{{ true }}">
+<div role="group" aria-label="{{L.scriptLabel}}" style="display: flex; gap: 2px">
+<button type="button" onClick="{{setLat}}" aria-pressed="{{latPressed}}" style="background: {{latBg}}; color: {{latFg}}; border: 1px solid #141414; padding: 0 12px; min-height: 36px; font: 600 12px Inter, system-ui, sans-serif; cursor: pointer">Latinica</button>
+<button type="button" onClick="{{setCyr}}" aria-pressed="{{cyrPressed}}" style="background: {{cyrBg}}; color: {{cyrFg}}; border: 1px solid #141414; padding: 0 12px; min-height: 36px; font: 600 12px Inter, system-ui, sans-serif; cursor: pointer">Ћирилица</button>
+</div>
+</sc-if>
+</div>
+</div>
+<h1 style="margin: 0; display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center">
+<span style="font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 84px; line-height: 1; letter-spacing: -1px">{{L.brand}}</span>
+<span style="font-family: 'Playfair Display', Georgia, serif; font-weight: 700; font-size: 28px; line-height: 1.1; color: {{accent}}">{{L.tagline}}</span>
+</h1>
+<sc-if value="{{isTranslated}}" hint-placeholder-val="{{ false }}">
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; font-style: italic; color: #4A463F">{{L.translated}}</span>
+</sc-if>
+<nav aria-label="{{L.navLabel}}" style="width: 100%; display: flex; justify-content: center; flex-wrap: wrap; gap: 2px 6px; padding: 6px 0; margin-top: 8px; border-top: 1px solid #141414">
+<sc-for list="{{tabs}}" as="t" hint-placeholder-count="8">
+<button type="button" onClick="{{t.pick}}" aria-current="{{t.current}}" style="background: transparent; color: {{t.navColor}}; border: 0; border-bottom: 2px solid {{t.navLine}}; padding: 0 12px; min-height: 44px; font: 700 13px Inter, system-ui, sans-serif; text-transform: uppercase; letter-spacing: 1.2px; cursor: pointer">{{t.label}}</button>
+</sc-for>
+</nav>
+</header>
+
+<sc-if value="{{showServisBar}}" hint-placeholder-val="{{ true }}">
+<section aria-label="{{X.servis}}" style="display: flex; flex-wrap: wrap; border-bottom: 1px solid #141414">
+<sc-for list="{{X.bar}}" as="b" hint-placeholder-count="6">
+<div style="flex: 1 1 150px; min-width: 0; padding: 12px 14px; border-right: 1px solid #D9D3C4; display: flex; flex-direction: column; gap: 3px">
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: #4A463F">{{b.label}}</span>
+<sc-if value="{{b.plain}}" hint-placeholder-val="{{ true }}"><span style="font-family: 'Playfair Display', Georgia, serif; font-size: 20px; font-weight: 700; line-height: 1.15">{{b.value}}</span></sc-if>
+<sc-if value="{{b.link}}" hint-placeholder-val="{{ false }}"><button type="button" onClick="{{b.open}}" style="align-self: flex-start; background: transparent; border: 0; padding: 0; min-height: 28px; text-align: left; font-family: 'Playfair Display', Georgia, serif; font-size: 20px; font-weight: 700; line-height: 1.15; color: #141414; cursor: pointer; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px">{{b.value}} →</button></sc-if>
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 11px; color: #4A463F">{{b.note}}</span>
+</div>
+</sc-for>
+<button type="button" onClick="{{X.goServis}}" style="flex: 0 0 auto; background: transparent; border: 0; padding: 0 16px; min-height: 44px; font: 700 12px Inter, system-ui, sans-serif; text-transform: uppercase; letter-spacing: 1px; color: #141414; cursor: pointer; text-decoration: underline; text-underline-offset: 4px">{{X.servisAll}} →</button>
+</section>
+</sc-if>
+
+
+<sc-if value="{{readerOpen}}" hint-placeholder-val="{{ false }}">
+<article aria-labelledby="reader-title" style="max-width: 820px; margin: 0 auto; padding: 32px 0 56px; display: flex; flex-direction: column; gap: 16px">
+<button type="button" onClick="{{closeReader}}" style="align-self: flex-start; background: transparent; border: 0; padding: 0; min-height: 44px; font: 700 13px Inter, system-ui, sans-serif; text-transform: uppercase; letter-spacing: 1px; color: #141414; cursor: pointer">← {{L.back}}</button>
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; font-weight: 700; color: {{reader.color}}; text-transform: uppercase; letter-spacing: 1.5px">{{reader.kicker}}</span>
+<span style="font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 64px; line-height: 0.95; color: {{reader.color}}">{{reader.big}}</span>
+<h2 id="reader-title" style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 44px; line-height: 1.1">{{reader.title}}</h2>
+<sc-if value="{{reader.hasImg}}" hint-placeholder-val="{{ true }}">
+<figure style="margin: 8px 0 0; display: flex; flex-direction: column; gap: 6px">
+<img src="{{reader.img}}" alt="{{reader.cap}}" style="width: 100%; max-height: 520px; object-fit: cover; display: block">
+<figcaption style="font-family: Inter, system-ui, sans-serif; font-size: 12px; color: #4A463F">{{reader.cap}} — {{reader.credit}} <a href="{{reader.photoUrl}}" target="_blank" rel="noopener">↗</a></figcaption>
+</figure>
+</sc-if>
+<sc-for list="{{reader.body}}" as="para" hint-placeholder-count="3">
+<p style="margin: 0; font-size: 20px; line-height: 1.7; color: #2A2721">{{para.text}}</p>
+</sc-for>
+<div style="margin-top: 12px; padding: 16px 18px; border-top: 2px solid #141414; border-bottom: 1px solid #D9D3C4; display: flex; flex-direction: column; gap: 8px; font-family: Inter, system-ui, sans-serif; font-size: 13px; line-height: 1.5; color: #4A463F">
+<span>{{reader.note}}</span>
+<sc-if value="{{reader.oneLink}}" hint-placeholder-val="{{ true }}">
+<a href="{{reader.url}}" target="_blank" rel="noopener" style="font-weight: 700; color: #141414">{{L.readOriginal}}: {{reader.label}} ↗</a>
+</sc-if>
+<sc-if value="{{reader.hasSources}}" hint-placeholder-val="{{ false }}">
+<span style="font-weight: 700; color: #141414; text-transform: uppercase; letter-spacing: 1px; font-size: 12px">{{reader.srcHead}}</span>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px">
+<sc-for list="{{reader.sources}}" as="rs" hint-placeholder-count="2">
+<li><a href="{{rs.url}}" target="_blank" rel="noopener" style="font-weight: 700; color: #141414; font-size: 15px">{{rs.name}} — {{rs.read}}</a></li>
+</sc-for>
+</ul>
+</sc-if>
+</div>
+<button type="button" onClick="{{closeReader}}" style="align-self: flex-start; background: #141414; color: #FFFFFF; border: 0; padding: 0 20px; min-height: 44px; font: 700 13px Inter, system-ui, sans-serif; text-transform: uppercase; letter-spacing: 1px; cursor: pointer">← {{L.back}}</button>
+</article>
+</sc-if>
+
+<sc-if value="{{mainOpen}}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; flex-direction: column">
+
+<sc-if value="{{showChips}}" hint-placeholder-val="{{ false }}">
+<div role="group" aria-label="{{L.chipsLabel}}" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; padding: 18px 0; border-bottom: 1px solid #D9D3C4">
+<sc-for list="{{chips}}" as="c" hint-placeholder-count="8">
+<button type="button" onClick="{{c.pick}}" aria-pressed="{{c.pressed}}" style="background: {{c.bg}}; color: {{c.fg}}; border: 1px solid {{c.border}}; padding: 0 14px; min-height: 40px; font: 600 13px Inter, system-ui, sans-serif; cursor: pointer">{{c.label}}</button>
+</sc-for>
+</div>
+</sc-if>
+
+<sc-if value="{{hasLead}}" hint-placeholder-val="{{ true }}">
+<section style="display: flex; flex-wrap: wrap; gap: 32px; padding: 28px 0; border-bottom: 1px solid #141414">
+<article style="flex: 2 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 6px">
+<img src="{{lead.img}}" alt="{{lead.imgAlt}}" style="width: 100%; height: 420px; object-fit: cover; display: block">
+<figcaption style="font-family: Inter, system-ui, sans-serif; font-size: 11px; color: #4A463F">{{lead.imgCredit}}</figcaption>
+</figure>
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; font-weight: 700; color: {{accent}}; text-transform: uppercase; letter-spacing: 1px">{{lead.place}} · {{lead.tag}} · {{lead.time}}</span>
+<h2 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 44px; line-height: 1.08"><button type="button" onClick="{{lead.openFull}}" style="background: none; border: 0; padding: 0; margin: 0; text-align: left; cursor: pointer; font: inherit; color: inherit; ">{{lead.title}}</button></h2>
+<sc-if value="{{lead.showSum}}" hint-placeholder-val="{{ true }}">
+<p style="margin: 0; font-size: 19px; line-height: 1.6; color: #2A2721">{{lead.summary}}</p>
+</sc-if>
+<div style="display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; font-family: Inter, system-ui, sans-serif; font-size: 13px; color: #4A463F">
+<span>{{L.reportedBy}}:</span>
+<sc-for list="{{lead.sources}}" as="src" hint-placeholder-count="3">
+<span style="font-weight: 600; color: #141414">{{src.name}}</span>
+</sc-for>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: center">
+<button type="button" onClick="{{lead.openFull}}" style="background: #141414; color: #FFFFFF; border: 0; padding: 0 18px; min-height: 44px; font: 700 13px Inter, system-ui, sans-serif; text-transform: uppercase; letter-spacing: 1px; cursor: pointer">{{lead.fullLabel}} →</button>
+<a href="{{lead.url}}" target="_blank" rel="noopener" style="font-family: Inter, system-ui, sans-serif; font-weight: 700; font-size: 14px; padding: 6px 0">{{lead.readLabel}}</a>
+</div>
+</article>
+<aside style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; border-left: 1px solid #141414; padding-left: 28px">
+<h2 style="margin: 0 0 8px; font-family: Inter, system-ui, sans-serif; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px">{{L.latest}}</h2>
+<sc-for list="{{latest}}" as="n" hint-placeholder-count="6">
+<div style="padding: 12px 0; border-top: 1px solid #D9D3C4; display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; color: {{accent}}; font-weight: 600">{{n.time}} · {{n.place}}</span>
+<button type="button" onClick="{{n.openFull}}" style="background: none; border: 0; padding: 0; margin: 0; text-align: left; cursor: pointer; font: inherit; color: inherit; font-size: 18px; font-weight: 600; line-height: 1.3; text-decoration: none">{{n.title}}</button>
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; color: #4A463F">{{n.source}}</span>
+</div>
+</sc-for>
+</aside>
+</section>
+</sc-if>
+
+<sc-if value="{{isEmpty}}" hint-placeholder-val="{{ false }}">
+<p style="margin: 28px 0; padding: 28px; border: 1px dashed #B9B2A2; font-size: 17px; color: #4A463F">{{L.empty}}</p>
+</sc-if>
+
+<sc-if value="{{showDaily}}" hint-placeholder-val="{{ true }}">
+<section aria-labelledby="kroz-vreme" style="padding: 32px 0; border-bottom: 1px solid #141414; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: baseline; justify-content: space-between">
+<div style="display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: baseline">
+<h2 id="kroz-vreme" style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 36px">{{L.dailyTitle}}</h2>
+<span style="font-style: italic; color: #4A463F">{{L.dailySub}}</span>
+</div>
+<button type="button" onClick="{{histMore}}" style="background: transparent; border: 0; padding: 0; min-height: 44px; font: 700 13px Inter, system-ui, sans-serif; text-transform: uppercase; letter-spacing: 1px; color: #141414; cursor: pointer; text-decoration: underline; text-underline-offset: 4px">{{L.histAll}}</button>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 32px">
+<article style="flex: 2 1 560px; min-width: 0; display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start">
+<figure style="flex: 1 1 280px; min-width: 0; margin: 0; display: flex; flex-direction: column; gap: 6px">
+<img src="{{dayH.img}}" alt="{{dayH.cap}}" style="width: 100%; height: 380px; object-fit: cover; display: block">
+<figcaption style="font-family: Inter, system-ui, sans-serif; font-size: 11px; color: #4A463F">{{dayH.cap}} — {{dayH.credit}}</figcaption>
+</figure>
+<div style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; font-weight: 700; color: {{accent}}; text-transform: uppercase; letter-spacing: 1.5px">{{L.histDay}}</span>
+<span style="font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 72px; line-height: 0.9; color: {{accent}}">{{dayH.big}}</span>
+<h3 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-size: 30px; line-height: 1.1">{{dayH.title}}</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.6">{{dayH.text}}</p>
+<button type="button" onClick="{{dayH.open}}" style="align-self: flex-start; background: #141414; color: #FFFFFF; border: 0; padding: 0 18px; min-height: 44px; font: 700 13px Inter, system-ui, sans-serif; text-transform: uppercase; letter-spacing: 1px; cursor: pointer">{{L.readFull}} →</button>
+<a href="{{dayH.url}}" target="_blank" rel="noopener" style="font-family: Inter, system-ui, sans-serif; font-size: 12px; color: #4A463F">{{L.histSource}}: {{dayH.label}} ↗</a>
+</div>
+</article>
+<article style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 10px; border-left: 1px solid #141414; padding-left: 28px">
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; font-weight: 700; color: #2F5D3A; text-transform: uppercase; letter-spacing: 1.5px">{{L.curDay}}</span>
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 6px">
+<img src="{{dayC.img}}" alt="{{dayC.cap}}" style="width: 100%; height: 190px; object-fit: cover; display: block">
+<figcaption style="font-family: Inter, system-ui, sans-serif; font-size: 11px; color: #4A463F">{{dayC.credit}}</figcaption>
+</figure>
+<span style="font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 34px; line-height: 1; color: #2F5D3A">{{dayC.big}}</span>
+<h3 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-size: 26px; line-height: 1.15">{{dayC.title}}</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55">{{dayC.text}}</p>
+<button type="button" onClick="{{dayC.open}}" style="align-self: flex-start; background: transparent; color: #141414; border: 1px solid #141414; padding: 0 16px; min-height: 44px; font: 700 13px Inter, system-ui, sans-serif; text-transform: uppercase; letter-spacing: 1px; cursor: pointer">{{L.readFull}} →</button>
+</article>
+</div>
+</section>
+</sc-if>
+
+<sc-if value="{{showVillage}}" hint-placeholder-val="{{ true }}">
+<section aria-labelledby="selo-dana" style="padding: 32px 0; border-bottom: 1px solid #141414; display: flex; flex-wrap: wrap; gap: 32px; align-items: stretch">
+<figure style="flex: 3 1 520px; min-width: 0; margin: 0; display: flex; flex-direction: column; gap: 6px">
+<img src="{{village.img}}" alt="{{village.cap}}" style="width: 100%; height: 400px; object-fit: cover; display: block">
+<figcaption style="font-family: Inter, system-ui, sans-serif; font-size: 11px; color: #4A463F">{{village.cap}} — {{village.credit}}</figcaption>
+</figure>
+<div style="flex: 2 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; font-weight: 700; color: {{accent}}; text-transform: uppercase; letter-spacing: 1.5px">{{L.villageDay}} · {{village.muni}}</span>
+<h2 id="selo-dana" style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 40px; line-height: 1.08">{{village.title}}</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.6">{{village.teaser}}</p>
+<dl style="margin: 0; display: flex; flex-wrap: wrap; gap: 6px 24px; padding: 12px 0; border-top: 1px solid #D9D3C4; border-bottom: 1px solid #D9D3C4; font-family: Inter, system-ui, sans-serif; font-size: 13px">
+<div style="display: flex; gap: 6px"><dt style="color: #4A463F">{{L.muni}}:</dt><dd style="margin: 0; font-weight: 700">{{village.muni}}</dd></div>
+<div style="display: flex; gap: 6px"><dt style="color: #4A463F">{{L.pop}}:</dt><dd style="margin: 0; font-weight: 700">{{village.pop}}</dd></div>
+</dl>
+<button type="button" onClick="{{village.open}}" style="align-self: flex-start; background: #141414; color: #FFFFFF; border: 0; padding: 0 18px; min-height: 44px; font: 700 13px Inter, system-ui, sans-serif; text-transform: uppercase; letter-spacing: 1px; cursor: pointer">{{L.readFull}} →</button>
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; color: #4A463F">{{L.villageSub}}</span>
+</div>
+</section>
+</sc-if>
+
+<sc-if value="{{showHomeExtras}}" hint-placeholder-val="{{ true }}">
+<section style="padding: 28px 0; border-bottom: 1px solid #141414; display: flex; flex-wrap: wrap; gap: 32px">
+<div style="flex: 3 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; color: {{accent}}">{{X.annivLabel}}</span>
+<div style="display: flex; gap: 18px; align-items: baseline; flex-wrap: wrap">
+<span style="font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 56px; line-height: 0.95; color: {{accent}}">{{X.anniv.year}}</span>
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 14px; font-weight: 700">{{X.anniv.when}}</span>
+</div>
+<h2 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-size: 28px; line-height: 1.15">{{X.anniv.text}}</h2>
+<button type="button" onClick="{{X.anniv.open}}" style="align-self: flex-start; background: transparent; border: 1px solid #141414; padding: 0 14px; min-height: 40px; font: 700 12px Inter, system-ui, sans-serif; text-transform: uppercase; letter-spacing: 1px; color: #141414; cursor: pointer">{{L.readFull}} →</button>
+</div>
+<div style="flex: 2 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 8px; border-left: 1px solid #141414; padding-left: 28px">
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; color: #2F5D3A">{{X.wordLabel}}</span>
+<span style="font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 44px; line-height: 1; font-style: italic">{{X.word.w}}</span>
+<p style="margin: 0; font-size: 17px; line-height: 1.55">{{X.word.def}}</p>
+</div>
+</section>
+
+<section aria-labelledby="kviz" style="padding: 28px 0; border-bottom: 1px solid #141414; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: baseline; justify-content: space-between">
+<div style="display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: baseline">
+<h2 id="kviz" style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 34px">{{X.quizTitle}}</h2>
+<span style="font-style: italic; color: #4A463F">{{X.quizSub}}</span>
+</div>
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 14px; font-weight: 700">{{X.quizScore}}</span>
+</div>
+<ol style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px 28px">
+<sc-for list="{{X.quiz}}" as="q" hint-placeholder-count="5">
+<li style="display: flex; flex-direction: column; gap: 8px; padding-top: 10px; border-top: 1px solid #D9D3C4">
+<span style="font-size: 17px; font-weight: 600; line-height: 1.35">{{q.n}}. {{q.q}}</span>
+<div role="group" aria-label="{{q.q}}" style="display: flex; flex-wrap: wrap; gap: 6px">
+<sc-for list="{{q.opts}}" as="o" hint-placeholder-count="3">
+<button type="button" onClick="{{o.pick}}" aria-pressed="{{o.pressed}}" style="background: {{o.bg}}; color: {{o.fg}}; border: 1px solid #141414; padding: 0 12px; min-height: 40px; font: 600 13px Inter, system-ui, sans-serif; cursor: pointer">{{o.t}}</button>
+</sc-for>
+</div>
+<sc-if value="{{q.answered}}" hint-placeholder-val="{{ false }}">
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 13px; font-weight: 700; color: {{q.fbColor}}">{{q.fb}}</span>
+</sc-if>
+</li>
+</sc-for>
+</ol>
+<sc-if value="{{X.quizDone}}" hint-placeholder-val="{{ false }}">
+<button type="button" onClick="{{X.quizReset}}" style="align-self: flex-start; background: #141414; color: #FFFFFF; border: 0; padding: 0 18px; min-height: 44px; font: 700 13px Inter, system-ui, sans-serif; text-transform: uppercase; letter-spacing: 1px; cursor: pointer">{{X.quizAgain}}</button>
+</sc-if>
+</section>
+
+<section style="padding: 28px 0; border-bottom: 1px solid #141414; display: flex; flex-wrap: wrap; gap: 32px">
+<article aria-labelledby="recept" style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; color: {{accent}}">{{X.kitchen}} · {{X.recipeLabel}}</span>
+<h2 id="recept" style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 36px">{{X.recipe.name}}</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.55; font-style: italic">{{X.recipe.intro}}</p>
+<div style="display: flex; flex-wrap: wrap; gap: 24px">
+<div style="flex: 1 1 180px; min-width: 0">
+<h3 style="margin: 0 0 6px; font-family: Inter, system-ui, sans-serif; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px">{{X.ingLabel}}</h3>
+<ul style="margin: 0; padding-left: 18px; font-size: 15px; line-height: 1.6">
+<sc-for list="{{X.recipe.ing}}" as="i" hint-placeholder-count="6"><li>{{i.t}}</li></sc-for>
+</ul>
+</div>
+<div style="flex: 1 1 220px; min-width: 0">
+<h3 style="margin: 0 0 6px; font-family: Inter, system-ui, sans-serif; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px">{{X.stepsLabel}}</h3>
+<ol style="margin: 0; padding-left: 20px; font-size: 15px; line-height: 1.6">
+<sc-for list="{{X.recipe.steps}}" as="s" hint-placeholder-count="4"><li>{{s.t}}</li></sc-for>
+</ol>
+</div>
+</div>
+</article>
+<article aria-labelledby="nekad" style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 10px; border-left: 1px solid #141414; padding-left: 28px">
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; color: {{accent}}">{{X.thenNow}}</span>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 4px"><img src="images/6f7825859d46523e4eba69cc1173ca7d.jpg" alt="{{X.thenCap}}" style="width: 100%; height: 200px; object-fit: cover; display: block; filter: grayscale(1)"><figcaption style="font-family: Inter, system-ui, sans-serif; font-size: 12px; color: #4A463F; line-height: 1.5">{{X.thenCap}} — {{X.thenCredit}}</figcaption></figure>
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 4px"><img src="images/b707fba40c7792bcd92579fead597488.jpg" alt="{{X.nowCap}}" style="width: 100%; height: 200px; object-fit: cover; display: block"><figcaption style="font-family: Inter, system-ui, sans-serif; font-size: 12px; color: #4A463F; line-height: 1.5">{{X.nowCap}} — {{X.nowCredit}}</figcaption></figure>
+</div>
+<p id="nekad" style="margin: 0; font-size: 16px; line-height: 1.55">{{X.thenText}}</p>
+</article>
+</section>
+</sc-if>
+
+
+<sc-if value="{{isHome}}" hint-placeholder-val="{{ true }}">
+<section aria-labelledby="slika-dana" style="padding: 32px 0; border-bottom: 1px solid #141414; display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-start">
+<figure style="flex: 1 1 420px; min-width: 0; margin: 0; position: relative; background: #E6E1D3; min-height: 320px">
+<sc-if value="{{photo.hasImg}}" hint-placeholder-val="{{ false }}">
+<img src="{{photo.src}}" alt="{{photo.alt}}" style="width: 100%; height: 420px; object-fit: cover; display: block">
+</sc-if>
+<sc-if value="{{photo.noImg}}" hint-placeholder-val="{{ true }}">
+<div style="height: 320px; display: flex; align-items: center; justify-content: center; padding: 24px; text-align: center; font-family: Inter, system-ui, sans-serif; color: #4A463F; font-size: 14px">{{photo.slot}} — {{photo.theme}}</div>
+</sc-if>
+<span style="position: absolute; top: 12px; left: 12px; background: #141414; color: #FFFFFF; font-family: Inter, system-ui, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 0.6px; padding: 5px 9px">{{photo.badge}}</span>
+</figure>
+<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; font-weight: 700; color: {{accent}}; text-transform: uppercase; letter-spacing: 1.5px">{{L.photoKicker}} · {{photo.dateLabel}}</span>
+<h2 id="slika-dana" style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 34px; line-height: 1.1">{{L.photoTitle}}</h2>
+<p style="margin: 0; font-size: 19px; font-weight: 600; line-height: 1.35">{{photo.theme}}</p>
+<sc-if value="{{photo.hasDesc}}" hint-placeholder-val="{{ true }}">
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #2A2721">{{photo.desc}}</p>
+</sc-if>
+<sc-if value="{{photo.isPhoto}}" hint-placeholder-val="{{ false }}">
+<p style="margin: 0; font-family: Inter, system-ui, sans-serif; font-size: 12px; line-height: 1.5; color: #4A463F">{{photo.credit}} <a href="{{photo.sourceUrl}}" target="_blank" rel="noopener" style="font-weight: 700">{{L.photoOriginal}}</a></p>
+</sc-if>
+<p style="margin: 0; font-family: Inter, system-ui, sans-serif; font-size: 12px; line-height: 1.5; color: #4A463F">{{photo.note}}</p>
+</div>
+</section>
+</sc-if>
+
+<sc-if value="{{showHomeSecs}}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; flex-direction: column">
+
+<!-- KRAGUJEVAC: feature with photo + list -->
+<section aria-labelledby="h-kg" style="padding: 36px 0; border-bottom: 1px solid #141414; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; flex-wrap: wrap; gap: 8px; justify-content: space-between; align-items: baseline">
+<h2 id="h-kg" style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 44px; line-height: 1">{{H.kg.title}}</h2>
+<button type="button" onClick="{{H.kg.more}}" style="background: transparent; border: 0; padding: 0; min-height: 40px; font: 700 13px Inter, system-ui, sans-serif; text-transform: uppercase; letter-spacing: 1px; color: {{accent}}; cursor: pointer">{{H.allNews}} →</button>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 32px">
+<article style="flex: 3 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 6px">
+<img src="{{H.kg.feat.img}}" alt="{{H.kg.feat.imgAlt}}" style="width: 100%; height: 340px; object-fit: cover; display: block">
+<figcaption style="font-family: Inter, system-ui, sans-serif; font-size: 11px; color: #4A463F">{{H.kg.feat.imgCredit}}</figcaption>
+</figure>
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; font-weight: 700; color: {{accent}}; text-transform: uppercase; letter-spacing: 1px">{{H.kg.feat.tag}} · {{H.kg.feat.time}}</span>
+<h3 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-size: 32px; font-weight: 900; line-height: 1.12"><button type="button" onClick="{{H.kg.feat.openFull}}" style="background: none; border: 0; padding: 0; margin: 0; text-align: left; cursor: pointer; font: inherit; color: inherit; text-decoration: none; color: inherit">{{H.kg.feat.title}}</button></h3>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #2A2721">{{H.kg.feat.summary}}</p>
+<button type="button" onClick="{{H.kg.feat.openFull}}" style="align-self: flex-start; background: transparent; border: 0; padding: 0; min-height: 40px; font: 700 13px Inter, system-ui, sans-serif; text-transform: uppercase; letter-spacing: 1px; color: {{accent}}; cursor: pointer">{{H.kg.feat.fullLabel}} →</button>
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; color: #4A463F"><strong style="color: #141414">{{H.kg.feat.source}}</strong></span>
+</article>
+<div style="flex: 2 1 320px; min-width: 0; display: flex; flex-direction: column">
+<sc-for list="{{H.kg.list}}" as="k" hint-placeholder-count="4">
+<article style="padding: 16px 0; border-top: 1px solid #141414; display: flex; gap: 16px; align-items: flex-start">
+<span style="flex: 0 0 auto; font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 40px; line-height: 0.9; color: {{accent}}">{{k.n}}</span>
+<span style="display: flex; flex-direction: column; gap: 6px; min-width: 0">
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 11px; font-weight: 700; color: #4A463F; text-transform: uppercase; letter-spacing: 0.8px">{{k.tag}} · {{k.time}}</span>
+<button type="button" onClick="{{k.openFull}}" style="background: none; border: 0; padding: 0; margin: 0; text-align: left; cursor: pointer; font: inherit; color: inherit; font-family: 'Playfair Display', Georgia, serif; font-size: 21px; font-weight: 700; line-height: 1.22; text-decoration: none; color: #141414">{{k.title}}</button>
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; color: #4A463F">{{k.source}}</span>
+</span>
+</article>
+</sc-for>
+</div>
+</div>
+</section>
+
+
+<!-- ŠUMADIJA: town tiles -->
+<section aria-labelledby="h-sum" style="padding: 36px 0; border-bottom: 1px solid #141414; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; align-items: baseline">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<h2 id="h-sum" style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 44px; line-height: 1">{{H.sum.title}}</h2>
+<span style="font-size: 17px; font-style: italic; color: #4A463F">{{H.sum.sub}}</span>
+</div>
+<button type="button" onClick="{{H.sum.more}}" style="background: transparent; border: 0; padding: 0; min-height: 40px; font: 700 13px Inter, system-ui, sans-serif; text-transform: uppercase; letter-spacing: 1px; color: {{accent}}; cursor: pointer">{{H.allNews}} →</button>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 2px; background: #141414; border: 2px solid #141414">
+<sc-for list="{{H.towns}}" as="tw" hint-placeholder-count="7">
+<article style="flex: 1 1 280px; background: {{tw.bg}}; padding: 18px 20px 20px; display: flex; flex-direction: column; gap: 8px; min-height: 190px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 8px">
+<button type="button" onClick="{{tw.pick}}" style="background: transparent; border: 0; padding: 0; min-height: 36px; text-align: left; font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 26px; line-height: 1.05; color: #141414; cursor: pointer">{{tw.name}}</button>
+<span style="flex: 0 0 auto; font-family: Inter, system-ui, sans-serif; font-size: 11px; font-weight: 700; color: {{tw.countColor}}; text-transform: uppercase; letter-spacing: 0.8px">{{tw.count}}</span>
+</div>
+<sc-if value="{{tw.has}}" hint-placeholder-val="{{ true }}">
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 11px; font-weight: 700; color: {{accent}}; text-transform: uppercase; letter-spacing: 0.8px">{{tw.tag}} · {{tw.time}}</span>
+<button type="button" onClick="{{tw.openFull}}" style="background: none; border: 0; padding: 0; margin: 0; text-align: left; cursor: pointer; font: inherit; color: inherit; font-size: 18px; font-weight: 600; line-height: 1.3; text-decoration: none; color: #141414">{{tw.headline}}</button>
+</sc-if>
+<sc-if value="{{tw.none}}" hint-placeholder-val="{{ false }}">
+<span style="font-size: 16px; font-style: italic; color: #6B665C">{{tw.empty}}</span>
+</sc-if>
+<span style="margin-top: auto; font-family: Inter, system-ui, sans-serif; font-size: 12px; color: #4A463F">{{tw.fact}}</span>
+</article>
+</sc-for>
+</div>
+</section>
+
+<!-- GALLERY -->
+<section aria-labelledby="h-gal" style="padding: 36px 0; border-bottom: 1px solid #141414; display: flex; flex-direction: column; gap: 18px">
+<div style="display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; align-items: baseline">
+<h2 id="h-gal" style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 44px; line-height: 1">{{H.galTitle}}</h2>
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; color: #4A463F">{{H.galNote}}</span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: 200px; gap: 10px">
+<sc-for list="{{H.gallery}}" as="g" hint-placeholder-count="7">
+<a href="{{g.url}}" target="_blank" rel="noopener" style="grid-column: span {{g.cols}}; grid-row: span {{g.rows}}; position: relative; display: block; overflow: hidden; background: #E6E1D3; text-decoration: none">
+<img src="{{g.src}}" alt="{{g.title}}" style="width: 100%; height: 100%; object-fit: cover; display: block">
+<span style="position: absolute; left: 0; right: 0; bottom: 0; padding: 28px 12px 10px; background: linear-gradient(transparent, rgba(20,20,20,0.82)); color: #FFFFFF; display: flex; flex-direction: column; gap: 2px">
+<span style="font-family: 'Playfair Display', Georgia, serif; font-size: 17px; font-weight: 700; line-height: 1.2">{{g.title}}</span>
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 10px; opacity: 0.85">{{g.credit}}</span>
+</span>
+</a>
+</sc-for>
+</div>
+</section>
+
+<!-- EKONOMIJA: dark numbers band -->
+<section aria-labelledby="h-eko" style="margin: 0 -24px; padding: 40px 24px; background: #141414; color: #FBF8F1; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; align-items: baseline">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<h2 id="h-eko" style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 44px; line-height: 1; color: #FBF8F1">{{H.eko.title}}</h2>
+<span style="font-size: 17px; font-style: italic; color: #CFC8B8">{{H.eko.sub}}</span>
+</div>
+<button type="button" onClick="{{H.eko.more}}" style="background: transparent; border: 0; padding: 0; min-height: 40px; font: 700 13px Inter, system-ui, sans-serif; text-transform: uppercase; letter-spacing: 1px; color: #F2C14E; cursor: pointer">{{H.allNews}} →</button>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 28px">
+<sc-for list="{{H.eko.items}}" as="e" hint-placeholder-count="5">
+<article style="display: flex; flex-direction: column; gap: 8px; border-top: 3px solid #F2C14E; padding-top: 14px">
+<span style="font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 46px; line-height: 1; color: #F2C14E">{{e.fig}}</span>
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.8px; color: #CFC8B8">{{e.figLabel}}</span>
+<button type="button" onClick="{{e.openFull}}" style="background: none; border: 0; padding: 0; margin: 0; text-align: left; cursor: pointer; font: inherit; color: inherit; font-size: 18px; font-weight: 600; line-height: 1.3; text-decoration: none; color: #FBF8F1">{{e.title}}</button>
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; color: #A8A193">{{e.place}} · {{e.source}} · {{e.time}}</span>
+</article>
+</sc-for>
+</div>
+</section>
+
+<!-- POLITIKA: countdown + numbered list -->
+<section aria-labelledby="h-pol" style="padding: 36px 0; border-bottom: 1px solid #141414; display: flex; flex-wrap: wrap; gap: 36px">
+<aside style="flex: 1 1 260px; min-width: 0; align-self: flex-start; border: 2px solid #141414; padding: 22px; display: flex; flex-direction: column; gap: 10px; background: #FFFFFF">
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; color: {{accent}}">{{H.pol.cdLabel}}</span>
+<span style="font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 84px; line-height: 0.9">{{H.pol.days}}</span>
+<span style="font-size: 18px; font-weight: 600; line-height: 1.3">{{H.pol.cdText}}</span>
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 13px; line-height: 1.5; color: #4A463F; border-top: 1px solid #D9D3C4; padding-top: 10px">{{H.pol.cdNote}}</span>
+</aside>
+<div style="flex: 3 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 4px">
+<div style="display: flex; flex-wrap: wrap; gap: 8px; justify-content: space-between; align-items: baseline; margin-bottom: 8px">
+<h2 id="h-pol" style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 44px; line-height: 1">{{H.pol.title}}</h2>
+<button type="button" onClick="{{H.pol.more}}" style="background: transparent; border: 0; padding: 0; min-height: 40px; font: 700 13px Inter, system-ui, sans-serif; text-transform: uppercase; letter-spacing: 1px; color: {{accent}}; cursor: pointer">{{H.allNews}} →</button>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 0 32px">
+<sc-for list="{{H.pol.list}}" as="p" hint-placeholder-count="6">
+<article style="padding: 14px 0; border-top: 1px solid #D9D3C4; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 11px; font-weight: 700; color: #4A463F; text-transform: uppercase; letter-spacing: 0.8px">{{p.place}} · {{p.time}}</span>
+<button type="button" onClick="{{p.openFull}}" style="background: none; border: 0; padding: 0; margin: 0; text-align: left; cursor: pointer; font: inherit; color: inherit; font-family: 'Playfair Display', Georgia, serif; font-size: 20px; font-weight: 700; line-height: 1.25; text-decoration: none; color: #141414">{{p.title}}</button>
+<span style="font-size: 15px; line-height: 1.5; color: #2A2721">{{p.short}}</span>
+</article>
+</sc-for>
+</div>
+</div>
+</section>
+
+
+<!-- SPORT + POZORIŠTE -->
+<section style="padding: 36px 0; border-bottom: 1px solid #141414; display: flex; flex-wrap: wrap; gap: 36px">
+<div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 44px; line-height: 1; font-size: 38px">{{S.title}}</h2>
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.8px; color: {{accent}}">{{S.league}} · {{S.roundLabel}}</span>
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<div style="flex: 1 1 200px; border: 2px solid #141414; padding: 12px 14px; display: flex; flex-direction: column; gap: 4px; background: #FFFFFF">
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.8px; color: #4A463F">{{S.lastLabel}} · {{S.lastDate}}</span>
+<span style="font-family: 'Playfair Display', Georgia, serif; font-size: 22px; font-weight: 900">{{S.last}}</span>
+</div>
+<div style="flex: 1 1 200px; border: 2px solid {{accent}}; padding: 12px 14px; display: flex; flex-direction: column; gap: 4px; background: #FFFFFF">
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.8px; color: {{accent}}">{{S.nextLabel}} · {{S.nextDate}}</span>
+<span style="font-size: 17px; font-weight: 600; line-height: 1.3">{{S.next}}</span>
+</div>
+</div>
+<div role="table" aria-label="{{S.title}}" style="display: flex; flex-direction: column; font-family: Inter, system-ui, sans-serif; font-size: 14px">
+<div role="row" style="display: grid; grid-template-columns: 34px 1fr 40px 40px 40px 40px 52px 48px; gap: 4px; padding: 6px 4px; border-bottom: 2px solid #141414; font-size: 11px; font-weight: 700; text-transform: uppercase; color: #4A463F">
+<span role="columnheader">#</span><span role="columnheader">{{S.h.club}}</span><span role="columnheader">{{S.h.p}}</span><span role="columnheader">{{S.h.w}}</span><span role="columnheader">{{S.h.d}}</span><span role="columnheader">{{S.h.l}}</span><span role="columnheader">{{S.h.gd}}</span><span role="columnheader">{{S.h.pts}}</span>
+</div>
+<sc-for list="{{S.table}}" as="tr" hint-placeholder-count="14">
+<div role="row" style="display: grid; grid-template-columns: 34px 1fr 40px 40px 40px 40px 52px 48px; gap: 4px; padding: 5px 4px; border-bottom: 1px solid #E2DCCD; background: {{tr.bg}}; color: {{tr.fg}}; font-weight: {{tr.fw}}">
+<span role="cell">{{tr.pos}}</span><span role="cell">{{tr.club}}</span><span role="cell">{{tr.p}}</span><span role="cell">{{tr.w}}</span><span role="cell">{{tr.d}}</span><span role="cell">{{tr.l}}</span><span role="cell">{{tr.gd}}</span><span role="cell"><strong>{{tr.pts}}</strong></span>
+</div>
+</sc-for>
+</div>
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; color: #4A463F; line-height: 1.5">{{S.srcLabel}}: <a href="{{S.src1}}" target="_blank" rel="noopener">srbijasport.net</a>, <a href="{{S.src2}}" target="_blank" rel="noopener">Novosti</a></span>
+</div>
+<div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 44px; line-height: 1; font-size: 38px">{{K.title}}</h2>
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.8px; color: {{accent}}">{{K.venue}}</span>
+<sc-for list="{{K.items}}" as="ki" hint-placeholder-count="6">
+<div style="display: flex; gap: 14px; padding: 10px 0; border-top: 1px solid #D9D3C4; align-items: flex-start">
+<span style="flex: 0 0 64px; display: flex; flex-direction: column; align-items: center; border: 1px solid #141414; padding: 4px 0; background: #FFFFFF">
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.8px; font-size: 10px; color: {{accent}}">{{ki.dow}}</span>
+<span style="font-family: 'Playfair Display', Georgia, serif; font-size: 24px; font-weight: 900; line-height: 1">{{ki.day}}</span>
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 10px; color: #4A463F">{{ki.mon}}</span>
+</span>
+<span style="display: flex; flex-direction: column; gap: 3px; min-width: 0">
+<span style="font-family: 'Playfair Display', Georgia, serif; font-size: 20px; font-weight: 700; line-height: 1.2">{{ki.title}}</span>
+<span style="font-size: 15px; color: #2A2721">{{ki.by}}</span>
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; color: #4A463F; line-height: 1.5">{{ki.time}}</span>
+</span>
+</div>
+</sc-for>
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; color: #4A463F; line-height: 1.5">{{K.info}}</span>
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; color: #4A463F; line-height: 1.5">{{K.srcLabel}}: <a href="{{K.srcUrl}}" target="_blank" rel="noopener">{{K.srcName}}</a></span>
+</div>
+</section>
+
+<!-- KORISNO DANAS -->
+<section aria-labelledby="h-use" style="padding: 36px 0; border-bottom: 1px solid #141414; display: flex; flex-direction: column; gap: 18px">
+<div style="display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; align-items: baseline">
+<h2 id="h-use" style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 44px; line-height: 1">{{U.title}}</h2>
+<button type="button" onClick="{{U.more}}" style="background: transparent; border: 0; padding: 0; min-height: 40px; font: 700 13px Inter, system-ui, sans-serif; text-transform: uppercase; letter-spacing: 1px; color: {{accent}}; cursor: pointer">{{U.moreLabel}} →</button>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 24px">
+<div style="background: #FFFFFF; border-top: 4px solid {{accent}}; padding: 16px; display: flex; flex-direction: column; gap: 8px">
+<h3 style="margin: 0; font-family: Inter, system-ui, sans-serif; font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; border-bottom: 2px solid #141414; padding-bottom: 6px; border: 0; padding: 0">{{U.pharmTitle}}</h3>
+<sc-for list="{{U.pharm}}" as="ph" hint-placeholder-count="3">
+<div style="display: flex; flex-direction: column; gap: 2px; padding: 6px 0; border-bottom: 1px solid #E2DCCD">
+<span style="font-weight: 700; font-size: 16px">{{ph.name}}</span>
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; color: #4A463F; line-height: 1.5">{{ph.addr}} {{ph.phone}}</span>
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.8px; color: #2F5D3A">{{ph.hours}}</span>
+</div>
+</sc-for>
+<div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px; margin-top: 4px">
+<sc-for list="{{U.sos}}" as="so" hint-placeholder-count="4">
+<span style="display: flex; flex-direction: column; background: #F3EEE2; padding: 6px 8px"><strong style="font-family: 'Playfair Display', Georgia, serif; font-size: 24px; line-height: 1; color: {{accent}}">{{so.n}}</strong><span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; color: #4A463F; line-height: 1.5; font-size: 11px">{{so.t}}</span></span>
+</sc-for>
+</div>
+</div>
+<div style="background: #FFFFFF; border-top: 4px solid #141414; padding: 16px; display: flex; flex-direction: column; gap: 6px">
+<h3 style="margin: 0; font-family: Inter, system-ui, sans-serif; font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; border-bottom: 2px solid #141414; padding-bottom: 6px; border: 0; padding: 0">{{U.busTitle}}</h3>
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; color: #4A463F; line-height: 1.5">{{U.busSub}}</span>
+<sc-for list="{{U.bus}}" as="bs" hint-placeholder-count="5">
+<div style="display: flex; justify-content: space-between; gap: 8px; padding: 6px 0; border-bottom: 1px solid #D9D3C4; font-size: 15px; font-family: Inter, system-ui, sans-serif"><strong style="font-size: 17px">{{bs.dep}}</strong><span style="flex: 1; color: #4A463F">{{bs.op}}</span><span>→ {{bs.arr}}</span></div>
+</sc-for>
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; color: #4A463F; line-height: 1.5">{{U.price}}</span>
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; color: #4A463F; line-height: 1.5">{{U.train}}</span>
+</div>
+<div style="background: #FFFFFF; border-top: 4px solid #2F5D3A; padding: 16px; display: flex; flex-direction: column; gap: 6px">
+<h3 style="margin: 0; font-family: Inter, system-ui, sans-serif; font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; border-bottom: 2px solid #141414; padding-bottom: 6px; border: 0; padding: 0">{{U.jobsTitle}}</h3>
+<sc-for list="{{U.jobs}}" as="jb" hint-placeholder-count="5">
+<div style="display: flex; flex-direction: column; gap: 2px; padding: 6px 0; border-bottom: 1px solid #E2DCCD">
+<span style="font-weight: 700; font-size: 15px; line-height: 1.3">{{jb.t}}</span>
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; color: #4A463F; line-height: 1.5">{{jb.emp}} · {{jb.rok}}</span>
+</div>
+</sc-for>
+<a href="{{U.jobsUrl}}" target="_blank" rel="noopener" style="font-family: Inter, system-ui, sans-serif; font-size: 13px; font-weight: 700">{{U.jobsAll}} ↗</a>
+</div>
+<div style="background: #F3EEE2; border-top: 4px solid {{accent}}; padding: 16px; display: flex; flex-direction: column; gap: 8px">
+<h3 style="margin: 0; font-family: Inter, system-ui, sans-serif; font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; border-bottom: 2px solid #141414; padding-bottom: 6px; border: 0; padding: 0">{{U.snTitle}}</h3>
+<span style="font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-style: italic; font-size: 40px; line-height: 1">{{U.sn.name}}</span>
+<p style="margin: 0; font-size: 16px; line-height: 1.55">{{U.sn.text}}</p>
+<a href="{{U.sn.url}}" target="_blank" rel="noopener" style="font-family: Inter, system-ui, sans-serif; font-size: 13px; font-weight: 700">{{U.sn.link}} ↗</a>
+<button type="button" onClick="{{U.snMore}}" style="align-self: flex-start; background: transparent; border: 0; padding: 0; min-height: 36px; font: 700 12px Inter, system-ui, sans-serif; text-transform: uppercase; letter-spacing: 1px; color: #141414; cursor: pointer; text-decoration: underline; text-underline-offset: 4px">{{U.snMoreLabel}} →</button>
+</div>
+</div>
+</section>
+
+<!-- SRBI U SVETU: postcards -->
+<section aria-labelledby="h-dij" style="padding: 36px 0; border-bottom: 1px solid #141414; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; align-items: baseline">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<h2 id="h-dij" style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 44px; line-height: 1">{{H.dij.title}}</h2>
+<span style="font-size: 17px; font-style: italic; color: #4A463F">{{H.dij.sub}}</span>
+</div>
+<button type="button" onClick="{{H.dij.more}}" style="background: transparent; border: 0; padding: 0; min-height: 40px; font: 700 13px Inter, system-ui, sans-serif; text-transform: uppercase; letter-spacing: 1px; color: {{accent}}; cursor: pointer">{{H.allNews}} →</button>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 20px">
+<sc-for list="{{H.dij.cards}}" as="c" hint-placeholder-count="6">
+<article style="background: #F3EEE2; border: 1px solid #CFC8B8; padding: 18px; display: flex; flex-direction: column; gap: 10px; position: relative">
+<span style="position: absolute; top: 14px; right: 14px; width: 46px; height: 54px; border: 2px dashed {{accent}}; display: flex; align-items: center; justify-content: center; font-family: Inter, system-ui, sans-serif; font-size: 10px; font-weight: 700; color: {{accent}}; text-align: center; line-height: 1.1">{{c.stamp}}</span>
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 11px; font-weight: 700; color: #4A463F; text-transform: uppercase; letter-spacing: 1px">{{c.greet}}</span>
+<span style="font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-style: italic; font-size: 30px; line-height: 1; padding-right: 56px">{{c.place}}</span>
+<button type="button" onClick="{{c.openFull}}" style="background: none; border: 0; padding: 0; margin: 0; text-align: left; cursor: pointer; font: inherit; color: inherit; font-size: 17px; font-weight: 600; line-height: 1.3; text-decoration: none; color: #141414; border-top: 1px solid #CFC8B8; padding-top: 10px">{{c.title}}</button>
+<span style="margin-top: auto; font-family: Inter, system-ui, sans-serif; font-size: 12px; color: #4A463F">{{c.source}} · {{c.time}}</span>
+</article>
+</sc-for>
+</div>
+</section>
+
+
+<!-- STRANI MEDIJI (Google News) -->
+<section aria-labelledby="h-gn" style="padding: 36px 0; border-bottom: 1px solid #141414; display: flex; flex-direction: column; gap: 18px">
+<div style="display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; align-items: flex-end">
+<div style="display: flex; flex-direction: column; gap: 6px; max-width: 760px">
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; color: {{accent}}">Google News · {{G.kicker}}</span>
+<h2 id="h-gn" style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 44px; line-height: 1">{{G.title}}</h2>
+<span style="font-size: 16px; line-height: 1.5; color: #4A463F">{{G.note}}</span>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 0 28px">
+<sc-for list="{{G.items}}" as="gi" hint-placeholder-count="8">
+<article style="padding: 16px 0; border-top: 2px solid #141414; display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; align-items: center; gap: 8px">
+<span style="background: #141414; color: #FFFFFF; font: 700 11px Inter, system-ui, sans-serif; letter-spacing: 1px; padding: 3px 7px">{{gi.lang}}</span>
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; font-weight: 700; color: #141414">{{gi.outlet}}</span>
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; color: #4A463F">· {{gi.country}} · {{gi.time}}</span>
+</div>
+<span style="font-family: 'Playfair Display', Georgia, serif; font-size: 20px; font-weight: 700; line-height: 1.25">{{gi.title}}</span>
+<span style="font-size: 15px; line-height: 1.5; color: #2A2721">{{gi.summary}}</span>
+<a href="{{gi.url}}" target="_blank" rel="noopener" style="margin-top: auto; font-family: Inter, system-ui, sans-serif; font-size: 12px; font-weight: 700">{{gi.orig}} ↗</a>
+</article>
+</sc-for>
+</div>
+</section>
+
+<!-- SRBIJA: brief -->
+<section aria-labelledby="h-srb" style="padding: 32px 0; border-bottom: 1px solid #141414; display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start">
+<div style="flex: 0 0 220px; display: flex; flex-direction: column; gap: 8px">
+<h2 id="h-srb" style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 36px; line-height: 1">{{H.srb.title}}</h2>
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; color: {{accent}}">{{H.srb.sub}}</span>
+<button type="button" onClick="{{H.srb.more}}" style="align-self: flex-start; background: transparent; border: 0; padding: 0; min-height: 40px; font: 700 13px Inter, system-ui, sans-serif; text-transform: uppercase; letter-spacing: 1px; color: #141414; cursor: pointer; text-decoration: underline; text-underline-offset: 4px">{{H.allNews}} →</button>
+</div>
+<div style="flex: 1 1 600px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 0 24px">
+<sc-for list="{{H.srb.list}}" as="r" hint-placeholder-count="4">
+<article style="padding: 10px 0 10px 14px; border-left: 3px solid #141414; display: flex; flex-direction: column; gap: 6px; margin-bottom: 14px">
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 11px; font-weight: 700; color: #4A463F; text-transform: uppercase; letter-spacing: 0.8px">{{r.tag}} · {{r.time}}</span>
+<button type="button" onClick="{{r.openFull}}" style="background: none; border: 0; padding: 0; margin: 0; text-align: left; cursor: pointer; font: inherit; color: inherit; font-size: 17px; font-weight: 600; line-height: 1.3; text-decoration: none; color: #141414">{{r.title}}</button>
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; color: #4A463F">{{r.source}}</span>
+</article>
+</sc-for>
+</div>
+</section>
+
+</div>
+</sc-if>
+
+<sc-if value="{{showGenericSecs}}" hint-placeholder-val="{{ false }}">
+<sc-for list="{{sections}}" as="sec" hint-placeholder-count="6">
+<section style="padding: 26px 0; border-bottom: 1px solid #D9D3C4; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-wrap: wrap; gap: 8px; justify-content: space-between; align-items: center; border-bottom: 2px solid #141414; padding-bottom: 6px">
+<h2 style="margin: 0; font-family: Inter, system-ui, sans-serif; font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px">{{sec.title}}</h2>
+<button type="button" onClick="{{sec.more}}" style="background: transparent; border: 0; padding: 0; min-height: 40px; font: 600 13px Inter, system-ui, sans-serif; color: #141414; cursor: pointer; text-decoration: underline; text-underline-offset: 3px">{{sec.moreLabel}}</button>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 24px 28px">
+<sc-for list="{{sec.stories}}" as="s" hint-placeholder-count="4">
+<article style="display: flex; flex-direction: column; gap: 8px; padding-top: 4px">
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 11px; font-weight: 700; color: {{accent}}; text-transform: uppercase; letter-spacing: 0.8px">{{s.place}} · {{s.tag}}</span>
+<h3 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-size: 21px; font-weight: 700; line-height: 1.22"><button type="button" onClick="{{s.openFull}}" style="background: none; border: 0; padding: 0; margin: 0; text-align: left; cursor: pointer; font: inherit; color: inherit; text-decoration: none; color: inherit">{{s.title}}</button></h3>
+<sc-if value="{{s.showSum}}" hint-placeholder-val="{{ true }}">
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #2A2721">{{s.summary}}</p>
+</sc-if>
+<div style="margin-top: auto; padding-top: 8px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; font-family: Inter, system-ui, sans-serif; font-size: 12px; color: #4A463F">
+<span><span style="font-weight: 700; color: #141414">{{s.source}}</span> · {{s.time}}</span>
+<button type="button" onClick="{{s.openFull}}" style="background: transparent; border: 0; padding: 0; min-height: 32px; font: 700 12px Inter, system-ui, sans-serif; color: {{accent}}; cursor: pointer">{{s.fullLabel}} →</button>
+<button type="button" onClick="{{s.toggle}}" aria-expanded="{{s.expanded}}" style="background: transparent; border: 1px solid #B9B2A2; padding: 0 10px; min-height: 32px; font: 600 12px Inter, system-ui, sans-serif; color: #141414; cursor: pointer">{{s.countLabel}}</button>
+</div>
+<sc-if value="{{s.open}}" hint-placeholder-val="{{ false }}">
+<ul style="margin: 0; padding: 8px 0 0; list-style: none; border-top: 1px solid #D9D3C4; display: flex; flex-direction: column; gap: 6px; font-family: Inter, system-ui, sans-serif; font-size: 13px">
+<sc-for list="{{s.sources}}" as="src" hint-placeholder-count="2">
+<li style="display: flex; justify-content: space-between; gap: 8px"><span>{{src.name}}</span><a href="{{src.url}}" target="_blank" rel="noopener" style="font-weight: 700">{{src.read}}</a></li>
+</sc-for>
+</ul>
+</sc-if>
+</article>
+</sc-for>
+</div>
+</section>
+</sc-for>
+</sc-if>
+
+<sc-if value="{{showHist}}" hint-placeholder-val="{{ false }}">
+<section aria-labelledby="istorija" style="padding: 28px 0; display: flex; flex-direction: column; gap: 18px">
+<div style="display: flex; flex-direction: column; gap: 6px; border-bottom: 2px solid #141414; padding-bottom: 10px">
+<h2 id="istorija" style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 40px">{{L.histTitle}}</h2>
+<p style="margin: 0; font-style: italic; color: #4A463F">{{L.histNote}}</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 28px">
+<sc-for list="{{hist}}" as="h" hint-placeholder-count="12">
+<article style="display: flex; flex-direction: column; gap: 8px">
+<figure style="margin: 0; position: relative">
+<img src="{{h.img}}" alt="{{h.cap}}" style="width: 100%; height: 180px; object-fit: cover; display: block">
+<span style="position: absolute; top: 8px; left: 8px; background: {{h.badgeBg}}; color: #FFFFFF; font-family: Inter, system-ui, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; padding: 4px 8px">{{h.kindLabel}}</span>
+</figure>
+<span style="font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 32px; line-height: 1; color: {{h.badgeBg}}">{{h.big}}</span>
+<h3 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-size: 22px; line-height: 1.2">{{h.title}}</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #2A2721">{{h.text}}</p>
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 11px; color: #4A463F">{{h.cap}} — {{h.credit}}</span>
+<button type="button" onClick="{{h.open}}" style="align-self: flex-start; margin-top: auto; background: transparent; border: 1px solid #141414; padding: 0 14px; min-height: 40px; font: 700 12px Inter, system-ui, sans-serif; text-transform: uppercase; letter-spacing: 1px; color: #141414; cursor: pointer">{{L.readFull}} →</button>
+</article>
+</sc-for>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 14px; padding-top: 12px">
+<h2 style="margin: 0; font-family: Inter, system-ui, sans-serif; font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; border-bottom: 2px solid #141414; padding-bottom: 6px">{{L.villagesTitle}}</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 24px">
+<sc-for list="{{villages}}" as="v" hint-placeholder-count="4">
+<article style="display: flex; flex-direction: column; gap: 8px">
+<img src="{{v.img}}" alt="{{v.cap}}" style="width: 100%; height: 160px; object-fit: cover; display: block">
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 11px; font-weight: 700; color: {{accent}}; text-transform: uppercase; letter-spacing: 0.8px">{{v.muni}}</span>
+<h3 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-size: 21px; line-height: 1.2">{{v.title}}</h3>
+<button type="button" onClick="{{v.open}}" style="align-self: flex-start; background: transparent; border: 1px solid #141414; padding: 0 14px; min-height: 40px; font: 700 12px Inter, system-ui, sans-serif; text-transform: uppercase; letter-spacing: 1px; color: #141414; cursor: pointer">{{L.readFull}} →</button>
+</article>
+</sc-for>
+</div>
+</div>
+
+
+<div style="display: flex; flex-direction: column; gap: 14px; padding-top: 12px">
+<h2 style="margin: 0; font-family: Inter, system-ui, sans-serif; font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; border-bottom: 2px solid #141414; padding-bottom: 6px">{{X.placesTitle}}</h2>
+<ul style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px 28px">
+<sc-for list="{{X.places}}" as="pl" hint-placeholder-count="9">
+<li style="display: flex; flex-direction: column; gap: 3px; padding-top: 10px; border-top: 1px solid #D9D3C4">
+<span style="font-size: 17px; font-weight: 700">{{pl.name}}</span>
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; font-weight: 700; color: {{accent}}; text-transform: uppercase; letter-spacing: 0.6px">{{pl.where}}</span>
+<span style="font-size: 15px; line-height: 1.45; color: #2A2721">{{pl.desc}}</span>
+<a href="{{pl.url}}" target="_blank" rel="noopener" style="font-family: Inter, system-ui, sans-serif; font-size: 13px; font-weight: 700; padding: 4px 0">{{X.openMap}} ↗</a>
+</li>
+</sc-for>
+</ul>
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; color: #4A463F; line-height: 1.5">{{X.osm}}</span>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 12px; padding-top: 12px">
+<h2 style="margin: 0; font-family: Inter, system-ui, sans-serif; font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; border-bottom: 2px solid #141414; padding-bottom: 6px">{{L.histWhere}}</h2>
+<ul style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px 28px">
+<sc-for list="{{histSrc}}" as="r" hint-placeholder-count="9">
+<li style="display: flex; flex-direction: column; gap: 2px; padding-top: 10px; border-top: 1px solid #D9D3C4">
+<sc-if value="{{r.hasUrl}}" hint-placeholder-val="{{ true }}">
+<a href="{{r.url}}" target="_blank" rel="noopener" style="font-size: 16px; font-weight: 700">{{r.name}} ↗</a>
+</sc-if>
+<sc-if value="{{r.noUrl}}" hint-placeholder-val="{{ false }}">
+<span style="font-size: 16px; font-weight: 700">{{r.name}}</span>
+</sc-if>
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 13px; line-height: 1.45; color: #4A463F">{{r.desc}}</span>
+</li>
+</sc-for>
+</ul>
+</div>
+</section>
+</sc-if>
+
+
+<sc-if value="{{showOld}}" hint-placeholder-val="{{ true }}">
+<section aria-labelledby="h-old" style="margin: 0 -24px; padding: 40px 24px; background: #2A2620; color: #F1E9D6; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<h2 id="h-old" style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 44px; line-height: 1; color: #F1E9D6">{{O.title}}</h2>
+<span style="font-size: 17px; font-style: italic; color: #CFC3A8">{{O.sub}}</span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: 26px">
+<sc-for list="{{O.items}}" as="op" hint-placeholder-count="6">
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 8px">
+<a href="{{op.url}}" target="_blank" rel="noopener" style="display: block; position: relative; background: #1C1915">
+<img src="{{op.src}}" alt="{{op.title}}" style="width: 100%; height: 260px; object-fit: cover; display: block; filter: sepia(0.25)">
+<span style="position: absolute; top: 10px; left: 10px; background: #F1E9D6; color: #2A2620; font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 18px; padding: 2px 10px">{{op.year}}</span>
+</a>
+<figcaption style="display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: 'Playfair Display', Georgia, serif; font-size: 21px; font-weight: 700; color: #F1E9D6">{{op.title}}</span>
+<span style="font-size: 15px; line-height: 1.5; color: #E2D8C2">{{op.cap}}</span>
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 11px; color: #A99D84">{{op.credit}}</span>
+</figcaption>
+</figure>
+</sc-for>
+</div>
+</section>
+</sc-if>
+
+<sc-if value="{{showSurnames}}" hint-placeholder-val="{{ false }}">
+<section aria-labelledby="h-sn" style="padding: 36px 0; border-bottom: 1px solid #141414; display: flex; flex-direction: column; gap: 16px">
+<h2 id="h-sn" style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 44px; line-height: 1">{{U.snListTitle}}</h2>
+<p style="margin: 0; max-width: 820px; font-size: 18px; line-height: 1.6">{{U.snIntro}}</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 0 32px">
+<sc-for list="{{U.snAll}}" as="sa" hint-placeholder-count="8">
+<div style="padding: 14px 0; border-top: 1px solid #D9D3C4; display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 24px">{{sa.name}}</span>
+<span style="font-size: 15px; line-height: 1.5">{{sa.text}}</span>
+<a href="{{sa.url}}" target="_blank" rel="noopener" style="font-family: Inter, system-ui, sans-serif; font-size: 12px; font-weight: 700">{{sa.link}} ↗</a>
+</div>
+</sc-for>
+</div>
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; color: #4A463F; line-height: 1.5">{{U.snNote}}</span>
+</section>
+</sc-if>
+
+<sc-if value="{{showServisTab}}" hint-placeholder-val="{{ false }}">
+<section aria-labelledby="servis" style="padding: 28px 0; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 6px; border-bottom: 2px solid #141414; padding-bottom: 10px">
+<h2 id="servis" style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 40px">{{X.servis}}</h2>
+<p style="margin: 0; font-style: italic; color: #4A463F">{{X.servisNote}}</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 28px">
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<h3 style="margin: 0; font-family: Inter, system-ui, sans-serif; font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; border-bottom: 2px solid #141414; padding-bottom: 6px">{{X.wTitle}}</h3>
+<span style="align-self: flex-start; background: #E9E3D3; color: #141414; font-family: Inter, system-ui, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 0.8px; text-transform: uppercase; padding: 3px 8px">{{X.example}}</span>
+<sc-for list="{{X.weather}}" as="w" hint-placeholder-count="8">
+<div style="display: flex; justify-content: space-between; gap: 8px; padding: 6px 0; border-bottom: 1px solid #D9D3C4; font-size: 16px"><span>{{w.place}}</span><span><strong>{{w.temp}}</strong> · {{w.desc}}</span></div>
+</sc-for>
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; color: #4A463F; line-height: 1.5">{{X.src}}: {{X.weatherSrc}}</span>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<h3 style="margin: 0; font-family: Inter, system-ui, sans-serif; font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; border-bottom: 2px solid #141414; padding-bottom: 6px">{{X.aTitle}}</h3>
+<span style="align-self: flex-start; background: #E9E3D3; color: #141414; font-family: Inter, system-ui, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 0.8px; text-transform: uppercase; padding: 3px 8px">{{X.example}}</span>
+<sc-for list="{{X.air}}" as="a" hint-placeholder-count="3">
+<div style="display: flex; justify-content: space-between; gap: 8px; padding: 6px 0; border-bottom: 1px solid #D9D3C4; font-size: 16px"><span>{{a.place}}</span><span>{{a.param}} · <strong>{{a.level}}</strong></span></div>
+</sc-for>
+<div style="display: flex; justify-content: space-between; gap: 8px; padding: 6px 0; border-bottom: 1px solid #D9D3C4; font-size: 16px"><span>{{X.pollenLabel}}</span><strong>{{X.pollenVal}}</strong></div>
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; color: #4A463F; line-height: 1.5">{{X.src}}: SEPA (xeco.sepa.gov.rs), aqicn.org</span>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<h3 style="margin: 0; font-family: Inter, system-ui, sans-serif; font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; border-bottom: 2px solid #141414; padding-bottom: 6px">{{X.oTitle}}</h3>
+<span style="align-self: flex-start; background: #E9E3D3; color: #141414; font-family: Inter, system-ui, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 0.8px; text-transform: uppercase; padding: 3px 8px">{{X.example}}</span>
+<sc-for list="{{X.outages}}" as="o" hint-placeholder-count="3">
+<div style="display: flex; justify-content: space-between; gap: 8px; padding: 6px 0; border-bottom: 1px solid #D9D3C4; font-size: 16px"><span>{{o.place}} · <strong>{{o.kind}}</strong></span><span>{{o.time}}</span></div>
+</sc-for>
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; color: #4A463F; line-height: 1.5">{{X.src}}: {{X.outSrc}}</span>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<h3 style="margin: 0; font-family: Inter, system-ui, sans-serif; font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; border-bottom: 2px solid #141414; padding-bottom: 6px">{{X.pTitle}}</h3>
+<sc-for list="{{X.prices}}" as="p" hint-placeholder-count="2">
+<div style="display: flex; justify-content: space-between; gap: 8px; padding: 6px 0; border-bottom: 1px solid #D9D3C4; font-size: 16px"><span>{{p.item}}</span><strong>{{p.price}}</strong></div>
+</sc-for>
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; color: #4A463F; line-height: 1.5">{{X.pNote}}</span>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<h3 style="margin: 0; font-family: Inter, system-ui, sans-serif; font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; border-bottom: 2px solid #141414; padding-bottom: 6px">{{X.rTitle}}</h3>
+<div style="display: flex; justify-content: space-between; gap: 8px; padding: 6px 0; border-bottom: 1px solid #D9D3C4; font-size: 16px"><span>1 EUR</span><strong>{{X.rate}} RSD</strong></div>
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; color: #4A463F; line-height: 1.5">{{X.rNote}}</span>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<h3 style="margin: 0; font-family: Inter, system-ui, sans-serif; font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; border-bottom: 2px solid #141414; padding-bottom: 6px">{{X.cTitle}}</h3>
+<sc-for list="{{X.feasts}}" as="f" hint-placeholder-count="5">
+<div style="display: flex; justify-content: space-between; gap: 8px; padding: 6px 0; border-bottom: 1px solid #D9D3C4; font-size: 16px"><button type="button" onClick="{{f.open}}" style="background: transparent; border: 0; padding: 0; min-height: 32px; text-align: left; font: 700 16px 'Source Serif 4', Georgia, serif; color: #141414; cursor: pointer; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px">{{f.name}} →</button><span>{{f.date}} · {{f.when}}</span></div>
+</sc-for>
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; color: #4A463F; line-height: 1.5">{{X.cNote}}</span>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<h3 style="margin: 0; font-family: Inter, system-ui, sans-serif; font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; border-bottom: 2px solid #141414; padding-bottom: 6px">{{U.pharmTitle}}</h3>
+<sc-for list="{{U.pharm}}" as="ph" hint-placeholder-count="3">
+<div style="display: flex; justify-content: space-between; gap: 8px; padding: 6px 0; border-bottom: 1px solid #D9D3C4; font-size: 15px; flex-direction: column; gap: 2px"><strong>{{ph.name}}</strong><span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; color: #4A463F; line-height: 1.5">{{ph.addr}} {{ph.phone}} · {{ph.hours}}</span></div>
+</sc-for>
+<sc-for list="{{U.sos}}" as="so" hint-placeholder-count="4">
+<div style="display: flex; justify-content: space-between; gap: 8px; padding: 6px 0; border-bottom: 1px solid #D9D3C4; font-size: 15px"><span>{{so.t}}</span><strong>{{so.n}}</strong></div>
+</sc-for>
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; color: #4A463F; line-height: 1.5">{{U.pharmNote}}</span>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<h3 style="margin: 0; font-family: Inter, system-ui, sans-serif; font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; border-bottom: 2px solid #141414; padding-bottom: 6px">{{U.busAllTitle}}</h3>
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.8px; color: {{accent}}">Kragujevac → Beograd</span>
+<sc-for list="{{U.busKgBg}}" as="bs" hint-placeholder-count="14">
+<div style="display: flex; justify-content: space-between; gap: 8px; padding: 6px 0; border-bottom: 1px solid #D9D3C4; font-size: 15px; font-family: Inter, system-ui, sans-serif; font-size: 14px; padding: 4px 0"><strong>{{bs.dep}}</strong><span style="flex: 1; color: #4A463F">{{bs.op}}</span><span>→ {{bs.arr}}</span></div>
+</sc-for>
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.8px; color: {{accent}}; margin-top: 8px">Beograd → Kragujevac</span>
+<sc-for list="{{U.busBgKg}}" as="bs" hint-placeholder-count="7">
+<div style="display: flex; justify-content: space-between; gap: 8px; padding: 6px 0; border-bottom: 1px solid #D9D3C4; font-size: 15px; font-family: Inter, system-ui, sans-serif; font-size: 14px; padding: 4px 0"><strong>{{bs.dep}}</strong><span style="flex: 1; color: #4A463F">{{bs.op}}</span><span>→ {{bs.arr}}</span></div>
+</sc-for>
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; color: #4A463F; line-height: 1.5">{{U.price}} {{U.train}} {{U.busNote}}</span>
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; color: #4A463F; line-height: 1.5">{{X.src}}: balkanviator.com, prevozni.com, polazak.rs</span>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<h3 style="margin: 0; font-family: Inter, system-ui, sans-serif; font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; border-bottom: 2px solid #141414; padding-bottom: 6px">{{U.jobsTitle}}</h3>
+<sc-for list="{{U.jobsAllList}}" as="jb" hint-placeholder-count="10">
+<div style="display: flex; justify-content: space-between; gap: 8px; padding: 6px 0; border-bottom: 1px solid #D9D3C4; font-size: 15px; flex-direction: column; gap: 2px; font-size: 14px"><strong>{{jb.t}}</strong><span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; color: #4A463F; line-height: 1.5">{{jb.emp}} · {{jb.loc}} · {{jb.rok}}</span></div>
+</sc-for>
+<sc-for list="{{U.programs}}" as="pg" hint-placeholder-count="1">
+<div style="display: flex; justify-content: space-between; gap: 8px; padding: 6px 0; border-bottom: 1px solid #D9D3C4; font-size: 15px; flex-direction: column; gap: 2px; font-size: 14px; background: #F3EEE2; padding: 8px"><a href="{{pg.url}}" target="_blank" rel="noopener" style="font-weight: 700">{{pg.t}} ↗</a><span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; color: #4A463F; line-height: 1.5">{{pg.rok}}</span></div>
+</sc-for>
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; color: #4A463F; line-height: 1.5">{{U.jobsNote}} <a href="{{U.jobsUrl}}" target="_blank" rel="noopener">Infostud ↗</a></span>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<h3 style="margin: 0; font-family: Inter, system-ui, sans-serif; font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; border-bottom: 2px solid #141414; padding-bottom: 6px">{{U.mkTitle}}</h3>
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.8px; color: {{accent}}">{{U.mkSub}}</span>
+<sc-for list="{{U.mk}}" as="mk" hint-placeholder-count="12">
+<div style="display: flex; justify-content: space-between; gap: 8px; padding: 6px 0; border-bottom: 1px solid #D9D3C4; font-size: 15px; padding: 4px 0"><span>{{mk.t}}</span><strong>{{mk.p}} din/kg</strong></div>
+</sc-for>
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; color: #4A463F; line-height: 1.5">{{U.mkNote}}</span>
+<span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; color: #4A463F; line-height: 1.5">{{X.src}}: <a href="{{U.mkUrl}}" target="_blank" rel="noopener">{{U.mkSrc}}</a></span>
+</div>
+
+</div>
+</section>
+</sc-if>
+
+
+<sc-if value="{{showZajTab}}" hint-placeholder-val="{{ false }}">
+<section aria-labelledby="zajednica" style="padding: 28px 0; display: flex; flex-direction: column; gap: 24px">
+<div style="border-bottom: 2px solid #141414; padding-bottom: 10px">
+<h2 id="zajednica" style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 40px">{{X.zaj}}</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-family: Inter, system-ui, sans-serif; font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; border-bottom: 2px solid #141414; padding-bottom: 6px">{{X.photoTitle}}</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.5">{{X.photoIntro}}</p>
+<sc-if value="{{X.f.photo.open}}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<label for="photo-0" style="font-family: Inter, system-ui, sans-serif; font-size: 13px; font-weight: 600">{{X.nameL}}</label>
+<input id="photo-0" type="text" style="min-height: 44px; border: 1px solid #141414; background: #FFFFFF; padding: 0 12px; font: 400 15px Inter, system-ui, sans-serif; width: 100%; box-sizing: border-box">
+<label for="photo-1" style="font-family: Inter, system-ui, sans-serif; font-size: 13px; font-weight: 600">{{X.placeL}}</label>
+<input id="photo-1" type="text" style="min-height: 44px; border: 1px solid #141414; background: #FFFFFF; padding: 0 12px; font: 400 15px Inter, system-ui, sans-serif; width: 100%; box-sizing: border-box">
+<label for="photo-2" style="font-family: Inter, system-ui, sans-serif; font-size: 13px; font-weight: 600">{{X.fileL}}</label>
+<input id="photo-2" type="file" accept="image/*" style="font: 400 14px Inter, system-ui, sans-serif">
+<label style="display: flex; gap: 8px; align-items: flex-start; font-family: Inter, system-ui, sans-serif; font-size: 13px; line-height: 1.4"><input type="checkbox" style="width: 20px; height: 20px; margin: 0"><span>{{X.consent1}}</span></label>
+<label style="display: flex; gap: 8px; align-items: flex-start; font-family: Inter, system-ui, sans-serif; font-size: 13px; line-height: 1.4"><input type="checkbox" style="width: 20px; height: 20px; margin: 0"><span>{{X.consent2}}</span></label>
+<button type="button" onClick="{{X.f.photo.submit}}" style="align-self: flex-start; background: #141414; color: #FFFFFF; border: 0; padding: 0 18px; min-height: 44px; font: 700 13px Inter, system-ui, sans-serif; text-transform: uppercase; letter-spacing: 1px; cursor: pointer">{{X.send}}</button>
+</div>
+</sc-if>
+<sc-if value="{{X.f.photo.done}}" hint-placeholder-val="{{ false }}">
+<p style="margin: 0; padding: 12px; border: 1px solid #141414; font-size: 15px">{{X.thanks}}</p>
+</sc-if>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-family: Inter, system-ui, sans-serif; font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; border-bottom: 2px solid #141414; padding-bottom: 6px">{{X.eventTitle}}</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.5">{{X.eventIntro}}</p>
+<sc-if value="{{X.f.event.open}}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<label for="event-0" style="font-family: Inter, system-ui, sans-serif; font-size: 13px; font-weight: 600">{{X.evNameL}}</label>
+<input id="event-0" type="text" style="min-height: 44px; border: 1px solid #141414; background: #FFFFFF; padding: 0 12px; font: 400 15px Inter, system-ui, sans-serif; width: 100%; box-sizing: border-box">
+<label for="event-1" style="font-family: Inter, system-ui, sans-serif; font-size: 13px; font-weight: 600">{{X.dateL}}</label>
+<input id="event-1" type="date" style="min-height: 44px; border: 1px solid #141414; background: #FFFFFF; padding: 0 12px; font: 400 15px Inter, system-ui, sans-serif; width: 100%; box-sizing: border-box">
+<label for="event-2" style="font-family: Inter, system-ui, sans-serif; font-size: 13px; font-weight: 600">{{X.placeL}}</label>
+<input id="event-2" type="text" style="min-height: 44px; border: 1px solid #141414; background: #FFFFFF; padding: 0 12px; font: 400 15px Inter, system-ui, sans-serif; width: 100%; box-sizing: border-box">
+<label for="event-3" style="font-family: Inter, system-ui, sans-serif; font-size: 13px; font-weight: 600">{{X.descL}}</label>
+<textarea id="event-3" style="min-height: 96px; border: 1px solid #141414; background: #FFFFFF; padding: 10px 12px; font: 400 15px Inter, system-ui, sans-serif; width: 100%; box-sizing: border-box"></textarea>
+<button type="button" onClick="{{X.f.event.submit}}" style="align-self: flex-start; background: #141414; color: #FFFFFF; border: 0; padding: 0 18px; min-height: 44px; font: 700 13px Inter, system-ui, sans-serif; text-transform: uppercase; letter-spacing: 1px; cursor: pointer">{{X.send}}</button>
+</div>
+</sc-if>
+<sc-if value="{{X.f.event.done}}" hint-placeholder-val="{{ false }}">
+<p style="margin: 0; padding: 12px; border: 1px solid #141414; font-size: 15px">{{X.thanks}}</p>
+</sc-if>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-family: Inter, system-ui, sans-serif; font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; border-bottom: 2px solid #141414; padding-bottom: 6px">{{X.letterTitle}}</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.5">{{X.letterIntro}}</p>
+<div style="padding: 12px 14px; border-left: 3px solid {{accent}}; background: #F3EEE2; display: flex; flex-direction: column; gap: 6px">
+</div>
+<sc-if value="{{X.f.letter.open}}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<label for="letter-0" style="font-family: Inter, system-ui, sans-serif; font-size: 13px; font-weight: 600">{{X.nameL}}</label>
+<input id="letter-0" type="text" style="min-height: 44px; border: 1px solid #141414; background: #FFFFFF; padding: 0 12px; font: 400 15px Inter, system-ui, sans-serif; width: 100%; box-sizing: border-box">
+<label for="letter-1" style="font-family: Inter, system-ui, sans-serif; font-size: 13px; font-weight: 600">{{X.cityL}}</label>
+<input id="letter-1" type="text" style="min-height: 44px; border: 1px solid #141414; background: #FFFFFF; padding: 0 12px; font: 400 15px Inter, system-ui, sans-serif; width: 100%; box-sizing: border-box">
+<label for="letter-2" style="font-family: Inter, system-ui, sans-serif; font-size: 13px; font-weight: 600">{{X.letterL}}</label>
+<textarea id="letter-2" style="min-height: 96px; border: 1px solid #141414; background: #FFFFFF; padding: 10px 12px; font: 400 15px Inter, system-ui, sans-serif; width: 100%; box-sizing: border-box"></textarea>
+<button type="button" onClick="{{X.f.letter.submit}}" style="align-self: flex-start; background: #141414; color: #FFFFFF; border: 0; padding: 0 18px; min-height: 44px; font: 700 13px Inter, system-ui, sans-serif; text-transform: uppercase; letter-spacing: 1px; cursor: pointer">{{X.send}}</button>
+</div>
+</sc-if>
+<sc-if value="{{X.f.letter.done}}" hint-placeholder-val="{{ false }}">
+<p style="margin: 0; padding: 12px; border: 1px solid #141414; font-size: 15px">{{X.thanks}}</p>
+</sc-if>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-family: Inter, system-ui, sans-serif; font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; border-bottom: 2px solid #141414; padding-bottom: 6px">{{X.askTitle}}</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.5">{{X.askIntro}}</p>
+<div style="padding: 12px 14px; border-left: 3px solid {{accent}}; background: #F3EEE2; display: flex; flex-direction: column; gap: 6px">
+</div>
+<sc-if value="{{X.f.ask.open}}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<label for="ask-0" style="font-family: Inter, system-ui, sans-serif; font-size: 13px; font-weight: 600">{{X.questionL}}</label>
+<textarea id="ask-0" style="min-height: 96px; border: 1px solid #141414; background: #FFFFFF; padding: 10px 12px; font: 400 15px Inter, system-ui, sans-serif; width: 100%; box-sizing: border-box"></textarea>
+<button type="button" onClick="{{X.f.ask.submit}}" style="align-self: flex-start; background: #141414; color: #FFFFFF; border: 0; padding: 0 18px; min-height: 44px; font: 700 13px Inter, system-ui, sans-serif; text-transform: uppercase; letter-spacing: 1px; cursor: pointer">{{X.send}}</button>
+</div>
+</sc-if>
+<sc-if value="{{X.f.ask.done}}" hint-placeholder-val="{{ false }}">
+<p style="margin: 0; padding: 12px; border: 1px solid #141414; font-size: 15px">{{X.thanks}}</p>
+</sc-if>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-family: Inter, system-ui, sans-serif; font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; border-bottom: 2px solid #141414; padding-bottom: 6px">{{X.pollTitle}}</h3>
+<p style="margin: 0; font-size: 18px; font-weight: 600; line-height: 1.35">{{X.pollQ}}</p>
+<sc-if value="{{X.pollOpen}}" hint-placeholder-val="{{ true }}">
+<div role="group" aria-label="{{X.pollQ}}" style="display: flex; flex-direction: column; gap: 8px">
+<sc-for list="{{X.poll}}" as="p" hint-placeholder-count="3">
+<button type="button" onClick="{{p.pick}}" style="background: #FFFFFF; color: #141414; border: 1px solid #141414; padding: 0 14px; min-height: 44px; text-align: left; font: 600 14px Inter, system-ui, sans-serif; cursor: pointer">{{p.t}}</button>
+</sc-for>
+</div>
+</sc-if>
+<sc-if value="{{X.pollDone}}" hint-placeholder-val="{{ false }}">
+<p style="margin: 0; padding: 12px; border: 1px solid #141414; font-size: 15px">{{X.pollThanks}}</p>
+</sc-if>
+</div>
+</div>
+</section>
+</sc-if>
+
+
+<section style="padding: 32px 0 8px; display: flex; flex-wrap: wrap; gap: 32px">
+<div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+<h2 style="margin: 0; font-family: Inter, system-ui, sans-serif; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; border-bottom: 2px solid #141414; padding-bottom: 6px">{{L.events}}</h2>
+<sc-for list="{{events}}" as="e" hint-placeholder-count="5">
+<div style="display: flex; gap: 14px; align-items: baseline; padding: 8px 0; border-bottom: 1px solid #D9D3C4">
+<span style="flex: 0 0 64px; font-family: Inter, system-ui, sans-serif; font-size: 12px; font-weight: 700; color: {{accent}}; text-transform: uppercase">{{e.dow}} {{e.day}}.</span>
+<span style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 16px; font-weight: 600">{{e.title}}</span><span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; color: #4A463F">{{e.venue}}</span></span>
+</div>
+</sc-for>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+<h2 style="margin: 0; font-family: Inter, system-ui, sans-serif; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; border-bottom: 2px solid #141414; padding-bottom: 6px">{{L.newsTitle}}</h2>
+<p style="margin: 0; font-size: 16px; line-height: 1.5">{{L.newsText}}</p>
+<sc-if value="{{notSubscribed}}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<label for="nl-email" style="font-family: Inter, system-ui, sans-serif; font-size: 13px; font-weight: 600">{{L.emailLabel}}</label>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<input id="nl-email" type="email" placeholder="ime@primer.rs" style="flex: 1 1 180px; min-height: 44px; border: 1px solid #141414; background: #FFFFFF; padding: 0 12px; font: 400 15px Inter, system-ui, sans-serif">
+<button type="button" onClick="{{subscribe}}" style="min-height: 44px; border: 0; background: {{accent}}; color: #FFFFFF; padding: 0 18px; font: 700 13px Inter, system-ui, sans-serif; text-transform: uppercase; letter-spacing: 1px; cursor: pointer">{{L.subscribe}}</button>
+</div>
+</div>
+</sc-if>
+<sc-if value="{{subscribed}}" hint-placeholder-val="{{ false }}">
+<p style="margin: 0; padding: 12px; border: 1px solid #141414; font-size: 15px">{{L.thanks}}</p>
+</sc-if>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+<h2 style="margin: 0; font-family: Inter, system-ui, sans-serif; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; border-bottom: 2px solid #141414; padding-bottom: 6px">{{L.sourcesTitle}}</h2>
+<p style="margin: 0; font-size: 16px; line-height: 1.5">{{L.sourcesText}}</p>
+<a href="Sources.dc.html" style="font-family: Inter, system-ui, sans-serif; font-weight: 700; font-size: 14px; padding: 8px 0">{{L.sourcesLink}}</a>
+</div>
+</section>
+
+</div>
+</sc-if>
+
+<footer style="margin-top: 24px; border-top: 4px double #141414; padding: 22px 0 36px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; font-family: Inter, system-ui, sans-serif; font-size: 13px; color: #4A463F; line-height: 1.5">
+<p style="margin: 0; max-width: 680px">{{L.footer}}</p>
+<span>{{L.footerRight}}</span>
+</footer>
+</div>
+</div>
+</template>
+</body>
+</html>

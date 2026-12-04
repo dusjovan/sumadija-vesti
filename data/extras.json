@@ -1,0 +1,1051 @@
+{
+ "anniv": [
+  [
+   "02-14",
+   1804,
+   "Zbor u Orašcu i početak Prvog srpskog ustanka",
+   "Assembly in Orašac and the start of the First Serbian Uprising",
+   "Сход в Орашаце и начало Первого сербского восстания",
+   "h2"
+  ],
+  [
+   "02-14",
+   1835,
+   "U Kragujevcu proglašen Sretenjski ustav",
+   "The Sretenje Constitution is proclaimed in Kragujevac",
+   "В Крагуеваце провозглашена Сретенская конституция",
+   "h5"
+  ],
+  [
+   "02-15",
+   1835,
+   "U Kragujevcu osnovan Knjaževsko-srpski teatar",
+   "The Knjaževsko-srpski teatar is founded in Kragujevac",
+   "В Крагуеваце основан Княжеско-сербский театр",
+   "h5"
+  ],
+  [
+   "02-15",
+   1976,
+   "Otvoren Muzej „21. oktobar“ u Šumaricama",
+   "The 21 October Museum opens in Šumarice",
+   "В Шумарице открыт музей «21 октября»",
+   "h10"
+  ],
+  [
+   "03-16",
+   1975,
+   "Smak izvodi „Šumadijski blues“ kao predgrupa Deep Purplea u Beogradu",
+   "Smak plays „Šumadijski blues“ opening for Deep Purple in Belgrade",
+   "«Смак» исполняет «Шумадийский блюз» на разогреве у Deep Purple в Белграде",
+   "h11"
+  ],
+  [
+   "04-23",
+   1815,
+   "Takovski ustanak — početak Drugog srpskog ustanka",
+   "The Takovo uprising — start of the Second Serbian Uprising",
+   "Таковское восстание — начало Второго сербского восстания",
+   "h3"
+  ],
+  [
+   "05-01",
+   1910,
+   "Počinje gradnja crkve Svetog Đorđa na Oplencu",
+   "Construction of St George's Church at Oplenac begins",
+   "Начинается строительство церкви Святого Георгия на Опленаце",
+   "h7"
+  ],
+  [
+   "05-06",
+   1818,
+   "Kragujevac proglašen prestonicom Kneževine Srbije",
+   "Kragujevac is proclaimed capital of the Principality of Serbia",
+   "Крагуевац провозглашён столицей Княжества Сербия",
+   "h4"
+  ],
+  [
+   "09-23",
+   1912,
+   "Osvećena crkva Svetog Đorđa na Oplencu",
+   "St George's Church at Oplenac is consecrated",
+   "Освящена церковь Святого Георгия на Опленаце",
+   "h7"
+  ],
+  [
+   "10-21",
+   1941,
+   "Dan sećanja na žrtve Kragujevačkog oktobra",
+   "Day of remembrance of the victims of October 1941 in Kragujevac",
+   "День памяти жертв Крагуевацкого октября",
+   "h10"
+  ],
+  [
+   "10-27",
+   1853,
+   "U Kragujevcu izliveni prvi topovi — početak današnje Zastave oružje",
+   "The first cannons are cast in Kragujevac — the start of today's Zastava Arms",
+   "В Крагуеваце отлиты первые пушки — начало нынешнего завода «Застава оружие»",
+   "h6"
+  ]
+ ],
+ "feasts": [
+  [
+   "01-07",
+   "Božić",
+   "Christmas",
+   "Рождество"
+  ],
+  [
+   "01-09",
+   "Sveti Stefan",
+   "St Stephen",
+   "Святой Стефан"
+  ],
+  [
+   "01-20",
+   "Jovanjdan",
+   "St John the Baptist (Jovanjdan)",
+   "Иванов день (Йованьдан)"
+  ],
+  [
+   "01-27",
+   "Savindan",
+   "St Sava's Day",
+   "День Святого Саввы"
+  ],
+  [
+   "02-15",
+   "Sretenje",
+   "Candlemas (Sretenje)",
+   "Сретение"
+  ],
+  [
+   "04-07",
+   "Blagovesti",
+   "Annunciation",
+   "Благовещение"
+  ],
+  [
+   "05-06",
+   "Đurđevdan",
+   "St George's Day",
+   "Юрьев день (Джурджевдан)"
+  ],
+  [
+   "06-28",
+   "Vidovdan",
+   "Vidovdan",
+   "Видовдан"
+  ],
+  [
+   "07-07",
+   "Ivanjdan",
+   "Nativity of St John (Ivanjdan)",
+   "Рождество Иоанна Крестителя"
+  ],
+  [
+   "07-12",
+   "Petrovdan",
+   "Sts Peter and Paul",
+   "Петров день"
+  ],
+  [
+   "08-02",
+   "Ilindan",
+   "St Elijah's Day",
+   "Ильин день"
+  ],
+  [
+   "08-19",
+   "Preobraženje",
+   "Transfiguration",
+   "Преображение"
+  ],
+  [
+   "08-28",
+   "Velika Gospojina",
+   "Dormition of the Mother of God",
+   "Успение Богородицы"
+  ],
+  [
+   "09-11",
+   "Usekovanje",
+   "Beheading of St John",
+   "Усекновение главы Иоанна"
+  ],
+  [
+   "09-21",
+   "Mala Gospojina",
+   "Nativity of the Mother of God",
+   "Рождество Богородицы"
+  ],
+  [
+   "09-27",
+   "Krstovdan",
+   "Exaltation of the Cross",
+   "Воздвижение Креста"
+  ],
+  [
+   "10-27",
+   "Sveta Petka",
+   "St Paraskevi",
+   "Святая Параскева"
+  ],
+  [
+   "10-31",
+   "Lučindan",
+   "St Luke",
+   "Лукин день"
+  ],
+  [
+   "11-08",
+   "Mitrovdan",
+   "St Demetrius",
+   "Дмитриев день"
+  ],
+  [
+   "11-16",
+   "Đurđic",
+   "St George (Đurđic)",
+   "Святой Георгий (Джурджиц)"
+  ],
+  [
+   "11-21",
+   "Aranđelovdan",
+   "Archangel Michael",
+   "Архангел Михаил"
+  ],
+  [
+   "12-04",
+   "Vavedenje",
+   "Presentation of the Mother of God",
+   "Введение во храм"
+  ],
+  [
+   "12-19",
+   "Sveti Nikola",
+   "St Nicholas",
+   "Святой Николай"
+  ]
+ ],
+ "words": [
+  [
+   "vajat",
+   "Mala drvena zgrada u dvorištu, u kojoj su nekada spavali mladi bračni parovi iz porodične zadruge.",
+   "A small wooden building in the yard where young married couples of an extended family once slept.",
+   "Небольшая деревянная постройка во дворе, где раньше спали молодые супруги большой семьи."
+  ],
+  [
+   "moba",
+   "Dobrovoljna zajednička pomoć komšija u poljskim radovima, posle koje slede ručak i veselje.",
+   "Voluntary help among neighbours with farm work, followed by a meal and celebration.",
+   "Добровольная помощь соседей в полевых работах, после которой следуют обед и веселье."
+  ],
+  [
+   "prelo",
+   "Zimsko večernje okupljanje na kome su devojke prele vunu, a mladi se družili i pevali.",
+   "A winter evening gathering where girls spun wool and young people socialised and sang.",
+   "Зимние вечерние посиделки, где девушки пряли шерсть, а молодёжь общалась и пела."
+  ],
+  [
+   "avlija",
+   "Dvorište oko kuće.",
+   "The yard around a house.",
+   "Двор вокруг дома."
+  ],
+  [
+   "koš",
+   "Drveni ili pleteni ambar za čuvanje klipova kukuruza.",
+   "A wooden or woven crib for storing ears of maize.",
+   "Деревянный или плетёный амбар для хранения кукурузных початков."
+  ],
+  [
+   "zadruga",
+   "Velika porodica od više generacija koja je zajedno živela i radila na istom imanju.",
+   "A large multi-generation family that lived and worked together on one farm.",
+   "Большая семья из нескольких поколений, жившая и работавшая вместе в одном хозяйстве."
+  ],
+  [
+   "šljivik",
+   "Voćnjak sa šljivama, neizostavan deo šumadijskog imanja.",
+   "A plum orchard, an essential part of a Šumadija farm.",
+   "Сливовый сад — неотъемлемая часть шумадийской усадьбы."
+  ],
+  [
+   "komšiluk",
+   "Susedi i dobri odnosi među njima.",
+   "Neighbours and the good relations between them.",
+   "Соседи и добрые отношения между ними."
+  ],
+  [
+   "kačamak",
+   "Gusto jelo od kukuruznog brašna, služi se sa sirom i kajmakom.",
+   "A thick dish of cornmeal, served with cheese and kajmak.",
+   "Густое блюдо из кукурузной муки, подаётся с сыром и каймаком."
+  ],
+  [
+   "budžak",
+   "Ugao, zabačeno mesto.",
+   "A corner, an out-of-the-way spot.",
+   "Угол, укромное место."
+  ]
+ ],
+ "recipes": [
+  {
+   "sr": {
+    "name": "Proja",
+    "intro": "Kukuruzni hleb koji se u Šumadiji pravi za svaki dan i za goste.",
+    "ing": [
+     "300 g kukuruznog brašna",
+     "2 jaja",
+     "250 ml jogurta",
+     "100 ml ulja",
+     "200 g mladog sira",
+     "1 kesica praška za pecivo",
+     "so po ukusu"
+    ],
+    "steps": [
+     "Umutite jaja sa jogurtom i uljem.",
+     "Dodajte brašno, prašak za pecivo i so, pa umešajte izmrvljeni sir.",
+     "Sipajte smesu u podmazan pleh.",
+     "Pecite oko 35 minuta na 200 °C, dok gornja kora ne porumeni."
+    ]
+   },
+   "en": {
+    "name": "Proja",
+    "intro": "A cornbread made in Šumadija both for everyday meals and for guests.",
+    "ing": [
+     "300 g cornmeal",
+     "2 eggs",
+     "250 ml yoghurt",
+     "100 ml oil",
+     "200 g fresh white cheese",
+     "1 sachet baking powder",
+     "salt to taste"
+    ],
+    "steps": [
+     "Whisk the eggs with the yoghurt and oil.",
+     "Add the cornmeal, baking powder and salt, then stir in the crumbled cheese.",
+     "Pour into a greased baking tin.",
+     "Bake for about 35 minutes at 200 °C until the top is golden."
+    ]
+   },
+   "ru": {
+    "name": "Проя",
+    "intro": "Кукурузный хлеб, который в Шумадии пекут и на каждый день, и для гостей.",
+    "ing": [
+     "300 г кукурузной муки",
+     "2 яйца",
+     "250 мл йогурта",
+     "100 мл масла",
+     "200 г молодого сыра",
+     "1 пакетик разрыхлителя",
+     "соль по вкусу"
+    ],
+    "steps": [
+     "Взбейте яйца с йогуртом и маслом.",
+     "Добавьте муку, разрыхлитель и соль, затем вмешайте раскрошенный сыр.",
+     "Вылейте тесто в смазанную форму.",
+     "Выпекайте около 35 минут при 200 °C, пока верх не зарумянится."
+    ]
+   }
+  },
+  {
+   "sr": {
+    "name": "Podvarak",
+    "intro": "Kiseli kupus pečen u rerni, zimsko jelo uz pečenje ili dimljeno meso.",
+    "ing": [
+     "1 kg kiselog kupusa",
+     "1 glavica crnog luka",
+     "3 kašike masti ili ulja",
+     "1 kašičica slatke aleve paprike",
+     "500 g dimljenog mesa (po želji)",
+     "malo vode"
+    ],
+    "steps": [
+     "Iseckajte kupus i luk.",
+     "Propržite luk na masti, dodajte alevu papriku, pa kupus.",
+     "Sve prebacite u posudu za pečenje, dodajte meso i malo vode.",
+     "Pecite oko sat i po na 180 °C, dok kupus ne porumeni."
+    ]
+   },
+   "en": {
+    "name": "Podvarak",
+    "intro": "Sauerkraut baked in the oven, a winter dish served with roast or smoked meat.",
+    "ing": [
+     "1 kg sauerkraut",
+     "1 onion",
+     "3 tbsp lard or oil",
+     "1 tsp sweet paprika",
+     "500 g smoked meat (optional)",
+     "a little water"
+    ],
+    "steps": [
+     "Chop the sauerkraut and onion.",
+     "Fry the onion in the lard, add the paprika, then the sauerkraut.",
+     "Transfer to a baking dish, add the meat and a little water.",
+     "Bake for about an hour and a half at 180 °C until the cabbage browns."
+    ]
+   },
+   "ru": {
+    "name": "Подварак",
+    "intro": "Квашеная капуста, запечённая в духовке, — зимнее блюдо к жаркому или копчёному мясу.",
+    "ing": [
+     "1 кг квашеной капусты",
+     "1 луковица",
+     "3 ст. л. смальца или масла",
+     "1 ч. л. сладкой паприки",
+     "500 г копчёного мяса (по желанию)",
+     "немного воды"
+    ],
+    "steps": [
+     "Нарежьте капусту и лук.",
+     "Обжарьте лук на смальце, добавьте паприку, затем капусту.",
+     "Переложите в форму для запекания, добавьте мясо и немного воды.",
+     "Запекайте около полутора часов при 180 °C, пока капуста не зарумянится."
+    ]
+   }
+  },
+  {
+   "sr": {
+    "name": "Kačamak",
+    "intro": "Jednostavno jelo od kukuruznog brašna koje je hranilo generacije u šumadijskim selima.",
+    "ing": [
+     "250 g kukuruznog brašna",
+     "1 l vode",
+     "so",
+     "sir i kajmak za služenje"
+    ],
+    "steps": [
+     "Prokuvajte posoljenu vodu.",
+     "Sipajte brašno u sredinu, ne mešajte i kuvajte 15–20 minuta na tihoj vatri.",
+     "Drškom varjače napravite nekoliko rupa, pa sve dobro izmešajte dok ne postane gusto.",
+     "Služite toplo, sa sirom i kajmakom."
+    ]
+   },
+   "en": {
+    "name": "Kačamak",
+    "intro": "A simple cornmeal dish that fed generations in Šumadija's villages.",
+    "ing": [
+     "250 g cornmeal",
+     "1 l water",
+     "salt",
+     "cheese and kajmak to serve"
+    ],
+    "steps": [
+     "Bring salted water to the boil.",
+     "Pour the cornmeal into the middle without stirring and cook for 15–20 minutes on low heat.",
+     "Poke a few holes with the handle of a wooden spoon, then beat everything until thick.",
+     "Serve warm with cheese and kajmak."
+    ]
+   },
+   "ru": {
+    "name": "Качамак",
+    "intro": "Простое блюдо из кукурузной муки, которое кормило поколения в шумадийских сёлах.",
+    "ing": [
+     "250 г кукурузной муки",
+     "1 л воды",
+     "соль",
+     "сыр и каймак для подачи"
+    ],
+    "steps": [
+     "Доведите подсоленную воду до кипения.",
+     "Всыпьте муку в середину, не перемешивая, и варите 15–20 минут на слабом огне.",
+     "Сделайте ручкой деревянной ложки несколько отверстий, затем хорошо перемешайте до густоты.",
+     "Подавайте тёплым с сыром и каймаком."
+    ]
+   }
+  }
+ ],
+ "places": [
+  [
+   "Manastir Voljavča",
+   "Stragari, Kragujevac",
+   "Manastir u šumovitoj dolini pod Rudnikom.",
+   "A monastery in a wooded valley below Rudnik.",
+   "Монастырь в лесистой долине под Рудником.",
+   "Manastir Voljavča"
+  ],
+  [
+   "Manastir Blagoveštenje",
+   "Stragari, Kragujevac",
+   "Manastir na padinama Rudnika.",
+   "A monastery on the slopes of Rudnik.",
+   "Монастырь на склонах Рудника.",
+   "Manastir Blagoveštenje Rudnik"
+  ],
+  [
+   "Manastir Vraćevšnica",
+   "Gornji Milanovac",
+   "Jedan od značajnijih srpskih manastira, blizu Gornje Crnuće.",
+   "One of the more significant Serbian monasteries, near Gornja Crnuća.",
+   "Один из значимых сербских монастырей, недалеко от Горней Црнучи.",
+   "Manastir Vraćevšnica"
+  ],
+  [
+   "Oplenac i crkva Svetog Đorđa",
+   "Topola",
+   "Crkva sa mozaicima, park i kraljevski vinogradi.",
+   "A church with mosaics, a park and royal vineyards.",
+   "Церковь с мозаиками, парк и королевские виноградники.",
+   "Oplenac Topola"
+  ],
+  [
+   "Ostrvica",
+   "Rudnik, Gornji Milanovac",
+   "Vrh kod Rudnika sa vidikovcem i planinarskim stazama.",
+   "A peak near Rudnik with a viewpoint and hiking trails.",
+   "Вершина у Рудника со смотровой площадкой и туристическими тропами.",
+   "Ostrvica Rudnik"
+  ],
+  [
+   "Bukulja",
+   "Aranđelovac",
+   "Planina iznad Aranđelovca sa stazama za šetnju.",
+   "A mountain above Aranđelovac with walking trails.",
+   "Гора над Аранджеловацем с прогулочными тропами.",
+   "Bukulja Aranđelovac"
+  ],
+  [
+   "Pećina Risovača",
+   "Aranđelovac",
+   "Paleolitsko nalazište sa tragovima neandertalaca.",
+   "A Palaeolithic site with traces of Neanderthals.",
+   "Палеолитическая стоянка со следами неандертальцев.",
+   "Risovača Aranđelovac"
+  ],
+  [
+   "Spomen-park Šumarice",
+   "Kragujevac",
+   "Memorijalni park i Muzej „21. oktobar“.",
+   "Memorial park and the 21 October Museum.",
+   "Мемориальный парк и музей «21 октября».",
+   "Šumarice Kragujevac"
+  ],
+  [
+   "Gružansko jezero",
+   "Knić",
+   "Akumulaciono jezero, mesto za ribolov i izlete.",
+   "A reservoir lake for fishing and day trips.",
+   "Водохранилище для рыбалки и отдыха.",
+   "Gružansko jezero"
+  ]
+ ],
+ "quiz": [
+  [
+   "Gde je 1804. dogovoren Prvi srpski ustanak?",
+   "Where was the First Serbian Uprising agreed in 1804?",
+   "Где в 1804 году договорились о Первом сербском восстании?",
+   [
+    [
+     "Orašac",
+     "Orašac",
+     "Орашац"
+    ],
+    [
+     "Takovo",
+     "Takovo",
+     "Таково"
+    ],
+    [
+     "Topola",
+     "Topola",
+     "Топола"
+    ]
+   ],
+   0
+  ],
+  [
+   "Koje godine je Kragujevac postao prestonica Kneževine Srbije?",
+   "In which year did Kragujevac become the capital of the Principality of Serbia?",
+   "В каком году Крагуевац стал столицей Княжества Сербия?",
+   [
+    [
+     "1835",
+     "1835",
+     "1835"
+    ],
+    [
+     "1818",
+     "1818",
+     "1818"
+    ],
+    [
+     "1841",
+     "1841",
+     "1841"
+    ]
+   ],
+   1
+  ],
+  [
+   "Od koliko staklenih kockica je mozaik u crkvi na Oplencu?",
+   "How many glass pieces make up the mosaic in the church at Oplenac?",
+   "Из скольких стеклянных кусочков состоит мозаика в церкви на Опленаце?",
+   [
+    [
+     "400.000",
+     "400,000",
+     "400 000"
+    ],
+    [
+     "4 miliona",
+     "4 million",
+     "4 миллиона"
+    ],
+    [
+     "40 miliona",
+     "40 million",
+     "40 миллионов"
+    ]
+   ],
+   2
+  ],
+  [
+   "Po čemu je Kragujevac dobio ime?",
+   "What is Kragujevac named after?",
+   "В честь чего назван Крагуевац?",
+   [
+    [
+     "Po ptici kraguju",
+     "The kraguj, a bird of prey",
+     "В честь птицы крагуя"
+    ],
+    [
+     "Po reci",
+     "A river",
+     "В честь реки"
+    ],
+    [
+     "Po knezu",
+     "A prince",
+     "В честь князя"
+    ]
+   ],
+   0
+  ],
+  [
+   "Koje je prvo stalno profesionalno pozorište u Srbiji?",
+   "Which is the first permanent professional theatre in Serbia?",
+   "Какой театр — первый постоянный профессиональный театр в Сербии?",
+   [
+    [
+     "Narodno pozorište",
+     "The National Theatre",
+     "Народный театр"
+    ],
+    [
+     "Knjaževsko-srpski teatar",
+     "Knjaževsko-srpski teatar",
+     "Княжеско-сербский театр"
+    ],
+    [
+     "Dom omladine",
+     "The Youth Centre",
+     "Молодёжный центр"
+    ]
+   ],
+   1
+  ]
+ ],
+ "ui": {
+  "Servis": [
+   "Services",
+   "Сервис"
+  ],
+  "Zajednica": [
+   "Community",
+   "Сообщество"
+  ],
+  "PRIMER": [
+   "EXAMPLE",
+   "ПРИМЕР"
+  ],
+  "Vreme": [
+   "Weather",
+   "Погода"
+  ],
+  "Vazduh": [
+   "Air",
+   "Воздух"
+  ],
+  "Polen": [
+   "Pollen",
+   "Пыльца"
+  ],
+  "Isključenja danas": [
+   "Outages today",
+   "Отключения сегодня"
+  ],
+  "Evro (NBS)": [
+   "Euro (NBS)",
+   "Евро (НБС)"
+  ],
+  "Sledeća slava": [
+   "Next feast day",
+   "Ближайший праздник"
+  ],
+  "oblačno": [
+   "cloudy",
+   "облачно"
+  ],
+  "umereno": [
+   "moderate",
+   "умеренно"
+  ],
+  "dobro": [
+   "good",
+   "хорошо"
+  ],
+  "nisko": [
+   "low",
+   "низкий"
+  ],
+  "struja": [
+   "power",
+   "электричество"
+  ],
+  "voda": [
+   "water",
+   "вода"
+  ],
+  "Sve servisne informacije": [
+   "All service information",
+   "Вся сервисная информация"
+  ],
+  "Podaci u ovom prototipu su primeri. Na pravom sajtu stižu automatski iz navedenih izvora.": [
+   "Data in this prototype are examples. On the real site they arrive automatically from the sources listed.",
+   "Данные в этом прототипе — примеры. На настоящем сайте они будут поступать автоматически из указанных источников."
+  ],
+  "Vremenska prognoza": [
+   "Weather forecast",
+   "Прогноз погоды"
+  ],
+  "Kvalitet vazduha i polen": [
+   "Air quality and pollen",
+   "Качество воздуха и пыльца"
+  ],
+  "Planirana isključenja struje i vode": [
+   "Planned power and water outages",
+   "Плановые отключения электричества и воды"
+  ],
+  "Cene na stočnim pijacama": [
+   "Livestock market prices",
+   "Цены на скотных рынках"
+  ],
+  "Kursna lista": [
+   "Exchange rates",
+   "Курсы валют"
+  ],
+  "Crkveni kalendar — velike slave": [
+   "Church calendar — major feast days",
+   "Церковный календарь — большие праздники"
+  ],
+  "Izvor": [
+   "Source",
+   "Источник"
+  ],
+  "za": [
+   "in",
+   "через"
+  ],
+  "dana": [
+   "days",
+   "дн."
+  ],
+  "danas": [
+   "today",
+   "сегодня"
+  ],
+  "Na današnji dan u Šumadiji": [
+   "On this day in Šumadija",
+   "В этот день в Шумадии"
+  ],
+  "Uskoro godišnjica": [
+   "Coming anniversary",
+   "Скоро годовщина"
+  ],
+  "Reč dana": [
+   "Word of the day",
+   "Слово дня"
+  ],
+  "Kviz nedelje": [
+   "Quiz of the week",
+   "Викторина недели"
+  ],
+  "Pet pitanja o Šumadiji. Kliknite na odgovor.": [
+   "Five questions about Šumadija. Click an answer.",
+   "Пять вопросов о Шумадии. Нажмите на ответ."
+  ],
+  "Tačno!": [
+   "Correct!",
+   "Верно!"
+  ],
+  "Netačno — tačan odgovor je": [
+   "Not quite — the correct answer is",
+   "Неверно — правильный ответ:"
+  ],
+  "Rezultat": [
+   "Score",
+   "Результат"
+  ],
+  "Ponovi kviz": [
+   "Try again",
+   "Пройти снова"
+  ],
+  "Šumadijska kuhinja": [
+   "Šumadija cooking",
+   "Шумадийская кухня"
+  ],
+  "Recept nedelje": [
+   "Recipe of the week",
+   "Рецепт недели"
+  ],
+  "Sastojci": [
+   "Ingredients",
+   "Ингредиенты"
+  ],
+  "Priprema": [
+   "Method",
+   "Приготовление"
+  ],
+  "Nekad i sad": [
+   "Then and now",
+   "Тогда и сейчас"
+  ],
+  "Topolivnica, gravura iz 1856.": [
+   "The cannon foundry, engraving from 1856",
+   "Пушечный завод, гравюра 1856 года"
+  ],
+  "Centar Kragujevca danas": [
+   "Central Kragujevac today",
+   "Центр Крагуеваца сегодня"
+  ],
+  "Kragujevac je od vremena kneza Miloša rastao oko fabrike oružja. Levo je livnica na gravuri iz 1856, desno centar grada danas.": [
+   "From Prince Miloš's time Kragujevac grew around its arms factory. Left: the foundry in an 1856 engraving; right: the city centre today.",
+   "Со времён князя Милоша Крагуевац рос вокруг оружейного завода. Слева — литейный завод на гравюре 1856 года, справа — центр города сегодня."
+  ],
+  "Staze i manastiri": [
+   "Trails and monasteries",
+   "Тропы и монастыри"
+  ],
+  "Otvori na mapi": [
+   "Open on map",
+   "Открыть на карте"
+  ],
+  "Mape: © OpenStreetMap saradnici": [
+   "Maps: © OpenStreetMap contributors",
+   "Карты: © участники OpenStreetMap"
+  ],
+  "Pošaljite fotografiju": [
+   "Send a photo",
+   "Пришлите фотографию"
+  ],
+  "Najlepše fotografije čitalaca objavljujemo u rubrici „Lepota Šumadije“, uz potpis autora.": [
+   "We publish the best reader photos in „The beauty of Šumadija“, credited to the author.",
+   "Лучшие фото читателей мы публикуем в рубрике «Красота Шумадии» с указанием автора."
+  ],
+  "Ime i prezime": [
+   "Full name",
+   "Имя и фамилия"
+  ],
+  "Mesto": [
+   "Place",
+   "Место"
+  ],
+  "Fotografija": [
+   "Photo",
+   "Фото"
+  ],
+  "Fotografija je moja i dozvoljavam da je Lepenica objavi uz moje ime.": [
+   "The photo is mine and I allow Lepenica to publish it with my name.",
+   "Фото моё, и я разрешаю «Лепенице» опубликовать его с моим именем."
+  ],
+  "Osobe koje se jasno vide na fotografiji saglasne su sa objavljivanjem.": [
+   "People clearly visible in the photo agree to its publication.",
+   "Люди, которых хорошо видно на фото, согласны на публикацию."
+  ],
+  "Pošalji": [
+   "Send",
+   "Отправить"
+  ],
+  "Hvala! Urednik će pregledati vašu poruku pre objavljivanja.": [
+   "Thank you! An editor will review your submission before publication.",
+   "Спасибо! Редактор проверит ваше сообщение перед публикацией."
+  ],
+  "Prijavite događaj": [
+   "Submit an event",
+   "Сообщите о событии"
+  ],
+  "Škole, domovi kulture, crkve i klubovi mogu besplatno da najave svoje događaje.": [
+   "Schools, cultural centres, churches and clubs can announce their events for free.",
+   "Школы, дома культуры, церкви и клубы могут бесплатно анонсировать свои события."
+  ],
+  "Naziv događaja": [
+   "Event name",
+   "Название события"
+  ],
+  "Datum": [
+   "Date",
+   "Дата"
+  ],
+  "Opis": [
+   "Description",
+   "Описание"
+  ],
+  "Pisma iz dijaspore": [
+   "Letters from the diaspora",
+   "Письма из диаспоры"
+  ],
+  "Kratka pisma Šumadinaca iz celog sveta.": [
+   "Short letters from Šumadija people around the world.",
+   "Короткие письма шумадийцев со всего мира."
+  ],
+  "Primer pisma": [
+   "Example letter",
+   "Пример письма"
+  ],
+  "Grad i zemlja": [
+   "City and country",
+   "Город и страна"
+  ],
+  "Vaše pismo": [
+   "Your letter",
+   "Ваше письмо"
+  ],
+  "Pitajte komšiju": [
+   "Ask a neighbour",
+   "Спросите соседа"
+  ],
+  "Postavite pitanje o životu u Šumadiji — odgovaraju čitaoci.": [
+   "Ask a question about life in Šumadija — readers answer.",
+   "Задайте вопрос о жизни в Шумадии — отвечают читатели."
+  ],
+  "Primer pitanja": [
+   "Example question",
+   "Пример вопроса"
+  ],
+  "Vaše pitanje": [
+   "Your question",
+   "Ваш вопрос"
+  ],
+  "Anketa nedelje": [
+   "Poll of the week",
+   "Опрос недели"
+  ],
+  "Šta biste najviše voleli da čitate na Lepenici?": [
+   "What would you most like to read on Lepenica?",
+   "Что вам больше всего хотелось бы читать на «Лепенице»?"
+  ],
+  "Vesti iz sela": [
+   "News from the villages",
+   "Новости из сёл"
+  ],
+  "Istorija i zanimljivosti": [
+   "History and curiosities",
+   "История и интересные факты"
+  ],
+  "Servisne informacije": [
+   "Service information",
+   "Сервисная информация"
+  ],
+  "Hvala na glasu! Rezultate objavljujemo kada se skupi dovoljno glasova.": [
+   "Thanks for voting! We publish results once enough votes are in.",
+   "Спасибо за голос! Результаты опубликуем, когда наберётся достаточно голосов."
+  ]
+ },
+ "samples": {
+  "letter": [
+   "Iz Beča: „Svakog jutra prvo proverim vreme u Kragujevcu, pa tek onda u Beču. Deca su naučila da prave proju kao baba.“ — Milica, Beč",
+   "From Vienna: „Every morning I check the weather in Kragujevac before Vienna. The kids have learned to make proja like grandma.“ — Milica, Vienna",
+   "Из Вены: «Каждое утро я сначала смотрю погоду в Крагуеваце, а потом в Вене. Дети научились печь прою, как бабушка». — Милица, Вена"
+  ],
+  "q": [
+   "Gde u Kragujevcu mogu da popravim stari zidni sat?",
+   "Where in Kragujevac can I get an old wall clock repaired?",
+   "Где в Крагуеваце можно починить старые настенные часы?"
+  ],
+  "a": [
+   "Odgovor čitaoca: „Pitajte u satdžijskoj radnji u centru, popravili su mi sat posle 30 godina.“",
+   "Reader's answer: „Ask at the watchmaker's in the centre — they fixed mine after 30 years.“",
+   "Ответ читателя: «Спросите в часовой мастерской в центре — мне починили часы через 30 лет»."
+  ],
+  "outages": [
+   [
+    "Kragujevac, Stanovo",
+    "struja",
+    "09:00–14:00"
+   ],
+   [
+    "Rača, Malo Krčmare",
+    "struja",
+    "09:00–15:00"
+   ],
+   [
+    "Kragujevac, Bagremar",
+    "voda",
+    "08:00–12:00"
+   ]
+  ],
+  "weather": [
+   [
+    "Kragujevac",
+    "3°",
+    "oblačno"
+   ],
+   [
+    "Aranđelovac",
+    "2°",
+    "oblačno"
+   ],
+   [
+    "Topola",
+    "2°",
+    "oblačno"
+   ],
+   [
+    "Gornji Milanovac",
+    "1°",
+    "oblačno"
+   ],
+   [
+    "Rača",
+    "3°",
+    "oblačno"
+   ],
+   [
+    "Knić",
+    "2°",
+    "oblačno"
+   ],
+   [
+    "Batočina",
+    "3°",
+    "oblačno"
+   ],
+   [
+    "Lapovo",
+    "3°",
+    "oblačno"
+   ]
+  ],
+  "air": [
+   [
+    "Kragujevac",
+    "PM2.5",
+    "umereno"
+   ],
+   [
+    "Aranđelovac",
+    "PM2.5",
+    "dobro"
+   ],
+   [
+    "Gornji Milanovac",
+    "PM2.5",
+    "dobro"
+   ]
+  ]
+ }
+}
