@@ -53,6 +53,117 @@ class DCLogic {
   }
 }
 
+/* ----------------------------------------------------------------- German
+ * German is a layer over the English version: the page is rendered in
+ * English and every text is looked up in data/de.json:
+ *   strings    exact English text -> German
+ *   templates  English text with dates/numbers replaced by {0}, {1}, ...
+ *   patterns   [regex, replacement] for texts such as photo credits;
+ *              $1 = German of group 1, @1 = group 1 unchanged
+ * Dates are converted automatically. Text with no German yet stays English.
+ * tools/de-missing.js lists the English text that still needs German.
+ */
+
+var DE = null;          // contents of data/de.json once loaded
+var deLoading = null;
+
+function loadDE() {
+  if (!deLoading) {
+    deLoading = fetch('data/de.json', { cache: 'no-cache' })
+      .then(function (r) { return r.ok ? r.json() : {}; })
+      .catch(function () { return {}; })
+      .then(function (d) { DE = prepDE(d); return DE; });
+  }
+  return deLoading;
+}
+
+function prepDE(d) {
+  d = d || {};
+  return {
+    strings: d.strings || {},
+    templates: d.templates || {},
+    patterns: (d.patterns || []).map(function (p) { return [new RegExp(p[0]), p[1]]; })
+  };
+}
+
+var EN_MONTHS = 'January|February|March|April|May|June|July|August|September|October|November|December|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sept|Sep|Oct|Nov|Dec';
+var EN_DAYS = 'Sunday|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday';
+var DATE_RE = new RegExp('(?:\\b(' + EN_DAYS + '), )?\\b(\\d{1,2}) (' + EN_MONTHS + ')\\b\\.?(?: (\\d{4})\\b)?', 'g');
+var DATE_NUM_RE = new RegExp(DATE_RE.source + '|\\d+(?:[.,]\\d+)*', 'g');
+var DE_MONTHS = { January: 'Januar', February: 'Februar', March: 'März', April: 'April', May: 'Mai', June: 'Juni', July: 'Juli',
+  August: 'August', September: 'September', October: 'Oktober', November: 'November', December: 'Dezember',
+  Jan: 'Jan.', Feb: 'Feb.', Mar: 'März', Apr: 'Apr.', Jun: 'Juni', Jul: 'Juli', Aug: 'Aug.', Sep: 'Sept.', Sept: 'Sept.',
+  Oct: 'Okt.', Nov: 'Nov.', Dec: 'Dez.' };
+var DE_DAYS = { Sunday: 'Sonntag', Monday: 'Montag', Tuesday: 'Dienstag', Wednesday: 'Mittwoch', Thursday: 'Donnerstag',
+  Friday: 'Freitag', Saturday: 'Samstag' };
+
+function deDate(m, wd, day, mon, year) {
+  return (wd ? DE_DAYS[wd] + ', ' : '') + day + '. ' + DE_MONTHS[mon] + (year ? ' ' + year : '');
+}
+
+function deNumber(n) {
+  // English 3,486.5 -> German 3.486,5
+  return /[.,]/.test(n) ? n.replace(/[.,]/g, function (c) { return c === ',' ? '.' : ','; }) : n;
+}
+
+/* German for one English text, or null if there is none yet. */
+function deText(s, d) {
+  d = d || DE;
+  if (!d || typeof s !== 'string' || !/[A-Za-z]/.test(s) || /^#[0-9A-Fa-f]{3,8}$/.test(s) || /^https?:/.test(s)) return s;
+  if (Object.prototype.hasOwnProperty.call(d.strings, s)) return d.strings[s];
+  var seps = [' · ', ' — '];
+  for (var si = 0; si < seps.length; si++) {
+    if (s.indexOf(seps[si]) > 0) {
+      // "Kragujevac · Sport · 3 December": translate each part
+      var parts = s.split(seps[si]).map(function (x) { return deText(x, d); });
+      if (parts.every(function (x) { return x !== null; })) return parts.join(seps[si]);
+    }
+  }
+  var vals = [];
+  var key = s.replace(DATE_NUM_RE, function (m, wd, day) {
+    vals.push(day ? deDate.apply(null, arguments) : deNumber(m));
+    return '{' + (vals.length - 1) + '}';
+  });
+  if (vals.length) {
+    var tpl = /^[{}\d\s,·–—-]*$/.test(key) ? key : d.templates[key];
+    if (typeof tpl === 'string') return tpl.replace(/\{(\d+)\}/g, function (_, i) { return vals[+i]; });
+  }
+  // patterns: $1 is replaced by the German of group 1 (which must exist),
+  // @1 by group 1 as it is (names, licences)
+  for (var i = 0; i < d.patterns.length; i++) {
+    var p = d.patterns[i];
+    var m = s.match(p[0]);
+    if (!m) continue;
+    var ok = true;
+    var out = p[1].replace(/([$@])(\d)/g, function (_, how, k) {
+      var g = m[+k] || '';
+      if (how === '@') return g;
+      var t = deText(g, d);
+      if (t === null) ok = false;
+      return t;
+    });
+    if (ok) return out;
+  }
+  return null;
+}
+
+var SKIP_KEYS = /^(url|href|img|src|photoUrl|file|id|bg|fg|color|accent|pressed|style)$/;
+
+function toGerman(v, key) {
+  if (typeof v === 'string') {
+    if (key && SKIP_KEYS.test(key)) return v;
+    var t = deText(v);
+    return t === null ? v : t;
+  }
+  if (Array.isArray(v)) return v.map(function (x) { return toGerman(x); });
+  if (v && typeof v === 'object' && Object.getPrototypeOf(v) === Object.prototype) {
+    var o = {};
+    for (var k in v) o[k] = toGerman(v[k], k);
+    return o;
+  }
+  return v;
+}
+
 /* ---------------------------------------------------------------- history
  * Each section, town filter and open article gets its own browser-history
  * entry (and URL, e.g. #tab=kg or #a=n:story-id), so the browser's Back and
@@ -101,7 +212,13 @@ function syncHistory() {
 function applyNav(n) {
   app.state = Object.assign({}, app.state, n, { open: null });
   // an article link that no longer exists falls back to its section
-  if (app.state.reader && !app.renderVals().reader.title) app.state.reader = null;
+  if (app.state.reader) {
+    var real = app.state;
+    app.state = Object.assign({}, real, { lang: real.lang === 'de' ? 'en' : real.lang });
+    var ok = false;
+    try { ok = !!app.renderVals().reader.title; } finally { app.state = real; }
+    if (!ok) app.state.reader = null;
+  }
 }
 
 window.addEventListener('popstate', function (ev) {
@@ -250,7 +367,20 @@ function syncAttrs(a, b) {
 var TEMPLATE = null;
 
 function render() {
-  var vals = app.renderVals();
+  var vals;
+  var real = app.state;
+  if (real.lang === 'de') {
+    if (!DE) { loadDE().then(render); return; }
+    app.state = Object.assign({}, real, { lang: 'en', cyr: false });
+    try { vals = app.renderVals(); } finally { app.state = real; }
+    vals = toGerman(vals);
+    (vals.langs || []).forEach(function (g) {
+      var on = g.code === 'DE';
+      g.pressed = on ? 'true' : 'false'; g.bg = on ? '#1A1A1A' : 'transparent'; g.fg = on ? '#FFFFFF' : '#1A1A1A';
+    });
+  } else {
+    vals = app.renderVals();
+  }
   var root = document.getElementById('app');
   var frag = document.createElement('div');
   buildChildren(TEMPLATE, vals, frag);
@@ -261,7 +391,8 @@ function render() {
   }
   var st = app.state;
   document.documentElement.lang = st.lang === 'sr' ? (st.cyr ? 'sr-Cyrl' : 'sr-Latn') : st.lang;
-  document.title = st.lang === 'en' ? 'Lepenica — News from Šumadija'
+  document.title = st.lang === 'de' ? 'Lepenica — Nachrichten aus der Šumadija'
+    : st.lang === 'en' ? 'Lepenica — News from Šumadija'
     : st.lang === 'ru' ? 'Лепеница — Новости Шумадии'
     : app.tr('Lepenica — Vesti iz Šumadije');
 }
@@ -279,7 +410,7 @@ function start() {
     app = new Component({ accent: '#9E1B1B', showSummaries: true });
     try {
       var saved = JSON.parse(localStorage.getItem('lepenica.prefs') || 'null');
-      if (saved && /^(sr|en|ru)$/.test(saved.lang)) app.state.lang = saved.lang;
+      if (saved && /^(sr|en|de|ru)$/.test(saved.lang)) app.state.lang = saved.lang;
       if (saved && typeof saved.cyr === 'boolean') app.state.cyr = saved.cyr;
     } catch (e) {}
     applyNav(navFromUrl());
@@ -1051,7 +1182,7 @@ class Component extends DCLogic {
       showChips: st.tab === 'sum',
       showScript: st.lang === 'sr',
       isTranslated: st.lang !== 'sr',
-      langs: [['sr', 'SR', 'Srpski'], ['en', 'EN', 'English'], ['ru', 'RU', 'Русский']].map(function (g) {
+      langs: [['sr', 'SR', 'Srpski'], ['en', 'EN', 'English'], ['de', 'DE', 'Deutsch'], ['ru', 'RU', 'Русский']].map(function (g) {
         var on = st.lang === g[0];
         return { code: g[1], name: g[2], pressed: on ? 'true' : 'false', bg: on ? '#1A1A1A' : 'transparent', fg: on ? '#FFFFFF' : '#1A1A1A', pick: function () { self.setState({ lang: g[0], open: null }); } };
       }),
