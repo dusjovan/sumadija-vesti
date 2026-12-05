@@ -12,8 +12,9 @@ It needs no build step: any static host can serve this folder as it is.
 | `images/` | Local copies of every photo the page uses |
 | `tools/export.py` | Regenerates `data/` and `images/` from a fresh `Main.dc.html` |
 | `tools/de-missing.js` | Lists English text that has no German yet, and merges new German into `data/de.json` |
-| `_headers` | Cache rules for Cloudflare Pages |
-| `functions/clanak/[id].js` | Cloudflare Pages Function: the shareable address of each article (see below) |
+| `_headers` | Cache rules for the static files |
+| `wrangler.jsonc`, `worker/index.js`, `.assetsignore` | Cloudflare Worker setup: static assets from the repo root, plus the `/clanak/*` route |
+| `functions/clanak/[id].js` | Article-preview handler, called by `worker/index.js`: the shareable address of each article (see below) |
 
 ## Data files
 
@@ -43,7 +44,7 @@ It needs no build step: any static host can serve this folder as it is.
    and leaves `data/` untouched. Download those images as `<id>.jpg` into a folder
    and run it again with `--blobs` pointing at that folder.
 3. Add German for any new text (see below).
-4. Commit and push `data/` and `images/`. Cloudflare Pages redeploys on push.
+4. Commit and push `data/` and `images/`. Cloudflare (Workers Builds) redeploys on push.
 
 ## German
 
@@ -85,10 +86,10 @@ opens the article in the app. News stories get their own preview; history,
 village and feast articles get the site's preview. `?l=` sets the preview
 language. It needs no daily step: it reads `data/news.json` on each request.
 
-This runs only on Cloudflare Pages. To try it locally:
+This runs only on Cloudflare. To try it locally:
 
 ```bash
-npx wrangler pages dev .
+npx wrangler dev
 ```
 
 ## Preview locally

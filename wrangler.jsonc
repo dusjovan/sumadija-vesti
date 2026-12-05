@@ -1,0 +1,11 @@
+{
+  // Lepenica — Vesti iz Šumadije: static site + one Worker route for article previews.
+  "name": "sumadija-vesti",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-06-01",
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS",
+    "run_worker_first": ["/clanak/*"]
+  }
+}

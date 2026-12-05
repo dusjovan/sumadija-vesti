@@ -1,4 +1,4 @@
-# Cloudflare Pages: the content changes every morning, so browsers revalidate it.
+# Cloudflare (Workers static assets): the content changes every morning, so browsers revalidate it.
 /data/*
   Cache-Control: no-cache
 /
