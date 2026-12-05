@@ -652,6 +652,7 @@ class Component extends DCLogic {
       cNote: p3('Datumi su po građanskom (gregorijanskom) kalendaru; Srpska pravoslavna crkva praznuje po julijanskom.', 'Dates are in the civil (Gregorian) calendar; the Serbian Orthodox Church follows the Julian calendar.', 'Даты указаны по гражданскому (григорианскому) календарю; Сербская православная церковь живёт по юлианскому.'),
       annivLabel: ann.n === 0 ? t('Na današnji dan u Šumadiji') : t('Uskoro godišnjica'), anniv: anniv,
       wordLabel: t('Reč dana'), word: { w: loc(w[0]), def: p3(w[1], w[2], w[3]) },
+      showQuiz: false, // Kviz nedelje hidden for now
       quizTitle: t('Kviz nedelje'), quizSub: t('Pet pitanja o Šumadiji. Kliknite na odgovor.'), quiz: quiz,
       quizScore: answered ? t('Rezultat') + ': ' + good + ' / ' + E.quiz.length : '',
       quizDone: answered === E.quiz.length, quizAgain: t('Ponovi kviz'), quizReset: function () { self.setState({ quiz: {} }); },

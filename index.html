@@ -251,6 +251,8 @@
 </div>
 </section>
 
+<!-- Kviz nedelje: hidden for now; set showQuiz to true in app.js to bring it back -->
+<sc-if value="{{X.showQuiz}}" hint-placeholder-val="{{ false }}">
 <section aria-labelledby="kviz" style="padding: 28px 0; border-bottom: 1px solid #141414; display: flex; flex-direction: column; gap: 16px">
 <div style="display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: baseline; justify-content: space-between">
 <div style="display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: baseline">
@@ -278,6 +280,7 @@
 <button type="button" onClick="{{X.quizReset}}" style="align-self: flex-start; background: #141414; color: #FFFFFF; border: 0; padding: 0 18px; min-height: 44px; font: 700 13px Inter, system-ui, sans-serif; text-transform: uppercase; letter-spacing: 1px; cursor: pointer">{{X.quizAgain}}</button>
 </sc-if>
 </section>
+</sc-if>
 
 <section style="padding: 28px 0; border-bottom: 1px solid #141414; display: flex; flex-wrap: wrap; gap: 32px">
 <article aria-labelledby="recept" style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
