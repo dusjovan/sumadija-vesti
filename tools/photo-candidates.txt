@@ -1,0 +1,64 @@
+# Wikimedia Commons photos still to add to "Slika dana" (photo of the day).
+# The daily news task takes 3–5 from the top each run, checks the licence on the
+# file page (CC BY, CC BY-SA, CC0 or public domain only), adds the ones that are
+# usable to SLIDES in the prototype, and deletes their lines here (also lines
+# for files that turned out unusable). One Commons file name per line.
+Pogled_sa_platoa_na_Crkvu_Svetog_Đorđa_na_Oplencu_i_reljefnu_podzidu.jpg
+Опленац_-_виноград.jpg
+Oplenac,_Sveti_Đorđe_ubija_aždaju.jpg
+Topola_and_Oplenac.JPG
+Muzej_Karađorđevića.jpg
+Rustično_stepenište_koje_vodi_kroz_park_na_Oplencu.jpg
+Topola_Sumadija_Srbija_(Djordjev_grad).jpg
+Парк_Буковичке_Бање_Аранђеловац_02.jpg
+Pecinski_ukrasi_risovaca.jpg
+Пећина_Рисовача_01.jpg
+Wiki_Šumadija_XI_Risovača_083.jpg
+Aranđelovac_2025-05-25_(6).jpg
+Bukulja.jpg
+Osmatracnica_na_Bukulji.jpg
+Gornji_Milanovac_2026_01.jpg
+Reka_Despotovica,_Gornji_Milanovac.jpg
+Hram_Svete_Trojice_u_Gornjem_Milanovcu,_detalj_01.jpg
+Crkva_brvnara_u_Takovu_02.jpg
+Muzej_Drugog_srpskog_ustanka_u_Takovu_01.jpg
+Spomenik_prirode_Takovski_grm.jpg
+Takovo,_Pogled_na_selo,_01.jpg
+Takovo,_Spomenik_Drugom_srpskom_ustanku_(1).jpg
+Takovo,_Kamen_sa_kog_je_objavljen_početak_Drugog_srpskog_ustanka,_02.jpg
+Crkva_Svetog_Đorđa_u_Takovu_06.jpg
+Borački_krš,_krst.jpg
+Mrnjina_crkva_u_Kniću.jpg
+Sumrak_na_Gružanskom_jezeru.jpg
+Gruzansko_jezero_sa_Borackog_krsa1.jpg
+Prelepo_Gruzansko_jezero.jpg
+Gruza_Lake_IMG_7818_Knić.JPG
+Morava_river1.jpg
+Баточина_трг_15_02_2022_Драган_Цветковић_Баточина.jpg
+Amidžin_konak_02.jpg
+Galerija_Đure_Jakšića_01.jpg
+Istorijski_arhiv_Šumadije_Kragujevac_01.jpg
+Kragujevac_01.jpg
+Centar_za_negovanje_tradicionalne_kulture_Abrašević_Kragujevac_01.jpg
+Ilina_voda.jpg
+Duboki_Potok_Kragujevac.jpg
+Pogled_sa_Rudnika_-_panoramio.jpg
+Kragujevac_iz_vazduha,_košarkaški_teren_i_naselje_kod_OŠ_Treći_kragujevački_bataljon.jpg
+Dečja_biblioteka,_Kragujevac.jpg
+Gradska_uprava,_Kragujevac_2014.jpg
+Hipodrom_kg_-_panoramio.jpg
+Kd_sumadija_-_panoramio.jpg
+Manastir_Drača.jpg
+Wiki_Šumadija_XI_Manastir_Drača_1058_01.jpg
+ManastirDivostin.jpg
+Wiki_Šumadija_XI_Divostin_Monastery_1094_01.jpg
+Crni_vrh-top_panorama_Kragujevac.jpg
+View_over_the_Sumadijan_landscape.jpg
+Night-view-on-city-hall1.jpg
+Saborni_Hram.jpg
+Јесење_боје.JPG
+Voljavca2005.jpg
+Image-of-Sumadija.jpg
+Joevrganji.JPG
+The_city_square1.jpg
+Secteur_piétionnier_à_Kragujevac.jpg
