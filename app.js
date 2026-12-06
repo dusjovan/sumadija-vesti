@@ -622,14 +622,16 @@ class Component extends DCLogic {
     var P3 = function (x) { return self.pick3(x); };
     var rd = new Date(SV.rateDate + 'T12:00:00');
     var kinds = { power: t('struja'), water: t('voda'), heat: self.L3('grejanje', 'heating', 'отопление') };
-    var todayOut = SV.outages.filter(function (o) { return o[2].indexOf('2.12.') === 0; });
+    var nowD = new Date(); var todayKey = nowD.getDate() + '.' + (nowD.getMonth() + 1) + '.';
+    var todayOut = SV.outages.filter(function (o) { return o[2].indexOf(todayKey) === 0; });
+    var outN = function (k) { return todayOut.filter(function (o) { return o[1] === k; }).length; };
+    var W0 = SV.weather[0] || [['', '', ''], '', ['', '', '']];
     return {
       servis: t('Servis'), servisAll: t('Sve servisne informacije'), goServis: go('servis'), example: P3(SV.stamp),
       servisNote: self.L3('Podaci su preuzeti iz navedenih izvora i osvežavaju se svakog jutra.', 'Data come from the sources listed and are refreshed every morning.', 'Данные взяты из указанных источников и обновляются каждое утро.'),
       bar: [
-        { label: t('Vreme') + ' · ' + self.L3('Srbija danas', 'Serbia today', 'Сербия сегодня'), value: '−3° / 2°', note: self.L3('jutro do −15° · RHMZ', 'morning down to −15° · RHMZ', 'утром до −15° · RHMZ') },
-        { label: self.L3('Predsednički izbori', 'Presidential election', 'Президентские выборы'), value: self.fmtDate(new Date(2026, 11, 27), false), note: self.L3('prijava iz inostranstva do 5. dec', 'register abroad by 5 Dec', 'регистрация за рубежом до 5 дек.') },
-        { label: t('Isključenja danas'), value: todayOut.filter(function (o) { return o[1] === 'power'; }).length + ' ' + t('struja') + ' · ' + todayOut.filter(function (o) { return o[1] === 'heat'; }).length + ' ' + kinds.heat, note: 'EDS · GMinfo' },
+        { label: t('Vreme') + ' · ' + P3(W0[0]), value: W0[1] ? (l === 'sr' ? W0[1] : W0[1].replace(' do ', l === 'en' ? ' to ' : ' до ')) + 'C' : '—', note: (SV.weatherSrc || 'RHMZ').split(' (')[0] },
+        { label: t('Isključenja danas'), value: outN('power') + ' ' + t('struja') + ' · ' + outN('water') + ' ' + t('voda') + (outN('heat') ? ' · ' + outN('heat') + ' ' + kinds.heat : ''), note: 'EDS · ViK · GMinfo' },
         { label: t('Evro (NBS)'), value: SV.rate.slice(0, 6), note: 'NBS · ' + self.fmtDate(rd, false) },
         { label: t('Sledeća slava'), value: feasts[0].name, note: feasts[0].date + ' · ' + feasts[0].when, link: true, open: feasts[0].open }
       ].map(function (b) { b.plain = !b.link; b.link = !!b.link; if (!b.open) b.open = function () {}; return b; }),
