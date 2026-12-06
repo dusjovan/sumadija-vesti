@@ -54,7 +54,7 @@
 
 <sc-if value="{{showServisBar}}" hint-placeholder-val="{{ true }}">
 <section class="m-bar" aria-label="{{X.servis}}" style="display: flex; flex-wrap: wrap; border-bottom: 1px solid #141414">
-<sc-for list="{{X.bar}}" as="b" hint-placeholder-count="6">
+<sc-for list="{{X.bar}}" as="b" hint-placeholder-count="5">
 <div style="flex: 1 1 150px; min-width: 0; padding: 12px 14px; border-right: 1px solid #D9D3C4; display: flex; flex-direction: column; gap: 3px">
 <span style="font-family: Inter, system-ui, sans-serif; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: #4A463F">{{b.label}}</span>
 <sc-if value="{{b.plain}}" hint-placeholder-val="{{ true }}"><span style="font-family: 'Playfair Display', Georgia, serif; font-size: 20px; font-weight: 700; line-height: 1.15">{{b.value}}</span></sc-if>

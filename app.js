@@ -628,7 +628,6 @@ class Component extends DCLogic {
       servisNote: self.L3('Podaci su preuzeti iz navedenih izvora i osvežavaju se svakog jutra.', 'Data come from the sources listed and are refreshed every morning.', 'Данные взяты из указанных источников и обновляются каждое утро.'),
       bar: [
         { label: t('Vreme') + ' · ' + self.L3('Srbija danas', 'Serbia today', 'Сербия сегодня'), value: '−3° / 2°', note: self.L3('jutro do −15° · RHMZ', 'morning down to −15° · RHMZ', 'утром до −15° · RHMZ') },
-        { label: self.L3('Najhladnije u Šumadiji', 'Coldest in Šumadija', 'Холоднее всего в Шумадии'), value: '−17°C', note: self.L3('Gornji Milanovac · GMinfo', 'Gornji Milanovac · GMinfo', 'Горни-Милановац · GMinfo') },
         { label: self.L3('Predsednički izbori', 'Presidential election', 'Президентские выборы'), value: self.fmtDate(new Date(2026, 11, 27), false), note: self.L3('prijava iz inostranstva do 5. dec', 'register abroad by 5 Dec', 'регистрация за рубежом до 5 дек.') },
         { label: t('Isključenja danas'), value: todayOut.filter(function (o) { return o[1] === 'power'; }).length + ' ' + t('struja') + ' · ' + todayOut.filter(function (o) { return o[1] === 'heat'; }).length + ' ' + kinds.heat, note: 'EDS · GMinfo' },
         { label: t('Evro (NBS)'), value: SV.rate.slice(0, 6), note: 'NBS · ' + self.fmtDate(rd, false) },
