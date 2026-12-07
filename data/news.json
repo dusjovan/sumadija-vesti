@@ -1,13 +1,199 @@
 {
  "updated": {
-  "iso": "2026-12-06T07:30",
-  "sr": "nedelja, 6. decembar 2026, 07:30",
-  "en": "Sunday, 6 December 2026, 07:30",
-  "ru": "воскресенье, 6 декабря 2026 г., 07:30"
+  "iso": "2026-12-07T07:30",
+  "sr": "ponedeljak, 7. decembar 2026, 07:30",
+  "en": "Monday, 7 December 2026, 07:30",
+  "ru": "понедельник, 7 декабря 2026 г., 07:30"
  },
  "stories": [
   {
-   "id": "kg-radnicki-partizan-odlozeno",
+   "id": "kg-skole-zatvorene-7-dec",
+   "sec": "kg",
+   "place": "Kragujevac",
+   "tag": [
+    "Obrazovanje",
+    "Education",
+    "Образование"
+   ],
+   "d": "2026-12-06",
+   "src": [
+    [
+     "Glas Šumadije",
+     "https://www.glassumadije.rs/u-kragujevcu-u-ponedeljak-skole-ipak-nece-raditi-bez-nastave-u-topoli-arandelovcu-batocini-i-lapovu-vrtici-rade-normalno/"
+    ],
+    [
+     "Danas (preko Naslovi.net)",
+     "https://naslovi.net/2026-12-07/danas/zbog-opasnosti-od-poledice-sutra-nema-nastave-u-kragujevackim-osnovnim-i-srednjim-skolama/42704017"
+    ]
+   ],
+   "title": "Zbog opasnosti od poledice danas nema nastave ni u jednoj školi u Kragujevcu, vrtići rade",
+   "summary": "Gradsko veće Kragujevca je u nedelju uveče obustavilo nastavu u svim osnovnim i srednjim školama za ponedeljak, 7. decembra, zbog najavljene ledene kiše, piše Glas Šumadije. Predškolske ustanove rade normalno, a o daljoj nastavi grad će odlučivati u zavisnosti od vremena.",
+   "body": [
+    "Gradsko veće Kragujevca donelo je u nedelju kasno uveče odluku da se u ponedeljak, 7. decembra, ne održava neposredna nastava ni u jednoj osnovnoj i srednjoj školi u gradu, javlja Glas Šumadije. Odluka je obrazložena opasnim vremenskim uslovima i najavom ledene kiše, zbog koje postoji rizik od poledice za pešake i saobraćaj u gradu i selima.",
+    "Ranije tokom dana direktori su sami odlučivali o radu škola, pa je većina planirala da nastava počne u 9 ili 10 časova, sa časovima od po 30 minuta. Odluka Gradskog veća to je zamenila. Svi vrtići u gradu rade normalno, što je za Glas Šumadije potvrdio gradski većnik zadužen za obrazovanje Dušan Zeka Aleksić.",
+    "Forum škola Srbije je prethodno tražio od Ministarstva prosvete da obustavi nastavu, navodeći ledenu kišu i nefunkcionalnost elektronskog dnevnika, a Ministarstvo je odgovorilo da su za takvu odluku nadležne lokalne samouprave. Bez nastave su u ponedeljak i škole u Topoli, Aranđelovcu, Batočini i Lapovu.",
+    "Grad navodi da će službe pratiti stanje na terenu i da će o nastavi u narednim danima odlučivati prema proceni bezbednosnih rizika, o čemu će učenici, roditelji i zaposleni biti blagovremeno obavešteni. Građanima se savetuje dodatni oprez pri kretanju."
+   ],
+   "en": [
+    "Ice danger: no classes at any Kragujevac school today, kindergartens open",
+    "On Sunday evening Kragujevac City Council suspended classes at all primary and secondary schools for Monday 7 December because of forecast freezing rain, Glas Šumadije reports. Kindergartens are open as usual, and the city will decide on further classes depending on the weather.",
+    [
+     "Late on Sunday evening Kragujevac City Council decided that there would be no in-person classes at any primary or secondary school in the city on Monday 7 December, Glas Šumadije reports. The decision cited dangerous weather and forecast freezing rain, which brings a risk of ice for pedestrians and traffic in the city and in the villages.",
+     "Earlier in the day head teachers had been deciding for themselves, and most planned to start at 9 or 10 a.m. with 30-minute lessons. The council decision replaced those plans. All kindergartens in the city are working normally, city councillor for education Dušan Zeka Aleksić confirmed to Glas Šumadije.",
+     "The Forum of Serbian Schools had earlier asked the Education Ministry to suspend classes, citing freezing rain and the failure of the electronic class register, and the ministry replied that the decision lies with local authorities. Schools in Topola, Aranđelovac, Batočina and Lapovo are also closed on Monday.",
+     "The city says its services will keep monitoring conditions and will decide on classes in the coming days according to the assessed safety risks, informing pupils, parents and staff in good time. Residents are advised to take extra care when out and about."
+    ]
+   ],
+   "ru": [
+    "Угроза гололёда: сегодня занятий нет ни в одной школе Крагуеваца, детсады работают",
+    "В воскресенье вечером городское вече Крагуеваца отменило занятия во всех начальных и средних школах на понедельник, 7 декабря, из-за прогноза ледяного дождя, пишет Glas Šumadije. Детские сады работают в обычном режиме, о дальнейших занятиях город будет решать в зависимости от погоды.",
+    [
+     "Поздно вечером в воскресенье городское вече Крагуеваца приняло решение, что в понедельник, 7 декабря, очных занятий не будет ни в одной начальной и средней школе города, сообщает Glas Šumadije. Решение обосновано опасными погодными условиями и прогнозом ледяного дождя, из-за которого возникает риск гололёда для пешеходов и транспорта в городе и сёлах.",
+     "Ранее в течение дня директора школ решали сами, и большинство планировало начать занятия в 9 или 10 часов с уроками по 30 минут. Решение городского вече это заменило. Все детские сады города работают в обычном режиме, что подтвердил Glas Šumadije член городского вече по вопросам образования Душан Зека Алексич.",
+     "Форум школ Сербии ранее просил Министерство просвещения приостановить занятия, ссылаясь на ледяной дождь и сбои электронного журнала, а министерство ответило, что такое решение принимают органы местного самоуправления. В понедельник также не работают школы в Тополе, Аранджеловаце, Баточине и Лапово.",
+     "Город сообщает, что службы будут следить за обстановкой и решать вопрос о занятиях в ближайшие дни с учётом оценки рисков, своевременно информируя учеников, родителей и сотрудников. Жителям советуют быть особенно осторожными на улице."
+    ]
+   ]
+  },
+  {
+   "id": "pol-rok-kandidature-istekao",
+   "sec": "pol",
+   "place": "Srbija",
+   "tag": [
+    "Izbori 2026",
+    "Election 2026",
+    "Выборы-2026"
+   ],
+   "d": "2026-12-07",
+   "src": [
+    [
+     "Telegraf",
+     "https://politika.telegraf.rs/predsednicki-izbori-2026/4446666-istekao-rok-za-podnosenje-kandidature"
+    ],
+    [
+     "Insajder",
+     "https://insajder.net/prenosimo/u-ponoc-istekao-rok-za-podnosenje-kandidatura-za-predsednilcke-izbore"
+    ]
+   ],
+   "title": "Istekao rok za kandidature: na listiću pet imena, Nestorović predao potpise pred ponoć",
+   "summary": "U ponoć je istekao rok za predaju kandidatura za predsedničke izbore 27. decembra. RIK je proglasio Saičića i Dačića, a o kandidaturama Mihajlović, Karića i Nestorovića odlučuje u roku od 48 sati, prenose Telegraf i Insajder.",
+   "body": [
+    "Rok za podnošenje kandidatura za predsedničke izbore zakazane za 27. decembar istekao je u nedelju u ponoć, javljaju Telegraf i Insajder. Republička izborna komisija do sada je proglasila dve kandidature: Radomira Saičića, kog je predložila grupa građana „Studenti ponovo pobeđuju“, i Ivice Dačića, kandidata koalicije SPS, Jedinstvene Srbije i Zelenih Srbije.",
+    "Potpise su u nedelju predali i Zorana Mihajlović i Bogoljub Karić, a Branimir Nestorović iz pokreta „Mi – snaga naroda“ dokumentaciju je, prema pisanju Telegrafa, doneo dvadesetak minuta pre isteka roka. Telegraf navodi da će na listiću biti pet imena. Branko Pavlović i Borislav Antonijević saopštili su da nisu prikupili dovoljno potpisa, Nemanja Šarović se ranije povukao, a SNS je odlučio da ne učestvuje.",
+    "RIK ima 48 sati od predaje da proglasi ili odbije svaku kandidaturu. Žreb za redosled na listiću i konačna lista kandidata moraju biti gotovi do 11. decembra. Izborna tišina počinje 24. decembra u ponoć, a biračka mesta biće otvorena 27. decembra od 7 do 20 časova; ako niko ne osvoji više od polovine glasova, drugi krug se održava 15 dana kasnije."
+   ],
+   "en": [
+    "Candidacy deadline passes: five names on the ballot, Nestorović files just before midnight",
+    "The deadline for candidacies in the 27 December presidential election expired at midnight. The electoral commission has proclaimed Saičić and Dačić and has 48 hours to rule on Mihajlović, Karić and Nestorović, Telegraf and Insajder report.",
+    [
+     "The deadline for filing candidacies for the presidential election set for 27 December expired at midnight on Sunday, Telegraf and Insajder report. The Republic Electoral Commission has so far proclaimed two candidates: Radomir Saičić, nominated by the citizens' group \"Students Win Again\", and Ivica Dačić, candidate of the SPS, United Serbia and Greens of Serbia coalition.",
+     "Zorana Mihajlović and Bogoljub Karić also submitted signatures on Sunday, and Branimir Nestorović of the \"We – the Power of the People\" movement filed his papers about twenty minutes before the deadline, according to Telegraf, which says there will be five names on the ballot. Branko Pavlović and Borislav Antonijević said they had not collected enough signatures, Nemanja Šarović withdrew earlier, and the SNS decided not to take part.",
+     "The commission has 48 hours from each filing to proclaim or reject a candidacy. The draw for the ballot order and the final list must be completed by 11 December. Election silence starts at midnight on 24 December, and polling stations will be open on 27 December from 7 a.m. to 8 p.m.; if no one wins more than half the votes, a runoff is held 15 days later."
+    ]
+   ],
+   "ru": [
+    "Срок выдвижения истёк: в бюллетене пять имён, Несторович сдал подписи перед полуночью",
+    "В полночь истёк срок подачи документов кандидатов на президентских выборах 27 декабря. РИК зарегистрировала Саичича и Дачича, а по Михайлович, Каричу и Несторовичу решит в течение 48 часов, сообщают Telegraf и Insajder.",
+    [
+     "Срок подачи документов для участия в президентских выборах, назначенных на 27 декабря, истёк в воскресенье в полночь, сообщают Telegraf и Insajder. Республиканская избирательная комиссия пока зарегистрировала двух кандидатов: Радомира Саичича, выдвинутого группой граждан «Студенты снова побеждают», и Ивицу Дачича, кандидата коалиции СПС, «Единой Сербии» и «Зелёных Сербии».",
+     "В воскресенье подписи также сдали Зорана Михайлович и Боголюб Карич, а Бранимир Несторович от движения «Мы – сила народа», по данным Telegraf, принёс документы примерно за двадцать минут до истечения срока. Telegraf пишет, что в бюллетене будет пять имён. Бранко Павлович и Борислав Антониевич заявили, что не собрали достаточно подписей, Немања Шарович снялся ранее, а СНС решила не участвовать.",
+     "У РИК есть 48 часов с момента подачи, чтобы зарегистрировать или отклонить каждую кандидатуру. Жеребьёвка порядка в бюллетене и окончательный список должны быть готовы до 11 декабря. Предвыборная тишина начинается в полночь 24 декабря, участки будут открыты 27 декабря с 7 до 20 часов; если никто не наберёт более половины голосов, через 15 дней пройдёт второй тур."
+    ]
+   ]
+  },
+  {
+   "id": "kg-stab-upozorava-poledica",
+   "sec": "kg",
+   "place": "Kragujevac",
+   "tag": [
+    "Vreme",
+    "Weather",
+    "Погода"
+   ],
+   "d": "2026-12-06",
+   "src": [
+    [
+     "Glas Šumadije",
+     "https://www.glassumadije.rs/gradski-stab-za-vanredne-situacije-u-kragujevcu-upozorava-na-opasnost-od-poledice/"
+    ],
+    [
+     "Blic",
+     "https://www.blic.rs/vesti/drustvo/led-okovao-ulice-u-kragujevcu-veliki-redovi-na-ortopediji-zbog-povreda-foto/70ebgc0"
+    ]
+   ],
+   "title": "Gradski štab upozorava na poledicu, noću do −6 stepeni; na ortopediji UKC sve više povređenih",
+   "summary": "Gradski štab za vanredne situacije Kragujevca upozorio je da se sitna kiša i rosulja zbog niskih temperatura lede na kolovozu i trotoarima, a noću se očekuje i do −6 °C. Blic piše da na Klinici za ortopediju UKC Kragujevac raste broj pacijenata povređenih na ledu.",
+   "body": [
+    "Gradski štab za vanredne situacije u Kragujevcu upozorio je u nedelju na opasnost od poledice uveče, tokom noći i u ranim jutarnjim časovima, piše Glas Šumadije. Na području grada očekivana je rosulja i slaba kiša koja se zbog niskih temperatura može lediti pri kontaktu sa tlom i stvarati tanak, teško uočljiv sloj leda.",
+    "Prema podacima koje navodi isti izvor, temperatura je u nedelju bila oko −2 °C, a tokom noći, u zavisnosti od nadmorske visine naselja, mogla je pasti i do −6 °C. Štab vozačima savetuje da prilagode brzinu, drže rastojanje, izbegavaju naglo kočenje i budu posebno oprezni na mostovima, nadvožnjacima, usponima i putevima na višim terenima, a pešacima da pažljivo hodaju trotoarima i stepeništima.",
+    "Blic izveštava da na Klinici za ortopediju i traumatologiju UKC Kragujevac ima sve više pacijenata sa povredama zadobijenim na ledu. Ekipe zimske službe posipaju ulice, ali se led, prema tom pisanju, stvara brže nego što posipanje može da deluje. Građanima se savetuje da izbegavaju nepotrebna kretanja u večernjim i noćnim satima."
+   ],
+   "en": [
+    "City emergency HQ warns of ice, down to −6 at night; more injured at UKC orthopaedics",
+    "Kragujevac's emergency HQ warned that drizzle and light rain are freezing on roads and pavements because of low temperatures, with lows of up to −6 °C expected at night. Blic reports a rising number of patients injured on ice at the UKC Kragujevac orthopaedics clinic.",
+    [
+     "Kragujevac's city emergency headquarters warned on Sunday of ice in the evening, overnight and in the early morning, Glas Šumadije reports. Drizzle and light rain were expected across the city, and because of the low temperatures they can freeze on contact with the ground, forming a thin, hard-to-see layer of ice.",
+     "According to the same source, the temperature on Sunday was around −2 °C and overnight, depending on the altitude of each settlement, it could fall to −6 °C. The HQ advises drivers to adjust their speed, keep their distance, avoid sudden braking and take special care on bridges, overpasses, slopes and higher roads, and pedestrians to walk carefully on pavements and stairs.",
+     "Blic reports that the Orthopaedics and Traumatology Clinic at UKC Kragujevac is seeing more and more patients with injuries sustained on ice. Winter-service crews are gritting the streets, but according to the report the ice forms faster than gritting can take effect. Residents are advised to avoid unnecessary trips in the evening and at night."
+    ]
+   ],
+   "ru": [
+    "Штаб по ЧС предупреждает о гололёде, ночью до −6; в ортопедии УКЦ всё больше пострадавших",
+    "Городской штаб по чрезвычайным ситуациям Крагуеваца предупредил, что морось и слабый дождь из-за низких температур замерзают на дорогах и тротуарах, ночью ожидается до −6 °C. Blic пишет, что в клинике ортопедии УКЦ Крагуевац растёт число пациентов, травмированных на льду.",
+    [
+     "Городской штаб по чрезвычайным ситуациям Крагуеваца в воскресенье предупредил об опасности гололёда вечером, ночью и ранним утром, пишет Glas Šumadije. В городе ожидались морось и слабый дождь, которые из-за низких температур могут замерзать при контакте с землёй, образуя тонкий, малозаметный слой льда.",
+     "По данным того же источника, в воскресенье температура была около −2 °C, а ночью, в зависимости от высоты населённого пункта, могла опуститься до −6 °C. Штаб советует водителям снижать скорость, держать дистанцию, избегать резкого торможения и быть особенно осторожными на мостах, путепроводах, подъёмах и дорогах на возвышенностях, а пешеходам — внимательно передвигаться по тротуарам и лестницам.",
+     "Blic сообщает, что в клинику ортопедии и травматологии УКЦ Крагуевац поступает всё больше пациентов с травмами, полученными на льду. Бригады зимней службы посыпают улицы, но, по данным издания, лёд образуется быстрее, чем действует посыпка. Жителям советуют избегать ненужных поездок вечером и ночью."
+    ]
+   ]
+  },
+  {
+   "id": "kg-bez-izbora-mesne-zajednice",
+   "sec": "kg",
+   "place": "Kragujevac",
+   "tag": [
+    "Lokalna samouprava",
+    "Local government",
+    "Местное самоуправление"
+   ],
+   "d": "2026-12-06",
+   "src": [
+    [
+     "Glas Šumadije",
+     "https://www.glassumadije.rs/ipak-bez-izbora-za-savete-mesnih-zajednica-u-kragujevcu/"
+    ]
+   ],
+   "title": "Izbori za savete mesnih zajednica u Kragujevcu 24. januara ipak neće biti održani",
+   "summary": "Komisija za sprovođenje izbora utvrdila je da nema dovoljno predloženih članova biračkih odbora, pa izbori za savete građana mesnih zajednica u januaru otpadaju, piše Glas Šumadije. Predlog je podnelo samo tri od 20 odborničkih grupa.",
+   "body": [
+    "Izbori za savete građana u mesnim zajednicama Kragujevca, zakazani za 24. januar 2027. posle godinu dana odlaganja, ipak neće biti održani, piše Glas Šumadije. To je postalo jasno posle sednice Komisije za sprovođenje izbora 5. decembra, a potvrdio je i predsednik Skupštine grada Ivica Momčilović, koji te izbore raspisuje.",
+    "Članove biračkih odbora predlažu odborničke grupe, a do roka 4. decembra predloge je dostavilo samo tri od 20 grupa: vladajuća grupa „Aleksandar Vučić – Kragujevac ne sme da stane“ (256), „300 Kragujevčana“ (32) i SPS (15). Ukupno je popunjeno 378 mesta, a za sve biračke odbore potrebno ih je 820. Četiri opozicione grupe ranije su najavile da svojih 120 mesta prepuštaju građanima i neformalnim grupama, uz obrazloženje da stranke ne treba da učestvuju u ovim izborima.",
+    "Momčilović je, prema pisanju lista, rekao da Komisija nije mogla drugo nego da konstatuje da izbori ne mogu da se održe i da grupe koje nisu predložile članove treba to da objasne građanima. Opozicione grupe ostaju pri stavu da partije ne treba da budu deo ovih izbora.",
+    "Komisija predlaže izmenu gradske odluke o mesnoj samoupravi, uključujući rezervni mehanizam po kome bi članove odbora mogla da imenuje iz redova zaposlenih u gradskoj upravi ili birača. Kada će izbori biti ponovo raspisani, za sada je teško predvideti."
+   ],
+   "en": [
+    "Kragujevac local community council elections on 24 January will not go ahead after all",
+    "The election commission found there are not enough nominated polling-board members, so the January elections for local community councils are off, Glas Šumadije reports. Only three of the 20 council groups submitted nominations.",
+    [
+     "Elections for citizens' councils in Kragujevac's local communities, set for 24 January 2027 after a year's delay, will not be held after all, Glas Šumadije reports. This became clear after a meeting of the election commission on 5 December and was confirmed by City Assembly speaker Ivica Momčilović, who calls the elections.",
+     "Polling-board members are nominated by the assembly's council groups, and by the 4 December deadline only three of the 20 groups had done so: the ruling group \"Aleksandar Vučić – Kragujevac Must Not Stop\" (256), \"300 Kragujevčani\" (32) and the SPS (15). That filled 378 seats, while 820 are needed for all polling boards. Four opposition groups had said earlier they would leave their 120 seats to citizens and informal groups, arguing that parties should not take part in these elections.",
+     "According to the paper, Momčilović said the commission could only conclude that the elections cannot be held and that the groups that made no nominations should explain this to citizens. The opposition groups maintain that parties should not be part of these elections.",
+     "The commission proposes amending the city decision on local self-government, including a fallback under which it could appoint board members from city administration staff or voters. When the elections will be called again is hard to predict for now."
+    ]
+   ],
+   "ru": [
+    "Выборы советов местных общин Крагуеваца 24 января всё же не состоятся",
+    "Избирательная комиссия установила, что предложенных членов избирательных комиссий участков недостаточно, поэтому январские выборы советов местных общин отменяются, пишет Glas Šumadije. Кандидатуры подали только три из 20 депутатских групп.",
+    [
+     "Выборы гражданских советов местных общин Крагуеваца, назначенные на 24 января 2027 года после года отсрочки, всё же не состоятся, пишет Glas Šumadije. Это стало ясно после заседания комиссии по проведению выборов 5 декабря, что подтвердил и председатель городской скупщины Ивица Момчилович, который назначает эти выборы.",
+     "Членов участковых комиссий предлагают депутатские группы, и к сроку 4 декабря это сделали лишь три из 20: правящая группа «Александр Вучич – Крагуевац не должен остановиться» (256), «300 крагуевчан» (32) и СПС (15). Всего заполнено 378 мест, тогда как для всех участков нужно 820. Четыре оппозиционные группы ранее заявили, что уступают свои 120 мест гражданам и неформальным группам, поскольку партии не должны участвовать в этих выборах.",
+     "По словам Момчиловича, которые приводит издание, комиссии оставалось лишь констатировать, что выборы провести невозможно, а группы, не предложившие членов, должны объяснить это гражданам. Оппозиционные группы настаивают, что партии не должны участвовать в этих выборах.",
+     "Комиссия предлагает изменить городское решение о местном самоуправлении, в том числе ввести резервный механизм, по которому она могла бы назначать членов комиссий из числа сотрудников городской администрации или избирателей. Когда выборы будут назначены вновь, пока предсказать трудно."
+    ]
+   ]
+  },
+  {
+   "id": "kg-radnicki-partizan-cetvrtak",
    "sec": "kg",
    "place": "Kragujevac",
    "tag": [
@@ -15,86 +201,255 @@
     "Sport",
     "Спорт"
    ],
-   "d": "2026-12-05",
+   "d": "2026-12-06",
    "src": [
     [
-     "Novosti",
-     "https://www.novosti.rs/sport/fudbal/1677901/odlozen-mec-radnicki-1923-partizan"
-    ],
-    [
-     "Hotsport",
-     "https://hotsport.rs/2026/12/05/partizan-radnicki-1923-odlozena-utakmica/"
+     "Glas Šumadije",
+     "https://www.glassumadije.rs/odlozena-utakmica-radnicki-1923-partizan-igrace-se-u-cetvrtak/"
     ]
    ],
-   "title": "Utakmica Radnički 1923 – Partizan odložena zbog zaleđenog terena na „Čika Dači“",
-   "summary": "Meč 18. kola Superlige, zakazan za nedelju u 13 časova u Kragujevcu, neće se igrati jer teren stadiona „Čika Dača“ nije bezbedan za igrače, prenose Novosti i Hotsport. Kao mogući novi termini pominju se 9. i 10. decembar, ali zvanične potvrde još nema.",
+   "title": "Odložena utakmica Radnički 1923 – Partizan igra se u četvrtak u 13 časova",
+   "summary": "Meč 18. kola Superlige, odložen zbog leda na terenu stadiona „Čika Dača“, igraće se u četvrtak, 10. decembra, u 13 časova u Kragujevcu, javlja Glas Šumadije.",
    "body": [
-    "Fudbaleri Radničkog 1923 i Partizana neće odigrati utakmicu 18. kola Superlige koja je bila zakazana za nedelju, 6. decembra, u 13 časova na stadionu „Čika Dača“. Razlog je zaleđen teren, javljaju Novosti, pozivajući se na Sport klub.",
-    "Prema pisanju portala Hotsport, ekipe kluba pokušavale su da očiste sneg i pripreme travu, ali su na terenu ostale velike ledene površine koje bi bile rizične za fudbalere oba tima. Odluka je, kako navodi isti izvor, bila očekivana u subotu oko podneva, dan pre početnog udarca. Klub je samo dan ranije pozivao navijače da pomognu u čišćenju leda.",
-    "Novi termin za sada nije zvanično određen. Hotsport kao moguće datume pominje sredu 9. ili četvrtak 10. decembra i navodi da bi meč trebalo da bude odigran do kraja jesenjeg dela sezone, pre isteka 2026. godine."
+    "Utakmica 18. kola Superlige između Radničkog 1923 i Partizana, koja je trebalo da bude odigrana u nedelju u Kragujevcu, dobila je novi termin: četvrtak u 13 časova, javlja Glas Šumadije. Susret je odložen jer je teren stadiona „Čika Dača“ bio prekriven ledom.",
+    "Iz kluba su, kako prenosi list, poručili da su činili sve da očiste teren, ali da je reč o višoj sili i da je bezbednost igrača na prvom mestu. Klub je dan ranije pozivao i navijače da pomognu u uklanjanju leda.",
+    "Radnički 1923 pred ovaj meč zauzima šesto mesto na tabeli sa 26 bodova iz 17 utakmica, dok je Partizan deveti sa 20 bodova."
    ],
    "en": [
-    "Radnički 1923 v Partizan postponed over frozen pitch at Čika Dača",
-    "The round-18 Super League match, set for Sunday at 1 p.m. in Kragujevac, will not go ahead because the Čika Dača pitch is unsafe for players, Novosti and Hotsport report. Wednesday 9 and Thursday 10 December are mentioned as possible new dates, but nothing is confirmed yet.",
+    "Postponed Radnički 1923 v Partizan to be played on Thursday at 1 p.m.",
+    "The round-18 Super League match, postponed because of ice on the Čika Dača pitch, will be played on Thursday 10 December at 1 p.m. in Kragujevac, Glas Šumadije reports.",
     [
-     "Radnički 1923 and Partizan will not play their round-18 Super League match, which was scheduled for Sunday 6 December at 1 p.m. at the Čika Dača stadium. The reason is a frozen pitch, Novosti reports, citing Sport klub.",
-     "According to Hotsport, club staff tried to clear the snow and prepare the grass, but large patches of ice remained that would have put players of both teams at risk. The decision, the same outlet says, was expected on Saturday around noon, a day before kick-off. Only a day earlier the club had asked fans to help clear the ice.",
-     "No new date has been officially set. Hotsport mentions Wednesday 9 or Thursday 10 December as options and says the match is expected to be played before the end of the autumn half of the season, in 2026."
+     "The round-18 Super League match between Radnički 1923 and Partizan, which was due to be played on Sunday in Kragujevac, has a new date: Thursday at 1 p.m., Glas Šumadije reports. The game was postponed because the Čika Dača pitch was covered in ice.",
+     "The club said, as quoted by the paper, that it had done everything to clear the pitch but that this was force majeure and player safety came first. A day earlier the club had also asked fans to help remove the ice.",
+     "Ahead of the match Radnički 1923 are sixth in the table with 26 points from 17 games, while Partizan are ninth with 20 points."
     ]
    ],
    "ru": [
-    "Матч «Раднички 1923» – «Партизан» перенесён из-за обледеневшего поля «Чика Дача»",
-    "Матч 18-го тура Суперлиги, назначенный на воскресенье на 13:00 в Крагуеваце, не состоится, поскольку поле стадиона «Чика Дача» небезопасно для игроков, сообщают Novosti и Hotsport. В качестве новых дат называют 9 и 10 декабря, но официального подтверждения пока нет.",
+    "Перенесённый матч «Раднички 1923» – «Партизан» сыграют в четверг в 13:00",
+    "Матч 18-го тура Суперлиги, перенесённый из-за льда на поле стадиона «Чика Дача», состоится в четверг, 10 декабря, в 13:00 в Крагуеваце, сообщает Glas Šumadije.",
     [
-     "«Раднички 1923» и «Партизан» не сыграют матч 18-го тура Суперлиги, который был назначен на воскресенье, 6 декабря, на 13:00 на стадионе «Чика Дача». Причина — обледеневшее поле, сообщает Novosti со ссылкой на Sport klub.",
-     "По данным портала Hotsport, сотрудники клуба пытались убрать снег и подготовить газон, но на поле остались большие участки льда, опасные для футболистов обеих команд. Решение, по тем же данным, ожидалось в субботу около полудня, за сутки до начала игры. Ещё накануне клуб просил болельщиков помочь очистить лёд.",
-     "Новая дата официально пока не определена. Hotsport называет возможными среду, 9-е, или четверг, 10 декабря, и пишет, что матч должен пройти до конца осенней части сезона, ещё в 2026 году."
+     "Матч 18-го тура Суперлиги между «Раднички 1923» и «Партизаном», который должен был пройти в воскресенье в Крагуеваце, получил новую дату: четверг, 13:00, сообщает Glas Šumadije. Игру перенесли, потому что поле стадиона «Чика Дача» было покрыто льдом.",
+     "В клубе, как передаёт издание, заявили, что делали всё, чтобы очистить поле, но это форс-мажор, и безопасность игроков на первом месте. За день до этого клуб просил болельщиков помочь убрать лёд.",
+     "Перед матчем «Раднички 1923» занимает шестое место с 26 очками в 17 играх, «Партизан» — девятый с 20 очками."
     ]
    ]
   },
   {
-   "id": "p-saicic-jezero",
+   "id": "pol-saicic-kragujevac-jezero",
    "sec": "pol",
    "place": "Kragujevac",
    "tag": [
     "Izbori 2026",
     "Election 2026",
-    "Выборы 2026"
+    "Выборы-2026"
    ],
    "d": "2026-12-06",
    "src": [
     [
-     "Danas",
-     "https://www.danas.rs/vesti/politika/upoznajte-radomira-saicica-kandidata-studentske-liste-u-nedelju-u-kragujevackoj-hali-jezero/"
+     "Glas Šumadije",
+     "https://www.glassumadije.rs/radomir-saicic-u-kragujevcu-blog-video/"
     ],
     [
-     "Naslovi.net / Pressek",
-     "https://naslovi.net/2026-12-05/pressek/kragujevac-predstavljanje-predsednickog-kandidata-radomira-saicica-u-nedelju/42698543"
+     "Ritam grada KG (preko Naslovi.net)",
+     "https://naslovi.net/2026-12-06/ritam-grada-kg/saicic-porucio-u-kragujevcu-bicu-predsednik-svih-gradjana-srbije/42703442"
     ]
    ],
-   "title": "Studenti danas u hali „Jezero“ predstavljaju predsedničkog kandidata Radomira Saičića",
-   "summary": "Kragujevački studenti pozvali su građane da u nedelju od 17 časova u hali „Jezero“ upoznaju Radomira Saičića, kandidata grupe građana „Studenti ponovo pobeđuju“, i postave mu pitanja, piše Danas. Kragujevac je poslednja stanica trodnevnog obilaska Srbije.",
+   "title": "Saičić u hali „Jezero“: borba protiv korupcije prioritet, biću predsednik svih građana",
+   "summary": "Predsednički kandidat Studentske liste Radomir Saičić razgovarao je u nedelju sa Kragujevčanima u hali „Jezero“. Kako prenosi Glas Šumadije, govorio je o korupciji, podršci malim i srednjim preduzećima i ulozi predsednika koji predstavlja sve građane.",
    "body": [
-    "Predsednički kandidat Radomir Saičić, univerzitetski profesor kog podržavaju grupa građana „Studenti ponovo pobeđuju“ i Studentska lista, danas, 6. decembra, od 17 časova gostuje u kragujevačkoj hali „Jezero“, piše dnevni list Danas.",
-    "Skup su najavili kragujevački studenti na Instagramu, uz poziv građanima da dođu, upoznaju kandidata i pripreme pitanja. Na društvenim mrežama poručili su da će sačuvati ono što valja, popraviti ono što ne valja i izgraditi ono što nedostaje.",
-    "Okupljanje je deo kampanje „Krećemo u obilazak Srbije!“: prema rasporedu Studentskog pokreta, Saičić je u petak bio u Zrenjaninu i Požarevcu, u subotu u Majdanpeku i Zaječaru, a u nedelju obilazi Kruševac i Kragujevac. Predsednički izbori održavaju se 27. decembra."
+    "Radomir Saičić, kandidat Studentske liste na predsedničkim izborima 27. decembra, gostovao je u nedelju u kragujevačkoj hali „Jezero“ u okviru kampanje „Krećemo u obilazak Srbije“, javlja Glas Šumadije u blogu sa skupa. Skup je počeo u 17 časova, a Saičića, koji je došao sa suprugom, okupljeni su dočekali aplauzom.",
+    "Prema izveštaju lista, Saičić je ocenio da je borba protiv korupcije prvi zadatak i kao primere naveo rast troškova Moravskog koridora i nadstrešnice u Novom Sadu. Govorio je i o potrebi da se podstiču mala i srednja preduzeća, a ne samo strane kompanije, i rekao da bi podržao zakon o lustraciji.",
+    "Na pitanje iz publike da li Kragujevac treba ponovo da postane prestonica, odgovorio je da o tome odlučuje Narodna skupština i da želi da bude predsednik svih građana, a ne samo jednog grada. Kritikovao je i tehničku vladu i najavio da borba ne staje posle izbora, pominjući lokalne izbore krajem sledeće godine. Skup je završen oko 19.10."
    ],
    "en": [
-    "Students present presidential candidate Radomir Saičić at Jezero hall today",
-    "Kragujevac students have invited residents to meet Radomir Saičić, the candidate of the \"Students Win Again\" citizens' group, at Jezero hall on Sunday from 5 p.m. and to bring their questions, Danas reports. Kragujevac is the last stop of a three-day tour of Serbia.",
+    "Saičić at Jezero hall: fighting corruption is the priority, I will be president of all citizens",
+    "Student List presidential candidate Radomir Saičić met Kragujevac residents at Jezero hall on Sunday. As Glas Šumadije reports, he spoke about corruption, support for small and medium-sized firms and the role of a president who represents all citizens.",
     [
-     "Presidential candidate Radomir Saičić, a university professor backed by the \"Students Win Again\" citizens' group and the Student List, is appearing today, 6 December, from 5 p.m. at Kragujevac's Jezero hall, the daily Danas reports.",
-     "The event was announced by Kragujevac students on Instagram, inviting residents to come, meet the candidate and prepare questions. On social media they said they would keep what works, fix what doesn't and build what is missing.",
-     "The gathering is part of the \"We're touring Serbia!\" campaign: according to the Student Movement's schedule, Saičić visited Zrenjanin and Požarevac on Friday, Majdanpek and Zaječar on Saturday, and is in Kruševac and Kragujevac on Sunday. The presidential election is on 27 December."
+     "Radomir Saičić, the Student List candidate in the 27 December presidential election, appeared at Kragujevac's Jezero hall on Sunday as part of the campaign \"We're touring Serbia\", Glas Šumadije reports in a live blog. The event began at 5 p.m., and Saičić, who arrived with his wife, was greeted with applause.",
+     "According to the report, Saičić said fighting corruption was the first task, citing the rising costs of the Morava Corridor and the Novi Sad canopy as examples. He also spoke of the need to support small and medium-sized businesses, not only foreign companies, and said he would back a lustration law.",
+     "Asked by the audience whether Kragujevac should again become the capital, he said that is for the National Assembly to decide and that he wants to be president of all citizens, not of one city. He also criticised the technical government and said the struggle does not stop after the election, mentioning local elections at the end of next year. The event ended at around 7:10 p.m."
     ]
    ],
    "ru": [
-    "Студенты сегодня в зале «Езеро» представляют кандидата в президенты Радомира Саичича",
-    "Студенты Крагуеваца пригласили горожан в воскресенье в 17:00 в зал «Езеро», чтобы познакомиться с Радомиром Саичичем, кандидатом группы граждан «Студенты снова побеждают», и задать ему вопросы, пишет Danas. Крагуевац — последняя остановка трёхдневной поездки по Сербии.",
+    "Саичич в зале «Езеро»: борьба с коррупцией — приоритет, буду президентом всех граждан",
+    "Кандидат в президенты от Студенческого списка Радомир Саичич в воскресенье встретился с жителями Крагуеваца в зале «Езеро». Как передаёт Glas Šumadije, он говорил о коррупции, поддержке малого и среднего бизнеса и роли президента, представляющего всех граждан.",
     [
-     "Кандидат в президенты Радомир Саичич, университетский профессор, которого поддерживают группа граждан «Студенты снова побеждают» и «Студенческий список», сегодня, 6 декабря, с 17:00 выступает в крагуевацком зале «Езеро», сообщает газета Danas.",
-     "О встрече объявили студенты Крагуеваца в Instagram, пригласив горожан прийти, познакомиться с кандидатом и подготовить вопросы. В соцсетях они написали, что сохранят то, что работает, исправят то, что не работает, и построят то, чего не хватает.",
-     "Встреча проходит в рамках кампании «Отправляемся в поездку по Сербии!»: по графику Студенческого движения, в пятницу Саичич был в Зренянине и Пожареваце, в субботу — в Майданпеке и Заечаре, а в воскресенье посещает Крушевац и Крагуевац. Президентские выборы пройдут 27 декабря."
+     "Радомир Саичич, кандидат Студенческого списка на президентских выборах 27 декабря, в воскресенье выступил в крагуевацком зале «Езеро» в рамках кампании «Отправляемся в поездку по Сербии», сообщает Glas Šumadije в онлайн-блоге. Встреча началась в 17:00, Саичича, пришедшего с супругой, встретили аплодисментами.",
+     "По данным издания, Саичич назвал борьбу с коррупцией первой задачей, приведя в пример рост стоимости Моравского коридора и навеса в Нови-Саде. Он также говорил о необходимости поддерживать малые и средние предприятия, а не только иностранные компании, и заявил, что поддержал бы закон о люстрации.",
+     "На вопрос из зала, должен ли Крагуевац вновь стать столицей, он ответил, что это решает Народная скупщина, и что хочет быть президентом всех граждан, а не одного города. Он также раскритиковал техническое правительство и заявил, что борьба не заканчивается выборами, упомянув местные выборы в конце следующего года. Встреча завершилась около 19:10."
+    ]
+   ]
+  },
+  {
+   "id": "pol-mihajlovic-karic-potpisi",
+   "sec": "pol",
+   "place": "Srbija",
+   "tag": [
+    "Izbori 2026",
+    "Election 2026",
+    "Выборы-2026"
+   ],
+   "d": "2026-12-06",
+   "src": [
+    [
+     "Glas Šumadije",
+     "https://www.glassumadije.rs/predati-potpisi-za-predsednicku-kandidaturu-zorane-mihajlovic-koja-tvrdi-da-je-nezavisni-kandidat/"
+    ],
+    [
+     "N1",
+     "https://n1info.rs/english/news/bogoljub-karic-submits-presidential-bid-the-candidate-with-the-best-programme-will-win-and-thats-me"
+    ]
+   ],
+   "title": "Mihajlović predala 10.110 potpisa, Karić: jedini pravi rival mi je kandidat studenata",
+   "summary": "Za kandidaturu Zorane Mihajlović, koja nastupa kao nezavisna kandidatkinja, RIK-u je predato 10.110 potpisa, piše Glas Šumadije. Pokret snaga Srbije predao je više od 10.000 potpisa za Bogoljuba Karića, koji je, prema N1, kao glavnog rivala naveo kandidata Studentske liste.",
+   "body": [
+    "Republičkoj izbornoj komisiji u nedelju je predato 10.110 potpisa podrške za predsedničku kandidaturu Zorane Mihajlović, bivše ministarke i nekadašnje funkcionerke SNS, piše Glas Šumadije pozivajući se na N1. Mihajlović tvrdi da nastupa kao nezavisna kandidatkinja i da se nije vratila u SNS, iako se nedavno pojavio snimak na kom je sa Aleksandrom Vučićem u sedištu stranke. Kaže da želi da bude pomirljiva figura u podeljenom društvu.",
+    "Istog dana Pokret snaga Srbije predao je više od 10.000 potpisa za kandidaturu Bogoljuba Karića, javlja N1. Karić je, prema tom izvoru, rekao da očekuje pobedu, da mu je jedini pravi rival kandidat Studentske liste i da bi kao predsednik sarađivao sa izvršnom vlašću kako bi Srbiju „vratio na pravi put“.",
+    "RIK treba da odluči o valjanosti potpisa za oba kandidata. Do nedelje je proglašena kandidatura Radomira Saičića, za koga je prikupljeno više od 62.000 potpisa, a Dačić je potpise predao u subotu."
+   ],
+   "en": [
+    "Mihajlović files 10,110 signatures; Karić says the students' candidate is his only real rival",
+    "Supporters filed 10,110 signatures for Zorana Mihajlović, who is running as an independent, Glas Šumadije reports. The Strength of Serbia Movement filed more than 10,000 for Bogoljub Karić, who according to N1 named the Student List candidate as his main rival.",
+    [
+     "10,110 signatures backing the presidential candidacy of Zorana Mihajlović, a former minister and one-time SNS official, were filed with the Republic Electoral Commission on Sunday, Glas Šumadije reports, citing N1. Mihajlović says she is running as an independent and has not returned to the SNS, although a video recently surfaced showing her with Aleksandar Vučić at the party's headquarters. She says she wants to be a conciliatory figure in a divided society.",
+     "On the same day the Strength of Serbia Movement filed more than 10,000 signatures for Bogoljub Karić, N1 reports. According to that outlet, Karić said he expects to win, that his only real rival is the Student List candidate and that as president he would work with the executive to put Serbia \"back on track\".",
+     "The commission still has to rule on the validity of both sets of signatures. By Sunday, Radomir Saičić's candidacy, backed by more than 62,000 signatures, had been proclaimed, and Dačić filed his signatures on Saturday."
+    ]
+   ],
+   "ru": [
+    "Михайлович сдала 10 110 подписей, Карич: мой единственный реальный соперник — кандидат студентов",
+    "В поддержку Зораны Михайлович, выступающей как независимый кандидат, сдано 10 110 подписей, пишет Glas Šumadije. Движение «Сила Сербии» сдало более 10 000 подписей за Боголюба Карича, который, по данным N1, назвал главным соперником кандидата Студенческого списка.",
+    [
+     "В воскресенье в Республиканскую избирательную комиссию сдано 10 110 подписей в поддержку кандидатуры Зораны Михайлович, бывшего министра и экс-функционера СНС, пишет Glas Šumadije со ссылкой на N1. Михайлович утверждает, что идёт как независимый кандидат и не вернулась в СНС, хотя недавно появилось видео, где она с Александром Вучичем в штаб-квартире партии. Она говорит, что хочет быть примиряющей фигурой в расколотом обществе.",
+     "В тот же день Движение «Сила Сербии» сдало более 10 000 подписей за Боголюба Карича, сообщает N1. По данным издания, Карич заявил, что рассчитывает на победу, что его единственный реальный соперник — кандидат Студенческого списка, и что как президент он будет работать с исполнительной властью, чтобы «вернуть Сербию на правильный путь».",
+     "РИК предстоит решить вопрос о действительности подписей обоих кандидатов. К воскресенью была зарегистрирована кандидатура Радомира Саичича, за которого собрано более 62 000 подписей, а Дачич сдал подписи в субботу."
+    ]
+   ]
+  },
+  {
+   "id": "sum-skole-topola-arandjelovac-lapovo-batocina",
+   "sec": "sum",
+   "place": "Šumadija",
+   "tag": [
+    "Obrazovanje",
+    "Education",
+    "Образование"
+   ],
+   "d": "2026-12-06",
+   "src": [
+    [
+     "Glas Šumadije",
+     "https://www.glassumadije.rs/u-kragujevcu-u-ponedeljak-skole-ipak-nece-raditi-bez-nastave-u-topoli-arandelovcu-batocini-i-lapovu-vrtici-rade-normalno/"
+    ],
+    [
+     "Glas Šumadije",
+     "https://www.glassumadije.rs/u-vecini-kragujevackih-srednjih-skola-casovi-u-ponedeljak-trajace-30-minuta-u-arandelovcu-i-topoli-bez-nastave/"
+    ]
+   ],
+   "title": "Bez nastave i u Topoli, Aranđelovcu, Batočini i Lapovu zbog ledene kiše",
+   "summary": "Pored Kragujevca, u ponedeljak, 7. decembra, nema nastave ni u školama u Topoli, Aranđelovcu, Batočini i Lapovu, javlja Glas Šumadije. U Topoli i Aranđelovcu odluka je doneta još u nedelju tokom dana.",
+   "body": [
+    "Škole u Topoli, Aranđelovcu, Batočini i Lapovu u ponedeljak, 7. decembra, ne rade zbog najavljene ledene kiše i opasnosti od poledice, piše Glas Šumadije. U Topoli i Aranđelovcu odluka o obustavi nastave doneta je još u nedelju tokom dana, a kasnije uveče isto je odlučeno i za Kragujevac.",
+    "Forum škola Srbije zatražio je od Ministarstva prosvete da obustavi nastavu, navodeći vremenske uslove i probleme sa elektronskim dnevnikom, a Ministarstvo je, prema pisanju lista, odgovorilo da su za to nadležne lokalne samouprave. Zato su opštine u Šumadiji odluke donosile pojedinačno.",
+    "O nastavi u narednim danima opštine će odlučivati u zavisnosti od vremenskih prilika."
+   ],
+   "en": [
+    "No classes in Topola, Aranđelovac, Batočina and Lapovo either due to freezing rain",
+    "Besides Kragujevac, schools in Topola, Aranđelovac, Batočina and Lapovo are also closed on Monday 7 December, Glas Šumadije reports. In Topola and Aranđelovac the decision was taken during the day on Sunday.",
+    [
+     "Schools in Topola, Aranđelovac, Batočina and Lapovo are closed on Monday 7 December because of forecast freezing rain and the risk of ice, Glas Šumadije reports. In Topola and Aranđelovac the decision to suspend classes was taken during the day on Sunday, and later that evening the same was decided for Kragujevac.",
+     "The Forum of Serbian Schools had asked the Education Ministry to suspend classes, citing the weather and problems with the electronic class register, and according to the paper the ministry replied that this is up to local authorities. Municipalities in Šumadija therefore decided individually.",
+     "Municipalities will decide on classes in the coming days depending on the weather."
+    ]
+   ],
+   "ru": [
+    "Занятий нет и в Тополе, Аранджеловаце, Баточине и Лапово из-за ледяного дождя",
+    "Помимо Крагуеваца, в понедельник, 7 декабря, не работают и школы в Тополе, Аранджеловаце, Баточине и Лапово, сообщает Glas Šumadije. В Тополе и Аранджеловаце решение приняли ещё днём в воскресенье.",
+    [
+     "Школы в Тополе, Аранджеловаце, Баточине и Лапово в понедельник, 7 декабря, закрыты из-за прогноза ледяного дождя и угрозы гололёда, пишет Glas Šumadije. В Тополе и Аранджеловаце решение об отмене занятий приняли ещё днём в воскресенье, а позже вечером такое же решение приняли для Крагуеваца.",
+     "Форум школ Сербии просил Министерство просвещения приостановить занятия, ссылаясь на погоду и проблемы с электронным журналом, а министерство, по данным издания, ответило, что это компетенция местных властей. Поэтому общины Шумадии решали по отдельности.",
+     "О занятиях в следующие дни общины будут решать в зависимости от погоды."
+    ]
+   ]
+  },
+  {
+   "id": "sum-tulez-put-ociscen",
+   "sec": "sum",
+   "place": "Aranđelovac",
+   "tag": [
+    "Zima",
+    "Winter",
+    "Зима"
+   ],
+   "d": "2026-12-06",
+   "src": [
+    [
+     "Glas Šumadije",
+     "https://www.glassumadije.rs/komunalci-cistili-put-u-selu-tulez-kod-arandjelovca/"
+    ]
+   ],
+   "title": "Posle tri dana odsečenosti, komunalci posuli put u selu Tulež kod Aranđelovca",
+   "summary": "Meštani Tuleža, koji su tri dana bili praktično odsečeni od sveta, kažu da je put sada mnogo bolji pošto je kamion aranđelovačkog komunalnog preduzeća posuo rizlu, piše Glas Šumadije.",
+   "body": [
+    "Selo Tulež kod Aranđelovca bilo je, prema rečima meštana, tri dana odsečeno od sveta zbog zaleđenog puta, piše Glas Šumadije. Posle njihovih javnih apela, kroz selo je prošao kamion komunalnog preduzeća iz Aranđelovca i posuo put rizlom.",
+    "Tuležani su za list rekli da je put sada mnogo bolji i prohodniji. Opasnost od poledice u Šumadiji i dalje traje, pa se meštanima seoskih područja savetuje oprez."
+   ],
+   "en": [
+    "After three days cut off, utility crews grit the road in Tulež near Aranđelovac",
+    "Residents of Tulež, who were practically cut off for three days, say the road is much better now that an Aranđelovac utility truck has spread grit on it, Glas Šumadije reports.",
+    [
+     "The village of Tulež near Aranđelovac was cut off from the outside world for three days because of an icy road, residents told Glas Šumadije. After their public appeals, a truck from the Aranđelovac utility company drove through the village and spread grit on the road.",
+     "Residents told the paper the road is now much better and easier to use. The risk of ice in Šumadija continues, so people in rural areas are advised to take care."
+    ]
+   ],
+   "ru": [
+    "После трёх дней изоляции коммунальщики посыпали дорогу в селе Тулеж у Аранджеловаца",
+    "Жители Тулежа, которые три дня были практически отрезаны от мира, говорят, что дорога стала намного лучше после того, как грузовик коммунального предприятия Аранджеловаца посыпал её щебнем, пишет Glas Šumadije.",
+    [
+     "Село Тулеж у Аранджеловаца, по словам жителей, три дня было отрезано от мира из-за обледеневшей дороги, пишет Glas Šumadije. После их публичных обращений через село проехал грузовик коммунального предприятия из Аранджеловаца и посыпал дорогу мелким щебнем.",
+     "Жители сказали изданию, что дорога теперь намного лучше и проходимее. Угроза гололёда в Шумадии сохраняется, поэтому жителям сельских районов советуют быть осторожными."
+    ]
+   ]
+  },
+  {
+   "id": "srb-narandzasti-alarm-poledica",
+   "sec": "srb",
+   "place": "Srbija",
+   "tag": [
+    "Vreme",
+    "Weather",
+    "Погода"
+   ],
+   "d": "2026-12-06",
+   "src": [
+    [
+     "GMinfo",
+     "https://gminfo.rs/oprez-zbog-poledice-na-snazi-narandzasti-meteo-alarm-ne-izlaziti-iz-kuce-bez-preke-potrebe/"
+    ]
+   ],
+   "title": "Narandžasti meteoalarm zbog ledene kiše, MUP i Putevi Srbije: ne krećite na put bez preke potrebe",
+   "summary": "RHMZ je izdao narandžasto upozorenje zbog rosulje i slabe kiše koje se lede na tlu, a MUP i Putevi Srbije pozvali su vozače da ne putuju bez potrebe, prenosi GMinfo. Za vikend je, prema istom izvoru, zabeleženo više od sto saobraćajnih nezgoda.",
+   "body": [
+    "Republički hidrometeorološki zavod izdao je u nedelju ujutru narandžasto upozorenje zbog slabe kiše, rosulje i snega koji se lede na tlu, prenosi GMinfo. MUP i Putevi Srbije pozvali su vozače da ne kreću na put bez preke potrebe, a AMSS je upozorio da se nastavlja hladan period sa otežanim uslovima vožnje.",
+    "Prema pisanju portala, tokom vikenda zabeleženo je više od sto saobraćajnih nezgoda i mnogo povreda zbog padova na ledu. AMSS je kao najrizičnije naveo popodnevne sate, kada je saobraćaj najgušći.",
+    "Vozačima se savetuje da svaku vlažnu deonicu smatraju opasnom, jer je tanak providan led teško uočiti, a građanima da ne izlaze iz kuće ako ne moraju."
+   ],
+   "en": [
+    "Orange weather alert for freezing rain; police and Roads of Serbia: travel only if necessary",
+    "The national weather service issued an orange warning for drizzle and light rain freezing on the ground, and the police and Roads of Serbia urged drivers not to travel unless necessary, GMinfo reports. According to the same source, more than a hundred road accidents were recorded over the weekend.",
+    [
+     "The Republic Hydrometeorological Service issued an orange warning on Sunday morning for light rain, drizzle and snow freezing on the ground, GMinfo reports. The Interior Ministry and Roads of Serbia urged drivers not to set out unless absolutely necessary, and the AMSS motoring association warned that the cold spell with difficult driving conditions is continuing.",
+     "According to the portal, more than a hundred road accidents and many injuries from falls on ice were recorded over the weekend. The AMSS named the afternoon hours, when traffic is heaviest, as the riskiest.",
+     "Drivers are advised to treat every wet stretch of road as dangerous, since thin clear ice is hard to see, and residents to stay at home if they can."
+    ]
+   ],
+   "ru": [
+    "Оранжевое предупреждение из-за ледяного дождя; МВД и «Дороги Сербии»: без необходимости в путь не отправляться",
+    "Гидрометслужба выпустила оранжевое предупреждение из-за мороси и слабого дождя, замерзающих на земле, а МВД и «Дороги Сербии» призвали водителей не ездить без необходимости, сообщает GMinfo. По данным того же источника, за выходные зарегистрировано более ста ДТП.",
+    [
+     "Республиканская гидрометеорологическая служба в воскресенье утром выпустила оранжевое предупреждение из-за слабого дождя, мороси и снега, замерзающих на земле, сообщает GMinfo. МВД и «Дороги Сербии» призвали водителей не выезжать без крайней необходимости, а автомотосоюз AMSS предупредил, что холодный период с трудными условиями для движения продолжается.",
+     "По данным портала, за выходные зарегистрировано более ста ДТП и много травм от падений на льду. Наиболее опасными AMSS назвал послеобеденные часы, когда движение самое интенсивное.",
+     "Водителям советуют считать опасным любой влажный участок дороги, поскольку тонкий прозрачный лёд трудно заметить, а жителям — не выходить из дома без необходимости."
     ]
    ]
   },
@@ -187,52 +542,6 @@
    ]
   },
   {
-   "id": "p-rok-nedelja",
-   "sec": "pol",
-   "place": "Srbija",
-   "tag": [
-    "Izbori 2026",
-    "Election 2026",
-    "Выборы 2026"
-   ],
-   "d": "2026-12-05",
-   "src": [
-    [
-     "021.rs / FoNet",
-     "https://www.021.rs/info/srbija/463593/zorana-mihajlovic-verujem-da-u-nedelju-predajem-potpise-za-kandidaturu"
-    ],
-    [
-     "Naslovi.net / Blic",
-     "https://naslovi.net/2026-12-05/blic/za-prvu-predsednicu-srbije-oni-sutra-predaju-potpise-za-predsednicku-kandidaturu-mnogi-je-najavili-neki-i-odustali-a-evo-ko-sigurno-ulazi-u-trku/42700559"
-    ]
-   ],
-   "title": "Poslednji dan za kandidature: Mihajlović, Karić i Nestorović najavili predaju potpisa",
-   "summary": "Rok za predsedničke kandidature ističe u nedelju u ponoć. Zorana Mihajlović, Bogoljub Karić i Branimir Nestorović najavili su da potpise predaju danas, prenose FoNet i Blic.",
-   "body": [
-    "Kandidati za predsednika Srbije mogu da predaju predloge sa najmanje 10.000 overenih potpisa do nedelje, 6. decembra, u ponoć. Do subote su RIK-u potpise predali Radomir Saičić, čija je kandidatura već potvrđena, i Ivica Dačić.",
-    "Bivša ministarka i potpredsednica vlade Zorana Mihajlović, koja se kandiduje kao nezavisna, rekla je agenciji FoNet da očekuje da potpise preda u nedelju. Pokret Snaga Srbije saopštio je da će Bogoljub Karić predati kandidaturu, uz napomenu da je potreban broj potpisa već prikupljen, ali da se skupljanje nastavlja kako bi se izbegle tehničke greške. Lider pokreta „Mi – snaga naroda“ Branimir Nestorović potvrdio je Blicu da i on danas predaje potpise.",
-    "Prema pisanju Srpske dijaspore, RIK konačnu listu kandidata treba da objavi u Službenom glasniku do 11. decembra, a redosled na listiću određuje se žrebom. Za pobedu u prvom krugu kandidatu je potrebno više od polovine glasova."
-   ],
-   "en": [
-    "Last day for candidacies: Mihajlović, Karić and Nestorović say they will file today",
-    "The deadline for presidential candidacies expires at midnight on Sunday. Zorana Mihajlović, Bogoljub Karić and Branimir Nestorović have said they will submit their signatures today, FoNet and Blic report.",
-    [
-     "Candidates for president of Serbia can file nominations with at least 10,000 certified signatures until midnight on Sunday 6 December. By Saturday, signatures had been filed for Radomir Saičić, whose candidacy has already been confirmed, and for Ivica Dačić.",
-     "Former minister and deputy prime minister Zorana Mihajlović, running as an independent, told the FoNet agency she expects to submit her signatures on Sunday. The Snaga Srbije movement said Bogoljub Karić would file his candidacy, adding that the required number of signatures had already been gathered but collection was continuing to avoid technical errors. Branimir Nestorović, leader of the \"Mi – snaga naroda\" movement, confirmed to Blic that he is also filing today.",
-     "According to Srpska dijaspora, the RIK must publish the final list of candidates in the Official Gazette by 11 December, with the ballot order set by lot. A candidate needs more than half of the votes to win in the first round."
-    ]
-   ],
-   "ru": [
-    "Последний день выдвижения: Михайлович, Карич и Несторович объявили о сдаче подписей",
-    "Срок выдвижения кандидатов в президенты истекает в воскресенье в полночь. Зорана Михайлович, Богольуб Карич и Бранимир Несторович заявили, что сдают подписи сегодня, сообщают FoNet и Blic.",
-    [
-     "Кандидаты в президенты Сербии могут подать документы как минимум с 10 000 заверенных подписей до полуночи воскресенья, 6 декабря. К субботе подписи в РИК сдали Радомир Саичич, чья кандидатура уже подтверждена, и Ивица Дачич.",
-     "Бывший министр и вице-премьер Зорана Михайлович, которая идёт как независимый кандидат, сказала агентству FoNet, что рассчитывает сдать подписи в воскресенье. Движение «Сила Сербии» сообщило, что Богольуб Карич подаст кандидатуру; нужное число подписей уже собрано, но сбор продолжается, чтобы избежать технических ошибок. Лидер движения «Ми – сила народа» Бранимир Несторович подтвердил Blic, что тоже сдаёт подписи сегодня.",
-     "По данным Srpska dijaspora, РИК должна опубликовать окончательный список кандидатов в «Службени гласник» до 11 декабря, а порядок в бюллетене определяется жеребьёвкой. Для победы в первом туре кандидату нужно более половины голосов."
-    ]
-   ]
-  },
-  {
    "id": "kg-turizam-14",
    "sec": "kg",
    "place": "Kragujevac",
@@ -317,48 +626,6 @@
    ]
   },
   {
-   "id": "kg-odbojka-mladi-radnik",
-   "sec": "kg",
-   "place": "Kragujevac",
-   "tag": [
-    "Sport",
-    "Sport",
-    "Спорт"
-   ],
-   "d": "2026-12-05",
-   "src": [
-    [
-     "KG Vesti",
-     "https://kgvesti.rs/odbojkasi-radnickog-savladali-mladog-radnika-30-u-7-kolu-superlige-srbije-u-hali-jezero/"
-    ]
-   ],
-   "title": "Odbojkaši Radničkog savladali Mladog radnika 3:0 u hali „Jezero“",
-   "summary": "Radnički je u 7. kolu Superlige Srbije pobedio ekipu Mladog radnika iz Požarevca bez izgubljenog seta, piše KG Vesti. Sledeći meč igra na gostovanju kod Crvene zvezde.",
-   "body": [
-    "Odbojkaši Radničkog pobedili su u petak uveče u MTS hali „Jezero“ ekipu Mladog radnika iz Požarevca rezultatom 3:0, u 7. kolu Superlige Srbije, piše KG Vesti pozivajući se na sajt kluba. Setovi su završeni 25:21, 25:20 i 25:20.",
-    "Tim trenera Nemanje Opačića ušao je u meč kao favorit i, prema izveštaju, vodio u sva tri seta, ne dozvolivši gostima ozbiljniji preokret. Kragujevčani su u prethodnom kolu poraženi od Spartaka u Subotici.",
-    "Ovom pobedom Radnički ostaje u borbi za vrh tabele, navodi portal. U narednom kolu gostuje Crvenoj zvezdi."
-   ],
-   "en": [
-    "Radnički volleyball side beat Mladi Radnik 3-0 at Jezero hall",
-    "Radnički beat Požarevac's Mladi Radnik without dropping a set in round 7 of the Serbian Super League, KG Vesti reports. Their next match is away at Crvena Zvezda.",
-    [
-     "Radnički's volleyball team beat Mladi Radnik of Požarevac 3-0 on Friday evening at the MTS Jezero hall in round 7 of the Serbian Super League, KG Vesti reports, citing the club's website. The sets ended 25-21, 25-20 and 25-20.",
-     "Coach Nemanja Opačić's side went into the game as favourites and, according to the report, led in all three sets without allowing the visitors a serious comeback. In the previous round Kragujevac lost to Spartak in Subotica.",
-     "With the win Radnički stay in the race for the top of the table, the portal says. In the next round they travel to Crvena Zvezda."
-    ]
-   ],
-   "ru": [
-    "Волейболисты «Радничков» обыграли «Млади радник» 3:0 в зале «Езеро»",
-    "«Раднички» в 7-м туре Суперлиги Сербии победили «Млади радник» из Пожареваца, не отдав ни одной партии, пишет KG Vesti. Следующий матч — в гостях у «Црвены звезды».",
-    [
-     "Волейболисты «Радничков» в пятницу вечером в зале MTS «Езеро» обыграли «Млади радник» из Пожареваца со счётом 3:0 в 7-м туре Суперлиги Сербии, пишет KG Vesti со ссылкой на сайт клуба. Партии закончились 25:21, 25:20 и 25:20.",
-     "Команда тренера Немани Опачича вышла на матч фаворитом и, по данным отчёта, вела во всех трёх партиях, не позволив гостям серьёзно отыграться. В предыдущем туре крагуевчане проиграли «Спартаку» в Суботице.",
-     "Эта победа сохраняет «Раднички» в борьбе за верх таблицы, отмечает портал. В следующем туре команда играет в гостях с «Црвеной звездой»."
-    ]
-   ]
-  },
-  {
    "id": "kg-kragujevac-trenira",
    "sec": "kg",
    "place": "Kragujevac",
@@ -397,48 +664,6 @@
      "Предраг Стевович объявил о спортивном проекте «Крагуевац тренируется», цель которого — чтобы ни один ребёнок в Крагуеваце не бросал спорт из-за того, что родители не могут оплатить членский взнос, сообщает iKragujevac.",
      "Проект готовится совместно с местными спортивными клубами и союзами и должен обеспечить несколько сотен бесплатных мест на тренировках по разным видам спорта, чтобы дети могли раскрыть свои таланты.",
      "По словам Стевовича, инициатива также поможет детям найти новых друзей и расти в спорте. Подробности о старте и порядке записи пока не опубликованы."
-    ]
-   ]
-  },
-  {
-   "id": "kg-saborni-hram-ograda",
-   "sec": "kg",
-   "place": "Kragujevac",
-   "tag": [
-    "Grad",
-    "City",
-    "Город"
-   ],
-   "d": "2026-12-05",
-   "src": [
-    [
-     "Naslovi.net / SNM",
-     "https://naslovi.net/2026-12-05/snm/inspekcijski-nadzor-zbog-zamene-ograde-sabornog-hrama-u-toku/42698784"
-    ]
-   ],
-   "title": "Inspekcija još proverava zamenu ograde oko Sabornog hrama",
-   "summary": "Nadzor nad radovima na zameni ograde Sabornog hrama u Kragujevcu nije završen, a odluka o merama biće doneta po isteku zakonskih rokova, izjavila je glavna građevinska inspektorka Božana Stefanović za InfoKG.",
-   "body": [
-    "Inspekcijski nadzor nad zamenom ograde oko Sabornog hrama u Kragujevcu još traje, rekla je za InfoKG glavna građevinska inspektorka Božana Stefanović, prenosi SNM. Prema njenim rečima, odluka o upravnim merama biće doneta kada isteknu zakonski rokovi.",
-    "Zavod za zaštitu spomenika kulture Kragujevac ranije je zabranio zamenu stare kovane ograde i naložio da se vrati u prvobitno stanje. Crkva Uspenja Presvete Bogorodice ima status spomenika kulture, a prema navodima iz teksta, za radove oko nje nije bio podnet zahtev.",
-    "O istoj temi pisalo se i krajem novembra, kada je objavljena zabrana radova na ogradi. Kada će biti doneta konačna odluka, za sada nije poznato."
-   ],
-   "en": [
-    "Inspectors still reviewing replacement of the Cathedral fence",
-    "Oversight of the works to replace the fence of Kragujevac's Cathedral is not finished, and a decision on measures will follow once the legal deadlines expire, chief construction inspector Božana Stefanović told InfoKG.",
-    [
-     "The inspection of the replacement of the fence around Kragujevac's Cathedral (Saborni hram) is still under way, chief construction inspector Božana Stefanović told InfoKG, as reported by SNM. She said a decision on administrative measures will be made once the legal deadlines have expired.",
-     "The Kragujevac Institute for the Protection of Cultural Monuments had earlier banned the replacement of the old wrought-iron fence and ordered it restored to its original state. The Church of the Dormition of the Theotokos is a listed cultural monument, and according to the report no request was submitted for the works around it.",
-     "The issue was also reported in late November, when the ban on the fence works was announced. It is not yet known when a final decision will be made."
-    ]
-   ],
-   "ru": [
-    "Инспекция продолжает проверку замены ограды у Соборного храма",
-    "Надзор за работами по замене ограды Соборного храма в Крагуеваце не завершён, решение о мерах будет принято по истечении законных сроков, заявила InfoKG главный строительный инспектор Божана Стефанович.",
-    [
-     "Инспекционная проверка замены ограды вокруг Соборного храма в Крагуеваце продолжается, сказала InfoKG главный строительный инспектор Божана Стефанович, сообщает SNM. По её словам, решение об административных мерах будет принято после истечения законных сроков.",
-     "Институт охраны памятников культуры Крагуеваца ранее запретил замену старой кованой ограды и предписал вернуть её в первоначальный вид. Церковь Успения Пресвятой Богородицы имеет статус памятника культуры, и, по данным публикации, разрешение на работы вокруг неё не запрашивалось.",
-     "Об этом писали и в конце ноября, когда был объявлен запрет на работы. Когда будет принято окончательное решение, пока неизвестно."
     ]
    ]
   },
@@ -728,199 +953,6 @@
    ]
   },
   {
-   "id": "p-saicic-kampanja",
-   "sec": "pol",
-   "place": "Srbija",
-   "tag": [
-    "Izbori 2026",
-    "Election 2026",
-    "Выборы 2026"
-   ],
-   "d": "2026-12-05",
-   "src": [
-    [
-     "Danas",
-     "https://www.danas.rs/vesti/politika/saicic-znacaj-predsednickih-izbora/"
-    ],
-    [
-     "Nova",
-     "https://nova.rs/vesti/drustvo/studenti-i-za-vikend-obilaze-srbiju/"
-    ]
-   ],
-   "title": "Saičić u Požarevcu: predsedničke izbore ne treba relativizovati",
-   "summary": "Predsednički kandidat grupe građana „Studenti ponovo pobeđuju“ Radomir Saičić rekao je u Požarevcu da značaj predstojećih izbora ne treba umanjivati i da građani treba da ostanu aktivni, prenosi Danas. Studenti su najavili da će i tokom vikenda obilaziti gradove i razgovarati sa građanima, piše Nova.",
-   "body": [
-    "Akademik Radomir Saičić, kandidat grupe građana „Studenti ponovo pobeđuju“, obratio se u četvrtak uveče okupljenim građanima u centru Požarevca, gde je, prema Danasu, bilo nekoliko stotina ljudi. On je poručio da predsedničke izbore ne treba relativizovati iako su parlamentarni izbori završeni i nove institucije se formiraju, i da treba sačuvati budnost.",
-    "Saičić je, kako prenosi Danas, ocenio da je važno održati izlaznost kako se ne bi stekao utisak da podrška Studentskoj listi slabi. Rekao je i da predsednik ne treba da prekoračuje ustavna i zakonska ovlašćenja niti da sam obećava rešavanje problema i deljenje novca, a od lokalnih tema pomenuo je stanje u bolnici, infrastrukturu, vodovod i kanalizaciju i kvalitet vazduha.",
-    "Prema istom izveštaju, Saičić je dan počeo u Zrenjaninu, a za vikend su najavljene posete Majdanpeku, Zaječaru, Kruševcu, Kraljevu i Kragujevcu.",
-    "Nova piše da su studenti na svom sajtu najavili da će i za vikend razgovarati sa građanima širom Srbije, uz obilaske naselja „od vrata do vrata“ i info-štandove, čiji su raspored objavili na sajtu blokade.org."
-   ],
-   "en": [
-    "Saičić in Požarevac: the presidential election should not be played down",
-    "Radomir Saičić, presidential candidate of the citizens' group 'Students Win Again', said in Požarevac that the importance of the upcoming election should not be downplayed and that citizens must remain active, Danas reports. The students said they will keep touring towns and talking to citizens over the weekend, Nova writes.",
-    [
-     "Academician Radomir Saičić, candidate of the citizens' group 'Students Win Again', addressed citizens in central Požarevac on Thursday evening, where, according to Danas, several hundred people had gathered. He said the presidential election should not be relativised even though the parliamentary election is over and new institutions are being formed, and that vigilance must be maintained.",
-     "As Danas reports, Saičić said it was important to keep turnout high so as not to create the impression that support for the Student List is waning. He also said a president should not exceed his constitutional and legal powers or personally promise to solve problems and hand out money, and on local issues he mentioned the state of the hospital, infrastructure, water and sewage networks and air quality.",
-     "According to the same report, Saičić started the day in Zrenjanin, and visits to Majdanpek, Zaječar, Kruševac, Kraljevo and Kragujevac are planned for the weekend.",
-     "Nova writes that the students announced on their website that they would continue talking to citizens across Serbia over the weekend, with door-to-door visits and information stands, the schedule of which they published on blokade.org."
-    ]
-   ],
-   "ru": [
-    "Саичич в Пожареваце: значение президентских выборов нельзя преуменьшать",
-    "Кандидат в президенты от группы граждан «Студенты снова побеждают» Радомир Саичич заявил в Пожареваце, что значение предстоящих выборов нельзя преуменьшать и что граждане должны оставаться активными, передаёт Danas. Студенты объявили, что и в выходные будут ездить по городам и общаться с гражданами, пишет Nova.",
-    [
-     "Академик Радомир Саичич, кандидат группы граждан «Студенты снова побеждают», в четверг вечером выступил перед жителями в центре Пожареваца, где, по данным Danas, собралось несколько сотен человек. Он заявил, что президентские выборы нельзя релятивизировать, хотя парламентские выборы завершены и формируются новые институты, и что нужно сохранять бдительность.",
-     "Как передаёт Danas, Саичич считает важным сохранить явку, чтобы не возникло впечатления, будто поддержка «Студенческого списка» ослабевает. Он также сказал, что президент не должен выходить за рамки конституционных и законных полномочий и сам обещать решение проблем и раздачу денег, а из местных тем упомянул состояние больницы, инфраструктуру, водопровод и канализацию и качество воздуха.",
-     "По тем же данным, Саичич начал день в Зренянине, а на выходные запланированы визиты в Майданпек, Зайечар, Крушевац, Кралево и Крагуевац.",
-     "Nova пишет, что студенты объявили на своём сайте, что и в выходные продолжат общаться с гражданами по всей Сербии, обходя дома и организуя информационные стенды; расписание опубликовано на сайте blokade.org."
-    ]
-   ]
-  },
-  {
-   "id": "p-rok-kandidature",
-   "sec": "pol",
-   "place": "Srbija",
-   "tag": [
-    "Izbori 2026",
-    "Election 2026",
-    "Выборы 2026"
-   ],
-   "d": "2026-12-05",
-   "src": [
-    [
-     "Danas / Beta",
-     "https://naslovi.net/2026-12-05/danas/dacic-sutra-predaje-potpise-za-predsednicku-kandidaturu/42696500"
-    ],
-    [
-     "Blic",
-     "https://naslovi.net/2026-12-05/blic/rok-istice-u-nedelju-u-ponoc-dacic-danas-predaje-potpise-a-ovi-kandidati-su-u-trci-sa-vremenom/42697289"
-    ],
-    [
-     "Novosti / Tanjug",
-     "https://www.novosti.rs/vesti/politika/1677493/izbori-apsolutno-farsa-brnabic-dok-traje-teror-studentske-liste-nema-ucesca"
-    ]
-   ],
-   "title": "Rok za kandidature ističe u nedelju: Dačić predaje potpise, SNS ostaje pri bojkotu",
-   "summary": "Socijalistička partija Srbije najavila je da će njen kandidat Ivica Dačić predati potpise Republičkoj izbornoj komisiji, dok rok za predsedničke kandidature ističe u nedelju, 6. decembra, u ponoć. Potpredsednica Glavnog odbora SNS Ana Brnabić ponovila je da ta stranka neće učestvovati na izborima, prenose Novosti.",
-   "body": [
-    "SPS je saopštila da će predsednik stranke i ministar unutrašnjih poslova u tehničkom mandatu Ivica Dačić u 13 časova predati RIK-u potpise podrške za predsedničku kandidaturu, prenosi Danas pozivajući se na Betu. Stranka je, prema istom izvoru, prethodnih dana prikupljala potpise u svojim odborima širom Srbije.",
-    "Kandidati moraju da prikupe najmanje 10.000 overenih potpisa, a rok ističe u nedelju, 6. decembra, u ponoć. Prema pisanju Blica, RIK je do sada proglasio samo kandidaturu Radomira Saičića, predstavnika studenata, sa 61.855 važećih potpisa, dok se kao mogući kandidati pominju i bivša ministarka Zorana Mihajlović kao nestranačka kandidatkinja, Bogoljub Karić iz Pokreta snaga Srbije i Branimir Nestorović iz pokreta „Mi – snaga naroda“.",
-    "Potpredsednica Glavnog odbora SNS Ana Brnabić izjavila je u petak, kako prenose Novosti i Tanjug, da SNS neće učestvovati na predsedničkim izborima dok, kako je rekla, traje „teror“ Studentske liste, i nazvala je izbore farsom. Ona je tvrdila da bi učešće značilo podršku uvođenju diktature, pominjući hapšenja i gašenje medija.",
-    "Novosti ne navode reakciju Studentske liste na ove tvrdnje. Predsednički izbori zakazani su za 27. decembar."
-   ],
-   "en": [
-    "Candidacy deadline expires Sunday: Dačić files signatures, SNS sticks to boycott",
-    "The Socialist Party of Serbia said its candidate Ivica Dačić would submit signatures to the Republic Electoral Commission, with the deadline for presidential candidacies expiring at midnight on Sunday, 6 December. Ana Brnabić, vice-president of the SNS Main Board, reiterated that her party will not take part in the election, Novosti reports.",
-    [
-     "The SPS said that party leader and caretaker interior minister Ivica Dačić would hand his supporters' signatures for the presidential candidacy to the electoral commission (RIK) at 1 pm, Danas reports, citing Beta. According to the same source, the party spent the previous days collecting signatures at its local offices across Serbia.",
-     "Candidates need at least 10,000 certified signatures, and the deadline expires at midnight on Sunday, 6 December. According to Blic, RIK has so far certified only the candidacy of Radomir Saičić, the students' representative, with 61,855 valid signatures, while former minister Zorana Mihajlović as a non-party candidate, Bogoljub Karić of the Strength of Serbia Movement and Branimir Nestorović of the 'We – Strength of the People' movement are named as other possible candidates.",
-     "Ana Brnabić, vice-president of the SNS Main Board, said on Friday, as reported by Novosti and Tanjug, that the SNS will not take part in the presidential election while what she called the Student List's 'terror' continues, and called the election a farce. She argued that taking part would mean supporting the introduction of dictatorship, citing arrests and media closures.",
-     "Novosti does not carry a response from the Student List to these claims. The presidential election is scheduled for 27 December."
-    ]
-   ],
-   "ru": [
-    "Срок подачи кандидатур истекает в воскресенье: Дачич сдаёт подписи, СНП сохраняет бойкот",
-    "Социалистическая партия Сербии объявила, что её кандидат Ивица Дачич сдаст подписи в Республиканскую избирательную комиссию; срок выдвижения кандидатов в президенты истекает в полночь воскресенья, 6 декабря. Заместитель председателя Главного совета СНП Ана Брнабич повторила, что партия не будет участвовать в выборах, передают Novosti.",
-    [
-     "СПС сообщила, что председатель партии и министр внутренних дел в техническом мандате Ивица Дачич в 13:00 передаст РИК подписи в поддержку своей кандидатуры, передаёт Danas со ссылкой на Beta. По тем же данным, в предыдущие дни партия собирала подписи в своих отделениях по всей Сербии.",
-     "Кандидатам необходимо собрать не менее 10 000 заверенных подписей, срок истекает в полночь воскресенья, 6 декабря. По информации Blic, РИК пока зарегистрировала только кандидатуру представителя студентов Радомира Саичича с 61 855 действительными подписями, а в числе возможных кандидатов называются бывший министр Зорана Михайлович как беспартийный кандидат, Богольуб Карич из Движения «Сила Сербии» и Бранимир Несторович из движения «Мы – сила народа».",
-     "Заместитель председателя Главного совета СНП Ана Брнабич заявила в пятницу, как передают Novosti и Tanjug, что СНП не будет участвовать в президентских выборах, пока продолжается, по её словам, «террор» «Студенческого списка», и назвала выборы фарсом. По её мнению, участие означало бы поддержку установления диктатуры; она упомянула аресты и закрытие СМИ.",
-     "Novosti не приводят реакции «Студенческого списка» на эти заявления. Президентские выборы назначены на 27 декабря."
-    ]
-   ]
-  },
-  {
-   "id": "r-vreme-mraz",
-   "sec": "srb",
-   "place": "Srbija",
-   "tag": [
-    "Vreme",
-    "Weather",
-    "Погода"
-   ],
-   "d": "2026-12-05",
-   "src": [
-    [
-     "Danas / Beta",
-     "https://www.danas.rs/vesti/drustvo/vreme-danas-oblacno-i-hladno/"
-    ],
-    [
-     "N1",
-     "https://n1info.rs/vesti/vremenska-prognoza-4-decembar-2026/"
-    ]
-   ],
-   "title": "Hladno i tmurno: jutarnji mraz do −7, dnevna temperatura oko nule",
-   "summary": "Republički hidrometeorološki zavod za subotu najavljuje oblačno, hladno i tmurno vreme, ponegde uz slab sneg, sa jutarnjim temperaturama od −7 do −2 i dnevnim od −2 do 2 stepena, prenosi Danas. Prethodnog dana N1 je upozoravao na maglu, mraz i poledicu, posebno u Šumadiji i Pomoravlju.",
-   "body": [
-    "Prema prognozi RHMZ-a koju prenosi Danas pozivajući se na Betu, u Srbiji će u subotu biti oblačno, hladno i tmurno, a ponegde se očekuje slab sneg. Jutro će biti hladno, uz slab do umeren mraz, dok bi na planinama moglo biti sunčanih intervala.",
-    "Najniža temperatura biće od −7 do −2, a najviša od −2 do 2 stepena. Vetar će biti slab do umeren, zapadni i severozapadni. U Beogradu se očekuje jutarnji minimum oko −4 i dnevni maksimum oko nule.",
-    "N1 je u petak upozorio na jutarnju maglu i nisku oblačnost u Vojvodini, zapadnoj Srbiji, Beogradu, Šumadiji, Pomoravlju i Braničevskom okrugu, uz vidljivost mestimično od 200 do 500 metara, kao i na mraz i lokalnu poledicu. Vozačima je savetovan dodatan oprez, naročito ujutru.",
-    "Prema istom izveštaju, hladno vreme se zadržava i narednih dana, uz postepeno slabljenje jutarnjeg mraza i duže sunčane periode na planinama."
-   ],
-   "en": [
-    "Cold and gloomy: morning frost down to −7, daytime temperatures around zero",
-    "The Republic Hydrometeorological Service forecasts cloudy, cold and gloomy weather for Saturday, with light snow in places, morning temperatures from −7 to −2 and daytime highs from −2 to 2 degrees, Danas reports. The previous day N1 warned of fog, frost and black ice, especially in Šumadija and Pomoravlje.",
-    [
-     "According to the RHMZ forecast carried by Danas, citing Beta, Saturday in Serbia will be cloudy, cold and gloomy, with light snow expected in places. The morning will be cold with weak to moderate frost, while the mountains could see sunny intervals.",
-     "Lows will range from −7 to −2 and highs from −2 to 2 degrees. The wind will be weak to moderate, from the west and north-west. Belgrade can expect a morning low of about −4 and a daytime high of around zero.",
-     "On Friday N1 warned of morning fog and low cloud in Vojvodina, western Serbia, Belgrade, Šumadija, Pomoravlje and the Braničevo district, with visibility in places down to 200–500 metres, as well as frost and local black ice. Drivers were advised to take extra care, especially in the morning.",
-     "According to the same report, the cold weather will persist over the next few days, with the morning frost gradually easing and longer sunny spells in the mountains."
-    ]
-   ],
-   "ru": [
-    "Холодно и пасмурно: утренние морозы до −7, днём около нуля",
-    "Республиканская гидрометеорологическая служба прогнозирует на субботу облачную, холодную и пасмурную погоду, местами со слабым снегом; утром от −7 до −2, днём от −2 до 2 градусов, передаёт Danas. Накануне N1 предупреждал о тумане, морозе и гололедице, особенно в Шумадии и Поморавье.",
-    [
-     "Согласно прогнозу RHMZ, который приводит Danas со ссылкой на Beta, в субботу в Сербии будет облачно, холодно и пасмурно, местами ожидается слабый снег. Утро будет холодным, со слабым или умеренным морозом, в горах возможны прояснения.",
-     "Минимальная температура составит от −7 до −2, максимальная — от −2 до 2 градусов. Ветер слабый до умеренного, западный и северо-западный. В Белграде утром ожидается около −4, днём — около нуля.",
-     "В пятницу N1 предупреждал об утреннем тумане и низкой облачности в Воеводине, западной Сербии, Белграде, Шумадии, Поморавье и Браничевском округе с видимостью местами 200–500 метров, а также о морозе и местной гололедице. Водителям советовали быть особенно осторожными, прежде всего по утрам.",
-     "По тем же данным, холодная погода сохранится и в ближайшие дни, утренние морозы будут постепенно ослабевать, а в горах прояснения станут продолжительнее."
-    ]
-   ]
-  },
-  {
-   "id": "r-amss-poledica",
-   "sec": "srb",
-   "place": "Srbija",
-   "tag": [
-    "Saobraćaj",
-    "Traffic",
-    "Дороги"
-   ],
-   "d": "2026-12-05",
-   "src": [
-    [
-     "Radio 021 / AMSS",
-     "https://naslovi.net/2026-12-05/radio-021/amss-upozorava-klizavi-kolovozi-u-srbiji-opasnost-od-poledice/42697567"
-    ]
-   ],
-   "title": "AMSS: kolovozi klizavi širom Srbije, najveći rizik na mostovima i u senovitim deonicama",
-   "summary": "Auto-moto savez Srbije upozorio je jutros da su putevi klizavi i da preti poledica, naročito na mostovima, nadvožnjacima i u senovitim deonicama, prenosi Radio 021. Na graničnim prelazima i naplatnim stanicama nema čekanja.",
-   "body": [
-    "Auto-moto savez Srbije (AMSS) upozorio je u subotu ujutru vozače da su kolovozi širom zemlje klizavi i da postoji opasnost od poledice, prenosi Radio 021.",
-    "Prema AMSS-u, na zaleđene deonice vozači mogu iznenada naići na mostovima i nadvožnjacima, u udolinama, pored reka i na delovima puta koji su u senci. Savez je oprez savetovao i pešacima, jer su i trotoari veoma klizavi.",
-    "Kako navodi AMSS, na graničnim prelazima za sada nema zadržavanja ni za putnička ni za teretna vozila, a nema čekanja ni na naplatnim stanicama."
-   ],
-   "en": [
-    "AMSS: slippery roads across Serbia, greatest risk on bridges and in shaded sections",
-    "The Automobile and Motorists' Association of Serbia warned this morning that roads are slippery with a risk of ice, especially on bridges, overpasses and shaded stretches, Radio 021 reports. There are no queues at border crossings or toll stations.",
-    [
-     "The Automobile and Motorists' Association of Serbia (AMSS) warned drivers on Saturday morning that roads across the country are slippery and that there is a risk of ice, Radio 021 reports.",
-     "According to AMSS, drivers may suddenly come across icy patches on bridges and overpasses, in low-lying areas, along rivers and on shaded sections of road. The association also urged pedestrians to take care, as pavements are very slippery too.",
-     "AMSS says there are currently no delays at border crossings for either cars or lorries, and no waiting at toll stations."
-    ]
-   ],
-   "ru": [
-    "AMSS: дороги по всей Сербии скользкие, наибольший риск — на мостах и в тени",
-    "Автомотосоюз Сербии сегодня утром предупредил о скользких дорогах и опасности гололедицы, особенно на мостах, эстакадах и затенённых участках, передаёт Radio 021. На границе и пунктах оплаты очередей нет.",
-    [
-     "Автомотосоюз Сербии (AMSS) в субботу утром предупредил водителей, что дороги по всей стране скользкие и существует опасность гололедицы, передаёт Radio 021.",
-     "По данным AMSS, водители могут внезапно столкнуться с обледенением на мостах и эстакадах, в низинах, вдоль рек и на затенённых участках дороги. Союз также призвал к осторожности пешеходов, поскольку тротуары очень скользкие.",
-     "Как сообщает AMSS, на пограничных переходах задержек нет ни для легковых, ни для грузовых автомобилей, нет очередей и на пунктах оплаты проезда."
-    ]
-   ]
-  },
-  {
    "id": "d-rik-25000",
    "sec": "dij",
    "place": "Svet",
@@ -1049,55 +1081,6 @@
      "По словам заведующего службой лучевой диагностики д-ра Владимира Тривича, новый аппарат позволяет выполнять 2D-маммографию с томосинтезом, контрастную маммографию и вакуумную биопсию.",
      "В клиническом центре проводят диагностическую маммографию женщинам, перенёсшим операцию на груди, по направлению хирурга или онколога. Как отмечает д-р Тривич, в день выполняется четыре-пять обследований, то есть около 1000 в год.",
      "Радиологи службы совместно с Домом здоровья Крагуеваца также проводят повторное прочтение маммограмм, сделанных на первичном уровне, в рамках скрининга рака молочной железы."
-    ]
-   ]
-  },
-  {
-   "id": "kg-radnicki-led",
-   "sec": "kg",
-   "place": "Kragujevac",
-   "tag": [
-    "Sport",
-    "Sport",
-    "Спорт"
-   ],
-   "d": "2026-12-04",
-   "src": [
-    [
-     "Glas Šumadije",
-     "https://www.glassumadije.rs/radnicki-1923-poziva-sve-kojima-je-klub-u-srcu-da-pomognu-u-ciscenju-leda-na-terenu/"
-    ],
-    [
-     "RTK",
-     "https://rtk.co.rs/u-igri-adnan-jahic-o-izazovima-i-ambicijama-radnickog-1923/"
-    ]
-   ],
-   "title": "Radnički 1923 pozvao navijače da pomognu u čišćenju leda sa terena „Čika Dače“",
-   "summary": "Fudbalski klub Radnički 1923 pozvao je navijače i prijatelje kluba da u subotu, 5. decembra, u 10 časova dođu na stadion „Čika Dača“ i pomognu u uklanjanju preostalog snega i leda sa terena. Klubu su potrebne lopate, grablje i kolica.",
-   "body": [
-    "FK Radnički 1923 uputio je poziv svima kojima je klub prirastao za srce da pomognu u čišćenju snega i leda sa terena stadiona „Čika Dača“, prenosi Glas Šumadije.",
-    "Prema saopštenju kluba, članovi Radničkog su prethodnih dana sami uklonili veliki deo snega i leda, ali posao nisu mogli da završe zbog dugotrajnih niskih temperatura, dubokog mraza i nedostatka sunca.",
-    "Navijači su pozvani da se okupe na stadionu u subotu, 5. decembra, u 10 časova, a oni koji mogu da ponesu lopatu, grablje ili kolica. Klub u pozivu naglašava zajedništvo uz poruku da je Radnički više od kluba.",
-    "U međuvremenu, RTK je u emisiji „U igri“ ugostio Adnana Jahića, pomoćnog trenera Radničkog 1923 i dugogodišnjeg saradnika Feđe Dudića, koji je govorio o izazovima i ambicijama kluba."
-   ],
-   "en": [
-    "Radnički 1923 calls on fans to help clear ice from the Čika Dača pitch",
-    "Football club Radnički 1923 has asked fans and friends of the club to come to the Čika Dača stadium on Saturday, 5 December, at 10 am to help remove the remaining snow and ice from the pitch. The club needs shovels, rakes and wheelbarrows.",
-    [
-     "FK Radnički 1923 has called on everyone who holds the club dear to help clear snow and ice from the pitch at the Čika Dača stadium, Glas Šumadije reports.",
-     "According to the club, its members had removed much of the snow and ice themselves over the previous days, but could not finish the job because of prolonged low temperatures, deep frost and a lack of sunshine.",
-     "Supporters were invited to gather at the stadium on Saturday, 5 December, at 10 am, and those who can were asked to bring a shovel, rake or wheelbarrow. The appeal stresses unity, describing Radnički as more than a club.",
-     "Meanwhile, RTK's programme 'U igri' hosted Adnan Jahić, assistant coach of Radnički 1923 and a long-time associate of Feđa Dudić, who spoke about the club's challenges and ambitions."
-    ]
-   ],
-   "ru": [
-    "«Раднички 1923» призвал болельщиков помочь очистить поле «Чика Дачи» ото льда",
-    "Футбольный клуб «Раднички 1923» призвал болельщиков и друзей клуба прийти в субботу, 5 декабря, в 10:00 на стадион «Чика Дача» и помочь убрать оставшийся снег и лёд с поля. Клубу нужны лопаты, грабли и тачки.",
-    [
-     "ФК «Раднички 1923» обратился ко всем, кому дорог клуб, с просьбой помочь очистить от снега и льда поле стадиона «Чика Дача», сообщает Glas Šumadije.",
-     "По информации клуба, в предыдущие дни его сотрудники сами убрали большую часть снега и льда, но закончить работу не смогли из-за затяжных морозов, глубокого промерзания и отсутствия солнца.",
-     "Болельщиков пригласили собраться на стадионе в субботу, 5 декабря, в 10:00, а тех, у кого есть возможность, — взять с собой лопату, грабли или тачку. В обращении подчёркивается единство: «Раднички», по словам клуба, — больше чем клуб.",
-     "Тем временем телеканал RTK пригласил в программу «U igri» Аднана Яхича, помощника главного тренера «Раднички 1923» и давнего соратника Федя Дудича, который рассказал о проблемах и амбициях клуба."
     ]
    ]
   },
@@ -1659,165 +1642,6 @@
    ]
   },
   {
-   "id": "s-gm-skupstina",
-   "sec": "sum",
-   "place": "Gornji Milanovac",
-   "tag": [
-    "Budžet",
-    "Budget",
-    "Бюджет"
-   ],
-   "d": "2026-12-04",
-   "src": [
-    [
-     "GMinfo",
-     "https://gminfo.rs/lazar-nikolic-zakazao-16-sednicu-skupstine-opstine-gornji-milanovac-za-11-decembar/"
-    ]
-   ],
-   "title": "Skupština opštine Gornji Milanovac 11. decembra o budžetu za 2027.",
-   "summary": "Predsednik Skupštine Lazar Nikolić zakazao je 16. sednicu za petak, 11. decembar, na kojoj su predlog budžeta za 2027. i izveštaj o izvršenju ovogodišnjeg budžeta, piše GMinfo.",
-   "body": [
-    "Predsednik Skupštine opštine Gornji Milanovac Lazar Nikolić zakazao je 16. redovnu sednicu za petak, 11. decembar, u 10 časova u Velikoj sali opštinskih organa, piše GMinfo.",
-    "Na dnevnom redu je šest tačaka, među kojima su predlog opštinskog budžeta za 2027, kadrovski plan opštinske uprave, pravobranilaštva i zaštitnika građana za narednu godinu, kao i izmene statuta Centra za socijalni rad. Odbornici će utvrditi i prestanak mandata odbornice Aleksandre Đorđević iz Donje Vrbave, koja je podnela ostavku.",
-    "Biće razmatran i izveštaj o izvršenju ovogodišnjeg budžeta za prvih devet meseci. Prema podacima koje prenosi GMinfo, budžet za 2026. posle drugog rebalansa iznosi oko 3,2 milijarde dinara; do kraja septembra ostvareno je oko 2,15 milijardi prihoda, odnosno 72 odsto plana, a potrošeno oko 1,91 milijardu, ili 62 odsto.",
-    "Skupština bi trebalo da pokrene i izradu plana detaljne regulacije „Potes Divljaka“ na površini od oko 2,1 hektar, koji bi u roku od godinu dana trebalo da uradi firma „Prostor“ iz Ade."
-   ],
-   "en": [
-    "Gornji Milanovac assembly to debate 2027 budget on 11 December",
-    "Assembly speaker Lazar Nikolić has called the 16th session for Friday 11 December, with the draft 2027 budget and a report on this year's budget execution on the agenda, GMinfo reports.",
-    [
-     "The speaker of the Gornji Milanovac municipal assembly, Lazar Nikolić, has called the 16th regular session for Friday 11 December at 10 a.m. in the Great Hall of the municipal offices, GMinfo reports.",
-     "There are six items on the agenda, including the draft municipal budget for 2027, next year's staffing plan for the municipal administration, the municipal attorney's office and the local ombudsman, and amendments to the statute of the Centre for Social Work. Councillors will also formally end the mandate of councillor Aleksandra Đorđević from Donja Vrbava, who resigned.",
-     "They will also consider a report on this year's budget execution for the first nine months. According to figures cited by GMinfo, the 2026 budget after its second revision stands at about 3.2 billion dinars; by the end of September about 2.15 billion had been collected, or 72% of the plan, and about 1.91 billion spent, or 62%.",
-     "The assembly is also expected to launch a detailed regulation plan for the \"Potes Divljaka\" area of about 2.1 hectares, to be drawn up within a year by the firm Prostor from Ada."
-    ]
-   ],
-   "ru": [
-    "Скупщина общины Горни-Милановац 11 декабря обсудит бюджет на 2027 год",
-    "Председатель скупщины Лазар Николич назначил 16-е заседание на пятницу, 11 декабря; в повестке — проект бюджета на 2027 год и отчёт об исполнении бюджета этого года, пишет GMinfo.",
-    [
-     "Председатель скупщины общины Горни-Милановац Лазар Николич назначил 16-е очередное заседание на пятницу, 11 декабря, в 10:00 в Большом зале общинных органов, пишет GMinfo.",
-     "В повестке шесть пунктов, среди них проект бюджета общины на 2027 год, кадровый план общинной администрации, общинной прокуратуры и местного омбудсмена на следующий год, а также изменения устава Центра социальной работы. Депутаты также констатируют прекращение мандата депутата Александры Джорджевич из Доня-Врбавы, подавшей в отставку.",
-     "Будет рассмотрен и отчёт об исполнении бюджета этого года за девять месяцев. По данным, которые приводит GMinfo, бюджет на 2026 год после второй корректировки составляет около 3,2 млрд динаров; к концу сентября поступило около 2,15 млрд, или 72% плана, а израсходовано около 1,91 млрд, или 62%.",
-     "Скупщина также должна дать старт разработке плана детального регулирования «Потес Дивляка» площадью около 2,1 гектара, который в течение года подготовит фирма «Простор» из Ады."
-    ]
-   ]
-  },
-  {
-   "id": "kg-nis-dizel",
-   "sec": "kg",
-   "place": "Kragujevac",
-   "tag": [
-    "Gorivo",
-    "Fuel",
-    "Топливо"
-   ],
-   "d": "2026-12-03",
-   "src": [
-    [
-     "Glas Šumadije",
-     "https://www.glassumadije.rs/zaledio-se-dizel-u-kragujevcu-nis-na-pojedinim-pumpama-je-jos-standardno-zimsko-gorivo/"
-    ]
-   ],
-   "title": "NIS posle smrznutog dizela u Kragujevcu: na nekim pumpama još standardno zimsko gorivo",
-   "summary": "Posle jutra kada su u Kragujevcu stajali kamioni, autobusi i taksi vozila, NIS je Glasu Šumadije odgovorio da gorivo ispunjava propise, ali da standardni zimski dizel može slabije da radi na ekstremnom mrazu. Kompanija navodi da poboljšani zimski dizel još nije stigao na sve pumpe i da će ga u roku od sedam dana isporučiti na sve stanice; nije precizirala koje su pumpe u pitanju. Kao razlog kašnjenja pominje prekid isporuke nafte naftovodom JANAF u novembru.",
-   "en": [
-    "NIS after frozen diesel in Kragujevac: some stations still sell standard winter fuel",
-    "After a morning when trucks, buses and taxis stalled in Kragujevac, NIS told Glas Šumadije its fuel meets regulations but that standard winter diesel can perform poorly in extreme frost. The company says enhanced winter diesel has not yet reached every station and will be delivered to all of them within seven days, without naming the stations concerned. It links the delay to the interruption of crude deliveries via the JANAF pipeline in November.",
-    [
-     "On the morning of Wednesday, 2 December, a number of vehicles in Kragujevac could not start because the diesel in their tanks had frozen. Glas Šumadije reports that three trucks were stuck: one was eventually got going after a long effort, while the other two waited another five hours with 400 and 250 litres of frozen fuel. The owner of a company working with bus operators said his buses were idle for the same reason, and car drivers and taxi drivers reported problems too.",
-     "The newspaper sent NIS seven questions and received a reply the same day. The company says the diesel at its stations complies with the regulations and with standard SRPS EN 590, under which the cold filter plugging point may not be higher than minus 10 °C between 16 November and 15 March. According to NIS, the fuel now on sale is rated between minus 16 and minus 24 °C, but the company admits that such diesel may not be enough in extreme frost, especially in Serbia's colder areas.",
-     "NIS explains that enhanced winter diesel has not yet reached every station because production was delayed. The JANAF pipeline was shut on 6 November after a pipe was damaged between Sisak and Slavonski Brod, and crude deliveries resumed on 20 November; in the meantime the Pančevo refinery cut processing and up to 66,000 tonnes of crude were drawn from state reserves. Production of enhanced winter diesel began on 23 November, and the company promises to deliver it to all stations within seven days at most.",
-     "NIS did not say which stations still lack the enhanced fuel or whether any of them are in Kragujevac. According to Glas Šumadije, questions about the number of complaints from Kragujevac, fuel sampling and how drivers can claim compensation also went unanswered. For advice on driving in low temperatures, the company points to its free line, 0800 008 888."
-    ]
-   ],
-   "ru": [
-    "NIS после замёрзшего дизеля в Крагуеваце: на части АЗС ещё стандартное зимнее топливо",
-    "После утра, когда в Крагуеваце встали грузовики, автобусы и такси, NIS ответила Glas Šumadije, что топливо соответствует нормам, но стандартный зимний дизель может хуже работать в сильный мороз. По словам компании, улучшенное зимнее топливо пока поступило не на все АЗС и в течение семи дней будет доставлено на все станции; какие именно, не уточняется. Задержку компания связывает с перебоями поставок нефти по нефтепроводу JANAF в ноябре.",
-    [
-     "Утром в среду, 2 декабря, многие машины в Крагуеваце не смогли тронуться с места: дизель в баках замёрз. «Глас Шумадии» пишет, что три грузовика остались на стоянке: один после долгих усилий удалось завести, а два других простояли ещё пять часов с 400 и 250 литрами замёрзшего топлива. Владелец фирмы, работающей с автобусными перевозчиками, рассказал, что по той же причине стояли и его автобусы; о проблемах сообщали также водители легковых машин и таксисты.",
-     "Редакция направила NIS семь вопросов и получила ответ в тот же день. Компания утверждает, что дизель на её АЗС соответствует правилам и стандарту SRPS EN 590, по которому с 16 ноября по 15 марта предельная температура фильтруемости не должна быть выше минус 10 °C. По данным NIS, нынешнее топливо рассчитано на минус 16 – минус 24 °C, но компания признаёт, что в сильный мороз, особенно в более холодных районах Сербии, этого может быть недостаточно.",
-     "NIS объясняет, что улучшенное зимнее дизтопливо пока дошло не до всех АЗС, потому что его производство задержалось. Нефтепровод JANAF был остановлен 6 ноября после повреждения трубы между Сиском и Славонски-Бродом, а поставки нефти возобновились 20 ноября; тем временем НПЗ в Панчево сократил переработку, а из государственных резервов было взято до 66 000 тонн нефти. Выпуск улучшенного зимнего дизеля начался 23 ноября, и компания обещает не более чем за семь дней доставить его на все станции.",
-     "NIS не уточнил, на каких АЗС ещё нет улучшенного топлива и есть ли среди них крагуевацкие. По словам «Глас Шумадии», без ответа остались и вопросы о числе жалоб из Крагуеваца, об отборе проб топлива и о том, как водители могут требовать возмещения ущерба. За советами о езде в мороз компания предлагает обращаться по бесплатному номеру 0800 008 888."
-    ]
-   ],
-   "body": [
-    "U sredu ujutru, 2. decembra, više vozila u Kragujevcu nije moglo da krene jer im se dizel zaledio u rezervoarima. Glas Šumadije piše da su tri kamiona ostala parkirana: jedan je posle dužeg truda pokrenut, a druga dva su čekala još pet sati, sa 400 i 250 litara smrznutog goriva. Vlasnik firme koja sarađuje sa autobuskim prevoznicima rekao je da su iz istog razloga stajali i njegovi autobusi, a probleme su prijavili i vozači putničkih automobila i taksisti.",
-    "Redakcija je NIS-u poslala sedam pitanja i odgovor je stigao istog dana. Kompanija navodi da dizel na njenim pumpama ispunjava pravilnik i standard SRPS EN 590, po kome od 16. novembra do 15. marta temperatura začepljenja filtera ne sme biti viša od minus 10 °C. Prema NIS-u, gorivo koje se sada prodaje ima vrednosti od minus 16 do minus 24 °C, ali kompanija priznaje da takav dizel na ekstremnom mrazu, naročito u hladnijim krajevima Srbije, može biti nedovoljan.",
-    "NIS objašnjava da poboljšani zimski dizel još nije stigao na sve pumpe jer je proizvodnja kasnila. Naftovod JANAF zatvoren je 6. novembra posle oštećenja cevi između Siska i Slavonskog Broda, a transport nafte nastavljen je 20. novembra; rafinerija u Pančevu u međuvremenu je smanjila preradu, a iz državnih rezervi uzeto je do 66.000 tona nafte. Proizvodnja poboljšanog zimskog dizela počela je 23. novembra, a kompanija obećava da će ga za najviše sedam dana isporučiti na sve stanice.",
-    "NIS nije naveo koje pumpe još nemaju poboljšano gorivo, niti da li su među njima i kragujevačke. Bez odgovora su, prema Glasu Šumadije, ostala i pitanja o broju reklamacija iz Kragujevca, o uzorkovanju goriva i o tome kako vozači mogu da traže naknadu štete. Za savete o vožnji na niskim temperaturama kompanija upućuje na besplatan broj 0800 008 888."
-   ]
-  },
-  {
-   "id": "kg-cesme",
-   "sec": "kg",
-   "place": "Kragujevac",
-   "tag": [
-    "Zdravlje",
-    "Health",
-    "Здоровье"
-   ],
-   "d": "2026-12-03",
-   "src": [
-    [
-     "RTK",
-     "https://rtk.co.rs/voda-ni-na-jednoj-od-11-javnih-cesama-u-kragujevcu-nije-ispravna-za-pice/"
-    ]
-   ],
-   "title": "Voda ni na jednoj od 11 javnih česama u Kragujevcu nije ispravna",
-   "summary": "Institut za javno zdravlje je, kako prenosi RTK, uzorkovao vodu sa 11 javnih česama 23. novembra i nijedan uzorak nije ispunio uslove zdravstvene ispravnosti. Među njima su česme u Šumaricama, Divostinu, na Bubnju, Košutnjaku, Petrovcu i Teferiču. Gradski vodovod nije obuhvaćen ovim nalazom.",
-   "en": [
-    "Water at none of 11 public fountains in Kragujevac is safe to drink",
-    "The Institute of Public Health sampled 11 public fountains on 23 November and, RTK reports, none of the samples met health-safety standards. They include fountains in Šumarice, Divostin, Bubanj, Košutnjak, Petrovac and Teferič. The finding does not concern the city mains supply.",
-    [
-     "The Institute of Public Health in Kragujevac has published the results of tests on spring water from the city's public fountains, RTK reports. Samples were taken from 11 fountains on 23 November, and none of them met the health standards for drinking water.",
-     "The fountains tested include those at Šumarice, Divostin, Bubanj and Košutnjak, the Kapovac spring, the fountains in Petrovac and at Teferič, and Grujina česma. Many people in Kragujevac go to these places to fetch water.",
-     "The findings concern spring water from public fountains, not water from the city mains. Local media reported similar results for the same fountains earlier this autumn, so water from these fountains should not be drunk until new tests show otherwise."
-    ]
-   ],
-   "ru": [
-    "Ни в одном из 11 общественных источников Крагуеваца вода не пригодна для питья",
-    "Институт общественного здоровья 23 ноября взял пробы воды из 11 общественных источников, и, как сообщает RTK, ни одна не отвечает санитарным нормам. Среди них — источники в Шумарице, Дивостине, Бубне, Кошутняке, Петроваце и Тефериче. Городского водопровода эти данные не касаются.",
-    [
-     "Институт общественного здравоохранения Крагуеваца опубликовал результаты проверки родниковой воды из общественных источников города, сообщает RTK. Пробы были взяты 23 ноября из 11 источников, и ни одна из них не соответствовала санитарным нормам для питьевой воды.",
-     "Среди проверенных — источники в Шумарице, Дивостине, на Бубне и Кошутняке, родник Каповац, источники в Петроваце и на Тефериче, а также Груйина чесма. Многие жители Крагуеваца ездят сюда за водой.",
-     "Результаты касаются родниковой воды из общественных источников, а не воды из городского водопровода. Похожие результаты по тем же источникам местные СМИ публиковали и ранее этой осенью, поэтому пить воду из них не рекомендуется, пока новые анализы не покажут иное."
-    ]
-   ],
-   "body": [
-    "Institut za javno zdravlje Kragujevac objavio je rezultate ispitivanja izvorske vode sa javnih česama na teritoriji grada, prenosi RTK. Uzorci su uzeti 23. novembra sa 11 česama i nijedan nije ispunio uslove zdravstvene ispravnosti za piće.",
-    "Među ispitanim česmama su one u Šumaricama, Divostinu, na Bubnju i Košutnjaku, izvor Kapovac, česme u Petrovcu i na Teferiču, kao i Grujina česma. Na mnoge od ovih česama Kragujevčani redovno odlaze po vodu.",
-    "Nalaz se odnosi na izvorsku vodu sa javnih česama, a ne na vodu iz gradskog vodovoda. Slične rezultate za iste česme lokalni mediji objavljivali su i ranije ove jeseni, pa vodu sa ovih česama ne bi trebalo piti dok novi nalazi ne pokažu drugačije."
-   ]
-  },
-  {
-   "id": "s-gm-potpisi",
-   "sec": "sum",
-   "place": "Gornji Milanovac",
-   "tag": [
-    "Izbori",
-    "Election",
-    "Выборы"
-   ],
-   "d": "2026-12-03",
-   "src": [
-    [
-     "GMinfo",
-     "https://gminfo.rs/agovic-uzinat-u-zgradi-opstine-gornji-milanovac-prikupljani-potpisi-za-zoranu-mihajlovic-intervenisala-policija/"
-    ]
-   ],
-   "title": "UZINAT: u zgradi opštine skupljani potpisi za Zoranu Mihajlović, pozvana policija",
-   "summary": "Odbornik UZINAT-a Damir Agović tvrdi da su u jednoj kancelariji u zgradi Opštine Gornji Milanovac prikupljani potpisi podrške kandidaturi Zorane Mihajlović i da je o tome obavestio policiju, prenosi GMinfo. On to naziva zloupotrebom javnih resursa; navodi nisu nezavisno potvrđeni, a portal čeka odgovor opštinske uprave.",
-   "en": [
-    "UZINAT: signatures for Zorana Mihajlović collected in the municipal building, police called",
-    "Damir Agović, a councillor for UZINAT, claims that signatures backing Zorana Mihajlović's candidacy were being collected in an office of the Gornji Milanovac municipal building and that he alerted the police, GMinfo reports. He calls it misuse of public resources; the claims have not been independently confirmed, and the portal is awaiting a reply from the municipal administration."
-   ],
-   "ru": [
-    "UZINAT: в здании общины собирали подписи за Зорану Михайлович, вызвана полиция",
-    "Депутат от UZINAT Дамир Агович утверждает, что в одном из кабинетов здания общины Горни-Милановац собирали подписи в поддержку кандидатуры Зораны Михайлович и что он сообщил об этом в полицию, передаёт GMinfo. Он называет это злоупотреблением общественными ресурсами; утверждения независимо не подтверждены, портал ждёт ответа администрации общины."
-   ]
-  },
-  {
    "id": "e-stellantis-kvote",
    "sec": "eko",
    "place": "Kragujevac",
@@ -1913,33 +1737,6 @@
    ]
   },
   {
-   "id": "r-prosveta",
-   "sec": "srb",
-   "place": "Srbija",
-   "tag": [
-    "Obrazovanje",
-    "Education",
-    "Образование"
-   ],
-   "d": "2026-12-03",
-   "src": [
-    [
-     "RTK",
-     "https://naslovi.net/2026-12-03/rtk/novo-povecanje-plata-prosvetarima-ceka-odluku-nove-vlade/42690274"
-    ]
-   ],
-   "title": "Novo povećanje plata prosvetarima čeka odluku nove vlade",
-   "summary": "Ministarstvo prosvete navodi da su plate u obrazovanju u poslednje dve godine povećane četiri puta i da će o daljem povećanju odlučiti nova vlada, prenosi RTK. Povećanje od osam odsto u javnom sektoru bilo je planirano od 1. decembra.",
-   "en": [
-    "Further pay rise for teachers awaits the new government",
-    "The Education Ministry says pay in education has risen four times in the past two years and that any further increase is up to the new government, RTK reports. An 8% public-sector rise had been planned from 1 December."
-   ],
-   "ru": [
-    "Новое повышение зарплат учителям ждёт решения нового правительства",
-    "Министерство просвещения сообщает, что зарплаты в образовании за два года повышались четыре раза, а о дальнейшем росте решит новое правительство, передаёт RTK. Повышение на 8% в госсекторе планировалось с 1 декабря."
-   ]
-  },
-  {
    "id": "d-milinkovic",
    "sec": "dij",
    "place": "Brisel",
@@ -1982,43 +1779,6 @@
      "На президентских выборах 2004 года он баллотировался от Патриотической партии диаспоры и получил 5442 голоса, а в 2008 году возглавлял список этой партии на парламентских выборах. Тогда, как отмечает N1, он выступал за право голоса диаспоры и создание министерства по делам диаспоры.",
      "По Косово он предлагает модель по образцу Гонконга — концессию на 99 лет с сохранением сербского суверенитета, а во внешней политике приоритетом считает снижение напряжённости с соседями."
     ]
-   ]
-  },
-  {
-   "id": "e-topola-poljoprivreda",
-   "sec": "eko",
-   "place": "Topola",
-   "tag": [
-    "Poljoprivreda",
-    "Farming",
-    "Сельское хозяйство"
-   ],
-   "d": "2026-12-02",
-   "src": [
-    [
-     "Gradski portal 034",
-     "https://gradskiportal034.rs/2026/12/02/poljoprivreda-u-topoli-od-porodicne-tradicije-do-ozbiljnog-privrednog-potencijala/"
-    ]
-   ],
-   "title": "Topola: 3.486 poljoprivrednih gazdinstava i šljiva na 41 odsto voćnjaka",
-   "summary": "Gradski portal 034 iz zvaničnih evidencija navodi da u opštini Topola ima 3.486 registrovanih gazdinstava, od kojih su gotovo sva porodična, i oko 21.780 hektara poljoprivrednog zemljišta. Šljiva zauzima 1.939 hektara, oko 41 odsto površina pod voćem; portal upozorava da podaci iz različitih izvora nisu uvek uporedivi.",
-   "en": [
-    "Topola: 3,486 farms, with plums on 41% of orchard land",
-    "Citing official records, Gradski portal 034 says Topola municipality has 3,486 registered holdings, almost all of them family farms, and about 21,780 hectares of farmland. Plums cover 1,939 hectares, around 41% of the fruit area; the portal cautions that figures from different sources are not always comparable."
-   ],
-   "ru": [
-    "Топола: 3486 хозяйств, слива — на 41% садов",
-    "Со ссылкой на официальные данные Gradski portal 034 пишет, что в общине Топола 3486 зарегистрированных хозяйств, почти все семейные, и около 21 780 га сельхозземель. Слива занимает 1939 га — около 41% площади садов; портал предупреждает, что данные разных источников не всегда сопоставимы."
-   ],
-   "fig": [
-    "3.486",
-    "3,486",
-    "3486"
-   ],
-   "figLabel": [
-    "poljoprivrednih gazdinstava u Topoli",
-    "registered farms in Topola",
-    "хозяйств в общине Топола"
    ]
   },
   {
@@ -2241,21 +2001,6 @@
  },
  "events": [
   {
-   "d": "2026-12-06",
-   "sr": [
-    "Predstavljanje predsedničkog kandidata Radomira Saičića, 17 h",
-    "Hala „Jezero“, Kragujevac"
-   ],
-   "en": [
-    "Meet presidential candidate Radomir Saičić, 5 p.m.",
-    "Jezero hall, Kragujevac"
-   ],
-   "ru": [
-    "Встреча с кандидатом в президенты Радомиром Саичичем, 17:00",
-    "Зал «Езеро», Крагуевац"
-   ]
-  },
-  {
    "d": "2026-12-08",
    "sr": [
     "Film „Digitalni prozor u život Svetozara Markovića“, 18 h",
@@ -2283,6 +2028,21 @@
    "ru": [
     "Крагуевацкий симфонический оркестр, дирижёр Кристиан Мандял – Моцарт, Сибелиус, Бетховен, 20:00",
     "Холл Второй крагуевацкой гимназии"
+   ]
+  },
+  {
+   "d": "2026-12-10",
+   "sr": [
+    "Radnički 1923 – Partizan, odložena utakmica 18. kola, 13 h",
+    "Stadion „Čika Dača“, Kragujevac"
+   ],
+   "en": [
+    "Radnički 1923 v Partizan, postponed round-18 match, 1 p.m.",
+    "Čika Dača stadium, Kragujevac"
+   ],
+   "ru": [
+    "«Раднички 1923» – «Партизан», перенесённый матч 18-го тура, 13:00",
+    "Стадион «Чика Дача», Крагуевац"
    ]
   },
   {
@@ -2333,48 +2093,22 @@
  ],
  "services": {
   "stamp": [
-   "Stanje: 6. decembar 2026.",
-   "As of 6 December 2026",
-   "На 6 декабря 2026 г."
+   "Stanje: 7. decembar 2026.",
+   "As of 7 December 2026",
+   "На 7 декабря 2026 г."
   ],
   "weather": [
    [
     [
-     "Srbija, nedelja jutro",
-     "Serbia, Sunday morning",
-     "Сербия, воскресенье утром"
+     "Kragujevac, noć na ponedeljak",
+     "Kragujevac, Sunday night",
+     "Крагуевац, ночь на понедельник"
     ],
-    "−4° do 0°",
+    "−2° do −6°",
     [
-     "RHMZ preko Espresa: slab mraz, oblačno.",
-     "RHMZ via Espreso: light frost, cloudy.",
-     "РГМС через Espreso: слабый мороз, облачно."
-    ]
-   ],
-   [
-    [
-     "Srbija, nedelja dan",
-     "Serbia, Sunday daytime",
-     "Сербия, воскресенье днём"
-    ],
-    "−1° do 3°",
-    [
-     "RHMZ preko Espresa: tmurno, mestimično slab sneg.",
-     "RHMZ via Espreso: gloomy, light snow in places.",
-     "РГМС через Espreso: пасмурно, местами слабый снег."
-    ]
-   ],
-   [
-    [
-     "Beograd, nedelja",
-     "Belgrade, Sunday",
-     "Белград, воскресенье"
-    ],
-    "−1° do 0°",
-    [
-     "RHMZ preko Espresa: hladno, moguć slab sneg.",
-     "RHMZ via Espreso: cold, light snow possible.",
-     "РГМС через Espreso: холодно, возможен слабый снег."
+     "Gradski štab za vanredne situacije preko Glasa Šumadije: rosulja koja se ledi, poledica.",
+     "City emergency HQ via Glas Šumadije: freezing drizzle, ice.",
+     "Городской штаб по ЧС через Glas Šumadije: замерзающая морось, гололёд."
     ]
    ],
    [
@@ -2383,28 +2117,41 @@
      "Serbia, Monday",
      "Сербия, понедельник"
     ],
-    "—",
+    "do 3°",
     [
-     "RHMZ preko Espresa: pretežno oblačno, hladno i uglavnom suvo.",
-     "RHMZ via Espreso: mostly cloudy, cold and mostly dry.",
-     "РГМС через Espreso: преимущественно облачно, холодно, в основном без осадков."
+     "RTV: ujutru slab mraz i poledica, tokom dana oblačno, hladno i suvo.",
+     "RTV: light frost and ice in the morning, cloudy, cold and dry by day.",
+     "RTV: утром слабый мороз и гололёд, днём облачно, холодно, без осадков."
     ]
    ],
    [
     [
-     "Srbija, utorak",
-     "Serbia, Tuesday",
-     "Сербия, вторник"
+     "Kragujevac, utorak",
+     "Kragujevac, Tuesday",
+     "Крагуевац, вторник"
     ],
     "—",
     [
-     "RHMZ preko Espresa: delimično sunčano, postepen porast temperature.",
-     "RHMZ via Espreso: partly sunny, temperatures gradually rising.",
-     "РГМС через Espreso: местами солнечно, температура постепенно растёт."
+     "iKragujevac: delimično razvedravanje, sunčani intervali.",
+     "iKragujevac: partial clearing, sunny spells.",
+     "iKragujevac: частичное прояснение, солнечные периоды."
+    ]
+   ],
+   [
+    [
+     "Kragujevac, 7–13. decembar",
+     "Kragujevac, 7–13 December",
+     "Крагуевац, 7–13 декабря"
+    ],
+    "—",
+    [
+     "iKragujevac: jutra uz mraz, dnevne temperature postepeno u porastu.",
+     "iKragujevac: frosty mornings, daytime temperatures gradually rising.",
+     "iKragujevac: утренние заморозки, дневная температура постепенно растёт."
     ]
    ]
   ],
-  "weatherSrc": "RHMZ Srbije (preko Espresa)",
+  "weatherSrc": "Glas Šumadije, RTV, iKragujevac (RHMZ)",
   "air": [
    [
     [
@@ -2426,25 +2173,25 @@
    "не сезон"
   ],
   "outages": [],
-  "outSrc": "Elektrodistribucija Srbije, JKP ViK Kragujevac — za 6. i 7. decembar nisu pronađena potvrđena najavljena isključenja u Kragujevcu i Šumadiji",
-  "rate": "117,6479",
-  "rateDate": "2026-12-04",
+  "outSrc": "Elektrodistribucija Srbije, JKP ViK Kragujevac, GMinfo — za 7. i 8. decembar nisu pronađena potvrđena najavljena isključenja u Kragujevcu i Šumadiji",
+  "rate": "117,6471",
+  "rateDate": "2026-12-07",
   "countdown": {
    "d": "2026-12-27",
    "sr": [
     "Odbrojavanje",
     "dana do predsedničkih izbora, 27. decembra",
-    "Rok za kandidature ističe danas, 6. decembra, u ponoć. Promene u biračkom spisku: do 11. decembra."
+    "Rok za kandidature istekao je 6. decembra u ponoć. Žreb i konačna lista kandidata, kao i promene u biračkom spisku: do 11. decembra."
    ],
    "en": [
     "Countdown",
     "days to the presidential election on 27 December",
-    "The deadline for candidacies expires today, 6 December, at midnight. Voter-register changes: by 11 December."
+    "The candidacy deadline expired at midnight on 6 December. Ballot draw and final candidate list, and voter-register changes: by 11 December."
    ],
    "ru": [
     "Обратный отсчёт",
     "дней до президентских выборов 27 декабря",
-    "Срок выдвижения кандидатов истекает сегодня, 6 декабря, в полночь. Изменения в списке избирателей — до 11 декабря."
+    "Срок выдвижения кандидатов истёк в полночь 6 декабря. Жеребьёвка и окончательный список кандидатов, а также изменения в списке избирателей — до 11 декабря."
    ]
   }
  },
@@ -2493,7 +2240,7 @@
  "sport": {
   "league": "Mozzart Bet Super liga Srbije 2026/27",
   "round": 17,
-  "asOf": "2026-12-06",
+  "asOf": "2026-12-07",
   "table": [
    [
     1,
@@ -2642,11 +2389,11 @@
    "txt": "Zemun – Radnički 1923  1:4"
   },
   "next": {
-   "d": "2026-12-09",
+   "d": "2026-12-10",
    "txt": [
-    "Radnički 1923 – Partizan (18. kolo) odložen zbog zaleđenog terena; pominju se 9. ili 10. decembar, termin nije potvrđen",
-    "Radnički 1923 v Partizan (round 18) postponed over a frozen pitch; 9 or 10 December mentioned, date not confirmed",
-    "«Раднички 1923» – «Партизан» (18-й тур) перенесён из-за обледеневшего поля; называют 9 или 10 декабря, дата не подтверждена"
+    "Radnički 1923 – Partizan (18. kolo, odložena utakmica), četvrtak u 13 h, „Čika Dača“",
+    "Radnički 1923 v Partizan (round 18, postponed match), Thursday 1 p.m., Čika Dača",
+    "«Раднички 1923» – «Партизан» (18-й тур, перенесённый матч), четверг, 13:00, «Чика Дача»"
    ]
   },
   "src": [
@@ -2655,12 +2402,12 @@
     "https://fss.rs/takmicenje/mozzart-bet-super-liga-srbije-26-27/?script=lat"
    ],
    [
-    "Hotsport – odložen meč Radnički 1923 – Partizan",
-    "https://hotsport.rs/2026/12/05/partizan-radnicki-1923-odlozena-utakmica/"
-   ],
-   [
     "Nova – tabela posle 18. kola",
     "https://nova.rs/sport/fudbal/tabela-18-kolo-superliga-srbija-sezona-2026-27"
+   ],
+   [
+    "Glas Šumadije – novi termin Radnički 1923 – Partizan",
+    "https://www.glassumadije.rs/odlozena-utakmica-radnicki-1923-partizan-igrace-se-u-cetvrtak/"
    ]
   ]
  },
@@ -3214,6 +2961,25 @@
   ],
   "items": [
    {
+    "lang": "EN",
+    "outlet": "N1 (English)",
+    "country": "Srbija",
+    "d": "2026-12-06",
+    "url": "https://n1info.rs/english/news/bogoljub-karic-submits-presidential-bid-the-candidate-with-the-best-programme-will-win-and-thats-me",
+    "sr": [
+     "Karić predao kandidaturu: „Pobediće kandidat sa najboljim programom“",
+     "N1 na engleskom piše da je Pokret snaga Srbije predao RIK-u više od 10.000 potpisa za Bogoljuba Karića. Prema pisanju portala, Karić je kao jedinog pravog rivala naveo kandidata Studentske liste, a prvim zadatkom nazvao saradnju sa izvršnom vlašću."
+    ],
+    "en": [
+     "Bogoljub Karić submits presidential bid: \"The candidate with the best programme will win\"",
+     "N1 English reports that the Strength of Serbia Movement filed more than 10,000 signatures for Bogoljub Karić with the electoral commission. According to the portal, Karić named the Student List candidate as his only real rival and said his first priority would be working with the executive."
+    ],
+    "ru": [
+     "Карич подал документы: «Победит кандидат с лучшей программой»",
+     "N1 на английском пишет, что Движение «Сила Сербии» сдало в РИК более 10 000 подписей за Боголюба Карича. По данным портала, Карич назвал единственным реальным соперником кандидата Студенческого списка, а первой задачей — сотрудничество с исполнительной властью."
+    ]
+   },
+   {
     "lang": "RU",
     "outlet": "RuSerbia",
     "country": "Srbija (ruski)",
@@ -3344,25 +3110,6 @@
     "ru": [
      "Высказывания кандидата студентов тревожат соседей по Балканам",
      "Quotidiano Nazionale пишет, что Саичич обещает действовать в рамках конституции, заморозить незаконно нажитое имущество и расследовать обрушение навеса в Нови-Саде. По данным издания, его слова о Косово и сербах как едином народе настораживают Хорватию, Черногорию и Сараево."
-    ]
-   },
-   {
-    "lang": "RU",
-    "outlet": "Parlamentskaya gazeta",
-    "country": "Rusija",
-    "d": "2026-12-02",
-    "url": "https://www.pnp.ru/in-world/izbirkom-serbii-utverdil-kandidaturu-saichicha-na-prezidentskikh-vyborakh.html",
-    "sr": [
-     "RIK potvrdio kandidaturu Saičića",
-     "Parlamentska gazeta piše da je Republička izborna komisija potvrdila kandidaturu Radomira Saičića nakon provere potpisa. List navodi da je Studentska lista predala 62.168 potpisa i da kandidaturu podržavaju i DS, NPS i Zeleno-levi front."
-    ],
-    "en": [
-     "Electoral commission confirms Saičić's candidacy",
-     "Parlamentskaya Gazeta reports that Serbia's electoral commission approved Radomir Saičić's candidacy after checking signatures. The paper says the Student List submitted 62,168 signatures and that the DS, NPS and Green-Left Front also back him."
-    ],
-    "ru": [
-     "Избирком Сербии утвердил кандидатуру Саичича",
-     "«Парламентская газета» пишет, что Республиканская избирательная комиссия утвердила кандидатуру Радомира Саичича после проверки подписей. По данным издания, «Студенческий список» сдал 62 168 подписей, кандидата также поддержали ДС, НДС и Зелёно-левый фронт."
     ]
    }
   ]
