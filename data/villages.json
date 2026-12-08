@@ -448,5 +448,47 @@
     "Брзан и сегодня хорошо связан с внешним миром: здесь есть станция на главной железной дороге Белград — Ниш, через село проходит государственная дорога 158, а у Баточины есть выезд на автомагистраль A1, часть европейского маршрута E75."
    ]
   }
+ },
+ {
+  "date": "2026-12-08",
+  "name": "Cerovac",
+  "muni": "Kragujevac",
+  "img": "images/3f4a8737d3dd9c9227997a8b9c06f32e.jpg",
+  "author": "Ванилица",
+  "license": "CC BY-SA 4.0",
+  "file": "https://commons.wikimedia.org/wiki/File:Wiki_%C5%A0umadija_XI_Cerovac_(Kragujevac)_246.jpg",
+  "label": "Wikipedia: Cerovac",
+  "url": "https://en.wikipedia.org/wiki/Cerovac_(Kragujevac)",
+  "pop": "904 (2002)",
+  "sr": {
+   "title": "Cerovac — prigradsko selo Kragujevca sa crkvom Svete Trojice",
+   "cap": "Dom omladine u centru Cerovca",
+   "teaser": "Nadomak Kragujevca, na samoj granici grada i sela, leži Cerovac, mesto čija je škola starija od jednog veka. Danas ima svoj dom omladine, pijacu i pravoslavni hram posvećen Svetoj Trojici.",
+   "body": [
+    "Cerovac je selo na teritoriji grada Kragujevca, u Šumadijskom okrugu, i jedno od prigradskih naselja koja se neposredno naslanjaju na grad. Prema popisu iz 2002. godine u njemu je živelo 904 stanovnika.",
+    "Od 2002. do 2008. godine Cerovac je pripadao gradskoj opštini Aerodrom, jednoj od tadašnjih kragujevačkih opština koja danas više ne postoji. Seoska osnovna škola ima dugu tradiciju: osnovana je još u poslednjoj deceniji 19. veka, pa u njoj uče već generacije meštana.",
+    "Duhovno središte sela je pravoslavna crkva posvećena Svetoj Trojici. Cerovac ima i dom kulture, a u selu rade prodavnice, pijaca i hoteli, pa meštani za mnoge svakodnevne potrebe ne moraju da odlaze u grad."
+   ]
+  },
+  "en": {
+   "title": "Cerovac — a Kragujevac suburb with a Holy Trinity church",
+   "cap": "The youth centre in the middle of Cerovac",
+   "teaser": "Just outside Kragujevac, where the city gives way to the countryside, lies Cerovac, a village whose school is more than a century old. Today it has its own youth centre, a market and an Orthodox church dedicated to the Holy Trinity.",
+   "body": [
+    "Cerovac is a village within the City of Kragujevac, in the Šumadija District, and one of the suburban settlements that sit right on the edge of the city. The 2002 census recorded 904 residents.",
+    "From 2002 to 2008 Cerovac belonged to the Aerodrom urban municipality, one of Kragujevac's former municipalities that no longer exists. The village primary school has a long history: it was founded in the last decade of the 19th century, and generations of locals have studied there since.",
+    "The spiritual centre of the village is its Orthodox church, dedicated to the Holy Trinity. Cerovac also has a community centre, along with shops, a market and hotels, so residents do not have to go into the city for many everyday needs."
+   ]
+  },
+  "ru": {
+   "title": "Церовац — пригородное село Крагуеваца с церковью Святой Троицы",
+   "cap": "Дом молодёжи в центре Церовца",
+   "teaser": "Совсем рядом с Крагуевацем, там, где город переходит в село, лежит Церовац — место, чьей школе уже больше века. Сегодня здесь есть свой дом молодёжи, рынок и православный храм, посвящённый Святой Троице.",
+   "body": [
+    "Церовац — село на территории города Крагуевац в Шумадийском округе, одно из пригородных поселений, вплотную примыкающих к городу. По переписи 2002 года в нём жили 904 человека.",
+    "С 2002 по 2008 год Церовац входил в городскую общину Аэродром — одну из тогдашних общин Крагуеваца, которой сегодня уже не существует. У сельской начальной школы долгая история: она была основана ещё в последнем десятилетии XIX века, и в ней учились уже многие поколения местных жителей.",
+    "Духовный центр села — православная церковь, посвящённая Святой Троице. В Церовце есть также дом культуры, магазины, рынок и гостиницы, так что по многим повседневным делам жителям не нужно ездить в город."
+   ]
+  }
  }
 ]
