@@ -429,6 +429,14 @@ function start() {
 
 document.addEventListener('DOMContentLoaded', start);
 
+// Installable app (manifest.webmanifest + sw.js): the service worker keeps the
+// last news readable offline. Only on http(s), never from a file on disk.
+if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('/sw.js').catch(function () {});
+  });
+}
+
 /* ------------------------------------------------------------ page logic
  * The Component class below is the prototype's logic, unchanged except that
  * its data methods return the JSON loaded from data/.
