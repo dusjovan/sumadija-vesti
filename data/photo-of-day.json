@@ -378,5 +378,24 @@
    "Сельский пейзаж у Орашаца близ Аранджеловаца",
    "Со склона, засаженного молодыми фруктовыми деревьями, открывается вид на дома с красными крышами, рощи и кукурузные поля до самой равнины на горизонте. В конце лета здесь всё зелено и спокойно, а по небу плывут белые облака. Орашац известен как место, где в 1804 году началось Первое сербское восстание."
   ]
+ },
+ {
+  "kind": "photo",
+  "theme": "Grošničko jezero kod Kragujevca u oktobru",
+  "src": "images/1e9b87adaaf44785ec0b4520f384122c.jpg",
+  "author": "Јован Вуковић",
+  "license": "CC BY-SA 3.0",
+  "file": "Грошничко_језеро_03.JPG",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Грошничко_језеро_03.JPG",
+  "desc": "Sredinom oktobra mirna zelena voda Grošničkog jezera ogleda šumovitu padinu, a nizak vodostaj otkriva svetle kamenite obale. U prvom planu suvi čičci i peščana obala, a na drveću se tek naziru prve jesenje boje. Ovo veštačko jezero na Grošničkoj reci, nedaleko od Kragujevca, jedno je od izvorišta pitke vode za grad.",
+  "date": "2026-12-08",
+  "en": [
+   "Grošnica Lake near Kragujevac in October",
+   "In mid-October the calm green water of Grošnica Lake mirrors a wooded hillside, while the low water level reveals pale, stony banks. Dry thistles and a sandy shore fill the foreground, and the first autumn colours are just beginning to show in the trees. This artificial lake on the Grošnica river, not far from Kragujevac, is one of the city's sources of drinking water."
+  ],
+  "ru": [
+   "Грошничское озеро под Крагуевацем в октябре",
+   "В середине октября спокойная зелёная вода Грошничского озера отражает лесистый склон, а низкий уровень воды обнажает светлые каменистые берега. На переднем плане — сухой чертополох и песчаный берег, а на деревьях только проступают первые осенние краски. Это искусственное озеро на реке Грошнице, недалеко от Крагуеваца, — один из источников питьевой воды для города."
+  ]
  }
 ]
