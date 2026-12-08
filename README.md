@@ -30,6 +30,21 @@ It needs no build step: any static host can serve this folder as it is.
 | `images.json` | map of image id → local file |
 | `de.json` | German translation (not from the prototype; `export.py` never touches it) |
 
+## Installable app
+
+The site can be installed as an app (Android: Chrome menu › *Install app* or
+*Add to Home screen*; iPhone: Safari › Share › *Add to Home Screen*). It then
+opens full-screen with its own icon.
+
+| Path | What it is |
+|---|---|
+| `manifest.webmanifest` | App name, colours, icons and install-sheet screenshots |
+| `sw.js` | Service worker: page, scripts and `data/` network-first (the morning refresh shows at once; offline or slower than 4 s, the last saved copy), photos and icons cache-first, so the last news stays readable offline |
+| `icons/` | App icons (`icon-*.png`, `maskable-512.png` for Android's shaped icons), `apple-touch-icon.png`, `favicon-64.png`, and the two screenshots |
+
+Nothing in the daily update changes. Bump `VERSION` in `sw.js` only if you
+rename or add files to its `PRECACHE` list.
+
 ## Daily update
 
 1. Save the current `Main.dc.html` somewhere on disk.
