@@ -1,0 +1,68 @@
+plugins {
+    id 'com.android.application'
+}
+
+def siteUrl = project.property('siteUrl').toString()
+def siteHost = new URI(siteUrl).host
+def ciVersionCode = (project.findProperty('versionCode') ?: '1').toString().toInteger()
+
+android {
+    namespace 'rs.lepenica.app'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'rs.lepenica.app'
+        minSdk 24
+        targetSdk 35
+        versionCode ciVersionCode
+        versionName "1.0.${ciVersionCode}"
+        buildConfigField 'String', 'SITE_URL', "\"${siteUrl}\""
+        buildConfigField 'String', 'SITE_HOST', "\"${siteHost}\""
+        manifestPlaceholders = [siteHost: siteHost]
+    }
+
+    // A permanent signing key from GitHub secrets, if one has been set up
+    // (see android/README.md); otherwise the build machine's debug key.
+    def ks = System.getenv('LEPENICA_KEYSTORE')
+    def hasKey = ks && new File(ks).exists()
+
+    signingConfigs {
+        if (hasKey) {
+            permanent {
+                storeFile new File(ks)
+                storePassword System.getenv('LEPENICA_KEYSTORE_PASSWORD')
+                keyAlias System.getenv('LEPENICA_KEY_ALIAS') ?: 'lepenica'
+                keyPassword System.getenv('LEPENICA_KEY_PASSWORD') ?: System.getenv('LEPENICA_KEYSTORE_PASSWORD')
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig hasKey ? signingConfigs.permanent : signingConfigs.debug
+        }
+    }
+
+    lint {
+        checkReleaseBuilds false
+        abortOnError false
+    }
+
+    buildFeatures {
+        buildConfig true
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    // keeps the Kotlin runtime pulled in by androidx on one version
+    implementation platform('org.jetbrains.kotlin:kotlin-bom:1.8.22')
+    implementation 'androidx.activity:activity:1.9.3'
+    implementation 'androidx.webkit:webkit:1.12.1'
+    implementation 'androidx.swiperefreshlayout:swiperefreshlayout:1.1.0'
+}

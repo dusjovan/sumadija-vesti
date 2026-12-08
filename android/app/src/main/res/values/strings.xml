@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lepenica</string>
+    <string name="offline_text">Nema internet veze. Proverite vezu i pokušajte ponovo.</string>
+    <string name="retry">Pokušaj ponovo</string>
+    <string name="share">Podeli</string>
+</resources>
