@@ -1,57 +1,488 @@
 {
  "updated": {
-  "iso": "2026-12-08T06:45",
-  "sr": "utorak, 8. decembar 2026, 06:45",
-  "en": "Tuesday, 8 December 2026, 06:45",
-  "ru": "вторник, 8 декабря 2026 г., 06:45"
+  "iso": "2026-12-09T06:45",
+  "sr": "sreda, 9. decembar 2026, 06:45",
+  "en": "Wednesday, 9 December 2026, 06:45",
+  "ru": "среда, 9 декабря 2026 г., 06:45"
  },
  "stories": [
   {
-   "id": "kg-skole-utorak-8-dec",
+   "id": "kg-uhapseni-komunalna-milicija",
    "sec": "kg",
    "place": "Kragujevac",
    "tag": [
-    "Obrazovanje",
-    "Education",
-    "Образование"
+    "Hronika",
+    "Crime",
+    "Происшествия"
    ],
-   "d": "2026-12-07",
+   "d": "2026-12-08",
    "src": [
     [
-     "RTK",
-     "https://rtk.co.rs/u-kragujevcu-i-arandjelovcu-i-sutra-bez-nastave-u-skolskim-objektima/"
+     "Glas Šumadije",
+     "https://www.glassumadije.rs/uhapsen-nacelnik-komunalne-milicije-u-kragujevcu-zbog-zloupotrebe-ovlascenja/"
     ],
     [
-     "Danas",
-     "https://www.danas.rs/vesti/drustvo/u-kragujevackim-skolama-i-u-utorak-bez-redovne-nastave/"
+     "Glas Šumadije – potvrda Grada",
+     "https://www.glassumadije.rs/iz-grada-potvrdjeno-da-su-dvoje-danas-privedenih-zaposleni-u-gradskoj-upravi-za-inspekcijske-poslove-i-komunalnu-miliciju/"
+    ],
+    [
+     "Glas Šumadije – prva vest",
+     "https://www.glassumadije.rs/nezvanicno-uhapseni-koordinator-i-zaposlena-u-gradskoj-upravi-za-inspekcijske-poslove/"
     ]
    ],
-   "title": "I u utorak bez redovne nastave u školama u Kragujevcu i Aranđelovcu, škole same odlučuju o onlajn časovima",
-   "summary": "Gradsko veće Kragujevca je na predlog gradonačelnika Nikole Dašića preporučilo da se u utorak, 8. decembra, ne održava redovna nastava u osnovnim i srednjim školama, a o nastavi na daljinu odlučuje svaka škola, prenose RTK i Danas. Isto je odlučeno i u Aranđelovcu, dok vrtići u Kragujevcu rade normalno.",
+   "title": "Uhapšeni rukovodioci kragujevačke Komunalne milicije, sumnja se da su naređivali da se prekršaji ne kažnjavaju",
+   "summary": "Policija je po nalogu kraljevačkog tužilaštva za borbu protiv korupcije uhapsila čelnicu gradske uprave za inspekcijske poslove i komunalnu miliciju i koordinatora te službe. Prema MUP-u, od novembra 2023. do januara 2026. pismeno su nalagali komunalnim milicionerima da ne pišu prekršajne naloge, čime je gradski budžet oštećen, piše Glas Šumadije.",
    "body": [
-    "Učenici kragujevačkih osnovnih i srednjih škola ni u utorak, 8. decembra, neće sedeti u klupama. Gradsko veće je, na predlog gradonačelnika Nikole Dašića, preporučilo obustavu redovne nastave, a prema pisanju Danasa svaka škola sama odlučuje da li će i kako organizovati nastavu na daljinu. RTK javlja da je slična odluka doneta i u Aranđelovcu, gde je opština reagovala prva, dok je Kragujevac odluku doneo kasno uveče.",
-    "Kao razlog se navode niske temperature i poledica. Danas, pozivajući se na RHMZ, piše da je posle 15 časova najavljen novi pad temperature, do oko −3 stepena u ponoć i do −7 rano ujutru, zbog čega putevi, trotoari i prilazi školama mogu biti veoma klizavi. Predškolske ustanove u Kragujevcu rade po uobičajenom rasporedu.",
-    "Načelnik Školske uprave Kragujevac Radojko Damjanović rekao je za RTK da su sve lokalne samouprave u Šumadiji preporučile da nema neposredne nastave. Ministarstvo prosvete je direktorima poslalo hitno obaveštenje da odluke donose u dogovoru sa lokalnim samoupravama, a RTK podseća da Zakon o osnovama sistema obrazovanja dozvoljava prekid nastave kada su ugroženi bezbednost i zdravlje učenika i zaposlenih.",
-    "Propušteno će se, prema istom izvoru, nadoknaditi na način koji odrede škole, uz saglasnost ministra. Učenici i roditelji o detaljima onlajn nastave biće obavešteni preko škola i odeljenskih starešina. RHMZ za sredu najavljuje temperaturu od 0 do 3 stepena, a za četvrtak i petak dnevne vrednosti iznad nule."
+    "Pripadnici Službe za borbu protiv korupcije MUP-a uhapsili su u utorak, 8. decembra, dvoje rukovodilaca iz kragujevačke Gradske uprave za inspekcijske poslove i komunalnu miliciju. Akcija je sprovedena po nalogu Posebnog odeljenja za suzbijanje korupcije Višeg javnog tužilaštva u Kraljevu, a Glas Šumadije, pozivajući se na nezvanične informacije, prvi je objavio da su privedeni koordinator i jedna zaposlena u toj upravi.",
+    "Prema saopštenju MUP-a koje prenosi Glas Šumadije, osumnjičeni su B. V. (1984), nekadašnja prva načelnica Komunalne milicije i kasnije vršilac dužnosti načelnika gradske uprave, i M. M. (1983), koordinator inspekcijskog nadzora i poslova komunalne milicije. Grad je potvrdio da su oboje zaposleni u toj upravi, a list ih navodi kao Bojanu Vukotić i Milana Mutavdžića.",
+    "Sumnja se da su od novembra 2023. do januara 2026. izdavali pismene naloge komunalnim milicionerima da ne podnose prekršajne naloge protiv građana zatečenih u kršenju gradske odluke o komunalnom redu, iako su za te prekršaje propisane fiksne kazne. Time su, kako navodi policija, pojedincima pribavili korist, a budžet Grada oštetili za iznos nenaplaćenih kazni. Iznos štete nije saopšten.",
+    "Glas Šumadije podseća da je komunalni inspektor Vladisav Bosić još u junu tvrdio da je premešten, da mu je smanjena plata i da je protiv njega pokrenut disciplinski postupak jer je odbio da poništi dve kazne izrečene privatnim firmama, a da tužilaštvo proverava više od sto prijava protiv zaposlenih u toj službi. Nije poznato da li su hapšenja povezana sa tim proverama. Osumnjičeni će uz krivičnu prijavu biti privedeni nadležnom tužilaštvu."
    ],
    "en": [
-    "No regular classes on Tuesday either in Kragujevac and Aranđelovac; schools decide on online lessons",
-    "On Mayor Nikola Dašić's proposal, Kragujevac City Council recommended no regular classes in primary and secondary schools on Tuesday 8 December, with each school deciding on remote teaching, RTK and Danas report. Aranđelovac made the same decision, while kindergartens in Kragujevac are open as usual.",
+    "Heads of Kragujevac's municipal warden service arrested on suspicion of ordering that offences go unfined",
+    "Acting on orders from the Kraljevo anti-corruption prosecutors, police arrested the head of the city administration for inspections and municipal wardens and the service's coordinator. According to the interior ministry, from November 2023 to January 2026 they issued written orders telling wardens not to write misdemeanour tickets, damaging the city budget, Glas Šumadije reports.",
     [
-     "Pupils at Kragujevac's primary and secondary schools will not be back in their classrooms on Tuesday 8 December either. On the proposal of Mayor Nikola Dašić, the City Council recommended suspending regular classes, and according to Danas each school decides whether and how to teach remotely. RTK reports that a similar decision was made in Aranđelovac, where the municipality acted first, while Kragujevac decided late in the evening.",
-     "Low temperatures and ice are given as the reason. Citing the national weather service RHMZ, Danas writes that a new drop in temperature was forecast after 3 p.m., to around −3°C at midnight and down to −7°C early in the morning, making roads, pavements and school approaches very slippery. Pre-schools in Kragujevac are working to their normal schedule.",
-     "The head of the Kragujevac School Administration, Radojko Damjanović, told RTK that all local governments in Šumadija had recommended no in-person classes. The Ministry of Education sent head teachers an urgent notice to decide together with local authorities, and RTK notes that the law on the education system allows classes to be suspended when the safety and health of pupils and staff are at risk.",
-     "According to the same source, missed lessons will be made up in a way set by the schools, with the minister's approval. Pupils and parents will be told about online lessons through schools and form teachers. RHMZ forecasts 0 to 3°C on Wednesday and above-zero daytime temperatures on Thursday and Friday."
+     "Officers of the interior ministry's anti-corruption service on Tuesday, 8 December, arrested two managers from Kragujevac's city administration for inspections and the municipal warden service (Komunalna milicija). The operation was ordered by the Special Anti-Corruption Department of the Higher Public Prosecutor's Office in Kraljevo, and Glas Šumadije, citing unofficial information, was first to report that a coordinator and an employee of the administration had been detained.",
+     "According to the ministry statement carried by Glas Šumadije, the suspects are B. V. (born 1984), the first head of the warden service and later acting head of the city administration, and M. M. (born 1983), coordinator of inspection and warden work. The city confirmed that both work in that administration, and the paper names them as Bojana Vukotić and Milan Mutavdžić.",
+     "They are suspected of issuing written orders between November 2023 and January 2026 instructing wardens not to file misdemeanour tickets against people caught breaching the city's public-order ordinance, even though those offences carry fixed fines. In doing so, police say, they secured a benefit for individuals and cost the city budget the uncollected fines. The amount has not been disclosed.",
+     "Glas Šumadije recalls that municipal inspector Vladisav Bosić claimed in June that he had been transferred, had his pay cut and faced disciplinary proceedings after refusing to cancel two fines issued to private firms, and that prosecutors are examining more than a hundred complaints against staff of the service. It is not known whether the arrests are linked to those checks. The suspects will be brought before the prosecutor together with a criminal complaint."
     ]
    ],
    "ru": [
-    "Во вторник в школах Крагуеваца и Аранджеловаца тоже нет обычных занятий, онлайн-уроки — на усмотрение школ",
-    "По предложению мэра Николы Дашича городское вече Крагуеваца рекомендовало не проводить обычные занятия в начальных и средних школах во вторник, 8 декабря; решение о дистанционном обучении принимает каждая школа, сообщают RTK и Danas. Так же решили в Аранджеловаце, а детские сады в Крагуеваце работают в обычном режиме.",
+    "В Крагуеваце арестованы руководители коммунальной милиции: их подозревают в приказах не штрафовать нарушителей",
+    "По поручению антикоррупционной прокуратуры Кралева полиция задержала начальницу городского управления инспекций и коммунальной милиции и координатора этой службы. По данным МВД, с ноября 2023 по январь 2026 года они письменно запрещали сотрудникам выписывать штрафы, чем нанесли ущерб городскому бюджету, пишет Glas Šumadije.",
     [
-     "Ученики начальных и средних школ Крагуеваца и во вторник, 8 декабря, не сядут за парты. По предложению мэра Николы Дашича городское вече рекомендовало приостановить обычные занятия, а, как пишет Danas, каждая школа сама решает, организовать ли дистанционное обучение. RTK сообщает, что аналогичное решение принято в Аранджеловаце, где община отреагировала первой, а Крагуевац решил поздно вечером.",
-     "Причина — низкие температуры и гололёд. Danas со ссылкой на гидрометслужбу RHMZ пишет, что после 15 часов ожидалось новое похолодание — около −3 градусов к полуночи и до −7 рано утром, из-за чего дороги, тротуары и подходы к школам могут быть очень скользкими. Дошкольные учреждения Крагуеваца работают как обычно.",
-     "Начальник школьного управления Крагуеваца Радойко Дамьянович сказал RTK, что все органы местного самоуправления Шумадии рекомендовали не проводить очные занятия. Министерство просвещения разослало директорам срочное уведомление принимать решения совместно с местными властями, а RTK напоминает, что закон об основах системы образования допускает прерывание занятий, если под угрозой безопасность и здоровье учеников и сотрудников.",
-     "Пропущенное, по данным того же источника, будет наверстано так, как определят школы, с согласия министра. Об организации онлайн-уроков ученикам и родителям сообщат школы и классные руководители. RHMZ прогнозирует на среду от 0 до 3 градусов, а на четверг и пятницу — дневные температуры выше нуля."
+     "Сотрудники антикоррупционной службы МВД во вторник, 8 декабря, задержали двух руководителей городского управления Крагуеваца по инспекционным делам и коммунальной милиции. Операция проведена по поручению Специального отдела по борьбе с коррупцией Высшей прокуратуры в Кралеве; Glas Šumadije со ссылкой на неофициальные данные первым сообщил о задержании координатора и сотрудницы управления.",
+     "Согласно заявлению МВД, которое приводит Glas Šumadije, подозреваемые — Б. В. (1984 г. р.), первая начальница коммунальной милиции, позднее исполнявшая обязанности главы управления, и М. М. (1983 г. р.), координатор инспекционного надзора и работы коммунальной милиции. Город подтвердил, что оба работают в этом управлении; газета называет их Бояной Вукотич и Миланом Мутавджичем.",
+     "Их подозревают в том, что с ноября 2023 по январь 2026 года они письменно указывали сотрудникам коммунальной милиции не составлять протоколы на граждан, нарушивших городское постановление о коммунальном порядке, хотя за эти нарушения предусмотрены фиксированные штрафы. По версии полиции, так они обеспечили выгоду отдельным лицам, а бюджет города лишился невзысканных штрафов. Сумма ущерба не названа.",
+     "Glas Šumadije напоминает, что коммунальный инспектор Владислав Бошич ещё в июне заявлял, что его перевели на другую должность, урезали зарплату и начали дисциплинарное производство после отказа аннулировать два штрафа частным фирмам, а прокуратура проверяет более ста жалоб на сотрудников службы. Связаны ли аресты с этими проверками, неизвестно. Подозреваемых доставят в прокуратуру вместе с уголовным заявлением."
+    ]
+   ]
+  },
+  {
+   "id": "pol-gasic-mandatar",
+   "sec": "pol",
+   "place": "Srbija",
+   "tag": [
+    "Vlada",
+    "Government",
+    "Правительство"
+   ],
+   "d": "2026-12-09",
+   "src": [
+    [
+     "Danas",
+     "https://www.danas.rs/vesti/politika/jugoslav-gasic-izabran-za-mandatara/"
+    ],
+    [
+     "Novosti",
+     "https://www.novosti.rs/vesti/politika/1678946/jugoslav-gasic-izabran-mandatara-sastav-vlade"
+    ]
+   ],
+   "title": "Danas: Jugoslav Gašić, poslanik Studentske liste, izabran za kandidata za mandatara nove vlade",
+   "summary": "Na večernjoj sednici Saveta svih delegata studentskog pokreta i Studentske liste za mandatara je, prema nezvaničnim informacijama Danasa, izabran poslanik Jugoslav Gašić, profesor Medicinskog fakulteta Univerziteta u Prištini sa sedištem u Kosovskoj Mitrovici. Zvanične potvrde i datum sledećih koraka za sada nema.",
+   "body": [
+    "Poslanik Studentske liste Jugoslav Gašić izabran je za mandatara za sastav nove Vlade Srbije, objavio je Danas u noći između utorka i srede, pozivajući se na nezvanične informacije. Glasanje je, prema pisanju lista, održano na večernjoj sednici Saveta svih delegata, u kojem su predstavnici plenuma visokoškolskih ustanova i Studentske liste.",
+    "Kako navodi Danas, o kandidatima se glasalo u više krugova, uz učešće plenuma sa blizu sto fakulteta, a Gašić je dobio poverenje većine delegata. U užem izboru bili su i Vesna Spasojević Brkić, Sanja Fric i Milica Vasiljević Blagojević. Gašić je profesor Medicinskog fakulteta Univerziteta u Prištini sa privremenim sedištem u Kosovskoj Mitrovici.",
+    "Novosti su prenele vest uz upitnik u naslovu i napomenu da se zasniva na nezvaničnim podacima Danasa. Zvanično saopštenje, broj glasova i rokovi za predlaganje mandatara i formiranje vlade za sada nisu objavljeni."
+   ],
+   "en": [
+    "Danas: Student List MP Jugoslav Gašić chosen as candidate to form the new government",
+    "At an evening session of the Council of All Delegates of the student movement and the Student List, MP Jugoslav Gašić, a professor at the University of Priština's medical faculty based in Kosovska Mitrovica, was chosen as prime minister-designate, according to unofficial information from Danas. There is no official confirmation or timetable yet.",
+    [
+     "Student List MP Jugoslav Gašić has been chosen to form Serbia's new government, Danas reported overnight from Tuesday to Wednesday, citing unofficial information. According to the paper, the vote took place at an evening session of the Council of All Delegates, made up of representatives of university plenums and the Student List.",
+     "Danas says candidates were voted on over several rounds, with plenums from nearly a hundred faculties taking part, and Gašić won the confidence of a majority of delegates. The shortlist also included Vesna Spasojević Brkić, Sanja Fric and Milica Vasiljević Blagojević. Gašić is a professor at the Faculty of Medicine of the University of Priština, temporarily based in Kosovska Mitrovica.",
+     "Novosti carried the report with a question mark in the headline, noting that it relied on unofficial information from Danas. No official statement, vote count or timetable for nominating the prime minister-designate and forming the government has been published yet."
+    ]
+   ],
+   "ru": [
+    "Danas: депутат Студенческого списка Югослав Гашич выбран кандидатом на пост главы нового правительства",
+    "На вечернем заседании Совета всех делегатов студенческого движения и Студенческого списка мандатарием, по неофициальным данным Danas, выбран депутат Югослав Гашич, профессор медицинского факультета Приштинского университета с местом пребывания в Косовска-Митровице. Официального подтверждения и сроков пока нет.",
+    [
+     "Депутат Студенческого списка Югослав Гашич выбран мандатарием для формирования нового правительства Сербии, сообщила газета Danas в ночь со вторника на среду со ссылкой на неофициальные данные. По её информации, голосование прошло на вечернем заседании Совета всех делегатов, куда входят представители пленумов вузов и Студенческого списка.",
+     "Как пишет Danas, кандидатов выбирали в несколько туров при участии пленумов почти ста факультетов, и Гашич получил доверие большинства делегатов. В шорт-лист входили также Весна Спасоевич Бркич, Саня Фриц и Милица Васильевич Благоевич. Гашич — профессор медицинского факультета Приштинского университета, временно расположенного в Косовска-Митровице.",
+     "Novosti опубликовали новость с вопросительным знаком в заголовке, отметив, что она основана на неофициальных данных Danas. Официального заявления, числа голосов и сроков выдвижения мандатария и формирования правительства пока нет."
+    ]
+   ]
+  },
+  {
+   "id": "srb-zagadjenje-10000",
+   "sec": "srb",
+   "place": "Beograd",
+   "tag": [
+    "Životna sredina",
+    "Environment",
+    "Экология"
+   ],
+   "d": "2026-12-09",
+   "src": [
+    [
+     "Danas (RTS)",
+     "https://www.danas.rs/vesti/klimatske-promene/zagadjenje-zivotne-sredine-u-srbiji-svake-godine-odnese-vise-od-deset-hiljada-zivota/"
+    ]
+   ],
+   "title": "Na skupu u SANU: zagađenje u Srbiji svake godine odnese više od deset hiljada života",
+   "summary": "Učesnici naučnog skupa „Zeleni prelaz“ u SANU upozorili su da zagađenje životne sredine u Srbiji godišnje odnese više od 10.000 života i da je zemlja druga u Evropi po preranim smrtima od zagađenog vazduha, piše Danas prenoseći RTS. Stručnjaci kažu da su zakoni usklađeni sa EU, ali da se ne primenjuju.",
+   "body": [
+    "Zagađenje životne sredine u Srbiji svake godine odnese više od deset hiljada života, zaključak je naučnog skupa „Zeleni prelaz“ održanog u Srpskoj akademiji nauka i umetnosti, piše Danas prenoseći izveštaj RTS-a. Prema podacima Evropske agencije za životnu sredinu koji su izneti na skupu, Srbija je druga u Evropi po broju preranih smrti izazvanih zagađenim vazduhom.",
+    "Inženjer zaštite životne sredine Igor Jezdimirović upozorio je da gotovo polovina otpada u Srbiji čini organski otpad, koji završava na deponijama umesto u kompostu ili proizvodnji energije, što dovodi do požara. Dragana Đorđević sa Instituta za hemiju, tehnologiju i metalurgiju ukazala je na velike količine poljoprivredne biomase i neiskorišćene geotermalne vode.",
+    "Zoran Erić sa Instituta za filozofiju i društvenu teoriju ocenio je da zelena tranzicija u sadašnjem obliku seli zagađenje u mesta kao što su dolina Jadra, Bor i Smederevo, dok je pravnik Sreten Đorđević naveo da su krivični postupci za teška ekološka dela retki. Učesnici su se složili da je zakonodavstvo usklađeno sa evropskim, ali da izostaje primena, a Srbija se obavezala na klimatsku neutralnost do 2050. godine."
+   ],
+   "en": [
+    "Conference at Serbian Academy: pollution kills more than ten thousand people in Serbia every year",
+    "Participants at the \"Green Transition\" scientific conference at the Serbian Academy of Sciences and Arts warned that environmental pollution claims more than 10,000 lives a year in Serbia and that the country ranks second in Europe for premature deaths from air pollution, Danas reports citing RTS. Experts say laws are aligned with the EU but not enforced.",
+    [
+     "Environmental pollution in Serbia claims more than ten thousand lives every year, concluded the \"Green Transition\" scientific conference held at the Serbian Academy of Sciences and Arts (SANU), Danas reports, citing RTS. According to European Environment Agency data presented at the meeting, Serbia ranks second in Europe for premature deaths caused by air pollution.",
+     "Environmental engineer Igor Jezdimirović warned that almost half of Serbia's waste is organic and ends up in landfills instead of being composted or used for energy, which leads to fires. Dragana Đorđević of the Institute of Chemistry, Technology and Metallurgy pointed to large quantities of agricultural biomass and unused geothermal water.",
+     "Zoran Erić of the Institute for Philosophy and Social Theory argued that the green transition in its current form moves pollution to places such as the Jadar valley, Bor and Smederevo, while lawyer Sreten Đorđević said prosecutions for serious environmental crimes are rare. Participants agreed that legislation is aligned with Europe's but enforcement is lacking; Serbia has committed to climate neutrality by 2050."
+    ]
+   ],
+   "ru": [
+    "Конференция в САНУ: загрязнение среды ежегодно уносит в Сербии более десяти тысяч жизней",
+    "Участники научной конференции «Зелёный переход» в Сербской академии наук и искусств предупредили, что загрязнение окружающей среды ежегодно уносит в Сербии более 10 000 жизней, а по преждевременной смертности от загрязнённого воздуха страна вторая в Европе, пишет Danas со ссылкой на RTS. Эксперты говорят, что законы согласованы с ЕС, но не применяются.",
+    [
+     "Загрязнение окружающей среды в Сербии ежегодно уносит более десяти тысяч жизней — таков вывод научной конференции «Зелёный переход» в Сербской академии наук и искусств (САНУ), пишет Danas со ссылкой на репортаж RTS. По данным Европейского агентства по окружающей среде, приведённым на конференции, Сербия занимает второе место в Европе по числу преждевременных смертей из-за загрязнённого воздуха.",
+     "Инженер-эколог Игорь Ездимирович предупредил, что почти половина отходов в Сербии — органические; они попадают на свалки вместо компоста или производства энергии, что приводит к пожарам. Драгана Джорджевич из Института химии, технологии и металлургии указала на большие объёмы сельскохозяйственной биомассы и неиспользуемые геотермальные воды.",
+     "Зоран Эрич из Института философии и социальной теории считает, что зелёный переход в нынешнем виде переносит загрязнение в такие места, как долина Ядара, Бор и Смедерево, а юрист Сретен Джорджевич отметил, что уголовные дела о тяжких экологических преступлениях редки. Участники сошлись во мнении, что законодательство согласовано с европейским, но не применяется; Сербия обязалась достичь климатической нейтральности к 2050 году."
+    ]
+   ]
+  },
+  {
+   "id": "kg-ukc-252-ortopedija",
+   "sec": "kg",
+   "place": "Kragujevac",
+   "tag": [
+    "Zdravlje",
+    "Health",
+    "Здоровье"
+   ],
+   "d": "2026-12-08",
+   "src": [
+    [
+     "Glas Šumadije",
+     "https://www.glassumadije.rs/ukc-kragujevac-vise-od-250-pacijenata-se-javilo-ortopedima-zbog-povreda-na-poledici/"
+    ]
+   ],
+   "title": "UKC Kragujevac: zbog povreda na poledici ortopedima se javilo 252 pacijenta, troje hitno operisano",
+   "summary": "Na Klinici za ortopediju i traumatologiju UKC Kragujevac pregledana su 252 pacijenta povređena padom na ledu, 18 je zadržano na lečenju, a troje je hitno operisano, saopštio je Klinički centar, prenosi Glas Šumadije. Na neurohirurgiji su 7. decembra primljena još dvojica pacijenata.",
+   "body": [
+    "Talas poledice koji je prethodnih dana okovao Kragujevac napunio je ambulante Univerzitetskog kliničkog centra. Kako je UKC saopštio u utorak ujutru, a prenosi Glas Šumadije, lekari Klinike za ortopediju i traumatologiju pregledali su 252 pacijenta sa povredama nastalim padom na zaleđenim površinama.",
+    "Od tog broja, 18 pacijenata je zadržano na bolničkom lečenju, a troje je moralo hitno na operaciju. Na Klinici za neurohirurgiju su 7. decembra hospitalizovana još dva pacijenta sa povredama glave i kičme zadobijenim u padovima na ledu.",
+    "Prema podacima Kliničkog centra, mlađi pacijenti najčešće su dolazili sa povredama skočnog zgloba i nadlaktice, dok su kod starijih sugrađana preovladavali prelomi kuka. Samo dan ranije UKC je govorio o 196 povređenih tokom vikenda, što pokazuje da je broj pacijenata nastavio da raste i posle vikenda."
+   ],
+   "en": [
+    "Kragujevac Clinical Centre: 252 patients saw orthopaedists after falls on ice, three operated on urgently",
+    "The Orthopaedics and Traumatology Clinic of Kragujevac University Clinical Centre examined 252 patients injured in falls on ice; 18 were admitted and three operated on urgently, the centre said, Glas Šumadije reports. Two more patients were admitted to neurosurgery on 7 December.",
+    [
+     "The ice that gripped Kragujevac in recent days has filled the clinics of the University Clinical Centre. As the centre announced on Tuesday morning, reported by Glas Šumadije, doctors at the Orthopaedics and Traumatology Clinic examined 252 patients with injuries from falls on icy surfaces.",
+     "Of these, 18 were kept in hospital and three needed emergency surgery. The Neurosurgery Clinic admitted two more patients on 7 December with head and spinal injuries from falls on ice.",
+     "According to the clinical centre, younger patients mostly came in with ankle and upper-arm injuries, while hip fractures dominated among older residents. Only a day earlier the centre had reported 196 people injured over the weekend, showing that the number kept rising after the weekend."
+    ]
+   ],
+   "ru": [
+    "Клинический центр Крагуеваца: к ортопедам обратились 252 человека после падений на льду, трое срочно прооперированы",
+    "В клинике ортопедии и травматологии Университетского клинического центра Крагуеваца осмотрели 252 пациента, травмированных при падении на льду; 18 госпитализированы, трое срочно прооперированы, сообщил центр, передаёт Glas Šumadije. 7 декабря в нейрохирургию поступили ещё двое.",
+    [
+     "Гололёд последних дней заполнил приёмные Университетского клинического центра Крагуеваца. Как сообщил центр во вторник утром (передаёт Glas Šumadije), врачи клиники ортопедии и травматологии осмотрели 252 пациента с травмами, полученными при падении на обледеневших поверхностях.",
+     "Из них 18 человек оставлены в больнице, троим потребовалась срочная операция. В клинику нейрохирургии 7 декабря поступили ещё двое пациентов с травмами головы и позвоночника после падений на льду.",
+     "По данным центра, у молодых пациентов чаще всего травмированы голеностоп и плечо, у пожилых преобладают переломы бедра. Ещё накануне центр сообщал о 196 пострадавших за выходные, то есть число пациентов продолжило расти и после выходных."
+    ]
+   ]
+  },
+  {
+   "id": "kg-mz-izbori-zborovi",
+   "sec": "kg",
+   "place": "Kragujevac",
+   "tag": [
+    "Lokalna samouprava",
+    "Local government",
+    "Местное самоуправление"
+   ],
+   "d": "2026-12-08",
+   "src": [
+    [
+     "Glas Šumadije",
+     "https://www.glassumadije.rs/ujedinjeni-zborovi-kragujevca-povodom-izbora-za-savete-mz-nismo-duzni-da-obavljamo-posao-opozicionih-stranaka-niti-da-snosimo-posledice-njihove-neaktivnosti/"
+    ]
+   ],
+   "title": "Ujedinjeni zborovi o odloženim izborima za savete MZ: opozicija nije predložila članove biračkih odbora, ali vlast je imala godinu dana",
+   "summary": "Izbori za savete mesnih zajednica u Kragujevcu, zakazani za 24. januar, odloženi su na neodređeno jer nema dovoljno predloženih članova biračkih odbora. Ujedinjeni zborovi Kragujevca kritikuju opozicione odborničke grupe koje nisu predložile svoje članove, ali i skupštinsku većinu, koja za godinu dana nije rešila organizacione probleme, piše Glas Šumadije.",
+   "body": [
+    "Izbori za savete mesnih zajednica u Kragujevcu, koji kasne već godinu dana i bili su zakazani za 24. januar, odloženi su na neodređeno vreme. Kako piše Glas Šumadije, razlog je nedovoljan broj predloženih članova biračkih odbora, koje po gradskoj odluci predlažu odborničke grupe u Skupštini grada, a rok za predloge bio je 4. decembar.",
+    "Predloge su dostavile samo tri grupe – „Aleksandar Vučić – Kragujevac ne sme da stane“, „300 Kragujevčana“ i Socijalistička partija Srbije. Opozicione odborničke grupe nisu predložile nikoga, uz obrazloženje da 120 mesta u odborima koja im pripadaju prepuštaju građanima, a rad u odborima je volonterski.",
+    "Udruženje Ujedinjeni zborovi Kragujevca saopštilo je da je posebno poražavajuće što opozicija nije popunila svoja mesta, ali i da zborovi građana nisu dužni da obavljaju posao opozicionih stranaka. Zborovi istovremeno pitaju šta je skupštinska većina radila prethodnih godinu dana, zašto nije izmenila statut kako bi otklonila organizacione probleme i ko je predlagao članove odbora na izborima 2021. godine.",
+    "Prema rečima predstavnika zborova, građani ne smeju biti taoci prebacivanja odgovornosti između političkih aktera, pa traže da se obezbede uslovi i odredi jasan datum izbora. Novi termin za sada nije poznat."
+   ],
+   "en": [
+    "United Assemblies on postponed local council elections: opposition named no polling-board members, but the majority had a year",
+    "Elections for Kragujevac's local community councils, set for 24 January, have been postponed indefinitely because too few polling-board members were nominated. The United Assemblies of Kragujevac criticise opposition council groups for not nominating their members, but also the assembly majority for failing to fix organisational problems in a year, Glas Šumadije reports.",
+    [
+     "Elections for Kragujevac's local community councils, already a year late and scheduled for 24 January, have been postponed indefinitely. According to Glas Šumadije, the reason is a shortage of nominated polling-board members, who under the city ordinance are proposed by the council groups in the City Assembly; the deadline was 4 December.",
+     "Only three groups submitted nominations – \"Aleksandar Vučić – Kragujevac Must Not Stop\", \"300 Kragujevčani\" and the Socialist Party of Serbia. The opposition council groups nominated no one, saying they were leaving their 120 board seats to citizens; board work is unpaid.",
+     "The United Assemblies of Kragujevac (Ujedinjeni zborovi) said it was especially damaging that the opposition did not fill its seats, but that citizens' assemblies are not obliged to do the opposition parties' work. At the same time, the group asks what the assembly majority did over the past year, why it did not amend the statute to fix organisational problems, and who nominated board members in the 2021 elections.",
+     "According to the group, citizens must not become hostages to political actors shifting blame, and it is demanding that conditions be secured and a clear election date set. No new date has been announced."
+    ]
+   ],
+   "ru": [
+    "«Объединённые собрания» об отложенных выборах советов МЗ: оппозиция не выдвинула членов комиссий, но у власти был год",
+    "Выборы советов местных общин в Крагуеваце, назначенные на 24 января, отложены на неопределённый срок из-за нехватки кандидатов в члены избирательных комиссий. «Объединённые собрания Крагуеваца» критикуют оппозиционные фракции, не выдвинувшие своих членов, и большинство в скупщине, не решившее организационные проблемы за год, пишет Glas Šumadije.",
+    [
+     "Выборы советов местных общин Крагуеваца, опоздавшие уже на год и назначенные на 24 января, отложены на неопределённый срок. Как пишет Glas Šumadije, причина — недостаточное число предложенных членов избирательных комиссий, которых по городскому решению выдвигают фракции городской скупщины; срок истёк 4 декабря.",
+     "Предложения подали только три группы — «Александр Вучич – Крагуевац не должен останавливаться», «300 крагуевчан» и Социалистическая партия Сербии. Оппозиционные фракции никого не выдвинули, заявив, что оставляют принадлежащие им 120 мест гражданам; работа в комиссиях — добровольная.",
+     "Объединение «Объединённые собрания Крагуеваца» заявило, что особенно удручает то, что оппозиция не заполнила свои места, но гражданские собрания не обязаны делать работу оппозиционных партий. Одновременно они спрашивают, чем занималось большинство в скупщине последний год, почему не изменило устав, чтобы устранить организационные проблемы, и кто выдвигал членов комиссий на выборах 2021 года.",
+     "По словам представителей собраний, граждане не должны становиться заложниками перекладывания ответственности между политиками; они требуют создать условия и назначить чёткую дату выборов. Новая дата пока не объявлена."
+    ]
+   ]
+  },
+  {
+   "id": "e-zastava-oruzje-asns",
+   "sec": "eko",
+   "place": "Kragujevac",
+   "tag": [
+    "Industrija",
+    "Industry",
+    "Промышленность"
+   ],
+   "d": "2026-12-08",
+   "fig": [
+    "60 din.",
+    "60 dinars",
+    "60 дин."
+   ],
+   "figLabel": [
+    "dodatak za rad na hladnoći",
+    "extra pay for working in the cold",
+    "надбавка за работу на холоде"
+   ],
+   "src": [
+    [
+     "Glas Šumadije",
+     "https://www.glassumadije.rs/sindikat-asns-u-zastavi-oruzje-sest-godina-neuplacenog-staza-i-60-dinara-za-rad-na-hladnoci/"
+    ]
+   ],
+   "title": "Sindikat ASNS u „Zastavi oružje“: više od šest godina neuplaćenog staža i 60 dinara za rad na hladnoći",
+   "summary": "Odbor poverenika ASNS u kragujevačkoj „Zastavi oružje“ traži da se utvrdi odgovornost skupštine akcionara, nadzornog i izvršnog odbora za višegodišnje urušavanje fabrike. Sindikat navodi neuplaćen staž duži od šest godina, neisplaćene otpremnine i neizvesne plate, piše Glas Šumadije.",
+   "body": [
+    "Sindikat ASNS u kragujevačkoj fabrici „Zastava oružje“ zatražio je da se utvrdi odgovornost Skupštine akcionara, Nadzornog i Izvršnog odbora akcionarskog društva. Saopštenje, koje prenosi Glas Šumadije, potpisao je Odbor poverenika ASNS i uputio ga javnosti, skupštinskim odborima i predstavnicima Studentske liste.",
+    "Prema oceni sindikata, upravljačka tela su svojom neaktivnošću dovela fabriku do ivice opstanka i nagomilala dugove. Kao posledice navode se katastrofalni poslovni rezultati, nedovoljno korišćenje kapaciteta, loša sistematizacija radnih mesta, više od šest godina neuplaćenog radnog staža, neisplaćene zakonske otpremnine i mesecima neizvesna isplata zarada. Sindikat posebno ističe kao ponižavajući dodatak od 60 dinara za rad na hladnoći.",
+    "Glas Šumadije podseća da je Koordinacioni odbor ASNS za namensku industriju još 24. septembra otvorenim pismom ministru odbrane ukazao na nepovezan staž u „Zastavi oružje“ i „Kovačnici“ kao na jedan od dva najveća problema sektora, uz zabranu izvoza oružja. Sindikalna organizacija je 4. novembra upozorila da je fabrika, osnovana 1853. godine, u teškoj krizi koja ugrožava redovne isplate. Odgovor uprave u tekstu nije objavljen."
+   ],
+   "en": [
+    "ASNS union at Zastava Arms: over six years of unpaid pension contributions and 60 dinars for working in the cold",
+    "The ASNS shop stewards' board at Kragujevac's Zastava Arms wants the shareholders' assembly, supervisory board and executive board held responsible for years of decline. The union cites more than six years of unpaid pension contributions, unpaid severance and uncertain wages, Glas Šumadije reports.",
+    [
+     "The ASNS union at the Zastava Arms factory in Kragujevac has demanded that responsibility be established for the company's shareholders' assembly, supervisory board and executive board. The statement, carried by Glas Šumadije, was signed by the ASNS shop stewards' board and addressed to the public, parliamentary committees and representatives of the Student List.",
+     "In the union's view, the governing bodies' inaction has brought the factory to the brink of survival and piled up debts. It lists catastrophic business results, under-used capacity, poor job organisation, more than six years of unpaid pension contributions, unpaid statutory severance and months of uncertainty over wages. The union singles out as humiliating an allowance of 60 dinars for working in the cold.",
+     "Glas Šumadije recalls that on 24 September the ASNS defence-industry coordination board wrote an open letter to the defence minister naming unpaid contributions at Zastava Arms and Kovačnica as one of the sector's two biggest problems, alongside the arms export ban. On 4 November the union warned that the factory, founded in 1853, was in a deep crisis threatening regular payments. No response from management was published."
+    ]
+   ],
+   "ru": [
+    "Профсоюз ASNS на «Застава оружие»: более шести лет неуплаченного стажа и 60 динаров за работу на холоде",
+    "Совет уполномоченных ASNS на крагуевацком заводе «Застава оружие» требует установить ответственность собрания акционеров, наблюдательного и исполнительного советов за многолетний упадок предприятия. Профсоюз указывает на неуплаченные более шести лет пенсионные взносы, невыплаченные выходные пособия и неопределённость с зарплатами, пишет Glas Šumadije.",
+    [
+     "Профсоюз ASNS на оружейном заводе «Застава оружие» в Крагуеваце потребовал установить ответственность собрания акционеров, наблюдательного и исполнительного советов общества. Заявление, которое приводит Glas Šumadije, подписал совет уполномоченных ASNS; оно адресовано общественности, комитетам скупщины и представителям Студенческого списка.",
+     "По оценке профсоюза, бездействие органов управления довело завод до грани выживания и привело к накоплению долгов. Среди последствий названы катастрофические результаты, недогрузка мощностей, плохая организация рабочих мест, более шести лет неуплаченного стажа, невыплаченные выходные пособия и многомесячная неопределённость с зарплатами. Особенно унизительной профсоюз называет надбавку в 60 динаров за работу на холоде.",
+     "Glas Šumadije напоминает, что 24 сентября координационный совет ASNS оборонной промышленности в открытом письме министру обороны назвал неуплаченный стаж на «Застава оружие» и «Ковачнице» одной из двух главных проблем отрасли наряду с запретом на экспорт оружия. 4 ноября профсоюз предупредил, что завод, основанный в 1853 году, находится в тяжёлом кризисе. Ответ руководства не опубликован."
+    ]
+   ]
+  },
+  {
+   "id": "s-knic-krivicna-prijava-paketi",
+   "sec": "sum",
+   "place": "Knić",
+   "tag": [
+    "Politika",
+    "Politics",
+    "Политика"
+   ],
+   "d": "2026-12-08",
+   "src": [
+    [
+     "Glas Šumadije",
+     "https://www.glassumadije.rs/grupa-gradjana-iz-knica-podnela-krivicnu-prijavu-protiv-celnika-opstine-zbog-paketa-pomoci-u-kampanji/"
+    ],
+    [
+     "Danas",
+     "https://www.danas.rs/vesti/drustvo/grupa-gradjana-iz-knica-podnela-krivicnu-prijavu-protiv-celnika-opstine-zbog-paketa-pomoci-u-izbornoj-kampanji/"
+    ]
+   ],
+   "title": "Grupa građana iz Knića podnela krivičnu prijavu protiv čelnika opštine zbog paketa pomoći u kampanji",
+   "summary": "Grupa „Vi odlučujete – Knić bez rudnika“ prijavila je Osnovnom javnom tužilaštvu u Kragujevcu predsednika opštine Srećka Ilića, predsednicu skupštine Svetlanu Anđelić i još nekoliko osoba zbog sumnje da su paketi pomoći deljeni u zamenu za glasove za SNS, prenose Glas Šumadije i Danas pozivajući se na Betu. Odgovor prijavljenih nije objavljen.",
+   "body": [
+    "Grupa građana „Vi odlučujete – Knić bez rudnika“ podnela je Osnovnom javnom tužilaštvu u Kragujevcu krivičnu prijavu protiv predsednice Skupštine opštine Knić Svetlane Anđelić i predsednika opštine Srećka Ilića. Kako prenose Glas Šumadije i Danas, pozivajući se na agenciju Beta, prijavom su obuhvaćeni i direktorka Turističke organizacije Dragica Ilić, supruga predsednika opštine Tatijana Ilić i još nekoliko osoba.",
+    "Podnosioci prijave sumnjaju na zloupotrebu pomoći u izborne svrhe, odnosno da su građanima deljeni paketi u zamenu za glas za Srpsku naprednu stranku. Prema njihovim tvrdnjama, paketi su deljeni tokom kampanje pred vanredne parlamentarne izbore, ali i na dan izborne tišine.",
+    "Grupa traži da nadležni ispitaju poreklo paketa i izvore finansiranja, način na koji su prikupljani i korišćeni lični podaci građana, kriterijume po kojima su birani primaoci i ulogu svakog učesnika. Ovo nije prva prijava te vrste u Kniću: odbornička grupa „Knić protiv nasilja“ podnela je 12. novembra prijavu protiv predsednice skupštine zbog sumnje na podmićivanje pri glasanju. Reakcija prijavljenih i tužilaštva u tekstovima nije navedena."
+   ],
+   "en": [
+    "Knić citizens' group files criminal complaint against municipal leaders over campaign aid packages",
+    "The group \"You Decide – Knić Without a Mine\" has reported mayor Srećko Ilić, assembly speaker Svetlana Anđelić and several others to the Kragujevac Basic Prosecutor's Office on suspicion that aid packages were handed out in exchange for SNS votes, Glas Šumadije and Danas report, citing Beta. No response from those named has been published.",
+    [
+     "The citizens' group \"You Decide – Knić Without a Mine\" has filed a criminal complaint with the Basic Public Prosecutor's Office in Kragujevac against Knić municipal assembly speaker Svetlana Anđelić and mayor Srećko Ilić. According to Glas Šumadije and Danas, citing the Beta agency, the complaint also names the director of the tourism organisation Dragica Ilić, the mayor's wife Tatijana Ilić and several other people.",
+     "The complainants suspect misuse of aid for electoral purposes – that packages were given to citizens in exchange for votes for the Serbian Progressive Party. They say the packages were distributed during the campaign before the snap parliamentary election and also on the day of electoral silence.",
+     "The group asks the authorities to examine where the packages came from and how they were financed, how citizens' personal data were collected and used, how recipients were chosen and the role of each participant. It is not the first such complaint in Knić: on 12 November the council group \"Knić Against Violence\" reported the assembly speaker on suspicion of vote bribery. The reports do not include any response from those named or from prosecutors."
+    ]
+   ],
+   "ru": [
+    "Гражданская группа из Книча подала уголовное заявление на руководство общины из-за продуктовых наборов в кампанию",
+    "Группа «Решаете вы – Книч без рудника» обратилась в Основную прокуратуру Крагуеваца с заявлением на главу общины Сречко Илича, председателя скупщины Светлану Анджелич и ещё нескольких человек по подозрению в раздаче наборов помощи в обмен на голоса за СНС, передают Glas Šumadije и Danas со ссылкой на Beta. Ответ упомянутых лиц не опубликован.",
+    [
+     "Гражданская группа «Решаете вы – Книч без рудника» подала в Основную прокуратуру Крагуеваца уголовное заявление на председателя скупщины общины Книч Светлану Анджелич и главу общины Сречко Илича. Как передают Glas Šumadije и Danas со ссылкой на агентство Beta, в заявлении также названы директор туристической организации Драгица Илич, супруга главы общины Татияна Илич и ещё несколько человек.",
+     "Заявители подозревают злоупотребление помощью в избирательных целях — раздачу гражданам наборов в обмен на голоса за Сербскую прогрессивную партию. По их словам, наборы раздавались во время кампании перед досрочными парламентскими выборами, а также в день тишины.",
+     "Группа просит выяснить происхождение наборов и источники финансирования, то, как собирались и использовались личные данные граждан, критерии отбора получателей и роль каждого участника. Это не первое подобное заявление в Книче: 12 ноября фракция «Книч против насилия» сообщила о подозрении в подкупе избирателей со стороны председателя скупщины. Реакция упомянутых лиц и прокуратуры в публикациях не приводится."
+    ]
+   ]
+  },
+  {
+   "id": "pol-epp-suspenzija-sns",
+   "sec": "pol",
+   "place": "Srbija",
+   "tag": [
+    "Evropa",
+    "Europe",
+    "Европа"
+   ],
+   "d": "2026-12-08",
+   "src": [
+    [
+     "Euronews",
+     "https://www.euronews.com/2026/12/08/epp-suspends-vucics-sns-over-ties-with-russia-and-china"
+    ],
+    [
+     "Novosti – Brnabić iz Brisela",
+     "https://www.novosti.rs/vesti/politika/1678910/borba-tek-nastavlja-brnabic-brisela-sns-dokazati-kritike-epp-zasnovane-neistinama"
+    ],
+    [
+     "Danas / BBC na srpskom",
+     "https://www.danas.rs/bbc-news-serbian/sns-suspendovana-na-godinu-dana-iz-evropske-narodne-partije-sta-to-znaci/"
+    ]
+   ],
+   "title": "Evropska narodna partija suspendovala SNS na godinu dana, Brnabić: dokazaćemo da su kritike zasnovane na neistinama",
+   "summary": "Politička skupština EPP-a jednoglasno je suspendovala pridruženo članstvo SNS-a na 12 meseci i postavila sedam uslova za povratak, među njima reformu stranke i raskid sa proruskom politikom, piše Euronews. Ana Brnabić je za Novosti poručila da SNS ostaje proevropski i da će dokazati da deo kritika počiva na netačnim tvrdnjama.",
+   "body": [
+    "Politička skupština Evropske narodne partije (EPP) odlučila je jednoglasno u utorak u Briselu da suspenduje pridruženo članstvo Srpske napredne stranke na godinu dana. Kako piše Euronews, odluka je doneta posle interne provere koja je trajala više od godinu dana, a kao razlozi se navode bliske veze sa Rusijom i Kinom, pritisak na medije i proteste, sahrana Ratka Mladića uz pomoć države i ponašanje u kampanji pred oktobarske izbore.",
+    "Prema pisanju Euronewsa, SNS može da povrati status ako ispuni sedam uslova, među kojima su temeljna reforma stranke, prekid političkog svrstavanja uz Putina i distanciranje od medija kao što su RT i Sputnik, saradnja u istrazi o Novom Sadu i održavanje predsedničkih izbora bez odlaganja. Pominju se i normalizacija odnosa sa Kosovom i prekid veza sa strankama suprotstavljenim stavovima EPP-a. Suspenzija će biti preispitana za godinu dana.",
+    "Ana Brnabić, međunarodni sekretar SNS-a, rekla je u Briselu, prenose Novosti, da stranka ostaje privržena evropskim integracijama i da prihvata zahteve EPP-a, ali da neki od njih počivaju na pogrešnim pretpostavkama i „neistinitim narativima“ o Vučiću i SNS-u. Prema njenim rečima, prekretnica za EPP bila je Mladićeva sahrana, a pri tom je ukazala na, kako kaže, dvostruke standarde prema Hrvatskoj.",
+    "Brnabić je odbacila i kritike o stanju medijskih sloboda, tvrdeći da u Srbiji nikada nije bilo više medijskog pluralizma nego u poslednjih 14 godina. Na zahtev EPP-a da SNS obezbedi miran prenos vlasti odgovorila je da se on već dogodio, a osvajanje oko 40 odsto glasova na izborima 25. oktobra nazvala je velikim uspehom."
+   ],
+   "en": [
+    "European People's Party suspends SNS for a year; Brnabić: we will prove the criticism rests on falsehoods",
+    "The EPP political assembly unanimously suspended the SNS's associate membership for 12 months and set seven conditions for its return, including party reform and a break with pro-Russian politics, Euronews reports. Ana Brnabić told Novosti the SNS remains pro-European and will prove that some of the criticism rests on untrue claims.",
+    [
+     "The political assembly of the European People's Party (EPP) decided unanimously in Brussels on Tuesday to suspend the Serbian Progressive Party's associate membership for one year. According to Euronews, the decision followed an internal review lasting more than a year, with the reasons given as close ties to Russia and China, pressure on media and protests, the state-assisted funeral of Ratko Mladić and conduct during the campaign before the October election.",
+     "Euronews reports that the SNS can regain its status if it meets seven conditions, among them a thorough party reform, an end to political alignment with Putin and a distancing from outlets such as RT and Sputnik, cooperation in the Novi Sad investigation and holding the presidential election without delay. Normalising relations with Kosovo and cutting ties with parties opposed to EPP positions are also mentioned. The suspension will be reviewed in a year.",
+     "Ana Brnabić, the SNS international secretary, said in Brussels, as reported by Novosti, that the party remains committed to European integration and accepts the EPP's demands, but that some rest on wrong assumptions and \"untrue narratives\" about Vučić and the SNS. In her view, the turning point for the EPP was Mladić's funeral, and she pointed to what she called double standards towards Croatia.",
+     "Brnabić also rejected criticism of media freedom, arguing that Serbia has never had more media pluralism than in the past 14 years. Responding to the EPP's call for the SNS to ensure a peaceful transfer of power, she said it had already happened, and called winning about 40 percent of the vote in the 25 October election a great success."
+    ]
+   ],
+   "ru": [
+    "Европейская народная партия приостановила членство СНС на год; Брнабич: докажем, что критика основана на неправде",
+    "Политическая ассамблея ЕНП единогласно приостановила ассоциированное членство СНС на 12 месяцев и выдвинула семь условий для возвращения, включая реформу партии и отказ от пророссийской политики, пишет Euronews. Ана Брнабич заявила Novosti, что СНС остаётся проевропейской и докажет, что часть критики основана на неверных утверждениях.",
+    [
+     "Политическая ассамблея Европейской народной партии (ЕНП) во вторник в Брюсселе единогласно решила приостановить ассоциированное членство Сербской прогрессивной партии на один год. Как пишет Euronews, решение принято после внутренней проверки, длившейся более года; в качестве причин названы тесные связи с Россией и Китаем, давление на СМИ и протестующих, похороны Ратко Младича при содействии государства и поведение в кампании перед октябрьскими выборами.",
+     "По данным Euronews, СНС может вернуть статус, если выполнит семь условий, среди которых глубокая реформа партии, отказ от политического союза с Путиным и дистанцирование от RT и Sputnik, сотрудничество в расследовании по Нови-Саду и проведение президентских выборов без отсрочки. Упоминаются также нормализация отношений с Косово и разрыв связей с партиями, противостоящими позициям ЕНП. Решение пересмотрят через год.",
+     "Международный секретарь СНС Ана Брнабич заявила в Брюсселе, как передают Novosti, что партия сохраняет приверженность европейской интеграции и принимает требования ЕНП, но некоторые из них основаны на ошибочных предпосылках и «неправдивых нарративах» о Вучиче и СНС. По её словам, поворотным моментом для ЕНП стали похороны Младича; она также указала на, как она выразилась, двойные стандарты в отношении Хорватии.",
+     "Брнабич отвергла и критику положения со свободой СМИ, утверждая, что медийного плюрализма в Сербии никогда не было больше, чем за последние 14 лет. На призыв ЕНП обеспечить мирную передачу власти она ответила, что та уже состоялась, а около 40 процентов голосов на выборах 25 октября назвала большим успехом."
+    ]
+   ]
+  },
+  {
+   "id": "pol-rik-nestorovic-tuzilastvo",
+   "sec": "pol",
+   "place": "Srbija",
+   "tag": [
+    "Izbori",
+    "Elections",
+    "Выборы"
+   ],
+   "d": "2026-12-08",
+   "src": [
+    [
+     "Novosti",
+     "https://www.novosti.rs/vesti/politika/1678906/rik-oglasio-povodom-kandidature-nestorovica-vise-polovine-potpisa-nevazece-dat-rok-48-sati"
+    ],
+    [
+     "Radio Slobodna Evropa",
+     "https://www.slobodnaevropa.org/a/srbija-predsednicki-izbori-kandidati/33914766.html"
+    ]
+   ],
+   "title": "RIK: više od polovine potpisa za Nestorovića nevažeće, tužilaštvo će biti obavešteno o overama u Vlasotincu",
+   "summary": "Republička izborna komisija utvrdila je da je od 8.251 potpisa podrške Branimiru Nestoroviću pravno valjano 4.877, pa predlagač u roku od 48 sati mora da dostavi još najmanje 5.123 overene izjave. RIK je jednoglasno odlučio da obavesti tužilaštvo o nepravilnostima pri overi potpisa u Vlasotincu, prenose Novosti.",
+   "body": [
+    "Republička izborna komisija je na večernjoj sednici u utorak razmatrala kandidaturu Branimira Nestorovića za predsednika Srbije. Kako prenose Novosti, predlagač je podneo 8.251 potpis, a RIK je kao pravno valjane prihvatio 4.877, što znači da je više od polovine odbačeno.",
+    "Predlagaču je dat rok od 48 sati da dostavi još najmanje 5.123 overene izjave birača, overene zaključno sa 6. decembrom, kao i pismenu saglasnost pokreta „Mi – snaga naroda“ za korišćenje njegovog imena u nazivu grupe građana. Prema pisanju Novosti, 3.943 potpisa overila je opštinska uprava u Vlasotincu, a većina potpisnika navodno živi u Beogradu.",
+    "Izvestiteljka Marija Jovanović rekla je da su članovi komisije posumnjali u autentičnost potpisa, pa je RIK uputio dopis načelniku opštinske uprave u Vlasotincu. Na predlog člana Tanasija Marinkovića komisija je jednoglasno odlučila da o nepravilnostima obavesti javno tužilaštvo, što je Sofija Mandić pohvalila kao dobru praksu. Stav Nestorovića i njegovog tima u tekstu nije objavljen.",
+    "Do sada su proglašene kandidature Radomira Saičića i Ivice Dačića, kao i Bogoljuba Karića, dok je Zorani Mihajlović ranije naloženo da dopuni potpise. Žreb za redosled na glasačkom listiću treba da bude održan do 11. decembra, a izbori su 27. decembra."
+   ],
+   "en": [
+    "Electoral commission: over half of Nestorović's signatures invalid, prosecutors to be told about certifications in Vlasotince",
+    "The Republic Electoral Commission found that 4,877 of the 8,251 signatures backing Branimir Nestorović are legally valid, giving his nominator 48 hours to submit at least 5,123 more certified statements. The commission voted unanimously to inform prosecutors of irregularities in certifying signatures in Vlasotince, Novosti reports.",
+    [
+     "At an evening session on Tuesday, the Republic Electoral Commission (RIK) reviewed Branimir Nestorović's presidential candidacy. According to Novosti, his nominator submitted 8,251 signatures, of which the RIK accepted 4,877 as legally valid – meaning more than half were rejected.",
+     "The nominator has 48 hours to submit at least 5,123 more voter statements certified no later than 6 December, as well as written consent from the movement \"We – Strength of the People\" to use its name in the citizens' group's title. Novosti reports that 3,943 signatures were certified by the municipal administration in Vlasotince, and that most of the signatories reportedly live in Belgrade.",
+     "Rapporteur Marija Jovanović said commission members doubted the signatures' authenticity, and the RIK wrote to the head of the Vlasotince municipal administration. On a proposal by member Tanasije Marinković, the commission voted unanimously to inform the public prosecutor of the irregularities, which Sofija Mandić praised as good practice. No response from Nestorović or his team was published.",
+     "So far the candidacies of Radomir Saičić, Ivica Dačić and Bogoljub Karić have been confirmed, while Zorana Mihajlović was earlier told to top up her signatures. The draw for the order on the ballot is due by 11 December, and the election is on 27 December."
+    ]
+   ],
+   "ru": [
+    "РИК: более половины подписей за Несторовича недействительны, о заверениях во Власотинце сообщат прокуратуре",
+    "Республиканская избирательная комиссия признала действительными 4877 из 8251 подписи в поддержку Бранимира Несторовича; у выдвиженца есть 48 часов, чтобы представить ещё не менее 5123 заверенных заявлений. РИК единогласно решила сообщить прокуратуре о нарушениях при заверении подписей во Власотинце, передают Novosti.",
+    [
+     "На вечернем заседании во вторник Республиканская избирательная комиссия (РИК) рассмотрела кандидатуру Бранимира Несторовича на пост президента Сербии. Как передают Novosti, выдвиженец представил 8251 подпись, из которых РИК признала юридически действительными 4877, то есть более половины отклонены.",
+     "Выдвиженцу дано 48 часов, чтобы представить ещё не менее 5123 заявлений избирателей, заверенных не позднее 6 декабря, а также письменное согласие движения «Мы — сила народа» на использование его названия в имени группы граждан. По данным Novosti, 3943 подписи заверила администрация общины Власотинце, причём большинство подписантов, по имеющимся сведениям, живут в Белграде.",
+     "Докладчик Мария Йованович сказала, что у членов комиссии возникли сомнения в подлинности подписей, и РИК направила письмо главе администрации Власотинце. По предложению члена комиссии Танасие Маринковича РИК единогласно решила уведомить прокуратуру о нарушениях, что София Мандич назвала хорошей практикой. Позиция Несторовича и его команды не приводится.",
+     "Пока зарегистрированы кандидатуры Радомира Саичича, Ивицы Дачича и Боголюба Карича, а Зоране Михайлович ранее поручили дополнить подписи. Жеребьёвка порядка в бюллетене должна пройти до 11 декабря, выборы — 27 декабря."
+    ]
+   ]
+  },
+  {
+   "id": "e-eps-nis-acimovic",
+   "sec": "eko",
+   "place": "Srbija",
+   "tag": [
+    "Energetika",
+    "Energy",
+    "Энергетика"
+   ],
+   "d": "2026-12-08",
+   "fig": [
+    "56%",
+    "56%",
+    "56%"
+   ],
+   "figLabel": [
+    "ruski udeo u NIS-u",
+    "Russian stake in NIS",
+    "российская доля в NIS"
+   ],
+   "src": [
+    [
+     "Danas",
+     "https://www.danas.rs/vesti/ekonomija/profesor-acimovic-zahtev-eps-a-za-naknadu-stete-neopravdan-srbija-treba-da-otkupi-ruski-udeo-u-nis-u/"
+    ]
+   ],
+   "title": "Profesor Aćimović: zahtev EPS-a za naknadu štete neopravdan, Srbija treba da otkupi ruski udeo u NIS-u",
+   "summary": "Profesor Ekonomskog fakulteta Slobodan Aćimović ocenio je za RTS, prenosi Danas, da EPS-ov zahtev Vladi za naknadu gubitaka zbog ograničenih cena struje nije opravdan i da bi Srbija trebalo da iskoristi pravo preče kupovine 56 odsto NIS-a. Licenca NIS-u ističe 11. decembra, a ugovor o ruskom gasu 31. decembra.",
+   "body": [
+    "Elektroprivreda Srbije podnela je Vladi u tehničkom mandatu zahtev za naknadu štete zbog gubitaka nastalih ograničavanjem cena struje u prenosu i distribuciji od januara 2025. do septembra 2026. Profesor Ekonomskog fakulteta u Beogradu Slobodan Aćimović ocenio je u razgovoru za RTS, koji prenosi Danas, da je zahtev neopravdan, jer je rukovodstvo EPS-a unapred znalo kako se cene formiraju i zašto se kontrolišu.",
+    "Prema njegovim rečima, suša je umanjila proizvodnju hidroelektrana, ali su problemi EPS-a dublji i potiču od višegodišnjeg nedovoljnog ulaganja. Aćimović je, pozivajući se na profesora Banjca, naveo da je proizvodnja struje u Srbiji za 14 godina pala oko deset odsto, dok je potrošnja porasla za isto toliko, pa zemlji treba detaljna analiza poslovanja EPS-a i dugoročna strategija.",
+    "Govoreći o NIS-u, u kojem ruska strana ima 56 odsto, Aćimović smatra da Srbija treba da iskoristi pravo preče kupovine i to što pre saopšti ruskim partnerima. On očekuje da licenca NIS-u, koja ističe 11. decembra, bude produžena, i procenjuje da SAD i EU verovatno ne bi bile protiv otkupa. Pitanje vlasništva nad NIS-om, prema njegovom mišljenju, treba rešavati zajedno sa ugovorom o gasu, koji ističe 31. decembra."
+   ],
+   "en": [
+    "Professor Aćimović: EPS damages claim unjustified, Serbia should buy out Russia's stake in NIS",
+    "Economics professor Slobodan Aćimović told RTS, as reported by Danas, that EPS's claim against the government for losses from capped electricity prices is unjustified and that Serbia should use its pre-emption right on the 56 percent stake in NIS. NIS's licence expires on 11 December and the Russian gas contract on 31 December.",
+    [
+     "State power utility EPS has filed a claim with the caretaker government for losses caused by capped transmission and distribution prices from January 2025 to September 2026. Slobodan Aćimović, a professor at Belgrade's Faculty of Economics, told RTS, in remarks reported by Danas, that the claim is unjustified because EPS management knew in advance how prices were set and why they were controlled.",
+     "In his words, drought cut hydropower output, but EPS's problems run deeper and stem from years of under-investment. Citing Professor Banjac, Aćimović said Serbia's electricity production has fallen by about ten percent over 14 years while consumption has risen by as much, so the country needs a detailed analysis of EPS's business and a long-term strategy.",
+     "On NIS, in which the Russian side holds 56 percent, Aćimović believes Serbia should exercise its pre-emption right and tell its Russian partners soon. He expects the NIS licence, which expires on 11 December, to be extended, and thinks the US and EU would probably not oppose a buyout. In his view, NIS ownership should be settled together with the gas contract, which expires on 31 December."
+    ]
+   ],
+   "ru": [
+    "Профессор Ачимович: иск EPS о возмещении ущерба необоснован, Сербии стоит выкупить российскую долю в NIS",
+    "Профессор экономического факультета Слободан Ачимович заявил RTS (передаёт Danas), что требование EPS к правительству компенсировать потери от ограничения цен на электроэнергию необоснованно и что Сербии следует воспользоваться преимущественным правом на 56 процентов NIS. Лицензия NIS истекает 11 декабря, контракт на российский газ — 31 декабря.",
+    [
+     "Электроэнергетическая компания EPS подала правительству, работающему в техническом мандате, требование о возмещении ущерба от ограничения цен на передачу и распределение электроэнергии с января 2025 по сентябрь 2026 года. Профессор экономического факультета Белградского университета Слободан Ачимович в интервью RTS, которое приводит Danas, назвал требование необоснованным, поскольку руководство EPS заранее знало, как формируются цены и почему они контролируются.",
+     "По его словам, засуха снизила выработку ГЭС, но проблемы EPS глубже и вызваны многолетним недоинвестированием. Ссылаясь на профессора Баньца, Ачимович сказал, что за 14 лет производство электроэнергии в Сербии упало примерно на десять процентов, а потребление выросло на столько же, поэтому стране нужен детальный анализ работы EPS и долгосрочная стратегия.",
+     "Говоря о NIS, где российской стороне принадлежит 56 процентов, Ачимович считает, что Сербии следует воспользоваться преимущественным правом покупки и как можно скорее сообщить об этом российским партнёрам. Он ожидает продления лицензии NIS, истекающей 11 декабря, и полагает, что США и ЕС, вероятно, не будут возражать против выкупа. Вопрос собственности NIS, по его мнению, нужно решать вместе с газовым контрактом, истекающим 31 декабря."
     ]
    ]
   },
@@ -182,216 +613,148 @@
    ]
   },
   {
-   "id": "kg-ukc-196-povreda-led",
-   "sec": "kg",
-   "place": "Kragujevac",
+   "id": "e-konvergencija-43-godine",
+   "sec": "eko",
+   "place": "Srbija",
    "tag": [
-    "Zdravlje",
-    "Health",
-    "Здоровье"
+    "Standard",
+    "Living standards",
+    "Уровень жизни"
    ],
    "d": "2026-12-07",
+   "fig": [
+    "67%",
+    "67%",
+    "67%"
+   ],
+   "figLabel": [
+    "životni standard u odnosu na EU",
+    "living standard vs EU average",
+    "уровень жизни от среднего по ЕС"
+   ],
    "src": [
     [
-     "Glas Šumadije",
-     "https://www.glassumadije.rs/na-poledici-se-za-vikend-povredilo-196-ljudi-deset-ih-je-hitno-operisano/"
+     "Danas (Beta)",
+     "https://www.danas.rs/svet/izvestaj-eu-zapadni-balkan-konvergencija/"
     ]
    ],
-   "title": "Na poledici se za vikend povredilo 196 ljudi, desetoro hitno operisano u UKC Kragujevac",
-   "summary": "Na Klinici za ortopediju i traumatologiju UKC Kragujevac od petka ujutru do ponedeljka ujutru pregledano je 196 ljudi koji su pali na ledu, piše Glas Šumadije. Dvadeset troje je zadržano na lečenju, a desetoro je moralo hitno na operaciju.",
+   "title": "Srbiji potrebne 43 godine da dostigne prosek EU, najbolja u regionu po infrastrukturi",
+   "summary": "Prema platformi converge2.eu, životni standard u Srbiji iznosi 67 odsto proseka EU, a uz dosadašnji tempo dostizanje proseka trajalo bi 43 godine, piše Danas prenoseći Betu. Najbolji rezultat Srbija ima u digitalizaciji, a najslabiji u oblasti životne sredine.",
    "body": [
-    "Ledena kiša i poledica tokom vikenda donele su kragujevačkoj ortopediji neuobičajeno mnogo posla. Kako piše Glas Šumadije, lekari Klinike za ortopediju i traumatologiju Univerzitetskog kliničkog centra Kragujevac pregledali su od petka ujutru do ponedeljka ujutru 196 osoba, i sve su se povredile pri padu na zaleđenim površinama.",
-    "Od tog broja 23 pacijenta zadržana su na bolničkom lečenju, a desetoro je hitno operisano. U urgentnoj ortopedskoj ambulanti bilo je oko 60 odsto više pregleda i intervencija nego inače, a najviše pacijenata javilo se u nedelju. Najčešće su bile povrede ručnog zgloba.",
-    "Isti list navodi da istog dana u seoskim područjima nisu radile ambulante niti su obavljane patronažne posete. Lekari i gradske službe savetuju građanima da se zbog poledice kreću oprezno i da izbegavaju nepotrebne izlaske dok se temperature ne podignu iznad nule."
+    "Srbija je po ukupnom životnom standardu na 67 odsto proseka Evropske unije i, ako se nastave trendovi iz poslednjih pet godina, trebalo bi joj 43 godine da dostigne evropski prosek u ekonomskom, socijalnom i institucionalnom smislu. Te podatke regionalne platforme converge2.eu prenosi Danas, pozivajući se na agenciju Beta.",
+    "Prema istim podacima, Srbija je u 2025. godini zaostatak smanjila za pola procentnog poena. Najbliža je EU u digitalizaciji, gde dostiže 99 odsto proseka, dok je najdalje u oblasti životne sredine, sa 38 odsto. U ekonomiji je na 56 odsto proseka EU.",
+    "U infrastrukturi Srbija sa 45 odsto proseka predvodi Zapadni Balkan, dok je Albanija na dnu sa 34 odsto, navodi se u godišnjem izveštaju o konvergenciji regiona koji su krajem novembra predstavili Bečki institut za međunarodne ekonomske studije (wiiw) i Tink Europe. Po životnom standardu ispred Srbije je Crna Gora sa 69 odsto, kojoj bi do proseka trebalo 32 godine, dok bi Bosni i Hercegovini trebalo 59 godina."
    ],
    "en": [
-    "196 people hurt on the ice over the weekend, ten needed emergency surgery at Kragujevac clinical centre",
-    "From Friday morning to Monday morning the orthopaedics and traumatology clinic at Kragujevac's University Clinical Centre examined 196 people who had fallen on ice, Glas Šumadije reports. Twenty-three were admitted and ten needed emergency surgery.",
+    "Serbia would need 43 years to reach the EU average, leads the region on infrastructure",
+    "According to the converge2.eu platform, Serbia's living standard is 67 percent of the EU average, and at the current pace catching up would take 43 years, Danas reports citing Beta. Serbia scores best on digitalisation and worst on the environment.",
     [
-     "Freezing rain and ice over the weekend brought Kragujevac's orthopaedic department an unusually heavy workload. According to Glas Šumadije, doctors at the University Clinical Centre's Clinic for Orthopaedics and Traumatology examined 196 people between Friday morning and Monday morning, all injured by falling on icy surfaces.",
-     "Of these, 23 patients were admitted for hospital treatment and ten underwent emergency surgery. The emergency orthopaedic clinic carried out about 60 percent more examinations and procedures than usual, with most patients arriving on Sunday. Wrist injuries were the most common.",
-     "The paper adds that on the same day village clinics were closed and home nursing visits were suspended. Doctors and city services advise people to move carefully on the ice and avoid unnecessary trips until temperatures rise above freezing."
+     "Serbia's overall living standard stands at 67 percent of the European Union average, and if the trends of the past five years continue it would need 43 years to reach the EU average in economic, social and institutional terms. Danas reports these figures from the regional platform converge2.eu, citing the Beta agency.",
+     "According to the same data, Serbia narrowed the gap by half a percentage point in 2025. It comes closest to the EU in digitalisation, at 99 percent of the average, and is furthest behind on the environment, at 38 percent. On the economy it stands at 56 percent of the EU average.",
+     "On infrastructure Serbia leads the Western Balkans at 45 percent of the average, with Albania last at 34 percent, according to the annual regional convergence report presented in late November by the Vienna Institute for International Economic Studies (wiiw) and Tink Europe. On living standards Montenegro is ahead of Serbia at 69 percent and would need 32 years to catch up, while Bosnia and Herzegovina would need 59."
     ]
    ],
    "ru": [
-    "За выходные на гололёде травмировались 196 человек, десятерых срочно прооперировали в КЦ Крагуеваца",
-    "С утра пятницы до утра понедельника в клинике ортопедии и травматологии Университетского клинического центра Крагуеваца осмотрели 196 человек, упавших на льду, пишет Glas Šumadije. 23 госпитализированы, десятерых пришлось срочно оперировать.",
+    "Сербии нужно 43 года, чтобы догнать средний уровень ЕС; по инфраструктуре она лидирует в регионе",
+    "По данным платформы converge2.eu, уровень жизни в Сербии составляет 67 процентов от среднего по ЕС, и при нынешних темпах на сближение уйдёт 43 года, пишет Danas со ссылкой на Beta. Лучший показатель — цифровизация, худший — экология.",
     [
-     "Ледяной дождь и гололёд в выходные прибавили крагуевацкой ортопедии необычно много работы. Как пишет Glas Šumadije, врачи клиники ортопедии и травматологии Университетского клинического центра Крагуеваца с утра пятницы до утра понедельника осмотрели 196 человек, и все они пострадали, упав на обледеневших поверхностях.",
-     "Из них 23 пациента оставлены на стационарном лечении, десятерых срочно прооперировали. В неотложном ортопедическом кабинете осмотров и вмешательств было примерно на 60 процентов больше обычного, больше всего пациентов обратилось в воскресенье. Чаще всего встречались травмы запястья.",
-     "Газета добавляет, что в тот же день в сёлах не работали амбулатории и не проводились патронажные визиты. Врачи и городские службы советуют передвигаться осторожно и не выходить без необходимости, пока температура не поднимется выше нуля."
+     "Общий уровень жизни в Сербии составляет 67 процентов от среднего по Европейскому союзу, и если сохранятся тенденции последних пяти лет, ей понадобится 43 года, чтобы достичь среднего уровня ЕС в экономическом, социальном и институциональном плане. Эти данные региональной платформы converge2.eu приводит Danas со ссылкой на агентство Beta.",
+     "По тем же данным, в 2025 году Сербия сократила отставание на полпроцентного пункта. Ближе всего к ЕС она в цифровизации — 99 процентов от среднего, дальше всего — в сфере окружающей среды, 38 процентов. В экономике показатель составляет 56 процентов.",
+     "По инфраструктуре Сербия с 45 процентами лидирует на Западных Балканах, а Албания замыкает список с 34 процентами, говорится в ежегодном докладе о конвергенции региона, представленном в конце ноября Венским институтом международных экономических исследований (wiiw) и Tink Europe. По уровню жизни Сербию опережает Черногория с 69 процентами — ей до среднего уровня 32 года, а Боснии и Герцеговине — 59 лет."
     ]
    ]
   },
   {
-   "id": "kg-27-autobuskih-linija",
-   "sec": "kg",
-   "place": "Kragujevac",
+   "id": "e-prijava-mali-sitax",
+   "sec": "eko",
+   "place": "Srbija",
    "tag": [
-    "Saobraćaj",
-    "Transport",
-    "Транспорт"
+    "Porezi",
+    "Taxes",
+    "Налоги"
    ],
    "d": "2026-12-07",
+   "fig": [
+    "63 mil. €",
+    "€63m",
+    "63 млн €"
+   ],
+   "figLabel": [
+    "navodna šteta prema prijavi",
+    "alleged damage in complaint",
+    "ущерб по версии заявителя"
+   ],
    "src": [
     [
-     "Glas Šumadije (preko Naslovi.net)",
-     "https://naslovi.net/2026-12-07/glas-sumadije/u-kragujevcu-zbog-poledice-izmenjeno-27-autobuskih-linija/42706129"
+     "Danas (Nova.rs)",
+     "https://www.danas.rs/vesti/ekonomija/podneta-krivicna-prijava-jtok-u-protiv-sinise-malog-zbog-sete-nanete-drzavi-u-visini-od-63-miliona-evra/"
     ]
    ],
-   "title": "Zbog poledice izmenjene trase 27 autobuskih linija u Kragujevcu",
-   "summary": "Zbog otežanih uslova na putevima izmenjen je režim na 27 linija gradskog i prigradskog prevoza u Kragujevcu, piše Glas Šumadije. Više linija ne ide do krajnje stanice, pa autobus na liniji 1 saobraća samo do Korman, a na liniji 6 do crkve u Grošnici.",
+   "title": "Bivši glavni poreski inspektor podneo krivičnu prijavu protiv Siniše Malog zbog novog poreskog softvera",
+   "summary": "Penzionisani glavni poreski inspektor Duško Vuksanović prijavio je Tužilaštvu za organizovani kriminal odlazećeg ministra finansija Sinišu Malog i dvoje čelnika Poreske uprave, tvrdeći da je ugovorom o američkom sistemu SiTax državi naneta šteta od 63 miliona evra, piše Danas prenoseći Nova.rs. Prijavljeni se u tekstu ne oglašavaju.",
    "body": [
-    "Poledica je u ponedeljak promenila i javni prevoz u Kragujevcu. Prema pisanju Glasa Šumadije, zbog teških uslova na putevima izmenjen je režim saobraćaja na čak 27 autobuskih linija, uglavnom prigradskih, koje ne mogu bezbedno da stignu do krajnjih stanica.",
-    "Tako linija 1 (Goločelo – Botunje) saobraća samo do Korman, linija 3 (Bresnica – Denino brdo) do crkve u Bresnici, a linija 5 (Vinogradi – Male Pčelice) od doma u Malim Pčelicama do škole „Sveti Sava“. Autobusi linije 6 (Kvantaš – Grošnica) idu do crkve u Grošnici, linije 8 do trafostanice u Ilićevu, dok linija 9 (Ćiftina ćuprija – Cvetojevac) ne ide do kraja trase.",
-    "Na istoj stranici navodi se da su glavni gradski putevi prohodni, ali se pešacima savetuje oprez, i da je zimska služba do tada potrošila oko 70 tona soli i 100 tona rizle. Putnicima se preporučuje da pre polaska provere da li njihova linija saobraća punom trasom."
+    "Duško Vuksanović, penzionisani glavni poreski inspektor, podneo je Tužilaštvu za organizovani kriminal krivičnu prijavu protiv odlazećeg ministra finansija Siniše Malog, direktorke Poreske uprave Dragane Marković i pomoćnika direktora za transformaciju Rada Ševića. Kako piše Danas, prenoseći Nova.rs, prijava se odnosi na projekat modernizacije Poreske uprave i ugovor potpisan u januaru 2026. sa američkom firmom Fast Enterprises za sistem „SiTax“.",
+    "Prema navodima iz prijave, projekat je od 2023. pripreman netransparentno, iako Srbija već ima domaći sistem koji je, kako tvrdi podnosilac, i do deset puta jeftiniji za razvoj i održavanje. Vuksanović procenjuje štetu na 63 miliona evra, a ukupne troškove, sa licencama i održavanjem, na više od 100 miliona. On tvrdi i da je zaposlenima vršen pritisak da nepotpuno testiranje prve faze proglase uspešnim kako bi sistem počeo da radi 15. januara 2027.",
+    "U prijavi se dalje navodi da strani izvođač već ima pristup poreskoj bazi bez bezbednosnih provera i procene uticaja na zaštitu podataka, uz upozorenje da bi američki CLOUD Act mogao da omogući pristup podacima o gotovo svim zaposlenima i firmama u Srbiji. Reč je o tvrdnjama podnosioca prijave koje nisu utvrđene; reakcija Malog, Marković i Ševića u tekstu nije objavljena."
    ],
    "en": [
-    "Ice forces route changes on 27 Kragujevac bus lines",
-    "Because of difficult road conditions, 27 urban and suburban bus lines in Kragujevac are running on changed routes, Glas Šumadije reports. Several lines stop short of their terminus: line 1 runs only to Korman and line 6 to the church in Grošnica.",
+    "Former chief tax inspector files criminal complaint against Siniša Mali over new tax software",
+    "Retired chief tax inspector Duško Vuksanović has reported outgoing finance minister Siniša Mali and two Tax Administration officials to the organised-crime prosecutors, claiming the contract for the US SiTax system cost the state €63 million, Danas reports citing Nova.rs. Those named have not commented in the report.",
     [
-     "The ice also changed public transport in Kragujevac on Monday. According to Glas Šumadije, 27 bus lines, mostly suburban ones that cannot safely reach their terminus, are running on altered routes because of the difficult road conditions.",
-     "Line 1 (Goločelo – Botunje) runs only as far as Korman, line 3 (Bresnica – Denino Brdo) to the church in Bresnica, and line 5 (Vinogradi – Male Pčelice) from the community hall in Male Pčelice to the Sveti Sava school. Line 6 (Kvantaš – Grošnica) buses turn at the church in Grošnica, line 8 at the substation in Ilićevo, and line 9 (Ćiftina Ćuprija – Cvetojevac) does not run the full route.",
-     "The same page says the main city roads are passable but pedestrians should take care, and that winter crews had by then used about 70 tonnes of salt and 100 tonnes of grit. Passengers are advised to check before setting off whether their line is running its full route."
+     "Duško Vuksanović, a retired chief tax inspector, has filed a criminal complaint with the Prosecutor's Office for Organised Crime against outgoing finance minister Siniša Mali, Tax Administration director Dragana Marković and assistant director for transformation Rade Šević. Danas, citing Nova.rs, reports that the complaint concerns the tax administration modernisation project and a contract signed in January 2026 with the US firm Fast Enterprises for the \"SiTax\" system.",
+     "According to the complaint, the project was prepared non-transparently from 2023, even though Serbia already has a domestic system which, the complainant says, is up to ten times cheaper to develop and maintain. Vuksanović puts the damage at €63 million and the total cost, including licences and maintenance, at over €100 million. He also claims staff were pressured to certify incomplete first-phase testing as successful so the system could go live on 15 January 2027.",
+     "The complaint further alleges that the foreign contractor already has access to the tax database without security checks or a data-protection impact assessment, warning that the US CLOUD Act could give access to data on nearly all workers and companies in Serbia. These are the complainant's allegations and have not been established; no response from Mali, Marković or Šević was published."
     ]
    ],
    "ru": [
-    "Из-за гололёда изменены маршруты 27 автобусных линий в Крагуеваце",
-    "Из-за сложной обстановки на дорогах изменён режим движения на 27 городских и пригородных автобусных линиях Крагуеваца, пишет Glas Šumadije. Несколько линий не доходят до конечной: автобус № 1 идёт только до Кормана, № 6 — до церкви в Грошнице.",
+    "Бывший главный налоговый инспектор подал уголовное заявление на Синишу Малого из-за нового налогового ПО",
+    "Вышедший на пенсию главный налоговый инспектор Душко Вуксанович обратился в прокуратуру по оргпреступности с заявлением на уходящего министра финансов Синишу Малого и двух руководителей Налоговой службы, утверждая, что контракт на американскую систему SiTax нанёс государству ущерб в 63 млн евро, пишет Danas со ссылкой на Nova.rs. Комментариев упомянутых лиц нет.",
     [
-     "Гололёд в понедельник изменил и работу общественного транспорта Крагуеваца. Как пишет Glas Šumadije, из-за тяжёлых дорожных условий изменён режим движения на 27 автобусных линиях, в основном пригородных, которые не могут безопасно доехать до конечных остановок.",
-     "Так, линия 1 (Голочело – Ботунье) ходит только до Кормана, линия 3 (Бресница – Денино-Брдо) — до церкви в Бреснице, линия 5 (Виногради – Мале-Пчелице) — от дома культуры в Мале-Пчелице до школы «Святой Савва». Автобусы линии 6 (Кванташ – Грошница) идут до церкви в Грошнице, линии 8 — до трансформаторной подстанции в Иличеве, а линия 9 (Чифтина-Чуприя – Цветоевац) не проходит весь маршрут.",
-     "На той же странице сообщается, что главные городские дороги проходимы, но пешеходам советуют быть осторожными, а зимняя служба к тому времени израсходовала около 70 тонн соли и 100 тонн щебня. Пассажирам рекомендуют перед поездкой уточнить, идёт ли их линия по полному маршруту."
+     "Душко Вуксанович, главный налоговый инспектор в отставке, подал в Прокуратуру по организованной преступности уголовное заявление на уходящего министра финансов Синишу Малого, директора Налоговой службы Драгану Маркович и помощника директора по трансформации Раде Шевича. Как пишет Danas со ссылкой на Nova.rs, заявление касается проекта модернизации Налоговой службы и контракта, подписанного в январе 2026 года с американской компанией Fast Enterprises на систему SiTax.",
+     "Согласно заявлению, проект с 2023 года готовился непрозрачно, хотя в Сербии уже есть отечественная система, которая, по словам заявителя, до десяти раз дешевле в разработке и обслуживании. Вуксанович оценивает ущерб в 63 млн евро, а общие расходы с лицензиями и обслуживанием — более чем в 100 млн. Он также утверждает, что на сотрудников давили, чтобы неполное тестирование первой фазы признали успешным и система заработала 15 января 2027 года.",
+     "В заявлении также говорится, что иностранный подрядчик уже имеет доступ к налоговой базе без проверок безопасности и оценки влияния на защиту данных, а американский CLOUD Act может открыть доступ к данным почти всех работников и компаний Сербии. Это утверждения заявителя, они не установлены; реакция Малого, Маркович и Шевича не опубликована."
     ]
    ]
   },
   {
-   "id": "kg-forum-skola-esdnevnik",
-   "sec": "kg",
-   "place": "Kragujevac",
+   "id": "srb-optuznica-dronovi-eksploziv",
+   "sec": "srb",
+   "place": "Subotica",
    "tag": [
-    "Obrazovanje",
-    "Education",
-    "Образование"
+    "Pravosuđe",
+    "Judiciary",
+    "Правосудие"
    ],
    "d": "2026-12-07",
    "src": [
     [
-     "Glas Šumadije (preko Naslovi.net)",
-     "https://naslovi.net/2026-12-07/glas-sumadije/forum-kragujevackih-skola-trazi-da-se-objavi-gde-se-fizicki-nalaze-serveri-esdnevnika/42707119"
+     "Radio Slobodna Evropa",
+     "https://www.slobodnaevropa.org/a/srbija-rusija-dronovi-eksploziv-optuznica/33914903.html"
     ]
    ],
-   "title": "Forum kragujevačkih škola traži da se objavi gde se fizički nalaze serveri esDnevnika",
-   "summary": "Forum kragujevačkih škola zatražio je od Ministarstva prosvete da javno saopšti gde se nalaze serveri sa podacima esDnevnika, ko upravlja tom infrastrukturom i ko ima pristup podacima, piše Glas Šumadije. Povod je višednevna nedostupnost sistema i uvođenje obavezne prijave elektronskom identifikacijom.",
+   "title": "Subotičko tužilaštvo optužilo sedmoro za prevoz eksploziva i borbenih dronova iz Rusije ka EU",
+   "summary": "Više javno tužilaštvo u Subotici podiglo je optužnicu protiv sedam osoba za koje se sumnja da su od decembra 2025. do oktobra 2026. organizovale prevoz eksploziva i FPV dronova iz Rusije preko Srbije u zemlje EU, piše Radio Slobodna Evropa. Tužilaštvo traži produženje pritvora za šestoro i pritvor za još jednu osobu.",
    "body": [
-    "Forum kragujevačkih škola uputio je Ministarstvu prosvete pitanja o elektronskom dnevniku, prenosi Glas Šumadije. Forum traži da ministarstvo javno kaže gde se fizički nalaze serveri na kojima su podaci esDnevnika, ko upravlja tom infrastrukturom i ko sve može da pristupi podacima.",
-    "Prosvetari pitaju i da li se podacima pristupa iz inostranstva, a ako je tako, traže da se objasni na kom pravnom osnovu i uz koje zaštitne mere. Prema pisanju lista, esDnevnik je nekoliko dana bio nedostupan, a zatim je od 7. decembra uvedena obavezna prijava preko elektronske identifikacije.",
-    "Nastavnici su, kako navodi Glas Šumadije, dobili i novu obavezu da za službeni sistem koriste sopstvene telefone. Odgovor ministarstva u trenutku objavljivanja teksta nije bio poznat."
+    "Više javno tužilaštvo u Subotici saopštilo je 7. decembra da je podiglo optužnicu protiv sedam osoba zbog nedozvoljene proizvodnje, držanja, nošenja i prometa oružja i eksplozivnih materija. Kako piše Radio Slobodna Evropa, tužilaštvo smatra da su osumnjičeni od decembra 2025. do oktobra 2026. organizovali nabavku, skladištenje i prevoz eksploziva i borbenih FPV dronova iz Rusije preko Srbije u zemlje Evropske unije.",
+    "Među optuženima su Danilo B. i Slobodan Đ., uhapšeni u junu, koje je deo nemačkih medija nazvao „jednokratnim agentima“ ruske službe. Danilo B. se tereti i za falsifikovanje isprava i organizovanje kriminalne grupe, ostalih petoro za pripadništvo grupi, a Slobodan Đ. i za posedovanje narkotika. Istraga je počela 10. juna uz učešće Vojne policije i Vojnobezbednosne agencije.",
+    "RSE podseća da su u aprilu kod Kanjiže pronađena dva ranca sa oko četiri kilograma materije za koju se sumnja da je plastični eksploziv, kao i da je jedan muškarac u septembru osuđen na godinu dana kućnog zatvora jer je za 500 evra pristao da preveze dron sa eksplozivnim napravama. Tužilaštvo traži produženje pritvora za šestoro optuženih i određivanje pritvora za jednu osobu koja je na slobodi; datum suđenja nije poznat."
    ],
    "en": [
-    "Kragujevac schools' forum asks where the esDnevnik e-register servers physically are",
-    "The Forum of Kragujevac schools has asked the Ministry of Education to say publicly where the servers holding esDnevnik data are located, who runs that infrastructure and who can access the data, Glas Šumadije reports. The request follows several days of outage and the introduction of mandatory e-ID login.",
+    "Subotica prosecutors indict seven over transporting explosives and combat drones from Russia towards the EU",
+    "The Higher Public Prosecutor's Office in Subotica has indicted seven people suspected of organising the transport of explosives and FPV drones from Russia through Serbia to EU countries between December 2025 and October 2026, Radio Free Europe reports. Prosecutors want detention extended for six and ordered for one more.",
     [
-     "The Forum of Kragujevac schools has put questions about the electronic class register to the Ministry of Education, Glas Šumadije reports. The forum wants the ministry to state publicly where the servers holding esDnevnik data physically are, who runs that infrastructure and who can access the data.",
-     "The teachers also ask whether the data is accessed from abroad and, if so, want the legal basis and safeguards explained. According to the paper, esDnevnik was unavailable for several days, after which mandatory login via electronic identification was introduced from 7 December.",
-     "Teachers, Glas Šumadije writes, were also given a new obligation to use their own phones for the official system. The ministry's response was not known at the time of publication."
+     "The Higher Public Prosecutor's Office in Subotica announced on 7 December that it had indicted seven people for the illegal manufacture, possession, carrying and trade of weapons and explosives. According to Radio Free Europe, prosecutors believe that between December 2025 and October 2026 the suspects organised the procurement, storage and transport of explosives and combat FPV drones from Russia through Serbia to European Union countries.",
+     "Among the accused are Danilo B. and Slobodan Đ., arrested in June, whom some German media called \"one-time agents\" of Russian intelligence. Danilo B. is also charged with forging documents and organising a criminal group, the other five with membership of the group, and Slobodan Đ. also with drug possession. The investigation began on 10 June with the Military Police and Military Security Agency.",
+     "RFE recalls that in April two backpacks with about four kilograms of suspected plastic explosive were found near Kanjiža, and that in September a man was sentenced to a year of house arrest for agreeing to transport a drone with explosive devices for €500. Prosecutors are seeking extended detention for six defendants and detention for one person currently free; no trial date has been set."
     ]
    ],
    "ru": [
-    "Форум крагуевацких школ требует раскрыть, где физически находятся серверы электронного дневника",
-    "Форум крагуевацких школ попросил министерство просвещения публично сообщить, где находятся серверы с данными esDnevnik, кто управляет этой инфраструктурой и у кого есть доступ к данным, пишет Glas Šumadije. Поводом стали многодневный сбой системы и введение обязательного входа через электронную идентификацию.",
+    "Прокуратура Суботицы обвинила семерых в перевозке взрывчатки и боевых дронов из России в ЕС",
+    "Высшая прокуратура Суботицы предъявила обвинение семерым, подозреваемым в организации перевозки взрывчатки и FPV-дронов из России через Сербию в страны ЕС с декабря 2025 по октябрь 2026 года, пишет Радио Свобода. Прокуратура просит продлить арест шестерым и арестовать ещё одного.",
     [
-     "Форум крагуевацких школ направил министерству просвещения вопросы об электронном дневнике, сообщает Glas Šumadije. Форум хочет, чтобы министерство публично сообщило, где физически находятся серверы с данными esDnevnik, кто управляет этой инфраструктурой и кто может получить доступ к данным.",
-     "Педагоги спрашивают также, есть ли доступ к данным из-за рубежа, и если да — просят объяснить правовую основу и меры защиты. По данным газеты, esDnevnik несколько дней был недоступен, после чего с 7 декабря ввели обязательный вход через электронную идентификацию.",
-     "Как пишет Glas Šumadije, учителям вменили и новую обязанность — использовать для официальной системы собственные телефоны. Ответ министерства на момент публикации известен не был."
-    ]
-   ]
-  },
-  {
-   "id": "kg-vaterpolo-radnicki-buducnost",
-   "sec": "kg",
-   "place": "Kragujevac",
-   "tag": [
-    "Sport",
-    "Sport",
-    "Спорт"
-   ],
-   "d": "2026-12-07",
-   "src": [
-    [
-     "Glas Šumadije",
-     "https://www.glassumadije.rs/radnicki-ubedljiv-u-podgorici-za-maksimalan-ucinak/"
-    ],
-    [
-     "RTK",
-     "https://rtk.co.rs/radnicki-ubedljiv-u-podgorici-za-maksimalan-ucinak/"
-    ]
-   ],
-   "title": "Vaterpolisti Radničkog ubedljivi u Podgorici, i posle 16 kola bez poraza",
-   "summary": "Vaterpolisti Radničkog pobedili su u gostima Budućnost sa 22:13 u regionalnoj ligi i zadržali maksimalan učinak posle 16 kola, piše Glas Šumadije. Bio je to duel ekipa koje su nedelju dana ranije osvojile nacionalne kupove.",
-   "body": [
-    "Vaterpolo klub Radnički iz Kragujevca nastavio je seriju bez poraza u regionalnoj ligi. Kako prenose Glas Šumadije i RTK, tim trenera Uroša Stevanovića savladao je u Podgorici domaću Budućnost sa 22:13 i posle 16 kola ima maksimalan učinak.",
-    "List podseća da su se sastali timovi koji su nedelju dana ranije osvojili kupove svojih zemalja. Početak je bio izjednačen: Radnički je vodio sa 4:2, ali je Budućnost izjednačila na 5:5 na kraju prve četvrtine i povela sa 6:5 na početku druge.",
-    "Sredinom druge četvrtine Kragujevčani su preuzeli kontrolu i postepeno se odvojili, a među strelcima se u tom delu istakao Nikola Jakšić sa dva gola. Do kraja utakmice Radnički je ubedljivo uvećao prednost."
-   ],
-   "en": [
-    "Radnički water polo side cruise to win in Podgorica, still unbeaten after 16 rounds",
-    "Radnički's water polo team beat Budućnost 22–13 away in the regional league to keep a perfect record after 16 rounds, Glas Šumadije reports. It was a meeting of two sides that had each won their national cup a week earlier.",
-    [
-     "Kragujevac water polo club Radnički continued its unbeaten run in the regional league. Glas Šumadije and RTK report that Uroš Stevanović's team beat hosts Budućnost 22–13 in Podgorica and have won every game after 16 rounds.",
-     "The paper notes that both teams had won their country's cup a week earlier. The start was even: Radnički led 4–2, but Budućnost levelled at 5–5 at the end of the first quarter and went 6–5 up early in the second.",
-     "Midway through the second quarter the Kragujevac side took control and gradually pulled away, with Nikola Jakšić scoring twice in that spell. Radnički then extended the lead comfortably to the final whistle."
-    ]
-   ],
-   "ru": [
-    "Ватерполисты «Радничков» уверенно победили в Подгорице и без поражений после 16 туров",
-    "Ватерпольный «Раднички» обыграл в гостях «Будучност» со счётом 22:13 в региональной лиге и после 16 туров сохраняет стопроцентный результат, пишет Glas Šumadije. Встретились команды, неделей ранее выигравшие национальные кубки.",
-    [
-     "Ватерпольный клуб «Раднички» из Крагуеваца продолжил беспроигрышную серию в региональной лиге. Как сообщают Glas Šumadije и RTK, команда тренера Уроша Стевановича в Подгорице обыграла хозяев из «Будучности» — 22:13 — и после 16 туров выиграла все матчи.",
-     "Газета напоминает, что встретились команды, неделей ранее завоевавшие кубки своих стран. Начало было равным: «Раднички» вёл 4:2, но «Будучност» сравняла счёт — 5:5 — в конце первой четверти и повела 6:5 в начале второй.",
-     "В середине второй четверти крагуевчане перехватили инициативу и постепенно оторвались; в этом отрезке дважды отличился Никола Якшич. До конца матча «Раднички» уверенно увеличивал преимущество."
-    ]
-   ]
-  },
-  {
-   "id": "kg-rukomet-radnicki-zeleznicar",
-   "sec": "kg",
-   "place": "Kragujevac",
-   "tag": [
-    "Sport",
-    "Sport",
-    "Спорт"
-   ],
-   "d": "2026-12-07",
-   "src": [
-    [
-     "RTK",
-     "https://rtk.co.rs/radnicki-poklekao-na-poslednjem-stepeniku/"
-    ]
-   ],
-   "title": "Rukometaši Radničkog izgubili od Železničara Jug, liga nastavlja 6. februara",
-   "summary": "Rukometaši Radničkog izgubili su u gostima od Železničara Jug sa 29:22 (16:12) u 12. kolu Arkus lige i zimsku pauzu dočekuju na sedmom mestu sa 11 bodova, javlja RTK. Prvenstvo se nastavlja 6. februara, kada u Kragujevac dolazi Šamot 65.",
-   "body": [
-    "Rukometaši Radničkog završili su jesenji deo sezone porazom. Kako javlja RTK, u 12. kolu Arkus lige izgubili su u gostima od Železničara Jug sa 29:22, a domaćin je na poluvremenu vodio sa 16:12.",
-    "Posle ovog poraza Radnički je na sedmom mestu tabele sa 11 osvojenih bodova. RTK je meč opisao kao posrtanje „na poslednjem stepeniku“ pred pauzu.",
-    "Prvenstvo se nastavlja 6. februara, kada Radnički u Kragujevcu dočekuje ekipu Šamota 65."
-   ],
-   "en": [
-    "Radnički handball team lose to Železničar Jug; league resumes on 6 February",
-    "Radnički's handball team lost 29–22 (16–12 at half-time) away to Železničar Jug in round 12 of the Arkus League and go into the winter break seventh with 11 points, RTK reports. The championship resumes on 6 February with Šamot 65 visiting Kragujevac.",
-    [
-     "Radnički's handball team ended the autumn part of the season with a defeat. RTK reports that in round 12 of the Arkus League they lost 29–22 away to Železničar Jug, who led 16–12 at half-time.",
-     "After this loss Radnički are seventh in the table with 11 points. RTK described the match as stumbling \"on the last step\" before the break.",
-     "The championship resumes on 6 February, when Radnički host Šamot 65 in Kragujevac."
-    ]
-   ],
-   "ru": [
-    "Гандболисты «Радничков» проиграли «Железничару Юг», чемпионат продолжится 6 февраля",
-    "Гандбольный «Раднички» проиграл в гостях «Железничару Юг» — 22:29 (12:16 после первого тайма) — в 12-м туре Лиги Аркус и уходит на зимний перерыв седьмым с 11 очками, сообщает RTK. Чемпионат продолжится 6 февраля матчем с «Шамотом 65» в Крагуеваце.",
-    [
-     "Гандболисты «Радничков» завершили осеннюю часть сезона поражением. Как сообщает RTK, в 12-м туре Лиги Аркус они уступили в гостях «Железничару Юг» со счётом 22:29; после первого тайма хозяева вели 16:12.",
-     "После этого поражения «Раднички» занимает седьмое место с 11 очками. RTK назвал матч спотыканием «на последней ступеньке» перед паузой.",
-     "Чемпионат возобновится 6 февраля, когда «Раднички» примет в Крагуеваце команду «Шамот 65»."
+     "Высшая прокуратура в Суботице 7 декабря сообщила, что предъявила обвинение семерым по делу о незаконном изготовлении, хранении, ношении и обороте оружия и взрывчатых веществ. Как пишет Радио Свобода, по версии обвинения, с декабря 2025 по октябрь 2026 года подозреваемые организовали закупку, хранение и перевозку взрывчатки и боевых FPV-дронов из России через Сербию в страны Европейского союза.",
+     "Среди обвиняемых — Данило Б. и Слободан Дж., задержанные в июне; часть немецких СМИ назвала их «одноразовыми агентами» российских спецслужб. Данило Б. также обвиняется в подделке документов и организации преступной группы, остальные пятеро — в участии в группе, Слободан Дж. — ещё и в хранении наркотиков. Расследование началось 10 июня при участии военной полиции и Военной службы безопасности.",
+     "Радио Свобода напоминает, что в апреле у Канижи нашли два рюкзака с примерно четырьмя килограммами вещества, предположительно пластиковой взрывчатки, а в сентябре один мужчина получил год домашнего ареста за согласие перевезти за 500 евро дрон со взрывными устройствами. Прокуратура просит продлить содержание под стражей шестерым и арестовать одного находящегося на свободе; дата суда не назначена."
     ]
    ]
   },
@@ -588,48 +951,6 @@
    ]
   },
   {
-   "id": "s-arandj-skole-onlajn-utorak",
-   "sec": "sum",
-   "place": "Aranđelovac",
-   "tag": [
-    "Obrazovanje",
-    "Education",
-    "Образование"
-   ],
-   "d": "2026-12-07",
-   "src": [
-    [
-     "RTK",
-     "https://rtk.co.rs/u-kragujevcu-i-arandjelovcu-i-sutra-bez-nastave-u-skolskim-objektima/"
-    ]
-   ],
-   "title": "Aranđelovac prvi odlučio: i u utorak nastava van školskih zgrada",
-   "summary": "Opština Aranđelovac je, zbog poledice i niskih temperatura, odmah odlučila da se nastava u osnovnim i srednjim školama i u utorak, 8. decembra, odvija van školskih objekata, javlja RTK. Škole su sa učenicima u kontaktu onlajn.",
-   "body": [
-    "Učenici osnovnih i srednjih škola u Aranđelovcu ni u utorak, 8. decembra, neće ići u školu. Kako javlja RTK, opština je odluku da se nastava održava van školskih objekata donela odmah, pre Kragujevca, gde je slična preporuka usvojena kasno uveče.",
-    "Razlog su poledica i niske temperature, a cilj je zaštita zdravlja i bezbednosti učenika i zaposlenih. Načelnik Školske uprave Kragujevac Radojko Damjanović rekao je za RTK da su sve lokalne samouprave u Šumadiji preporučile da nema neposredne nastave.",
-    "Škole su, prema istom izvoru, već u onlajn kontaktu sa učenicima kako bi gubitak nastave bio što manji, a propušteno će nadoknaditi na način koji same odrede, uz saglasnost ministra prosvete."
-   ],
-   "en": [
-    "Aranđelovac decided first: lessons outside school buildings on Tuesday too",
-    "Because of ice and low temperatures, Aranđelovac municipality decided straight away that primary and secondary school lessons on Tuesday 8 December will also take place outside school buildings, RTK reports. Schools are in touch with pupils online.",
-    [
-     "Primary and secondary pupils in Aranđelovac will not go to school on Tuesday 8 December either. RTK reports that the municipality decided straight away that lessons will take place outside school buildings, ahead of Kragujevac, where a similar recommendation was adopted late in the evening.",
-     "The reasons are ice and low temperatures, and the aim is to protect the health and safety of pupils and staff. The head of the Kragujevac School Administration, Radojko Damjanović, told RTK that all local governments in Šumadija had recommended no in-person classes.",
-     "According to the same source, schools are already in online contact with pupils to keep lost teaching to a minimum, and will make up missed lessons in a way they decide, with the education minister's approval."
-    ]
-   ],
-   "ru": [
-    "Аранджеловац решил первым: и во вторник занятия вне школьных зданий",
-    "Из-за гололёда и низких температур община Аранджеловац сразу решила, что занятия в начальных и средних школах и во вторник, 8 декабря, пройдут вне школьных зданий, сообщает RTK. Школы поддерживают связь с учениками онлайн.",
-    [
-     "Ученики начальных и средних школ Аранджеловаца и во вторник, 8 декабря, не пойдут в школу. Как сообщает RTK, община сразу приняла решение проводить занятия вне школьных зданий — раньше Крагуеваца, где аналогичную рекомендацию приняли поздно вечером.",
-     "Причина — гололёд и низкие температуры, цель — защита здоровья и безопасности учеников и сотрудников. Начальник школьного управления Крагуеваца Радойко Дамьянович сказал RTK, что все органы местного самоуправления Шумадии рекомендовали не проводить очные занятия.",
-     "По данным того же источника, школы уже поддерживают онлайн-связь с учениками, чтобы свести потери к минимуму, а пропущенное наверстают так, как сами решат, с согласия министра просвещения."
-    ]
-   ]
-  },
-  {
    "id": "d-biracka-mesta-inostranstvo",
    "sec": "dij",
    "place": "Vankuver",
@@ -672,94 +993,6 @@
      "Республиканская избирательная комиссия по предложению МИД определила 79 избирательных участков за рубежом для президентских выборов, сообщает RTS. По данным Mediareform, с двумя добавленными позднее их 81, тогда как на октябрьских парламентских выборах было 93. Голосование идёт с 7 до 20 часов по местному времени, поэтому избиратели в США, Канаде, Великобритании, Ирландии, Португалии и Бразилии голосуют 26 декабря.",
      "Как пишет Mediareform, голосование возвращается в Ванкувер, Женеву, Базель, Виченцу, Тулузу, Эдинбург, Шанхай, Лугано и Перт, а в США добавлены участки в Хьюстоне, Бостоне, Майами и Сан-Франциско. В Боснии и Герцеговине число участков сокращено с 28 до трёх, меньше их и в России и Северной Македонии, а в Японии участка по-прежнему нет.",
      "Член РИК Марко Данилович сказал, что список расширен за счёт мест, которые просили граждане, и извинился за трудности на прошлых выборах, когда голосовали ночью и ждали до 12 часов. Для голосования за рубежом зарегистрировались около 25 000 избирателей против примерно 100 000 на парламентских выборах; результаты с зарубежных участков нельзя публиковать до закрытия участков в Сербии."
-    ]
-   ]
-  },
-  {
-   "id": "srb-ap-led-skole",
-   "sec": "srb",
-   "place": "Srbija",
-   "tag": [
-    "Zima",
-    "Winter",
-    "Зима"
-   ],
-   "d": "2026-12-07",
-   "src": [
-    [
-     "AP (preko ABC News)",
-     "https://abcnews.com/International/wireStory/ice-shuts-schools-serbia-cold-snap-grips-southeastern-138720257"
-    ]
-   ],
-   "title": "AP: led zatvorio škole širom Srbije, hitne službe pune povređenih",
-   "summary": "Mnoge škole i fakulteti u Srbiji otkazali su u ponedeljak nastavu posle vikenda sa poledicom, koja je izazvala stotine saobraćajnih nezgoda i napunila urgentne centre, javlja AP. Ministarstvo prosvete savetovalo je školama da otkažu časove ili pređu na onlajn nastavu.",
-   "body": [
-    "Talas hladnoće koji je zahvatio jugoistok Evrope zatvorio je u ponedeljak mnoge škole i fakultete u Srbiji, javlja agencija AP iz Beograda. Prema pisanju agencije, ledeni vikend izazvao je stotine saobraćajnih nezgoda i napunio urgentne službe širom zemlje.",
-    "Ortoped Predrag Stefanović rekao je za RTS, kako prenosi AP, da je njegova beogradska klinika tog jutra za sat i po primila 25 pacijenata, mnogo više nego obično, a mnogi su imali povrede ruku i šaka zadobijene pri pokušaju da ublaže pad. Ministarstvo prosvete savetovalo je školama da otkažu nastavu ili pređu na onlajn časove ako je potrebno.",
-    "AP navodi da su se uslovi u ponedeljak donekle popravili. Hladnoća je, prema istom izvoru, zaledila jezero na Blidinju u BiH, gde je temperatura pala na −6 stepeni, a sneg je pao u Atini i severnoj Grčkoj, gde je izmereno i −12 stepeni."
-   ],
-   "en": [
-    "AP: ice shuts schools across Serbia, emergency services full of injured",
-    "Many schools and university departments in Serbia cancelled classes on Monday after an icy weekend caused hundreds of traffic accidents and filled emergency rooms, AP reports. The education ministry advised schools to cancel classes or move online.",
-    [
-     "The cold snap gripping south-eastern Europe shut many schools and university departments in Serbia on Monday, the AP news agency reports from Belgrade. According to the agency, the icy weekend caused hundreds of traffic accidents and filled emergency services across the country.",
-     "Orthopaedist Predrag Stefanović told RTS, as AP reports, that his Belgrade clinic saw 25 patients in an hour and a half that morning, far more than usual, many with arm and hand injuries from trying to break their fall. The education ministry advised schools to cancel classes or switch to online lessons if necessary.",
-     "AP says conditions eased slightly on Monday. According to the same source, the cold froze a lake at Blidinje in Bosnia, where temperatures fell to −6°C, and brought snow to Athens and northern Greece, where −12°C was recorded."
-    ]
-   ],
-   "ru": [
-    "AP: лёд закрыл школы по всей Сербии, неотложные службы переполнены пострадавшими",
-    "Многие школы и факультеты в Сербии в понедельник отменили занятия после выходных с гололёдом, который вызвал сотни ДТП и переполнил отделения неотложной помощи, сообщает AP. Министерство просвещения посоветовало школам отменить уроки или перейти на онлайн-формат.",
-    [
-     "Волна холода, охватившая юго-восток Европы, в понедельник закрыла многие школы и факультеты в Сербии, сообщает агентство AP из Белграда. По данным агентства, ледяные выходные привели к сотням ДТП и переполнили неотложные службы по всей стране.",
-     "Ортопед Предраг Стефанович рассказал RTS, как передаёт AP, что его белградская клиника в то утро за полтора часа приняла 25 пациентов — гораздо больше обычного, многие с травмами рук и кистей, полученными при попытке смягчить падение. Министерство просвещения посоветовало школам при необходимости отменить занятия или перейти на онлайн-уроки.",
-     "AP отмечает, что в понедельник обстановка немного улучшилась. По тем же данным, мороз сковал озеро Блидине в Боснии, где температура опустилась до −6 градусов, а в Афинах и на севере Греции выпал снег, там было зафиксировано до −12."
-    ]
-   ]
-  },
-  {
-   "id": "pol-rok-kandidature-istekao",
-   "sec": "pol",
-   "place": "Srbija",
-   "tag": [
-    "Izbori 2026",
-    "Election 2026",
-    "Выборы-2026"
-   ],
-   "d": "2026-12-07",
-   "src": [
-    [
-     "Telegraf",
-     "https://politika.telegraf.rs/predsednicki-izbori-2026/4446666-istekao-rok-za-podnosenje-kandidature"
-    ],
-    [
-     "Insajder",
-     "https://insajder.net/prenosimo/u-ponoc-istekao-rok-za-podnosenje-kandidatura-za-predsednilcke-izbore"
-    ]
-   ],
-   "title": "Istekao rok za kandidature: na listiću pet imena, Nestorović predao potpise pred ponoć",
-   "summary": "U ponoć je istekao rok za predaju kandidatura za predsedničke izbore 27. decembra. RIK je proglasio Saičića i Dačića, a o kandidaturama Mihajlović, Karića i Nestorovića odlučuje u roku od 48 sati, prenose Telegraf i Insajder.",
-   "body": [
-    "Rok za podnošenje kandidatura za predsedničke izbore zakazane za 27. decembar istekao je u nedelju u ponoć, javljaju Telegraf i Insajder. Republička izborna komisija do sada je proglasila dve kandidature: Radomira Saičića, kog je predložila grupa građana „Studenti ponovo pobeđuju“, i Ivice Dačića, kandidata koalicije SPS, Jedinstvene Srbije i Zelenih Srbije.",
-    "Potpise su u nedelju predali i Zorana Mihajlović i Bogoljub Karić, a Branimir Nestorović iz pokreta „Mi – snaga naroda“ dokumentaciju je, prema pisanju Telegrafa, doneo dvadesetak minuta pre isteka roka. Telegraf navodi da će na listiću biti pet imena. Branko Pavlović i Borislav Antonijević saopštili su da nisu prikupili dovoljno potpisa, Nemanja Šarović se ranije povukao, a SNS je odlučio da ne učestvuje.",
-    "RIK ima 48 sati od predaje da proglasi ili odbije svaku kandidaturu. Žreb za redosled na listiću i konačna lista kandidata moraju biti gotovi do 11. decembra. Izborna tišina počinje 24. decembra u ponoć, a biračka mesta biće otvorena 27. decembra od 7 do 20 časova; ako niko ne osvoji više od polovine glasova, drugi krug se održava 15 dana kasnije."
-   ],
-   "en": [
-    "Candidacy deadline passes: five names on the ballot, Nestorović files just before midnight",
-    "The deadline for candidacies in the 27 December presidential election expired at midnight. The electoral commission has proclaimed Saičić and Dačić and has 48 hours to rule on Mihajlović, Karić and Nestorović, Telegraf and Insajder report.",
-    [
-     "The deadline for filing candidacies for the presidential election set for 27 December expired at midnight on Sunday, Telegraf and Insajder report. The Republic Electoral Commission has so far proclaimed two candidates: Radomir Saičić, nominated by the citizens' group \"Students Win Again\", and Ivica Dačić, candidate of the SPS, United Serbia and Greens of Serbia coalition.",
-     "Zorana Mihajlović and Bogoljub Karić also submitted signatures on Sunday, and Branimir Nestorović of the \"We – the Power of the People\" movement filed his papers about twenty minutes before the deadline, according to Telegraf, which says there will be five names on the ballot. Branko Pavlović and Borislav Antonijević said they had not collected enough signatures, Nemanja Šarović withdrew earlier, and the SNS decided not to take part.",
-     "The commission has 48 hours from each filing to proclaim or reject a candidacy. The draw for the ballot order and the final list must be completed by 11 December. Election silence starts at midnight on 24 December, and polling stations will be open on 27 December from 7 a.m. to 8 p.m.; if no one wins more than half the votes, a runoff is held 15 days later."
-    ]
-   ],
-   "ru": [
-    "Срок выдвижения истёк: в бюллетене пять имён, Несторович сдал подписи перед полуночью",
-    "В полночь истёк срок подачи документов кандидатов на президентских выборах 27 декабря. РИК зарегистрировала Саичича и Дачича, а по Михайлович, Каричу и Несторовичу решит в течение 48 часов, сообщают Telegraf и Insajder.",
-    [
-     "Срок подачи документов для участия в президентских выборах, назначенных на 27 декабря, истёк в воскресенье в полночь, сообщают Telegraf и Insajder. Республиканская избирательная комиссия пока зарегистрировала двух кандидатов: Радомира Саичича, выдвинутого группой граждан «Студенты снова побеждают», и Ивицу Дачича, кандидата коалиции СПС, «Единой Сербии» и «Зелёных Сербии».",
-     "В воскресенье подписи также сдали Зорана Михайлович и Боголюб Карич, а Бранимир Несторович от движения «Мы – сила народа», по данным Telegraf, принёс документы примерно за двадцать минут до истечения срока. Telegraf пишет, что в бюллетене будет пять имён. Бранко Павлович и Борислав Антониевич заявили, что не собрали достаточно подписей, Немања Шарович снялся ранее, а СНС решила не участвовать.",
-     "У РИК есть 48 часов с момента подачи, чтобы зарегистрировать или отклонить каждую кандидатуру. Жеребьёвка порядка в бюллетене и окончательный список должны быть готовы до 11 декабря. Предвыборная тишина начинается в полночь 24 декабря, участки будут открыты 27 декабря с 7 до 20 часов; если никто не наберёт более половины голосов, через 15 дней пройдёт второй тур."
     ]
    ]
   },
@@ -813,55 +1046,6 @@
     "nova osnovica socijalne pomoći",
     "new social assistance base",
     "новая база соцпомощи"
-   ]
-  },
-  {
-   "id": "kg-skole-zatvorene-7-dec",
-   "sec": "kg",
-   "place": "Kragujevac",
-   "tag": [
-    "Obrazovanje",
-    "Education",
-    "Образование"
-   ],
-   "d": "2026-12-06",
-   "src": [
-    [
-     "Glas Šumadije",
-     "https://www.glassumadije.rs/u-kragujevcu-u-ponedeljak-skole-ipak-nece-raditi-bez-nastave-u-topoli-arandelovcu-batocini-i-lapovu-vrtici-rade-normalno/"
-    ],
-    [
-     "Danas (preko Naslovi.net)",
-     "https://naslovi.net/2026-12-07/danas/zbog-opasnosti-od-poledice-sutra-nema-nastave-u-kragujevackim-osnovnim-i-srednjim-skolama/42704017"
-    ]
-   ],
-   "title": "Zbog opasnosti od poledice danas nema nastave ni u jednoj školi u Kragujevcu, vrtići rade",
-   "summary": "Gradsko veće Kragujevca je u nedelju uveče obustavilo nastavu u svim osnovnim i srednjim školama za ponedeljak, 7. decembra, zbog najavljene ledene kiše, piše Glas Šumadije. Predškolske ustanove rade normalno, a o daljoj nastavi grad će odlučivati u zavisnosti od vremena.",
-   "body": [
-    "Gradsko veće Kragujevca donelo je u nedelju kasno uveče odluku da se u ponedeljak, 7. decembra, ne održava neposredna nastava ni u jednoj osnovnoj i srednjoj školi u gradu, javlja Glas Šumadije. Odluka je obrazložena opasnim vremenskim uslovima i najavom ledene kiše, zbog koje postoji rizik od poledice za pešake i saobraćaj u gradu i selima.",
-    "Ranije tokom dana direktori su sami odlučivali o radu škola, pa je većina planirala da nastava počne u 9 ili 10 časova, sa časovima od po 30 minuta. Odluka Gradskog veća to je zamenila. Svi vrtići u gradu rade normalno, što je za Glas Šumadije potvrdio gradski većnik zadužen za obrazovanje Dušan Zeka Aleksić.",
-    "Forum škola Srbije je prethodno tražio od Ministarstva prosvete da obustavi nastavu, navodeći ledenu kišu i nefunkcionalnost elektronskog dnevnika, a Ministarstvo je odgovorilo da su za takvu odluku nadležne lokalne samouprave. Bez nastave su u ponedeljak i škole u Topoli, Aranđelovcu, Batočini i Lapovu.",
-    "Grad navodi da će službe pratiti stanje na terenu i da će o nastavi u narednim danima odlučivati prema proceni bezbednosnih rizika, o čemu će učenici, roditelji i zaposleni biti blagovremeno obavešteni. Građanima se savetuje dodatni oprez pri kretanju."
-   ],
-   "en": [
-    "Ice danger: no classes at any Kragujevac school today, kindergartens open",
-    "On Sunday evening Kragujevac City Council suspended classes at all primary and secondary schools for Monday 7 December because of forecast freezing rain, Glas Šumadije reports. Kindergartens are open as usual, and the city will decide on further classes depending on the weather.",
-    [
-     "Late on Sunday evening Kragujevac City Council decided that there would be no in-person classes at any primary or secondary school in the city on Monday 7 December, Glas Šumadije reports. The decision cited dangerous weather and forecast freezing rain, which brings a risk of ice for pedestrians and traffic in the city and in the villages.",
-     "Earlier in the day head teachers had been deciding for themselves, and most planned to start at 9 or 10 a.m. with 30-minute lessons. The council decision replaced those plans. All kindergartens in the city are working normally, city councillor for education Dušan Zeka Aleksić confirmed to Glas Šumadije.",
-     "The Forum of Serbian Schools had earlier asked the Education Ministry to suspend classes, citing freezing rain and the failure of the electronic class register, and the ministry replied that the decision lies with local authorities. Schools in Topola, Aranđelovac, Batočina and Lapovo are also closed on Monday.",
-     "The city says its services will keep monitoring conditions and will decide on classes in the coming days according to the assessed safety risks, informing pupils, parents and staff in good time. Residents are advised to take extra care when out and about."
-    ]
-   ],
-   "ru": [
-    "Угроза гололёда: сегодня занятий нет ни в одной школе Крагуеваца, детсады работают",
-    "В воскресенье вечером городское вече Крагуеваца отменило занятия во всех начальных и средних школах на понедельник, 7 декабря, из-за прогноза ледяного дождя, пишет Glas Šumadije. Детские сады работают в обычном режиме, о дальнейших занятиях город будет решать в зависимости от погоды.",
-    [
-     "Поздно вечером в воскресенье городское вече Крагуеваца приняло решение, что в понедельник, 7 декабря, очных занятий не будет ни в одной начальной и средней школе города, сообщает Glas Šumadije. Решение обосновано опасными погодными условиями и прогнозом ледяного дождя, из-за которого возникает риск гололёда для пешеходов и транспорта в городе и сёлах.",
-     "Ранее в течение дня директора школ решали сами, и большинство планировало начать занятия в 9 или 10 часов с уроками по 30 минут. Решение городского вече это заменило. Все детские сады города работают в обычном режиме, что подтвердил Glas Šumadije член городского вече по вопросам образования Душан Зека Алексич.",
-     "Форум школ Сербии ранее просил Министерство просвещения приостановить занятия, ссылаясь на ледяной дождь и сбои электронного журнала, а министерство ответило, что такое решение принимают органы местного самоуправления. В понедельник также не работают школы в Тополе, Аранджеловаце, Баточине и Лапово.",
-     "Город сообщает, что службы будут следить за обстановкой и решать вопрос о занятиях в ближайшие дни с учётом оценки рисков, своевременно информируя учеников, родителей и сотрудников. Жителям советуют быть особенно осторожными на улице."
-    ]
    ]
   },
   {
@@ -1090,94 +1274,6 @@
    ]
   },
   {
-   "id": "srb-narandzasti-alarm-poledica",
-   "sec": "srb",
-   "place": "Srbija",
-   "tag": [
-    "Vreme",
-    "Weather",
-    "Погода"
-   ],
-   "d": "2026-12-06",
-   "src": [
-    [
-     "GMinfo",
-     "https://gminfo.rs/oprez-zbog-poledice-na-snazi-narandzasti-meteo-alarm-ne-izlaziti-iz-kuce-bez-preke-potrebe/"
-    ]
-   ],
-   "title": "Narandžasti meteoalarm zbog ledene kiše, MUP i Putevi Srbije: ne krećite na put bez preke potrebe",
-   "summary": "RHMZ je izdao narandžasto upozorenje zbog rosulje i slabe kiše koje se lede na tlu, a MUP i Putevi Srbije pozvali su vozače da ne putuju bez potrebe, prenosi GMinfo. Za vikend je, prema istom izvoru, zabeleženo više od sto saobraćajnih nezgoda.",
-   "body": [
-    "Republički hidrometeorološki zavod izdao je u nedelju ujutru narandžasto upozorenje zbog slabe kiše, rosulje i snega koji se lede na tlu, prenosi GMinfo. MUP i Putevi Srbije pozvali su vozače da ne kreću na put bez preke potrebe, a AMSS je upozorio da se nastavlja hladan period sa otežanim uslovima vožnje.",
-    "Prema pisanju portala, tokom vikenda zabeleženo je više od sto saobraćajnih nezgoda i mnogo povreda zbog padova na ledu. AMSS je kao najrizičnije naveo popodnevne sate, kada je saobraćaj najgušći.",
-    "Vozačima se savetuje da svaku vlažnu deonicu smatraju opasnom, jer je tanak providan led teško uočiti, a građanima da ne izlaze iz kuće ako ne moraju."
-   ],
-   "en": [
-    "Orange weather alert for freezing rain; police and Roads of Serbia: travel only if necessary",
-    "The national weather service issued an orange warning for drizzle and light rain freezing on the ground, and the police and Roads of Serbia urged drivers not to travel unless necessary, GMinfo reports. According to the same source, more than a hundred road accidents were recorded over the weekend.",
-    [
-     "The Republic Hydrometeorological Service issued an orange warning on Sunday morning for light rain, drizzle and snow freezing on the ground, GMinfo reports. The Interior Ministry and Roads of Serbia urged drivers not to set out unless absolutely necessary, and the AMSS motoring association warned that the cold spell with difficult driving conditions is continuing.",
-     "According to the portal, more than a hundred road accidents and many injuries from falls on ice were recorded over the weekend. The AMSS named the afternoon hours, when traffic is heaviest, as the riskiest.",
-     "Drivers are advised to treat every wet stretch of road as dangerous, since thin clear ice is hard to see, and residents to stay at home if they can."
-    ]
-   ],
-   "ru": [
-    "Оранжевое предупреждение из-за ледяного дождя; МВД и «Дороги Сербии»: без необходимости в путь не отправляться",
-    "Гидрометслужба выпустила оранжевое предупреждение из-за мороси и слабого дождя, замерзающих на земле, а МВД и «Дороги Сербии» призвали водителей не ездить без необходимости, сообщает GMinfo. По данным того же источника, за выходные зарегистрировано более ста ДТП.",
-    [
-     "Республиканская гидрометеорологическая служба в воскресенье утром выпустила оранжевое предупреждение из-за слабого дождя, мороси и снега, замерзающих на земле, сообщает GMinfo. МВД и «Дороги Сербии» призвали водителей не выезжать без крайней необходимости, а автомотосоюз AMSS предупредил, что холодный период с трудными условиями для движения продолжается.",
-     "По данным портала, за выходные зарегистрировано более ста ДТП и много травм от падений на льду. Наиболее опасными AMSS назвал послеобеденные часы, когда движение самое интенсивное.",
-     "Водителям советуют считать опасным любой влажный участок дороги, поскольку тонкий прозрачный лёд трудно заметить, а жителям — не выходить из дома без необходимости."
-    ]
-   ]
-  },
-  {
-   "id": "p-dacic-potpisi",
-   "sec": "pol",
-   "place": "Srbija",
-   "tag": [
-    "Izbori 2026",
-    "Election 2026",
-    "Выборы 2026"
-   ],
-   "d": "2026-12-05",
-   "src": [
-    [
-     "021.rs",
-     "https://www.021.rs/info/srbija/463580/dacic-predao-rik-u-potpise-za-kandidaturu-na-predsednickim-izborima-nema-predaje-srbiji-treba-ravnoteza"
-    ],
-    [
-     "RuSerbia",
-     "https://ruserbia.com/politika/dachich-sdal-podpisi-dlya-uchastiya-v-prezidentskoj-gonke/"
-    ]
-   ],
-   "title": "Dačić predao RIK-u 17.396 potpisa: „Srbiji treba ravnoteža“",
-   "summary": "SPS je u subotu Republičkoj izbornoj komisiji predao potpise za kandidaturu Ivice Dačića pod nazivom „Ivica Dačić – Nema predaje, živela Srbija“, prenosi 021.rs. Dačić kaže da predsednik treba da bude iskusan državnik i garant ravnoteže, a ne vlast jedne stranke.",
-   "body": [
-    "Socijalistička partija Srbije predala je 5. decembra Republičkoj izbornoj komisiji potpise podrške za kandidaturu svog predsednika Ivice Dačića na predsedničkim izborima 27. decembra. Predlog nosi naziv „Ivica Dačić – Nema predaje, živela Srbija“, a prema pisanju portala RuSerbia i Blica, predato je 17.396 potpisa, dok je zakonski minimum 10.000.",
-    "Dačić je, kako prenosi 021.rs, rekao da je došao da preda zalog, a ne listu, aludirajući na slogan kampanje. Prema njegovim rečima, šef države treba da bude iskusan državnik i garant ravnoteže, a Srbiji ne treba vlast jedne stranke. Predstavio se kao protivnik politike aktuelne izvršne vlasti, kojoj zamera pritiske i retoriku straha.",
-    "RIK sada proverava potpise. Do subote je, prema istom izvoru, potpise predala još samo grupa građana koja predlaže Radomira Saičića, a rok za podnošenje kandidatura ističe u nedelju u ponoć."
-   ],
-   "en": [
-    "Dačić files 17,396 signatures with electoral commission: \"Serbia needs balance\"",
-    "On Saturday the SPS submitted signatures to the Republic Electoral Commission for Ivica Dačić's candidacy under the name \"Ivica Dačić – No Surrender, Long Live Serbia\", 021.rs reports. Dačić says the president should be an experienced statesman and a guarantor of balance rather than one-party rule.",
-    [
-     "The Socialist Party of Serbia on 5 December submitted support signatures to the Republic Electoral Commission (RIK) for its leader Ivica Dačić's candidacy in the 27 December presidential election. The nomination is called \"Ivica Dačić – No Surrender, Long Live Serbia\", and according to RuSerbia and Blic it carries 17,396 signatures, against a legal minimum of 10,000.",
-     "Dačić said, as reported by 021.rs, that he had come to hand in a pledge rather than a list, a nod to his campaign slogan. In his view the head of state should be an experienced statesman and a guarantor of balance, and Serbia does not need one-party rule. He presented himself as an opponent of the current executive's policies, which he accused of pressure and fear-based rhetoric.",
-     "The RIK is now checking the signatures. By Saturday, according to the same source, only the citizens' group nominating Radomir Saičić had also filed, and the deadline for candidacies expires at midnight on Sunday."
-    ]
-   ],
-   "ru": [
-    "Дачич сдал в ЦИК 17 396 подписей: «Сербии нужен баланс»",
-    "В субботу СПС передала Республиканской избирательной комиссии подписи за кандидатуру Ивицы Дачича под названием «Ивица Дачич – Не сдаёмся, да здравствует Сербия», сообщает 021.rs. Дачич считает, что президент должен быть опытным государственным деятелем и гарантом баланса, а не властью одной партии.",
-    [
-     "Социалистическая партия Сербии 5 декабря передала Республиканской избирательной комиссии (РИК) подписи в поддержку кандидатуры своего председателя Ивицы Дачича на президентских выборах 27 декабря. Выдвижение называется «Ивица Дачич – Не сдаёмся, да здравствует Сербия»; по данным RuSerbia и Blic, сдано 17 396 подписей при законном минимуме 10 000.",
-     "Как передаёт 021.rs, Дачич сказал, что пришёл сдать не список, а обязательство, намекая на лозунг кампании. По его словам, глава государства должен быть опытным государственным деятелем и гарантом баланса, а Сербии не нужна власть одной партии. Он представил себя противником политики нынешней исполнительной власти, которую упрекает в давлении и риторике страха.",
-     "Сейчас РИК проверяет подписи. По данным того же источника, к субботе подписи сдала ещё только группа граждан, выдвигающая Радомира Саичича; срок подачи кандидатур истекает в воскресенье в полночь."
-    ]
-   ]
-  },
-  {
    "id": "e-stelantis-veselinovic",
    "sec": "eko",
    "place": "Kragujevac",
@@ -1269,61 +1365,6 @@
      "Ковачевич обвиняет Аговича в том, что тот без разрешения снимал и фотографировал в помещениях общины, опубликовал записи в соцсетях и СМИ, вызвав беспокойство сотрудников, а также ложно утверждал, что в кабинете общины собирали подписи в поддержку кандидата в президенты Зораны Михайлович.",
      "4 декабря UZINAT публично спросил местную власть, подписывали ли сотрудники администрации поддержку Михайлович в здании общины. Агович тогда рассказал, что о сборе подписей ему сообщил член СПП, он пришёл в здание, застал людей за сбором подписей и сообщил в полицию, которая провела осмотр. Danas отмечает, что ответа Аговича на заявление в статье нет."
     ]
-   ]
-  },
-  {
-   "id": "e-fiat-turska",
-   "sec": "eko",
-   "place": "Kragujevac",
-   "tag": [
-    "Auto-industrija",
-    "Car industry",
-    "Автопром"
-   ],
-   "d": "2026-12-05",
-   "src": [
-    [
-     "Radar",
-     "https://radar.nova.rs/ekonomija/izmestanje-fijat-grande-panda-iz-srbije/"
-    ]
-   ],
-   "title": "Fabrika u Kragujevcu radi punim kapacitetom, sindikat bez informacija o selidbi Pande u Tursku",
-   "summary": "Kragujevačka fabrika Stelantisa radi u tri smene i vikendom, uz oko 700 automobila dnevno, dok se šire glasine o mogućem prebacivanju proizvodnje električne Grande Pande u Tursku, piše Radar. Predsednik sindikata Ivan Ristić kaže da ni radnici ni menadžment o tome nemaju informacije i podseća da država ima 33 odsto kapitala.",
-   "body": [
-    "Fabrika FCA Srbija u Kragujevcu, deo Stelantisa, radi punim kapacitetom – od početka godine u tri smene, a već nekoliko meseci i vikendom, sa prosečno oko 700 automobila dnevno, piše Radar. Ove godine očekuje se blizu 150.000 vozila, a u fabrici radi oko 5.000 ljudi.",
-    "Ipak, prema pisanju portala, poslednjih nedelja šire se priče da bi proizvodnja električne Grande Pande mogla da bude prebačena u fabriku Tofaš u Bursi. Glasine su, navodi Radar, pojačale nenajavljena smena direktora i izjava bivšeg predsednika Aleksandra Vučića da bi do kraja sledeće godine moglo doći do selidbe, uz nadu da se to neće desiti i poziv novoj vladi da razgovara sa kompanijom. Menadžment FCA nije odgovorio na pitanja portala.",
-    "Predsednik sindikata FCA Ivan Ristić rekao je za Radar da ni radnici ni rukovodstvo nemaju informacije o selidbi, da se o modelima odlučuje u Parizu i Torinu, ali da država sa 33 odsto kapitala ne može biti zaobiđena. Ugovor o održavanju investicije važi do 2029, pa će nova vlada pre toga morati da pregovara sa Stelantisom.",
-    "Prema Radaru, fabrika računa i na Citroen C3 u električnoj, hibridnoj i benzinskoj verziji: prvi benzinski primerak napravljen je prošlog meseca, a proizvodnja hibrida očekuje se u decembru."
-   ],
-   "en": [
-    "Kragujevac plant at full capacity, union has no word of Panda moving to Turkey",
-    "Stellantis's Kragujevac plant is running three shifts and weekends, turning out about 700 cars a day, amid rumours that electric Grande Panda production could move to Turkey, Radar reports. Union leader Ivan Ristić says neither workers nor management have any information on this and notes the state holds 33% of the capital.",
-    [
-     "FCA Srbija's plant in Kragujevac, part of Stellantis, is running at full capacity – in three shifts since the start of the year and for several months also at weekends, averaging about 700 cars a day, Radar reports. Close to 150,000 vehicles are expected this year, and about 5,000 people work at the plant.",
-     "Even so, the portal says, stories have spread in recent weeks that electric Grande Panda production could be moved to the Tofaş plant in Bursa. According to Radar, the rumours were fuelled by an unannounced change of director and by former president Aleksandar Vučić's statement that a move could happen by the end of next year, though he said he hoped it would not and urged the new government to talk to the company. FCA management did not answer the portal's questions.",
-     "FCA union president Ivan Ristić told Radar that neither workers nor management have any information about a move, that model decisions are taken in Paris and Turin, but that the state, holding 33% of the capital, cannot be bypassed. The agreement on maintaining the investment runs until 2029, so the new government will have to negotiate with Stellantis before then.",
-     "According to Radar, the plant is also counting on the Citroën C3 in electric, hybrid and petrol versions: the first petrol car was built last month, and hybrid production is expected to start in December."
-    ]
-   ],
-   "ru": [
-    "Завод в Крагуеваце работает на полную мощность, профсоюз ничего не знает о переносе Panda в Турцию",
-    "Завод Stellantis в Крагуеваце работает в три смены и по выходным, выпуская около 700 машин в день, на фоне слухов о возможном переносе производства электрической Grande Panda в Турцию, пишет Radar. Глава профсоюза Иван Ристич говорит, что ни у рабочих, ни у руководства такой информации нет, и напоминает, что государству принадлежит 33% капитала.",
-    [
-     "Завод FCA Srbija в Крагуеваце, входящий в Stellantis, работает на полную мощность — с начала года в три смены, а уже несколько месяцев и по выходным, в среднем около 700 автомобилей в день, пишет Radar. В этом году ожидается почти 150 тысяч машин, на заводе работает около 5000 человек.",
-     "Тем не менее, по данным портала, в последние недели распространяются разговоры о том, что выпуск электрической Grande Panda могут перенести на завод Tofaş в Бурсе. Как пишет Radar, слухи подогрели внезапная смена директора и заявление бывшего президента Александра Вучича о том, что перенос может произойти к концу следующего года, — при этом он выразил надежду, что этого не случится, и призвал новое правительство поговорить с компанией. Руководство FCA на вопросы портала не ответило.",
-     "Председатель профсоюза FCA Иван Ристич сказал Radar, что ни у рабочих, ни у руководства нет информации о переносе, что решения о моделях принимаются в Париже и Турине, но государство с 33% капитала нельзя обойти. Соглашение о сохранении инвестиций действует до 2029 года, поэтому до этого новому правительству придётся вести переговоры со Stellantis.",
-     "По данным Radar, завод рассчитывает также на Citroën C3 в электрической, гибридной и бензиновой версиях: первый бензиновый экземпляр собран в прошлом месяце, а выпуск гибрида ожидается в декабре."
-    ]
-   ],
-   "fig": [
-    "33%",
-    "33%",
-    "33%"
-   ],
-   "figLabel": [
-    "udeo države u fabrici",
-    "state stake in the plant",
-    "доля государства в заводе"
    ]
   },
   {
@@ -1588,159 +1629,6 @@
      "Община Лапово запустила ряд инфраструктурных проектов и планирует реконструкцию двух улиц, сообщает RTK. Первая — улица Капитана Кочи Анджелковича, обновление которой предусмотрено в рамках Проекта развития местной инфраструктуры и институционального укрепления органов местного самоуправления.",
      "Эта улица соединяет дорогу Лапово–Свилайнац с дорогой у магазина Lidl и Промзоной 3. По данным RTK, реконструкция облегчит доступ к Промзоне 4, работу компаний на этом участке и движение пешеходов; также предусмотрено 25 новых опор со светодиодным освещением.",
      "Для улицы Короля Александра Обреновича община подготовила эскизный проект: проезжая часть и тротуары, новое освещение, дорожные знаки и озеленение на участке около 930 метров. Цель — лучше связать промзоны 2 и 3 с развязкой на автомагистрали и вывести тяжёлый транспорт из центра города. Стоимость и сроки работ в сюжете не названы."
-    ]
-   ]
-  },
-  {
-   "id": "e-postanska",
-   "sec": "eko",
-   "place": "Srbija",
-   "tag": [
-    "Bankarstvo",
-    "Banking",
-    "Банки"
-   ],
-   "d": "2026-12-04",
-   "src": [
-    [
-     "Nova ekonomija",
-     "https://novaekonomija.rs/vesti-iz-zemlje/vlada-srbije-donela-odluku-o-dokapitalizaciji-postanske-stedionice-u-iznosu-od-25-milijardi-dinara-saznaje-nova-ekonomija"
-    ]
-   ],
-   "title": "Vlada odlučila da dokapitalizuje Poštansku štedionicu sa 25 milijardi dinara",
-   "summary": "Vlada Srbije odlučila je na sednici 4. decembra da dokapitalizuje Poštansku štedionicu sa 25 milijardi dinara, saznaje Nova ekonomija. Cilj je, prema izvorima portala, jačanje položaja banke i vraćanje poverenja posle propasti Alta banke.",
-   "body": [
-    "Vlada Srbije donela je odluku o dokapitalizaciji Poštanske štedionice u iznosu od 25 milijardi dinara, saznaje Nova ekonomija od svojih izvora; zvanično saopštenje portal ne navodi.",
-    "Prema pisanju portala, odluka je usledila posle nekoliko nedelja odlaganja u Ministarstvu finansija, koje je vlasnik banke, i nakon pritiska same banke, Narodne banke Srbije, a na kraju i MMF-a. Cilj je da se ojača položaj banke i vrati poverenje u njenu stabilnost posle gašenja Alta banke i problema sa isplatom penzija na šalterima Pošte.",
-    "Nova ekonomija navodi da je likvidnost banke oslabila kada su, posle oduzimanja dozvole Alta banci, javna preduzeća i institucije povukla velike depozite, kao i nakon isplate po 6.000 dinara građanima iz sredstava Akcionarskog fonda koja su bila deponovana u Poštanskoj. Izvori portala ocenjuju da opstanak banke nije bio doveden u pitanje, ali da je novac potreban za stabilizaciju bilansa i smirivanje štediša."
-   ],
-   "en": [
-    "Government decides to recapitalise Poštanska štedionica with 25 billion dinars",
-    "Serbia's government decided at its 4 December session to recapitalise Poštanska štedionica with 25 billion dinars, Nova ekonomija has learned. According to the portal's sources, the aim is to strengthen the bank and restore confidence after the collapse of Alta banka.",
-    [
-     "The Serbian government has decided to recapitalise Poštanska štedionica with 25 billion dinars, Nova ekonomija has learned from its sources; the portal does not cite an official announcement.",
-     "According to the portal, the decision came after several weeks of delay at the Finance Ministry, which owns the bank, and after pressure from the bank itself, the National Bank of Serbia and eventually the IMF. The aim is to strengthen the bank's position and restore confidence in its stability after Alta banka was shut down and after problems with pension payouts at post office counters.",
-     "Nova ekonomija says the bank's liquidity weakened when public companies and institutions withdrew large deposits after Alta banka lost its licence, and after the payout of 6,000 dinars to citizens from Shareholders' Fund money that had been deposited at Poštanska. The portal's sources say the bank's survival was never in doubt, but the money is needed to stabilise its balance sheet and reassure depositors."
-    ]
-   ],
-   "ru": [
-    "Правительство решило докапитализировать Почтовый сберегательный банк на 25 млрд динаров",
-    "Правительство Сербии на заседании 4 декабря решило докапитализировать Poštanska štedionica на 25 млрд динаров, узнала Nova ekonomija. По данным источников портала, цель — укрепить банк и вернуть доверие после краха Alta banka.",
-    [
-     "Правительство Сербии приняло решение о докапитализации банка Poštanska štedionica на 25 млрд динаров, сообщает Nova ekonomija со ссылкой на свои источники; официальное сообщение портал не приводит.",
-     "По данным портала, решение последовало после нескольких недель промедления в Министерстве финансов, которому принадлежит банк, и после давления со стороны самого банка, Народного банка Сербии, а в итоге и МВФ. Цель — укрепить позиции банка и восстановить доверие к его стабильности после закрытия Alta banka и проблем с выплатой пенсий в почтовых отделениях.",
-     "Nova ekonomija пишет, что ликвидность банка ослабла, когда после отзыва лицензии у Alta banka госпредприятия и учреждения забрали крупные депозиты, а также после выплаты гражданам по 6000 динаров из средств Акционерного фонда, размещённых в Poštanska. Источники портала считают, что выживание банка под вопросом не стояло, но деньги нужны для стабилизации баланса и успокоения вкладчиков."
-    ]
-   ],
-   "fig": [
-    "25 mlrd.",
-    "25bn",
-    "25 млрд"
-   ],
-   "figLabel": [
-    "dinara za dokapitalizaciju banke",
-    "dinars to recapitalise the bank",
-    "динаров на докапитализацию банка"
-   ]
-  },
-  {
-   "id": "e-gorivo",
-   "sec": "eko",
-   "place": "Srbija",
-   "tag": [
-    "Cene",
-    "Prices",
-    "Цены"
-   ],
-   "d": "2026-12-04",
-   "src": [
-    [
-     "GMinfo",
-     "https://gminfo.rs/objavljene-nove-cene-goriva-13/"
-    ]
-   ],
-   "title": "Benzin jeftiniji tri dinara, dizel i dalje 233 dinara",
-   "summary": "Nove cene goriva važe od 4. decembra u 15 časova do 11. decembra, prenosi GMinfo: benzin je pojeftinio sa 201 na 198 dinara, dok je cena dizela ostala 233 dinara po litru.",
-   "body": [
-    "Objavljene su nove maloprodajne cene goriva koje važe od petka, 4. decembra, od 15 časova, do 11. decembra u isto vreme, prenosi GMinfo pozivajući se na N1.",
-    "Benzin će se prodavati po 198 dinara, što je tri dinara manje nego prethodne nedelje, kada je koštao 201 dinar. Cena dizela nije menjana i iznosi 233 dinara.",
-    "U objavi nisu navedeni razlozi promene cene."
-   ],
-   "en": [
-    "Petrol down three dinars, diesel unchanged at 233",
-    "New fuel prices apply from 3 p.m. on 4 December until 11 December, GMinfo reports: petrol fell from 201 to 198 dinars a litre, while diesel stayed at 233 dinars.",
-    [
-     "New retail fuel prices have been published, valid from 3 p.m. on Friday, 4 December, until the same time on 11 December, GMinfo reports, citing N1.",
-     "Petrol will sell for 198 dinars, three dinars less than the previous week's 201. The price of diesel is unchanged at 233 dinars.",
-     "The report did not give reasons for the change."
-    ]
-   ],
-   "ru": [
-    "Бензин подешевел на три динара, дизель по-прежнему 233 динара",
-    "Новые цены на топливо действуют с 15:00 4 декабря до 11 декабря, сообщает GMinfo: бензин подешевел с 201 до 198 динаров за литр, а дизель остался по 233 динара.",
-    [
-     "Опубликованы новые розничные цены на топливо, которые действуют с 15:00 пятницы, 4 декабря, до того же времени 11 декабря, сообщает GMinfo со ссылкой на N1.",
-     "Бензин будет продаваться по 198 динаров — на три динара дешевле, чем неделей ранее, когда он стоил 201 динар. Цена дизельного топлива не изменилась и составляет 233 динара.",
-     "Причины изменения цен в сообщении не приводятся."
-    ]
-   ],
-   "fig": [
-    "198 din.",
-    "198 din",
-    "198 дин."
-   ],
-   "figLabel": [
-    "litar benzina do 11. decembra",
-    "litre of petrol until 11 Dec",
-    "литр бензина до 11 декабря"
-   ]
-  },
-  {
-   "id": "p-premijer-lista",
-   "sec": "pol",
-   "place": "Srbija",
-   "tag": [
-    "Vlada",
-    "Government",
-    "Правительство"
-   ],
-   "d": "2026-12-04",
-   "src": [
-    [
-     "Danas",
-     "https://www.danas.rs/vesti/politika/kandidati-sl-za-premijera/"
-    ],
-    [
-     "Novosti",
-     "https://www.novosti.rs/vesti/politika/1677591/otkrivena-4-kandidata-premijera-stoji-iza-njih-kako-tece-izbor-predsednika-vlade-koja-lobi-grupa-koga-lobira"
-    ]
-   ],
-   "title": "Studentski pokret suzio izbor mandatara: među kandidatima i profesorka koju je predložila kragujevačka akademija",
-   "summary": "Studentski pokret utvrdio je spisak od 12 mogućih kandidata za mandatara iz redova Studentske liste, piše Danas pozivajući se na nezvanične informacije. Prema pisanju Blica, koje prenose Novosti, u drugi krug ušlo je četvoro kandidata, a najviše glasova plenuma dobila je Milica Vasiljević Blagojević, koju je predložila Akademija strukovnih studija Šumadija iz Kragujevca.",
-   "body": [
-    "Studentski pokret utvrdio je spisak od 12 imena među kojima će se birati budući predsednik Vlade, nezvanično je potvrđeno Danasu. Prema istim izvorima, mandatar bi trebalo da dođe iz redova Studentske liste, koja je pobedila na parlamentarnim izborima 25. oktobra, a ime se očekuje u roku od sedam do deset dana.",
-    "Na spisku koji objavljuje Danas najviše glasova imaju Milica Vasiljević Blagojević, koju je predložila Akademija strukovnih studija Šumadija iz Kragujevca, zatim Vesna Spasojević Brkić sa beogradskog Mašinskog fakulteta i Jugoslav Gašić, kog je predložio Fakultet primenjenih umetnosti, kao i Sanja Fric, predlog Državnog univerziteta u Novom Pazaru. Na listi su i, između ostalih, Aleksandar Baucal i Aleksandra Štimac.",
-    "Novosti, pozivajući se na Blic, navode da su u drugi krug prošli Vasiljević Blagojević, Spasojević Brkić, Gašić i Fric, a da Baucal i Štimac nisu dobili podršku dovoljnog broja institucija. Prema tom pisanju, završna faza glasanja na plenumima traje 72 sata, a ime premijera moglo bi da bude poznato do sredine naredne nedelje.",
-    "Ni Danas ni Novosti ne navode zvaničnu potvrdu Studentskog pokreta o rezultatima glasanja, a izveštaji se oslanjaju na nezvanične izvore."
-   ],
-   "en": [
-    "Student movement narrows the choice of PM-designate, including a professor nominated by a Kragujevac academy",
-    "The student movement has drawn up a list of 12 possible prime ministerial candidates from the Student List, Danas reports, citing unofficial information. According to Blic, as carried by Novosti, four candidates have reached the second round, with the most plenum votes going to Milica Vasiljević Blagojević, nominated by the Šumadija Academy of Applied Studies in Kragujevac.",
-    [
-     "The student movement has settled on a list of 12 names from which the next prime minister will be chosen, Danas was told unofficially. According to the same sources, the PM-designate is to come from the Student List, which won the parliamentary election on 25 October, and the name is expected within seven to ten days.",
-     "On the list published by Danas, the most votes went to Milica Vasiljević Blagojević, nominated by the Šumadija Academy of Applied Studies in Kragujevac, followed by Vesna Spasojević Brkić of Belgrade's Faculty of Mechanical Engineering and Jugoslav Gašić, nominated by the Faculty of Applied Arts, as well as Sanja Fric, put forward by the State University of Novi Pazar. Aleksandar Baucal and Aleksandra Štimac are among the others on the list.",
-     "Citing Blic, Novosti reports that Vasiljević Blagojević, Spasojević Brkić, Gašić and Fric have advanced to the second round, while Baucal and Štimac did not win the backing of enough institutions. According to that report, the final round of plenum voting lasts 72 hours and the prime minister's name could be known by the middle of next week.",
-     "Neither Danas nor Novosti cites an official confirmation of the results from the student movement; the reports rely on unofficial sources."
-    ]
-   ],
-   "ru": [
-    "Студенческое движение сузило выбор кандидата в премьеры: среди претендентов профессор, выдвинутая академией из Крагуеваца",
-    "Студенческое движение составило список из 12 возможных кандидатов в премьер-министры из рядов «Студенческого списка», пишет Danas со ссылкой на неофициальные данные. По информации Blic, которую приводят Novosti, во второй тур прошли четыре кандидата, а больше всего голосов пленумов получила Милица Васильевич Благоевич, выдвинутая Академией прикладных исследований «Шумадия» из Крагуеваца.",
-    [
-     "Студенческое движение утвердило список из 12 имён, из которых будет выбран будущий председатель правительства, неофициально подтвердили изданию Danas. По тем же данным, премьер должен быть из «Студенческого списка», победившего на парламентских выборах 25 октября, а его имя ожидается в течение семи–десяти дней.",
-     "В опубликованном Danas списке больше всего голосов у Милицы Васильевич Благоевич, которую выдвинула Академия прикладных исследований «Шумадия» из Крагуеваца, далее следуют Весна Спасоевич Бркич с белградского машиностроительного факультета и Югослав Гашич, выдвинутый факультетом прикладных искусств, а также Саня Фриц, кандидатура Государственного университета в Нови-Пазаре. В списке также, среди прочих, Александар Баукал и Александра Штимац.",
-     "Novosti со ссылкой на Blic пишут, что во второй тур вышли Васильевич Благоевич, Спасоевич Бркич, Гашич и Фриц, а Баукал и Штимац не получили поддержки достаточного числа учреждений. По этим данным, заключительный этап голосования на пленумах длится 72 часа, и имя премьера может стать известно к середине следующей недели.",
-     "Ни Danas, ни Novosti не приводят официального подтверждения итогов голосования от Студенческого движения: публикации основаны на неофициальных источниках."
     ]
    ]
   },
@@ -2157,39 +2045,14 @@
    "Vankuver",
    "Vancouver",
    "Ванкувер"
+  ],
+  "Subotica": [
+   "Subotica",
+   "Subotica",
+   "Суботица"
   ]
  },
  "events": [
-  {
-   "d": "2026-12-08",
-   "sr": [
-    "Kragujevački simfonijski orkestar, dirigent Kristijan Mandeal – Mocart, Sibelijus, Betoven, 20 h",
-    "Hol Druge kragujevačke gimnazije"
-   ],
-   "en": [
-    "Kragujevac Symphony Orchestra, conductor Cristian Mandeal – Mozart, Sibelius, Beethoven, 8 p.m.",
-    "Second Kragujevac Gymnasium hall"
-   ],
-   "ru": [
-    "Крагуевацкий симфонический оркестр, дирижёр Кристиан Мандял – Моцарт, Сибелиус, Бетховен, 20:00",
-    "Холл Второй крагуевацкой гимназии"
-   ]
-  },
-  {
-   "d": "2026-12-08",
-   "sr": [
-    "„Dani pravnika“ (8–10. decembar), otvaranje u 13 h, prvi gost Ivan Ivanović",
-    "Amfiteatar Pravnog fakulteta, Kragujevac"
-   ],
-   "en": [
-    "\"Law Days\" (8–10 December), opening 1 p.m., first guest Ivan Ivanović",
-    "Faculty of Law amphitheatre, Kragujevac"
-   ],
-   "ru": [
-    "«Дни юристов» (8–10 декабря), открытие в 13:00, первый гость — Иван Иванович",
-    "Амфитеатр юридического факультета, Крагуевац"
-   ]
-  },
   {
    "d": "2026-12-10",
    "sr": [
@@ -2236,6 +2099,21 @@
    ]
   },
   {
+   "d": "2026-12-13",
+   "sr": [
+    "Ciklokros trka „Trofej kragujevačkih veterana“, start u 12 h",
+    "Livada ispod Muzeja „21. oktobar“, Šumarice"
+   ],
+   "en": [
+    "Cyclocross race \"Kragujevac Veterans' Trophy\", start 12 noon",
+    "Meadow below the \"21 October\" Museum, Šumarice"
+   ],
+   "ru": [
+    "Велокросс «Трофей крагуевацких ветеранов», старт в 12:00",
+    "Луг у музея «21 октября», Шумарице"
+   ]
+  },
+  {
    "d": "2026-12-27",
    "sr": [
     "Predsednički izbori",
@@ -2253,48 +2131,35 @@
  ],
  "services": {
   "stamp": [
-   "Stanje: 8. decembar 2026.",
-   "As of 8 December 2026",
-   "На 8 декабря 2026 г."
+   "Stanje: 9. decembar 2026.",
+   "As of 9 December 2026",
+   "На 9 декабря 2026 г."
   ],
   "weather": [
    [
     [
-     "Kragujevac, noć na utorak",
-     "Kragujevac, night to Tuesday",
-     "Крагуевац, ночь на вторник"
+     "Srbija, sreda",
+     "Serbia, Wednesday",
+     "Сербия, среда"
     ],
-    "−3° do −7°",
+    "−4° do 7°",
     [
-     "Danas prema RHMZ: oko −3° u ponoć, do −7° rano ujutru; poledica.",
-     "Danas citing RHMZ: about −3° at midnight, down to −7° early morning; ice.",
-     "Danas со ссылкой на RHMZ: около −3° в полночь, до −7° рано утром; гололёд."
+     "Danas prema RHMZ: ujutru mraz i poledica, u centralnim i južnim krajevima mestimično slab sneg; noću mešovite padavine.",
+     "Danas citing RHMZ: morning frost and ice, light snow in places in central and southern areas; mixed precipitation overnight.",
+     "Danas со ссылкой на RHMZ: утром мороз и гололёд, местами слабый снег в центральных и южных районах; ночью смешанные осадки."
     ]
    ],
    [
     [
-     "Srbija, utorak",
-     "Serbia, Tuesday",
-     "Сербия, вторник"
+     "Beograd, sreda",
+     "Belgrade, Wednesday",
+     "Белград, среда"
     ],
-    "−9° do 6°",
+    "−2° do 6°",
     [
-     "Slavija-info: jutarnji mraz i poledica, uveče i noću slabe mešovite padavine.",
-     "Slavija-info: morning frost and ice, light mixed precipitation in the evening and overnight.",
-     "Slavija-info: утренний мороз и гололёд, вечером и ночью слабые смешанные осадки."
-    ]
-   ],
-   [
-    [
-     "Kragujevac, sreda",
-     "Kragujevac, Wednesday",
-     "Крагуевац, среда"
-    ],
-    "0° do 3°",
-    [
-     "Danas prema RHMZ: blago otopljavanje.",
-     "Danas citing RHMZ: slight thaw.",
-     "Danas со ссылкой на RHMZ: небольшое потепление."
+     "Danas prema RHMZ: posle podne naoblačenje, noću kiša ili kratkotrajan sneg.",
+     "Danas citing RHMZ: clouding over in the afternoon, rain or brief snow overnight.",
+     "Danas со ссылкой на RHMZ: днём облачность увеличится, ночью дождь или кратковременный снег."
     ]
    ],
    [
@@ -2305,13 +2170,13 @@
     ],
     "iznad 0°",
     [
-     "Danas prema RHMZ: dnevne temperature u plusu.",
-     "Danas citing RHMZ: daytime temperatures above zero.",
-     "Danas со ссылкой на RHMZ: днём выше нуля."
+     "Danas prema RHMZ: dnevne temperature u plusu; RHMZ (Novosti) za vikend najavljuje ponovo hladnije.",
+     "Danas citing RHMZ: daytime temperatures above zero; RHMZ (Novosti) expects colder weather again at the weekend.",
+     "Danas со ссылкой на RHMZ: днём выше нуля; по прогнозу RHMZ (Novosti), в выходные снова похолодает."
     ]
    ]
   ],
-  "weatherSrc": "Danas (RHMZ), Slavija-info",
+  "weatherSrc": "Danas (RHMZ), Novosti (RHMZ)",
   "air": [
    [
     [
@@ -2335,24 +2200,33 @@
   "outages": [
    [
     [
-     "Stanovo (Ciglana), Veliko Polje (Kula), Donje Polje, Grošnica, Vinjišta, Trešnjevak",
-     "Stanovo (Ciglana), Veliko Polje (Kula), Donje Polje, Grošnica, Vinjišta, Trešnjevak",
-     "Станово (Циглана), Велико-Поле (Кула), Доне-Поле, Грошница, Виньишта, Трешневак"
+     "Vinjišta",
+     "Vinjišta",
+     "Виньишта"
     ],
     "power",
-    "8.12. · 08–16"
+    "9.12. · 08–16"
    ],
    [
     [
-     "Korman, Gornje Komarice",
-     "Korman, Gornje Komarice",
-     "Корман, Горне-Комарице"
+     "Korman (Erovi, Rečani), Gornje Komarice",
+     "Korman (Erovi, Rečani), Gornje Komarice",
+     "Корман (Эрови, Речани), Горне-Комарице"
     ],
     "power",
-    "8.12. · 09–16"
+    "9.12. · 09–16"
+   ],
+   [
+    [
+     "Knić: Vučkovica, Ravni gaj – Hotel, Ljubić",
+     "Knić: Vučkovica, Ravni Gaj – Hotel, Ljubić",
+     "Книч: Вучковица, Равни-Гай – Хотел, Любич"
+    ],
+    "power",
+    "9.12. · 09–15"
    ]
   ],
-  "outSrc": "Elektrodistribucija Srbije preko Glasa Šumadije (8. decembar); za 9. decembar još nema objavljenih isključenja",
+  "outSrc": "Elektrodistribucija Srbije preko Glasa Šumadije (9. decembar); za 10. decembar još nema objavljenih isključenja",
   "rate": "117,6460",
   "rateDate": "2026-12-08",
   "countdown": {
@@ -2360,17 +2234,17 @@
    "sr": [
     "Odbrojavanje",
     "dana do predsedničkih izbora, 27. decembra",
-    "Rok za kandidature istekao je 6. decembra u ponoć. Žreb i konačna lista kandidata, kao i promene u biračkom spisku: do 11. decembra."
+    "Žreb za redosled na listiću i promene u biračkom spisku: do 11. decembra. Proglašeni su Saičić, Dačić i Karić; Mihajlović i Nestorović dopunjuju potpise."
    ],
    "en": [
     "Countdown",
     "days to the presidential election on 27 December",
-    "The candidacy deadline expired at midnight on 6 December. Ballot draw and final candidate list, and voter-register changes: by 11 December."
+    "Ballot-order draw and voter-register changes: by 11 December. Saičić, Dačić and Karić are confirmed; Mihajlović and Nestorović are topping up signatures."
    ],
    "ru": [
     "Обратный отсчёт",
     "дней до президентских выборов 27 декабря",
-    "Срок выдвижения кандидатов истёк в полночь 6 декабря. Жеребьёвка и окончательный список кандидатов, а также изменения в списке избирателей — до 11 декабря."
+    "Жеребьёвка порядка в бюллетене и изменения в списке избирателей — до 11 декабря. Зарегистрированы Саичич, Дачич и Карич; Михайлович и Несторович дополняют подписи."
    ]
   }
  },
@@ -3141,6 +3015,44 @@
   "items": [
    {
     "lang": "EN",
+    "outlet": "Euronews",
+    "country": "EU",
+    "d": "2026-12-08",
+    "url": "https://www.euronews.com/2026/12/08/epp-suspends-vucics-sns-over-ties-with-russia-and-china",
+    "sr": [
+     "EPP suspendovala Vučićev SNS zbog veza sa Rusijom i Kinom",
+     "Euronews piše da je politička skupština Evropske narodne partije jednoglasno suspendovala SNS na godinu dana i postavila sedam uslova za povratak, među njima reformu stranke i raskid sa proruskom politikom. Prema pisanju portala, Ana Brnabić je poručila da SNS ostaje posvećen evropskim integracijama i članstvu u EPP-u."
+    ],
+    "en": [
+     "EPP suspends Vučić's SNS over ties with Russia and China",
+     "Euronews reports that the European People's Party political assembly unanimously suspended the SNS for a year and set seven conditions for its return, including party reform and a break with pro-Russian politics. According to the outlet, Ana Brnabić said the SNS remains committed to European integration and to EPP membership."
+    ],
+    "ru": [
+     "ЕНП приостановила членство СНС Вучича из-за связей с Россией и Китаем",
+     "Euronews пишет, что политическая ассамблея Европейской народной партии единогласно приостановила членство СНС на год и выдвинула семь условий для возвращения, включая реформу партии и отказ от пророссийской политики. По данным издания, Ана Брнабич заявила, что СНС остаётся приверженной евроинтеграции и членству в ЕНП."
+    ]
+   },
+   {
+    "lang": "RU",
+    "outlet": "The Insider",
+    "country": "Letonija",
+    "d": "2026-12-07",
+    "url": "https://theins.ru/news/300353",
+    "sr": [
+     "Tužilaštvo u Srbiji optužilo osumnjičene za tranzit eksploziva i dronova iz Rusije u EU",
+     "The Insider piše da je tužilaštvo u Subotici podiglo optužnicu protiv sedam osoba zbog navodnog prevoza eksploziva i FPV dronova iz Rusije preko Srbije u zemlje EU od decembra 2025. do oktobra 2026. Prema pisanju lista, nemački istražitelji proveravali su moguću vezu sa pokušajem napada dronom kod aerodroma u Lajpcigu."
+    ],
+    "en": [
+     "Serbian prosecutors charge suspects over transit of explosives and drones from Russia to the EU",
+     "The Insider reports that prosecutors in Subotica have indicted seven people over the alleged transport of explosives and FPV drones from Russia through Serbia to EU countries between December 2025 and October 2026. According to the outlet, German investigators looked into a possible link to an attempted drone attack near Leipzig airport."
+    ],
+    "ru": [
+     "Прокуратура Сербии предъявила обвинения по делу о транзите взрывчатки и дронов из России в ЕС",
+     "The Insider пишет, что прокуратура Суботицы предъявила обвинение семерым по делу о предполагаемой перевозке взрывчатки и FPV-дронов из России через Сербию в страны ЕС с декабря 2025 по октябрь 2026 года. По данным издания, немецкие следователи проверяли возможную связь с попыткой атаки дрона у аэропорта Лейпцига."
+    ]
+   },
+   {
+    "lang": "EN",
     "outlet": "AP (Associated Press)",
     "country": "SAD",
     "d": "2026-12-07",
@@ -3232,44 +3144,6 @@
     "ru": [
      "Дачич сдал подписи для участия в президентской гонке",
      "RuSerbia пишет, что лидер СПС Ивица Дачич сдал в Республиканскую избирательную комиссию 17 396 подписей для участия в выборах 27 декабря. По данным портала, Дачич заявил, что Сербии нужен политический баланс, а не доминирование одной партии, и раскритиковал нынешнюю власть за аресты и давление."
-    ]
-   },
-   {
-    "lang": "EN",
-    "outlet": "Euronews",
-    "country": "EU",
-    "d": "2026-12-04",
-    "url": "https://www.euronews.com/2026/12/04/vucics-former-ruling-party-to-boycott-presidential-election-clearing-way-for-student-list-",
-    "sr": [
-     "Bivša vladajuća stranka bojkotuje predsedničke izbore",
-     "Euronews piše da odluka SNS da ne učestvuje praktično otvara put kandidatu Studentske liste na izborima 27. decembra. Portal podseća da je Studentska lista u oktobru osvojila 140 od 250 poslaničkih mesta, a koalicija oko SNS 103."
-    ],
-    "en": [
-     "Vučić's former ruling party to boycott presidential election",
-     "Euronews writes that the SNS decision to stay out effectively clears the way for the Student List nominee in the 27 December vote. It recalls that the Student List won 140 of 250 seats in October, against 103 for the SNS-led coalition."
-    ],
-    "ru": [
-     "Бывшая правящая партия бойкотирует президентские выборы",
-     "Euronews пишет, что отказ СПП от участия фактически открывает дорогу кандидату «Студенческого списка» на выборах 27 декабря. Издание напоминает, что в октябре «Студенческий список» получил 140 из 250 мест в парламенте, а коалиция во главе с СПП — 103."
-    ]
-   },
-   {
-    "lang": "DE",
-    "outlet": "Die Vossische",
-    "country": "Nemačka",
-    "d": "2026-12-04",
-    "url": "https://dievossische.de/vnd-d93f0bd9cdf17498a628/",
-    "sr": [
-     "Posle izbornog poraza: Vučić poziva Srbe na bojkot",
-     "Die Vossische piše da Vučić poziva birače da 27. decembra ostanu kod kuće kako bi, po njegovim rečima, uskratio legitimitet „revoluciji“. List navodi da je studentski kandidat Saičić prikupio oko šest puta više potpisa nego što je potrebno."
-    ],
-    "en": [
-     "After election defeat, Vučić urges Serbs to boycott",
-     "Die Vossische reports that Vučić is urging voters to stay home on 27 December, saying he wants to deny legitimacy to what he calls a revolution. The paper notes the students' candidate Saičić gathered about six times the required number of signatures."
-    ],
-    "ru": [
-     "После поражения Вучич призывает сербов к бойкоту",
-     "Die Vossische пишет, что Вучич призывает избирателей остаться дома 27 декабря, чтобы, по его словам, лишить легитимности «революцию». Издание отмечает, что кандидат студентов Саичич собрал примерно вшестеро больше подписей, чем требуется."
     ]
    },
    {
