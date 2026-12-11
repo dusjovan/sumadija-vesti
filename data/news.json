@@ -1,50 +1,550 @@
 {
  "updated": {
-  "iso": "2026-12-10T07:20",
-  "sr": "četvrtak, 10. decembar 2026, 07:20",
-  "en": "Thursday, 10 December 2026, 07:20",
-  "ru": "четверг, 10 декабря 2026 г., 07:20"
+  "iso": "2026-12-11T07:10",
+  "sr": "petak, 11. decembar 2026, 07:10",
+  "en": "Friday, 11 December 2026, 07:10",
+  "ru": "пятница, 11 декабря 2026 г., 07:10"
  },
  "stories": [
   {
-   "id": "kg-477-zaposlenja-posle-izbora",
-   "sec": "kg",
+   "id": "e-zastava-kovacnica-doprinosi",
+   "sec": "eko",
    "place": "Kragujevac",
    "tag": [
-    "Lokalna samouprava",
-    "Local government",
-    "Местное самоуправление"
+    "Privreda",
+    "Economy",
+    "Экономика"
    ],
-   "d": "2026-12-09",
+   "d": "2026-12-10",
    "src": [
     [
      "Glas Šumadije",
-     "https://www.glassumadije.rs/jedanaest-dana-posle-izbora-grad-je-trazio-477-stalnih-zaposlenja-303-u-jednom-preduzecu/"
+     "https://www.glassumadije.rs/zastava-kovacnica-priznala-da-radnicima-ne-uplacuje-doprinose-od-januara-2022/"
     ]
    ],
-   "title": "Posle izbora Grad Kragujevac tražio saglasnost za 477 stalnih zaposlenja, 303 samo u JKP „Šumadija“",
-   "summary": "Gradsko veće je početkom novembra, nekoliko dana posle parlamentarnih izbora, od ministarstva zatražilo saglasnost da na neodređeno primi 477 ljudi, od toga 303 u JKP „Šumadija“, piše Glas Šumadije. Grad tvrdi da je reč o ljudima koji već rade na određeno, a dve gradske službe dale su različite brojke.",
+   "fig": [
+    "59 meseci",
+    "59 months",
+    "59 мес."
+   ],
+   "figLabel": [
+    "bez uplate doprinosa radnicima",
+    "without workers’ contributions paid",
+    "без уплаты взносов за работников"
+   ],
+   "title": "„Zastava Kovačnica“ priznala: radnicima ne uplaćuje doprinose još od januara 2022.",
+   "summary": "U odgovoru na zahtev za informacije od javnog značaja kragujevačka fabrika navodi da doprinose za socijalno osiguranje ne izmiruje za sve zaposlene; radnici ni akontaciju za novembar neće dobiti na vreme.",
    "body": [
-    "Gradsko veće Kragujevca odlučivalo je 4, 5. i 10. novembra, na tri elektronske sednice, o zahtevima da se ministarstvu uputi molba za saglasnost za 477 stalnih zaposlenja, piše Glas Šumadije, pozivajući se na odgovore Gradskog veća i gradske uprave za ljudske resurse. Prema tim podacima, 108 mesta traženo je za gradske uprave i službe, a 369 za javna preduzeća i ustanove čiji je osnivač Grad. Čak 303 zahteva odnose se na jedno preduzeće, JKP „Šumadija“.",
-    "Na prvoj sednici osam članova Veća glasalo je za, a jedan protiv, dok su ostale dve odluke donete jednoglasno. Grad nije želeo da otkrije ko je bio protiv i odbio je da dostavi zapisnike, pozivajući se na Zakon o opštem upravnom postupku; prema saznanjima redakcije, protiv je glasao član Veća Dušan Aleksić iz udruženja „300 Kragujevčana“. List ukazuje i na neslaganje u brojkama: uprava za ljudske resurse navodi 140 traženih mesta u gradskim upravama, a Veće 108.",
-    "Iz Grada poručuju da se ne radi o novim ljudima, već o onima koji već rade na određeno vreme, pa dodatni novac za plate nije potreban. Gradsko veće naglašava i da sam zahtev nije odobrenje, jer konačnu reč daje komisija Vlade Srbije za saglasnost za novo zapošljavanje. Za sada su raspisani konkursi za četiri radna mesta u gradskim upravama, koji bi trebalo da budu završeni do kraja godine ili u prvom tromesečju 2027."
+    "Kragujevačka fabrika „Zastava Kovačnica“ potvrdila je da od 1. januara 2022. ne uplaćuje redovno doprinose za obavezno socijalno osiguranje svojih radnika, piše Glas Šumadije. Odgovor na zahtev za pristup informacijama od javnog značaja 9. decembra potpisao je izvršni direktor Ilija Ljujić, a problem se odnosi na sve zaposlene.",
+    "Do kraja novembra 2026. to je 59 meseci, a iznos duga u odgovoru nije naveden. Preduzeće pominje oko 19 sudskih presuda, uz napomenu da to nije isto što i 19 radnika jer su neki vodili više sporova. Kako prenosi list, u toku je postupak pred Poreskom upravom koji treba da reguliše obaveze za prvih osam meseci 2022, dok za ostale mesece objašnjenja nema; deo podataka označen je kao strogo poverljiv jer fabrika pripada odbrambenoj industriji.",
+    "Fabrici je EPS 2. novembra isključio struju zbog neplaćenih računa, pa je 220 radnika do 6. novembra bilo na prinudnom odmoru uz 60 odsto zarade. Prema obaveštenju od 10. decembra, zaposleni ni akontaciju za novembar neće dobiti na vreme zbog prekida rada i kašnjenja materijala, a isplata se očekuje sledeće nedelje. Rok za izmirenje dugovanja za doprinose nije određen."
    ],
    "en": [
-    "After the election, Kragujevac sought approval for 477 permanent jobs, 303 at the Šumadija utility",
-    "In early November, days after the parliamentary election, the City Council asked the ministry for consent to hire 477 people on permanent contracts, 303 of them at the JKP Šumadija utility, Glas Šumadije reports. The city says these are people already on fixed-term contracts, while two city offices gave different figures.",
+    "Zastava Kovačnica admits it has not paid workers’ social contributions since January 2022",
+    "In reply to a freedom-of-information request, the Kragujevac forging plant says it is not paying social-insurance contributions for any of its staff; November’s advance pay will also be late.",
     [
-     "Kragujevac City Council decided at three electronic sessions on 4, 5 and 10 November to ask the ministry for consent for 477 permanent positions, Glas Šumadije reports, citing replies from the council and the city's human resources office. According to those figures, 108 posts were requested for city departments and services and 369 for public companies and institutions founded by the city. As many as 303 of the requests concern a single company, the JKP Šumadija utility.",
-     "At the first session eight council members voted in favour and one against, while the other two decisions were unanimous. The city declined to say who voted against and refused to release the minutes, citing the Law on General Administrative Procedure; according to the paper, the vote against came from council member Dušan Aleksić of the association \"300 Kragujevčana\". The paper also points to a mismatch in the figures: the human resources office cites 140 requested posts in city departments, the council 108.",
-     "The city says these are not new people but staff already working on fixed-term contracts, so no extra money for salaries is needed. The council also stresses that a request is not an approval, since the final say lies with a Serbian government commission on new hiring. So far, competitions have been announced for four posts in city departments, due to be completed by the end of the year or in the first quarter of 2027."
+     "The Kragujevac plant Zastava Kovačnica has confirmed that since 1 January 2022 it has not regularly paid compulsory social-insurance contributions for its workers, Glas Šumadije reports. The reply to a freedom-of-information request was signed on 9 December by executive director Ilija Ljujić, and the problem concerns all employees.",
+     "By the end of November 2026 that adds up to 59 months; the size of the debt is not given. The company mentions about 19 court rulings, noting that this is not the same as 19 workers because some brought several cases. According to the paper, proceedings before the Tax Administration should settle the obligations for the first eight months of 2022, while there is no explanation for the remaining months; part of the data is classified as strictly confidential because the plant belongs to the defence industry.",
+     "On 2 November the power utility EPS cut the plant’s electricity over unpaid bills, and 220 workers were on forced leave at 60 per cent pay until 6 November. According to a notice dated 10 December, staff will not receive November’s advance on time either, because of work stoppages and delayed materials; payment is expected next week. No deadline has been set for paying off the contributions."
     ]
    ],
    "ru": [
-    "После выборов Крагуевац запросил согласие на 477 постоянных рабочих мест, 303 — в ЖКП «Шумадия»",
-    "В начале ноября, через несколько дней после парламентских выборов, городское вече запросило у министерства согласие на бессрочный наём 477 человек, из них 303 — в ЖКП «Шумадия», пишет Glas Šumadije. В городе утверждают, что речь идёт о людях, уже работающих по срочным договорам, а две городские службы привели разные цифры.",
+    "«Застава Ковачница» признала: взносы за работников не платятся с января 2022 года",
+    "Отвечая на запрос о доступе к информации, крагуевацкий завод сообщил, что не уплачивает взносы на социальное страхование ни за одного сотрудника; аванс за ноябрь тоже задержится.",
     [
-     "Городское вече Крагуеваца 4, 5 и 10 ноября на трёх электронных заседаниях решило направить в министерство запрос о согласии на 477 постоянных должностей, пишет Glas Šumadije со ссылкой на ответы вече и городского управления по кадрам. По этим данным, 108 мест запрошено для городских управлений и служб, 369 — для городских предприятий и учреждений. Целых 303 запроса касаются одного предприятия — ЖКП «Шумадия».",
-     "На первом заседании восемь членов вече проголосовали «за» и один «против», два других решения приняты единогласно. Город отказался назвать, кто голосовал против, и не предоставил протоколы, сославшись на Закон об общем административном производстве; по данным редакции, против был член вече Душан Алексич из объединения «300 крагуевчан». Газета указывает и на расхождение: управление по кадрам называет 140 запрошенных мест в городских управлениях, а вече — 108.",
-     "В городе заявляют, что речь не о новых людях, а о тех, кто уже работает по срочным договорам, поэтому дополнительных средств на зарплаты не требуется. Вече подчёркивает, что запрос — ещё не разрешение: окончательное решение принимает правительственная комиссия по согласию на новый наём. Пока объявлены конкурсы на четыре должности в городских управлениях, которые должны завершиться до конца года или в первом квартале 2027 года."
+     "Крагуевацкий завод «Застава Ковачница» подтвердил, что с 1 января 2022 года не уплачивает регулярно обязательные взносы на социальное страхование своих работников, пишет Glas Šumadije. Ответ на запрос о доступе к информации общественного значения 9 декабря подписал исполнительный директор Илия Люич; проблема касается всех сотрудников.",
+     "К концу ноября 2026 года это 59 месяцев, сумма долга в ответе не указана. Предприятие упоминает около 19 судебных решений, оговариваясь, что это не 19 работников, так как некоторые вели несколько процессов. Как сообщает издание, в Налоговой администрации идёт процедура, которая должна урегулировать обязательства за первые восемь месяцев 2022 года, а по остальным месяцам объяснений нет; часть данных засекречена, поскольку завод входит в оборонную промышленность.",
+     "2 ноября EPS отключила заводу электричество из-за неоплаченных счетов, и до 6 ноября 220 работников находились в вынужденном отпуске с сохранением 60 процентов зарплаты. Согласно уведомлению от 10 декабря, аванс за ноябрь сотрудники тоже не получат вовремя из-за простоев и задержки материалов; выплата ожидается на следующей неделе. Срок погашения долга по взносам не определён."
+    ]
+   ]
+  },
+  {
+   "id": "kg-radnicki-partizan-1-3",
+   "sec": "kg",
+   "place": "Kragujevac",
+   "tag": [
+    "Sport",
+    "Sport",
+    "Спорт"
+   ],
+   "d": "2026-12-10",
+   "src": [
+    [
+     "Nogomania",
+     "https://www.nogomania.rs/Vest/Partizan-preokretom-zavrsio-jesen-Milan-Vukotic-briljirao-u-Kragujevcu-Jurcevic-stavio-tacku-na-pobedu"
+    ],
+    [
+     "iKragujevac – Dudić posle utakmice",
+     "https://www.ikragujevac.com/sport/86399-fedja-dudic-posle-poraza-od-partizana-moramo-da-budemo-ponosni-na-ovu-polusezonu-bdee10f31bc61580.html"
+    ],
+    [
+     "iKragujevac – izveštaj",
+     "https://www.ikragujevac.com/sport/86395-radnicki-1923-porazen-od-partizana-u-kragujevcu-crno-beli-slavili-3-1-229e70b0fb050922.html"
+    ]
+   ],
+   "title": "Radnički 1923 poveo, ali Partizan preokretom slavio na „Čika Dači“ 3:1",
+   "summary": "U odloženoj utakmici 18. kola Kragujevčani su vodili golom Sremčevića, a Vukotić i Jurčević doneli su pobedu gostima; Radnički prezimljava na šestom mestu sa 26 bodova.",
+   "body": [
+    "Fudbaleri Radničkog 1923 izgubili su u četvrtak, 10. decembra, na stadionu „Čika Dača“ od Partizana 1:3 u odloženoj utakmici 18. kola Super lige. Domaćin je poveo u 18. minutu golom Uroša Sremčevića, ali je Milan Vukotić sa dva gola do 41. minuta preokrenuo rezultat, a Mario Jurčević je u 84. minutu postavio konačnih 1:3, piše Nogomania.",
+    "Kako prenosi isti portal, Radnički je i u nastavku imao šansu da dođe do boda sve do završnice. Partizan je ovom, sedmom prvenstvenom pobedom u sezoni, otišao na zimsku pauzu sa 23 boda, tri manje od Kragujevčana.",
+    "Trener Radničkog Feđa Dudić čestitao je rivalu, ali je, prema pisanju portala iKragujevac, ocenio da rezultat ne odražava sve što se dešavalo na teškom terenu i da su igrači dali maksimum. Ekipa, koja je leto počela sa 15 novih igrača, prezimljava na šestom mestu, što je trener nazvao ispunjenjem jednog od ciljeva, a zimsku pauzu najavio je kao vreme za „restart“."
+   ],
+   "en": [
+    "Radnički 1923 took the lead, but Partizan came back to win 3–1 at Čika Dača",
+    "In the postponed round-18 match Sremčević put Kragujevac ahead before Vukotić and Jurčević won it for the visitors; Radnički go into the winter break sixth on 26 points.",
+    [
+     "Radnički 1923 lost 1–3 to Partizan at the Čika Dača stadium on Thursday, 10 December, in the postponed round-18 Super liga match. The hosts went ahead in the 18th minute through Uroš Sremčević, but Milan Vukotić scored twice by the 41st minute to turn the game around, and Mario Jurčević made it 1–3 in the 84th minute, Nogomania reports.",
+     "According to the same site, Radnički stayed in contention for a point until the closing stages. With this seventh league win of the season, Partizan go into the winter break on 23 points, three behind the Kragujevac side.",
+     "Radnički coach Feđa Dudić congratulated the opponents but, as iKragujevac reports, said the score did not reflect everything that happened on a difficult pitch and that his players gave their all. The team, which started the summer with 15 new players, winters in sixth place — one of the season’s goals, the coach said — and he described the winter break as a time for a “restart”."
+    ]
+   ],
+   "ru": [
+    "«Раднички 1923» повёл, но «Партизан» отыгрался и победил на «Чика Даче» 3:1",
+    "В перенесённом матче 18-го тура Сремчевич вывел крагуевчан вперёд, но Вукотич и Юрчевич принесли победу гостям; «Раднички» уходит на зимний перерыв шестым с 26 очками.",
+    [
+     "Футболисты «Раднички 1923» в четверг, 10 декабря, проиграли «Партизану» на стадионе «Чика Дача» со счётом 1:3 в перенесённом матче 18-го тура Суперлиги. Хозяева повели на 18-й минуте благодаря голу Уроша Сремчевича, но Милан Вукотич к 41-й минуте забил дважды и перевернул ход игры, а Марио Юрчевич на 84-й минуте установил окончательный счёт, пишет Nogomania.",
+     "Как сообщает портал, «Раднички» и во втором тайме сохранял шансы на ничью до самой концовки. Седьмой победой в чемпионате «Партизан» ушёл на зимний перерыв с 23 очками — на три меньше, чем у крагуевчан.",
+     "Тренер «Раднички» Феджа Дудич поздравил соперника, но, по данным портала iKragujevac, отметил, что счёт не отражает всего, что происходило на тяжёлом поле, и что игроки выложились полностью. Команда, обновившая летом 15 игроков, зимует на шестом месте, что тренер назвал выполнением одной из целей, а зимнюю паузу — временем для «перезапуска»."
+    ]
+   ]
+  },
+  {
+   "id": "kg-zavod-dentalna-vd",
+   "sec": "kg",
+   "place": "Kragujevac",
+   "tag": [
+    "Zdravstvo",
+    "Health",
+    "Здравоохранение"
+   ],
+   "d": "2026-12-10",
+   "src": [
+    [
+     "Glas Šumadije",
+     "https://www.glassumadije.rs/zavod-za-dentalnu-medicinu-vrsilac-duznosti-dve-godine-i-tri-meseca-odbori-bez-mandata/"
+    ]
+   ],
+   "title": "Zavod za dentalnu medicinu: vršilac dužnosti direktora već dve godine i tri meseca, oba odbora bez mandata",
+   "summary": "Glas Šumadije piše da prof. dr Ranko Golijanin vodi kragujevački Zavod znatno duže od zakonskih šest meseci, a da upravni i nadzorni odbor rade sa isteklim mandatom.",
+   "body": [
+    "Prof. dr Ranko Golijanin na čelu je kragujevačkog Zavoda za dentalnu medicinu kao vršilac dužnosti direktora dve godine i tri meseca, iako zakon tu funkciju ograničava na šest meseci, piše Glas Šumadije. Prema rešenju ministra zdravlja Zlatibora Lončara od 20. avgusta 2024, rok je istekao 20. februara 2025.",
+    "Iz Zavoda navode da nova odluka nije doneta jer nije stigla saglasnost osnivača, a konkurs nije raspisan bez saglasnosti Ministarstva zdravlja. Golijanin je, kako prenosi list, rekao da su saglasnost tražili i da su, po njegovim rečima, svi direktori zdravstvenih ustanova u statusu vršioca dužnosti.",
+    "Dokumenti pokazuju i da Upravni odbor, imenovan 2019. na četiri godine, i Nadzorni odbor, imenovan 2016, rade bez važećeg mandata. Upravni odbor je u januaru 2025. Golijaninu povećao platu za 20 odsto, što Zavod obrazlaže njegovim radom oralnog hirurga. Na pitanje o prelasku dr Jovana Golijanina iz Doma zdravlja u Topoli u Zavod, direktor je odgovorio da je reč o uobičajenom premeštaju koji je odobrilo ministarstvo."
+   ],
+   "en": [
+    "Dental Medicine Institute: acting director in post for two years and three months, both boards without a mandate",
+    "Glas Šumadije reports that Prof. Ranko Golijanin has run the Kragujevac institute far longer than the legal six months, while its management and supervisory boards are working with expired mandates.",
+    [
+     "Prof. Ranko Golijanin has headed the Kragujevac Institute of Dental Medicine as acting director for two years and three months, although the law limits that role to six months, Glas Šumadije reports. Under Health Minister Zlatibor Lončar’s decision of 20 August 2024, the term expired on 20 February 2025.",
+     "The institute says no new decision has been made because the founder’s consent has not arrived, and no vacancy has been advertised without the Health Ministry’s approval. Golijanin told the paper they had asked for consent and that, in his words, all heads of health institutions are acting directors.",
+     "Documents also show that the management board, appointed in 2019 for four years, and the supervisory board, appointed in 2016, are working without a valid mandate. In January 2025 the management board raised Golijanin’s salary by 20 per cent, which the institute justifies by his work as an oral surgeon. Asked about Dr Jovan Golijanin’s transfer from the Topola health centre to the institute, the director said it was a routine move approved by the ministry."
+    ]
+   ],
+   "ru": [
+    "Институт стоматологии: исполняющий обязанности директора уже два года и три месяца, оба совета без мандата",
+    "Glas Šumadije пишет, что проф. Ранко Голиянин руководит крагуевацким институтом намного дольше положенных по закону шести месяцев, а правление и наблюдательный совет работают с истёкшими полномочиями.",
+    [
+     "Проф. Ранко Голиянин возглавляет крагуевацкий Институт стоматологии в статусе исполняющего обязанности директора два года и три месяца, хотя закон ограничивает этот срок шестью месяцами, пишет Glas Šumadije. По решению министра здравоохранения Златибора Лончара от 20 августа 2024 года срок истёк 20 февраля 2025 года.",
+     "В институте объясняют, что новое решение не принято, так как не получено согласие учредителя, а конкурс не объявлен без согласия Минздрава. Голиянин, как передаёт издание, сказал, что согласие запрашивалось, и что, по его словам, все руководители медучреждений сейчас — исполняющие обязанности.",
+     "Документы показывают также, что правление, назначенное в 2019 году на четыре года, и наблюдательный совет, назначенный в 2016 году, работают без действующего мандата. В январе 2025 года правление повысило Голиянину зарплату на 20 процентов, что институт объясняет его работой хирурга-стоматолога. На вопрос о переводе д-ра Йована Голиянина из Дома здоровья в Тополе в институт директор ответил, что это обычный перевод, одобренный министерством."
+    ]
+   ]
+  },
+  {
+   "id": "kg-grosnica-pametni-semafori",
+   "sec": "kg",
+   "place": "Kragujevac",
+   "tag": [
+    "Saobraćaj",
+    "Traffic",
+    "Транспорт"
+   ],
+   "d": "2026-12-10",
+   "src": [
+    [
+     "iKragujevac",
+     "https://www.ikragujevac.com/vesti/86382-raskrsnica-u-grosnici-dobila-pametne-semafore-sistem-u-probnom-radu-od-pocetka-novembra-2026-1e3eab04a7325158.html"
+    ]
+   ],
+   "title": "Raskrsnica u Grošnici dobila „pametne“ semafore koji prate broj vozila",
+   "summary": "Na spoju ulica Kraljevačkog bataljona i Oktobarskih žrtava JKP „Šumadija“ postavilo je video-detektore koji sami podešavaju trajanje zelenog svetla; sistem je u probnom radu od početka novembra.",
+   "body": [
+    "Na raskrsnici ulica Kraljevačkog bataljona i Oktobarskih žrtava u Grošnici počeo je da radi prilagodljivi sistem upravljanja semaforima, javlja portal iKragujevac. Opremu je postavio Sektor signalizacije i javne rasvete JKP „Šumadija“, a posle snimanja saobraćaja i podešavanja sistem je početkom novembra pušten u probni rad.",
+    "Video-detektori na sva tri prilaza beleže prisustvo i broj vozila i prema tome produžavaju ili skraćuju zeleno svetlo. Prednost ima glavni pravac, Ulica kraljevačkog bataljona, dok vozila iz sporedne ulice dobijaju zeleno kada ih kamera registruje, a pešaci prelaz traže tasterom; kada je spuštena pružna rampa, zeleno za glavni pravac ne prekida se bez potrebe.",
+    "Od sistema se očekuje kraće čekanje, bolja protočnost i manje buke i izduvnih gasova. U tekstu nije navedeno koliko je oprema koštala niti kada počinje redovan rad."
+   ],
+   "en": [
+    "Grošnica junction gets “smart” traffic lights that count vehicles",
+    "At the junction of Kraljevačkog bataljona and Oktobarskih žrtava streets the utility JKP Šumadija has installed video detectors that adjust green-light times; the system has been on trial since early November.",
+    [
+     "An adaptive traffic-light system has started working at the junction of Kraljevačkog bataljona and Oktobarskih žrtava streets in Grošnica, the portal iKragujevac reports. The equipment was installed by the signalling and street-lighting unit of JKP Šumadija, and after traffic counts and calibration the system went into trial operation in early November.",
+     "Video detectors on all three approaches register the presence and number of vehicles and lengthen or shorten the green phase accordingly. The main road, Kraljevačkog bataljona, has priority; vehicles from the side street get a green light when the camera detects them, and pedestrians request a crossing by pushing a button. When the level-crossing barrier is down, the main road’s green is not interrupted unnecessarily.",
+     "The system is expected to cut waiting times, improve traffic flow and reduce noise and exhaust fumes. The report does not say how much the equipment cost or when regular operation begins."
+    ]
+   ],
+   "ru": [
+    "Перекрёсток в Грошнице получил «умные» светофоры, считающие машины",
+    "На пересечении улиц Кралевачког батальона и Октобарских жртава ЖКП «Шумадия» установило видеодетекторы, которые сами регулируют длительность зелёного сигнала; система работает в тестовом режиме с начала ноября.",
+    [
+     "На перекрёстке улиц Кралевачког батальона и Октобарских жртава в Грошнице заработала адаптивная система управления светофорами, сообщает портал iKragujevac. Оборудование установил отдел сигнализации и уличного освещения ЖКП «Шумадия»; после замеров трафика и настройки система в начале ноября запущена в тестовом режиме.",
+     "Видеодетекторы на всех трёх подъездах фиксируют наличие и количество машин и в зависимости от этого удлиняют или сокращают зелёную фазу. Приоритет у главного направления — улицы Кралевачког батальона; машины с второстепенной улицы получают зелёный, когда их фиксирует камера, а пешеходы вызывают переход кнопкой. Когда опущен шлагбаум на железнодорожном переезде, зелёный для главного направления без необходимости не прерывается.",
+     "От системы ожидают сокращения ожидания, лучшей пропускной способности, меньшего шума и выбросов. Стоимость оборудования и срок начала постоянной работы в материале не указаны."
+    ]
+   ]
+  },
+  {
+   "id": "kg-kanabis-ampule",
+   "sec": "kg",
+   "place": "Kragujevac",
+   "tag": [
+    "Hronika",
+    "Crime",
+    "Происшествия"
+   ],
+   "d": "2026-12-10",
+   "src": [
+    [
+     "Glas Šumadije",
+     "https://www.glassumadije.rs/kod-kragujevcanina-nadjeno-25-ampula-sa-uljem-za-koje-se-sumnja-da-je-kanabisovo/"
+    ],
+    [
+     "iKragujevac",
+     "https://www.ikragujevac.com/vesti/86398-u-kragujevcu-uhapsen-28-godisnjak-sa-25-ampula-za-koje-se-sumnja-da-sadrze-kanabisovo-ulje-38cdef1950dc06ad.html"
+    ]
+   ],
+   "title": "Kod mladića iz Kragujevca pronađeno 25 ampula sa uljem za koje se sumnja da je kanabisovo",
+   "summary": "Policija je uhapsila V. G. (1998) zbog sumnje na neovlašćeno držanje opojnih droga; ulje je, prema saopštenju, navodno stiglo iz inostranstva.",
+   "body": [
+    "Kragujevačka policija uhapsila je V. G. (1998) zbog sumnje da je neovlašćeno držao opojne droge, javlja Glas Šumadije pozivajući se na saopštenje Policijske uprave u Kragujevcu. Prilikom pregleda kod njega je pronađeno 25 staklenih ampula sa uljem za koje se sumnja da je kanabisovo.",
+    "Prema navodima policije, ulje je osumnjičenom navodno poslato iz inostranstva. On će uz krivičnu prijavu biti priveden Osnovnom javnom tužilaštvu u Kragujevcu, a do pravosnažne presude važi pretpostavka nevinosti."
+   ],
+   "en": [
+    "25 vials of suspected cannabis oil found on a young man in Kragujevac",
+    "Police arrested V. G. (born 1998) on suspicion of unauthorised possession of narcotics; according to the police statement, the oil was allegedly sent from abroad.",
+    [
+     "Kragujevac police have arrested V. G. (born 1998) on suspicion of unauthorised possession of narcotics, Glas Šumadije reports, citing a statement from the Kragujevac Police Directorate. A search found 25 glass vials containing oil suspected to be cannabis oil.",
+     "According to the police, the oil was allegedly sent to the suspect from abroad. He will be brought before the Basic Public Prosecutor’s Office in Kragujevac with a criminal complaint, and he is presumed innocent until a final verdict."
+    ]
+   ],
+   "ru": [
+    "У молодого жителя Крагуеваца нашли 25 ампул с предположительно каннабисным маслом",
+    "Полиция задержала В. Г. (1998 г. р.) по подозрению в незаконном хранении наркотиков; по данным полиции, масло якобы прислали из-за границы.",
+    [
+     "Крагуевацкая полиция задержала В. Г. (1998 г. р.) по подозрению в незаконном хранении наркотических средств, сообщает Glas Šumadije со ссылкой на заявление Полицейского управления Крагуеваца. При досмотре у него обнаружили 25 стеклянных ампул с маслом, предположительно каннабисным.",
+     "По данным полиции, масло подозреваемому якобы прислали из-за границы. Его доставят в Основную прокуратуру Крагуеваца вместе с уголовным заявлением; до вступления приговора в силу действует презумпция невиновности."
+    ]
+   ]
+  },
+  {
+   "id": "kg-konferencija-ljudska-prava",
+   "sec": "kg",
+   "place": "Kragujevac",
+   "tag": [
+    "Društvo",
+    "Society",
+    "Общество"
+   ],
+   "d": "2026-12-10",
+   "src": [
+    [
+     "Glas Šumadije",
+     "https://www.glassumadije.rs/u-kragujevcu-odrzana-konferencija-o-ljudskim-pravima-i-jednakim-mogucnostima/"
+    ]
+   ],
+   "title": "Konferencija o ljudskim pravima u Kragujevcu: najviše pritužbi na diskriminaciju u oblasti rada",
+   "summary": "Povodom Međunarodnog dana ljudskih prava Grad je okupio školsku upravu, NSZ, privrednike i udruženja; Poverenik za zaštitu ravnopravnosti beleži rast broja pritužbi.",
+   "body": [
+    "Grad Kragujevac organizovao je 9. decembra, povodom Međunarodnog dana ljudskih prava, konferenciju „Ljudska prava u praksi – obrazovanje, zapošljavanje i jednake mogućnosti za sve“, piše Glas Šumadije. Skupu su prisustvovali predstavnici Školske uprave, Nacionalne službe za zapošljavanje, lokalni privrednici i civilni sektor.",
+    "Pomoćnica gradonačelnika dr Gordana Damnjanović navela je da Grad posebno radi na zapošljavanju teže zapošljivih, među kojima su mladi, žene žrtve porodičnog nasilja, osobe sa invaliditetom, bivši osuđenici, LGBT osobe i socijalno ugroženi. Emina Spasojević iz kancelarije Poverenika za zaštitu ravnopravnosti rekla je da broj pritužbi građana raste i da se najviše odnose na rad i zapošljavanje, dok je u obrazovanju, po njenim rečima, potrebna stalna prevencija.",
+    "Milena Radomirović iz Stalne konferencije gradova i opština ocenila je Kragujevac kao pouzdanog partnera u projektima socijalnih usluga koje podržavaju EU i UNICEF. Kao naredne zadatke navela je bolji položaj romske zajednice i pristupačnost za osobe sa invaliditetom, uključujući digitalno okruženje."
+   ],
+   "en": [
+    "Human rights conference in Kragujevac: most discrimination complaints concern work",
+    "For International Human Rights Day the city brought together the schools authority, the employment service, businesses and NGOs; the Equality Commissioner reports a rise in complaints.",
+    [
+     "To mark International Human Rights Day, the City of Kragujevac held a conference on 9 December titled “Human rights in practice – education, employment and equal opportunities for all”, Glas Šumadije reports. It brought together the regional schools authority, the National Employment Service, local businesses and civil society.",
+     "Assistant mayor Dr Gordana Damnjanović said the city is focusing on employing hard-to-place groups, including young people, women who survived domestic violence, people with disabilities, former prisoners, LGBT people and the socially vulnerable. Emina Spasojević from the Commissioner for the Protection of Equality said citizens’ complaints are rising and most concern work and employment, while education, in her view, needs constant prevention.",
+     "Milena Radomirović of the Standing Conference of Towns and Municipalities described Kragujevac as a reliable partner in social-service projects backed by the EU and UNICEF. She named the position of the Roma community and accessibility for people with disabilities, including in the digital environment, as the next tasks."
+    ]
+   ],
+   "ru": [
+    "Конференция о правах человека в Крагуеваце: больше всего жалоб на дискриминацию — в сфере труда",
+    "К Международному дню прав человека город собрал школьное управление, Службу занятости, предпринимателей и НКО; Уполномоченный по защите равноправия фиксирует рост числа жалоб.",
+    [
+     "Город Крагуевац 9 декабря, к Международному дню прав человека, провёл конференцию «Права человека на практике — образование, занятость и равные возможности для всех», пишет Glas Šumadije. В ней участвовали представители школьного управления, Национальной службы занятости, местные предприниматели и гражданский сектор.",
+     "Помощник мэра д-р Гордана Дамнянович отметила, что город уделяет особое внимание трудоустройству труднотрудоустраиваемых групп — молодёжи, женщин, переживших домашнее насилие, людей с инвалидностью, бывших заключённых, ЛГБТ-людей и социально уязвимых. Эмина Спасоевич из аппарата Уполномоченного по защите равноправия сказала, что число жалоб растёт и чаще всего они касаются труда и занятости, а в образовании, по её словам, нужна постоянная профилактика.",
+     "Милена Радомирович из Постоянной конференции городов и общин назвала Крагуевац надёжным партнёром в проектах социальных услуг при поддержке ЕС и ЮНИСЕФ. Следующими задачами она назвала улучшение положения ромской общины и доступность для людей с инвалидностью, в том числе в цифровой среде."
+    ]
+   ]
+  },
+  {
+   "id": "kg-lokalna-fondacija-650000",
+   "sec": "kg",
+   "place": "Kragujevac",
+   "tag": [
+    "Zajednica",
+    "Community",
+    "Сообщество"
+   ],
+   "d": "2026-12-10",
+   "src": [
+    [
+     "Puls Šumadije",
+     "https://pulssumadije.com/vesti/lokalna-fondacija-kragujevac-deli-650-000-dinara-za-lokalne-inicijative-prijave-do-2-januara/"
+    ]
+   ],
+   "title": "Lokalna fondacija Kragujevac deli 650.000 dinara za inicijative građana, prijave do 2. januara",
+   "summary": "Na trećem konkursu biće podržano najmanje šest projekata sa po 50.000 do 110.000 dinara; novac su prikupili građani i firme, a Trag fondacija je udvostručila donacije.",
+   "body": [
+    "Lokalna fondacija Kragujevac raspisala je treći javni konkurs za podršku lokalnim inicijativama, na kojem će biti raspodeljeno ukupno 650.000 dinara, piše Puls Šumadije. Novac su prikupili građani i kompanije, a Trag fondacija je udvostručila svaku donaciju.",
+    "Biće podržano najmanje šest projekata, sa po 50.000 do 110.000 dinara. Prijaviti se mogu udruženja i neformalne grupe od najmanje tri osobe, od kojih je bar jedna punoletna, sa inicijativama na teritoriji grada, uključujući sela, iz oblasti obrazovanja, kulture, ekologije, sporta, uređenja javnih prostora i drugih tema važnih za zajednicu.",
+    "Rok za prijave je subota, 2. januar 2027, do 18 časova, a formular se šalje u PDF formatu elektronskom poštom. Za zainteresovane je 23. decembra predviđena info-sesija."
+   ],
+   "en": [
+    "Kragujevac Local Foundation offers 650,000 dinars for citizens’ initiatives, deadline 2 January",
+    "At least six projects will receive 50,000–110,000 dinars each in the third call; the money was raised by residents and firms and doubled by the Trag Foundation.",
+    [
+     "The Kragujevac Local Foundation has opened its third public call to support local initiatives, with a total of 650,000 dinars to distribute, Puls Šumadije reports. The money was raised by residents and companies, and the Trag Foundation matched every donation.",
+     "At least six projects will be funded with 50,000 to 110,000 dinars each. Associations and informal groups of at least three people, at least one of them an adult, can apply with initiatives anywhere in the city, including villages, in education, culture, the environment, sport, public spaces and other community issues.",
+     "The deadline is Saturday, 2 January 2027, at 6 p.m.; the application form is sent as a PDF by email. An information session for applicants is planned for 23 December."
+    ]
+   ],
+   "ru": [
+    "Местный фонд Крагуеваца распределит 650 000 динаров на инициативы граждан, заявки до 2 января",
+    "В третьем конкурсе поддержат не менее шести проектов по 50 000–110 000 динаров; деньги собрали жители и компании, а фонд Trag удвоил пожертвования.",
+    [
+     "Местный фонд Крагуеваца объявил третий открытый конкурс поддержки местных инициатив с общим бюджетом 650 000 динаров, пишет Puls Šumadije. Средства собрали жители и компании, а фонд Trag удвоил каждое пожертвование.",
+     "Будут поддержаны не менее шести проектов — по 50 000–110 000 динаров. Подать заявку могут объединения и неформальные группы минимум из трёх человек, из которых хотя бы один совершеннолетний, с инициативами на территории города, включая сёла, в сферах образования, культуры, экологии, спорта, благоустройства и других важных для сообщества тем.",
+     "Срок подачи — суббота, 2 января 2027 года, до 18:00; анкету отправляют в формате PDF по электронной почте. Для желающих 23 декабря запланирована информационная сессия."
+    ]
+   ]
+  },
+  {
+   "id": "s-arandj-studenti-ostavke",
+   "sec": "sum",
+   "place": "Aranđelovac",
+   "tag": [
+    "Lokalna politika",
+    "Local politics",
+    "Местная политика"
+   ],
+   "d": "2026-12-10",
+   "src": [
+    [
+     "Glas Šumadije",
+     "https://www.glassumadije.rs/studenti-za-arandjelovac-traze-ostavke-predsednika-opstine-i-predsednika-skupstine/"
+    ]
+   ],
+   "title": "„Studenti za Aranđelovac“ traže ostavke predsednika opštine i predsednika Skupštine",
+   "summary": "Grupa građana poziva se na prednost studentske liste od 2.600 glasova na parlamentarnim izborima u opštini i najavljuje zahtev za vanrednu sednicu o poverenju rukovodstvu.",
+   "body": [
+    "Grupa građana „Studenti za Aranđelovac – Mladost pobeđuje“ zatražila je neopozive ostavke predsednika opštine, predsednika Skupštine opštine i ostalih funkcionera aktuelne vlasti, piše Glas Šumadije. Kao razlog navode moralnu i političku odgovornost, uz ocenu da je studentska lista na parlamentarnim izborima u Aranđelovcu imala 2.600 glasova više, pa da rukovodstvo, po njihovom mišljenju, više nema poverenje većine.",
+    "Na konferenciji za medije kritikovali su rad komunalnih službi, nedovršene projekte i predlog budžeta, posebno ulaganja u gradsku pijacu, Staro zdanje i takozvani linijski park, tražeći da se proveri opravdanost tih izdataka. Kako prenosi list, grupa kaže i da dobija sve više svedočenja o pritiscima na zaposlene u javnim preduzećima i o ljudima koji primaju platu a ne rade, pa takve poziva da do 31. decembra sami raskinu ugovor, inače najavljuju pravne korake.",
+    "Protiv rukovodioca jednog javnog komunalnog preduzeća podnete su krivične prijave zbog sumnje na zloupotrebu položaja, ali optužnica nije podignuta i on se smatra nevinim. Odbornička grupa priprema zahtev za vanrednu sednicu Skupštine opštine o radu opštine i poverenju rukovodstvu."
+   ],
+   "en": [
+    "“Students for Aranđelovac” demand resignations of the mayor and assembly speaker",
+    "The citizens’ group points to the student list’s 2,600-vote lead in the municipality at the parliamentary election and plans to request an extraordinary session on confidence in the local leadership.",
+    [
+     "The citizens’ group “Students for Aranđelovac – Youth Wins” has called for the irrevocable resignations of the municipal president, the speaker of the municipal assembly and other officials of the ruling majority, Glas Šumadije reports. They cite moral and political responsibility, arguing that the student list won 2,600 more votes in Aranđelovac at the parliamentary election and that, in their view, the leadership no longer has the majority’s trust.",
+     "At a press conference they criticised the utilities, unfinished projects and the draft budget — in particular spending on the town market, the Staro zdanje building and the so-called linear park — and asked for those outlays to be reviewed. According to the paper, the group also says it is receiving more and more accounts of pressure on public-sector staff and of people paid without working; it urges them to terminate their contracts by 31 December or face legal action.",
+     "Criminal complaints have been filed against the head of one public utility on suspicion of abuse of office, but no indictment has been raised and he is presumed innocent. The councillors’ group is preparing a request for an extraordinary assembly session on the municipality’s work and confidence in its leadership."
+    ]
+   ],
+   "ru": [
+    "«Студенты за Аранджеловац» требуют отставки главы общины и председателя скупщины",
+    "Гражданская группа ссылается на перевес студенческого списка в 2600 голосов в общине на парламентских выборах и готовит требование о внеочередной сессии о доверии руководству.",
+    [
+     "Гражданская группа «Студенты за Аранджеловац — молодость побеждает» потребовала безоговорочной отставки главы общины, председателя скупщины общины и других функционеров действующей власти, пишет Glas Šumadije. Причиной они называют моральную и политическую ответственность: по их словам, студенческий список на парламентских выборах получил в Аранджеловаце на 2600 голосов больше, и руководство, по их мнению, больше не пользуется доверием большинства.",
+     "На пресс-конференции они раскритиковали работу коммунальных служб, незавершённые проекты и проект бюджета, особенно расходы на городской рынок, здание «Старо здание» и так называемый линейный парк, потребовав проверить их обоснованность. Как сообщает издание, группа также получает всё больше свидетельств о давлении на сотрудников госпредприятий и о людях, получающих зарплату без работы; им предлагают до 31 декабря самим расторгнуть договоры, иначе грозят судебными мерами.",
+     "Против руководителя одного из коммунальных предприятий поданы уголовные заявления по подозрению в злоупотреблении должностью, но обвинение не предъявлено, и он считается невиновным. Депутатская группа готовит требование о созыве внеочередной сессии скупщины о работе общины и доверии руководству."
+    ]
+   ]
+  },
+  {
+   "id": "e-gas-januar-2027",
+   "sec": "eko",
+   "place": "Srbija",
+   "tag": [
+    "Energetika",
+    "Energy",
+    "Энергетика"
+   ],
+   "d": "2026-12-10",
+   "src": [
+    [
+     "Glas Šumadije",
+     "https://www.glassumadije.rs/snabdevanje-gasom-srbijagas-i-gasprom-produzili-ugovor-za-januar-2027/"
+    ],
+    [
+     "iKragujevac",
+     "https://www.ikragujevac.com/vesti/86384-gasprom-i-srbijagas-produzili-ugovor-o-isporuci-ruskog-gasa-za-januar-2027-6b4dc66a383ec403.html"
+    ]
+   ],
+   "fig": [
+    "jan. 2027",
+    "Jan 2027",
+    "янв. 2027"
+   ],
+   "figLabel": [
+    "ugovor o isporuci gasa produžen",
+    "gas supply contract extended",
+    "контракт на поставки газа продлён"
+   ],
+   "title": "Srbijagas i Gasprom produžili ugovor o isporuci ruskog gasa za januar 2027.",
+   "summary": "Dogovor su postigli Aleksej Miler i Dušan Bajatović; količine i cena nisu objavljene.",
+   "body": [
+    "Gasprom i Srbijagas produžili su ugovor o isporuci ruskog prirodnog gasa Srbiji za januar 2027, prenosi Glas Šumadije pozivajući se na agenciju Beta i sajt Gasproma. Dogovor je postignut na radnom sastanku generalnih direktora Alekseja Milera i Dušana Bajatovića.",
+    "Iz Gasproma navode da pouzdanost snabdevanja Srbije u velikoj meri počiva na isporukama ruskog gasa i na blagovremeno izgrađenoj transportnoj infrastrukturi, što je, kako ističu, naročito važno tokom jesenje-zimske sezone. Količine, cena i ostali uslovi ugovora nisu objavljeni."
+   ],
+   "en": [
+    "Srbijagas and Gazprom extend Russian gas supply contract to January 2027",
+    "The deal was reached by Alexei Miller and Dušan Bajatović; volumes and price were not disclosed.",
+    [
+     "Gazprom and Srbijagas have extended the contract for Russian natural gas supplies to Serbia to cover January 2027, Glas Šumadije reports, citing the Beta agency and Gazprom’s website. The agreement was reached at a working meeting of chief executives Alexei Miller and Dušan Bajatović.",
+     "Gazprom says the reliability of Serbia’s supply rests largely on Russian gas deliveries and transport infrastructure built in good time, which it says is especially important in the autumn and winter season. Volumes, price and other terms were not disclosed."
+    ]
+   ],
+   "ru": [
+    "«Сербиягаз» и «Газпром» продлили контракт на поставки российского газа на январь 2027 года",
+    "Договорённость достигли Алексей Миллер и Душан Баятович; объёмы и цена не раскрываются.",
+    [
+     "«Газпром» и «Сербиягаз» продлили контракт на поставки российского природного газа в Сербию на январь 2027 года, сообщает Glas Šumadije со ссылкой на агентство Beta и сайт «Газпрома». Договорённость достигнута на рабочей встрече генеральных директоров Алексея Миллера и Душана Баятовича.",
+     "В «Газпроме» отмечают, что надёжность снабжения Сербии во многом обеспечивается поставками российского газа и своевременно построенной транспортной инфраструктурой, что особенно важно в осенне-зимний период. Объёмы, цена и другие условия контракта не раскрываются."
+    ]
+   ]
+  },
+  {
+   "id": "pol-nestorovic-odustao",
+   "sec": "pol",
+   "place": "Srbija",
+   "tag": [
+    "Izbori 2026",
+    "Election 2026",
+    "Выборы 2026"
+   ],
+   "d": "2026-12-10",
+   "src": [
+    [
+     "Insajder",
+     "https://insajder.net/vesti/branimir-nestorovic-odustao-od-predsednicke-kandidature"
+    ],
+    [
+     "Al Jazeera Balkans",
+     "https://balkans.aljazeera.net/news/balkan/2026/12/10/branimir-nestorovic-odustao-od-kandidature-za-predsjednika-srbije"
+    ]
+   ],
+   "title": "Nestorović odustao od kandidature za predsednika, govori o sabotaži pri predaji potpisa",
+   "summary": "RIK je od 8.251 potpisa priznao 4.877 i tražio još 5.123 za 48 sati; lider pokreta „Mi – snaga naroda“ kaže da je u Vlasotincu došlo do ozbiljne sabotaže.",
+   "body": [
+    "Branimir Nestorović, lider pokreta „Mi – snaga naroda“, odustao je od kandidature na predsedničkim izborima zakazanim za 27. decembar, javlja Insajder. Republička izborna komisija je 8. decembra od 8.251 predatog potpisa kao valjane priznala 4.877 i naložila da se u roku od 48 sati dostavi još najmanje 5.123 izjave podrške.",
+    "Nestorović tvrdi da je pri prikupljanju i predaji potpisa došlo do ozbiljne sabotaže. Prema njegovim rečima, iz centrale je trebalo da bude predato 1.974 potpisa, ali je nedostajala jedna kutija, dok se u Vlasotincu pojavilo više od 3.000 potpisa; on navodi da sumnja na SNS, ali dopušta i mogućnost nemara organizatora. Kaže i da mu se ovo dešava treći put.",
+    "RIK je jednoglasno odlučio da o nepravilnostima obavesti tužilaštvo, jer je 3.943 izjave navodno overila opštinska uprava u Vlasotincu, a najviše birača ima prebivalište u Beogradu. U povezanim izveštajima navodi se da je Vrhovno javno tužilaštvo dokumentaciju prosledilo Prvom osnovnom javnom tužilaštvu zbog sumnje na falsifikovanje."
+   ],
+   "en": [
+    "Nestorović withdraws from presidential race, alleges sabotage in signature filing",
+    "The electoral commission accepted 4,877 of 8,251 signatures and demanded 5,123 more within 48 hours; the leader of the “We – the Power of the People” movement says serious sabotage occurred in Vlasotince.",
+    [
+     "Branimir Nestorović, leader of the “We – the Power of the People” movement, has withdrawn from the presidential election set for 27 December, Insajder reports. On 8 December the Republic Electoral Commission accepted 4,877 of the 8,251 signatures submitted and ordered at least 5,123 more statements of support within 48 hours.",
+     "Nestorović claims serious sabotage occurred during the collection and submission of signatures. In his words, 1,974 signatures were to be submitted from headquarters but one box was missing, while more than 3,000 signatures turned up from Vlasotince; he says he suspects the SNS but also allows for carelessness by the organisers. He says this is the third time it has happened to him.",
+     "The commission voted unanimously to inform prosecutors of the irregularities, as 3,943 statements were allegedly certified by the Vlasotince municipal administration, while most of the voters live in Belgrade. Related reports say the Supreme Public Prosecutor’s Office has forwarded the documents to the First Basic Public Prosecutor’s Office on suspicion of forgery."
+    ]
+   ],
+   "ru": [
+    "Несторович снялся с президентской гонки и говорит о саботаже при сдаче подписей",
+    "РИК признал 4877 из 8251 подписи и потребовал ещё 5123 за 48 часов; лидер движения «Мы — сила народа» заявляет о серьёзном саботаже во Власотинце.",
+    [
+     "Бранимир Несторович, лидер движения «Мы — сила народа», отказался от участия в президентских выборах, назначенных на 27 декабря, сообщает Insajder. 8 декабря Республиканская избирательная комиссия признала действительными 4877 из 8251 поданной подписи и обязала в течение 48 часов представить ещё не менее 5123 заявлений в поддержку.",
+     "Несторович утверждает, что при сборе и сдаче подписей произошёл серьёзный саботаж. По его словам, из штаба должны были сдать 1974 подписи, но одной коробки не хватило, а из Власотинце появилось более 3000 подписей; он говорит, что подозревает СПП, но допускает и небрежность организаторов. По его словам, это происходит с ним уже в третий раз.",
+     "РИК единогласно решил сообщить о нарушениях в прокуратуру, поскольку 3943 заявления якобы заверила администрация общины Власотинце, а большинство избирателей прописаны в Белграде. Как сообщается, Верховная прокуратура передала документы Первой основной прокуратуре по подозрению в подделке."
+    ]
+   ]
+  },
+  {
+   "id": "pol-gasic-nije-potvrdjen",
+   "sec": "pol",
+   "place": "Srbija",
+   "tag": [
+    "Vlada",
+    "Government",
+    "Правительство"
+   ],
+   "d": "2026-12-10",
+   "src": [
+    [
+     "B92",
+     "https://www.b92.net/info/politika/292192/zavrsen-sastanak-poslanika-studentske-liste-i-predstavnika-studentskog-pokreta/vest"
+    ],
+    [
+     "Serbian Monitor",
+     "https://www.serbianmonitor.com/en/jugoslav-gasic-not-confirmed-as-prime-minister-designate/"
+    ]
+   ],
+   "title": "Posle višečasovnog sastanka Gašić nije potvrđen za mandatara, poslanici Studentske liste dobili pravo glasa",
+   "summary": "Mandatara će birati zajedno studenti i poslanici i kandidati Studentske liste; B92 piše da se time otvara prostor za Dejana Šoškića, a iz liste kažu da će ime biti poznato vrlo brzo.",
+   "body": [
+    "Poslanici i kandidati Studentske liste i predstavnici Studentskog pokreta dogovorili su se da mandatara za sastav vlade biraju zajedničkom odlukom, javlja B92. Sastanak u Beogradu 9. decembra uveče trajao je, prema pisanju Blica, više od pet sati.",
+    "Jugoslav Gašić, poslanik Studentske liste koji je dobio najviše glasova na studentskim plenumima, na sastanku nije potvrđen za mandatara. Prema pisanju B92 i Serbian Monitora, time se otvara prostor za Dejana Šoškića, koga podržava deo poslanika, iako njegov izbor nije izvestan.",
+    "Poslanik Ilija Srdanović rekao je da odluka još nije doneta i da će ime biti saopšteno vrlo brzo, kritikujući, kako navodi, ishitrene objave bez tačnih informacija. Kandidatkinja liste Ana Dimitrijević ocenila je sastanak kao konstruktivan, a predsednički kandidat Radomir Saičić rekao je za TV Insajder da će izbor biti brz, ali da brzina mora ići uz stručnost."
+   ],
+   "en": [
+    "After hours of talks Gašić not confirmed as PM-designate; Student List MPs get a vote",
+    "Students together with Student List MPs and candidates will choose the prime minister-designate; B92 says this opens the way for Dejan Šoškić, while the list says a name will be announced very soon.",
+    [
+     "MPs and candidates of the Student List and representatives of the student movement have agreed to choose the prime minister-designate by joint decision, B92 reports. The meeting in Belgrade on the evening of 9 December lasted more than five hours, according to Blic.",
+     "Jugoslav Gašić, the Student List MP who won most votes at the student plenums, was not confirmed as designate at the meeting. According to B92 and Serbian Monitor, this opens the way for Dejan Šoškić, favoured by some MPs, although his selection is not certain.",
+     "MP Ilija Srdanović said no decision had been made yet and that the name would be announced very soon, criticising what he called hasty announcements without accurate information. List candidate Ana Dimitrijević called the meeting constructive, and presidential candidate Radomir Saičić told TV Insajder the choice would be quick but that speed must go together with competence."
+    ]
+   ],
+   "ru": [
+    "После многочасовой встречи Гашич не утверждён кандидатом в премьеры, депутаты Студенческого списка получили право голоса",
+    "Кандидата в премьеры студенты будут выбирать вместе с депутатами и кандидатами Студенческого списка; B92 пишет, что это открывает путь Деяну Шошкичу, а в списке обещают назвать имя очень скоро.",
+    [
+     "Депутаты и кандидаты Студенческого списка и представители студенческого движения договорились выбирать кандидата в премьер-министры совместным решением, сообщает B92. Встреча в Белграде вечером 9 декабря, по данным Blic, длилась более пяти часов.",
+     "Югослав Гашич, депутат Студенческого списка, набравший больше всего голосов на студенческих пленумах, на встрече утверждён не был. По данным B92 и Serbian Monitor, это открывает путь Деяну Шошкичу, которого поддерживает часть депутатов, хотя его избрание не гарантировано.",
+     "Депутат Илия Срданович сказал, что решение ещё не принято и имя будет объявлено очень скоро, раскритиковав, по его словам, поспешные заявления без точной информации. Кандидат списка Ана Димитриевич назвала встречу конструктивной, а кандидат в президенты Радомир Саичич заявил телеканалу Insajder, что выбор будет быстрым, но скорость должна сочетаться с компетентностью."
+    ]
+   ]
+  },
+  {
+   "id": "srb-marinkovic-pomilovanja",
+   "sec": "srb",
+   "place": "Beograd",
+   "tag": [
+    "Pravosuđe",
+    "Justice",
+    "Правосудие"
+   ],
+   "d": "2026-12-10",
+   "src": [
+    [
+     "Glas Šumadije (Beta)",
+     "https://www.glassumadije.rs/tanasije-marinkovic-upravni-sud-hitno-da-obustavi-sporna-pomilovanja/"
+    ]
+   ],
+   "title": "Tanasije Marinković: Upravni sud da hitno obustavi izvršenje spornih pomilovanja",
+   "summary": "Profesor prava i član RIK-a smatra da bez te mere tužilaštvo ili sud mogu obustaviti postupke na osnovu pomilovanja; govorio je i o spornim potpisima za Nestorovića.",
+   "body": [
+    "Profesor Pravnog fakulteta u Beogradu i član Republičke izborne komisije Tanasije Marinković rekao je za RTS da bi Upravni sud trebalo hitno da obustavi izvršenje spornih odluka o pomilovanju dok ne odluči o njihovoj zakonitosti, prenosi Glas Šumadije preko agencije Beta. Bez toga, smatra on, tužilac ili sud mogli bi na osnovu pomilovanja da obustave gonjenje ili donesu oslobađajuće presude.",
+    "Marinković tvrdi da propisani postupak nije poštovan jer nisu tražena mišljenja sudova i tužilaštava, i da nije bilo ustavnog osnova. Podsetio je da je neformalna Anketna komisija za pad nadstrešnice u Novom Sadu pre mesec dana inicirala da Vrhovno javno tužilaštvo zatraži poništenje tih odluka, i upozorio da predsednička diskrecija ne sme ići na štetu javnog interesa i ljudskih prava.",
+    "Govoreći o kandidaturi Branimira Nestorovića, naveo je da je od 3.943 izjave navodno overene u Vlasotincu tamo zaista overeno njih 974. Po njegovoj oceni reč je o mogućem falsifikovanju javne isprave i zloupotrebi ličnih podataka, a rad tužilaštva u ovom slučaju pohvalio je."
+   ],
+   "en": [
+    "Tanasije Marinković: Administrative Court should urgently suspend disputed pardons",
+    "The law professor and electoral commission member says that without such a measure prosecutors or courts could drop cases on the basis of the pardons; he also spoke about the disputed Nestorović signatures.",
+    [
+     "Tanasije Marinković, a professor at Belgrade’s Faculty of Law and member of the Republic Electoral Commission, told RTS that the Administrative Court should urgently suspend the disputed pardon decisions until it rules on their legality, Glas Šumadije reports via the Beta agency. Without that, he believes, a prosecutor or court could drop proceedings or acquit on the basis of the pardons.",
+     "Marinković argues that the prescribed procedure was not followed because the opinions of courts and prosecutors were not sought, and that there was no constitutional basis. He recalled that the informal inquiry commission into the Novi Sad canopy collapse asked the Supreme Public Prosecutor’s Office a month ago to seek the annulment of those decisions, and warned that presidential discretion must not come at the expense of the public interest and human rights.",
+     "Speaking about Branimir Nestorović’s candidacy, he said that of 3,943 statements allegedly certified in Vlasotince, only 974 were actually certified there. In his view this points to possible forgery of a public document and misuse of personal data, and he praised the prosecutors’ work on the case."
+    ]
+   ],
+   "ru": [
+    "Танасие Маринкович: Административный суд должен срочно приостановить спорные помилования",
+    "Профессор права и член РИК считает, что без такой меры прокуратура или суд могут прекращать дела на основании помилований; он также высказался о спорных подписях за Несторовича.",
+    [
+     "Профессор юридического факультета Белградского университета и член Республиканской избирательной комиссии Танасие Маринкович заявил RTS, что Административный суд должен срочно приостановить исполнение спорных решений о помиловании, пока не решит вопрос об их законности, передаёт Glas Šumadije со ссылкой на агентство Beta. Без этого, по его мнению, прокурор или суд могут на основании помилований прекратить преследование или вынести оправдательные приговоры.",
+     "Маринкович утверждает, что установленная процедура не соблюдалась: мнения судов и прокуратур не запрашивались, а конституционного основания не было. Он напомнил, что неформальная следственная комиссия по обрушению навеса в Нови-Саде месяц назад предложила Верховной прокуратуре добиваться отмены этих решений, и предупредил, что президентское усмотрение не должно идти во вред общественным интересам и правам человека.",
+     "Говоря о кандидатуре Бранимира Несторовича, он отметил, что из 3943 заявлений, якобы заверенных во Власотинце, там действительно заверено лишь 974. По его оценке, речь может идти о подделке официального документа и злоупотреблении персональными данными; работу прокуратуры по делу он похвалил."
     ]
    ]
   },
@@ -105,6 +605,100 @@
      "Двадцатое заседание Скупщины города Крагуевац назначено на среду, 16 декабря, на 9:00; главный вопрос — бюджет на 2027 год, пишет Glas Šumadije. Заседание назначил председатель скупщины Ивица Момчилович после консультаций с руководителями депутатских групп.",
      "По данным RTK, общие плановые доходы и поступления составляют 15 207 784 000 динаров, из них около 84,9% — общие доходы бюджета и около 15,1% — доходы из других источников. Момчилович назвал это заседание самым важным в бюджетном году и заявил, что сумма чуть более 15 млрд подтверждает продолжение положительной экономической динамики в городе. По его словам, он ожидает разных мнений в дискуссии, но и принятия бюджета.",
      "В повестке также местный план действий по социальной инклюзии ромов на 2026–2028 годы, дополнения к решению о местных административных сборах и согласования документов городских предприятий и учреждений."
+    ]
+   ]
+  },
+  {
+   "id": "e-hibridi-kvota-stelantis",
+   "sec": "eko",
+   "place": "Kragujevac",
+   "tag": [
+    "Industrija",
+    "Industry",
+    "Промышленность"
+   ],
+   "d": "2026-12-09",
+   "src": [
+    [
+     "Biznis Kurir (Tanjug)",
+     "https://biznis.kurir.rs/info-biz/10186414/uticaj-eu-kvota-na-proizvodnju-u-kragujevcu"
+    ]
+   ],
+   "fig": [
+    "19.353",
+    "19,353",
+    "19 353"
+   ],
+   "figLabel": [
+    "hibrida iz Srbije u EU za 200 dana",
+    "Serbian hybrids into the EU in 200 days",
+    "гибридов из Сербии в ЕС за 200 дней"
+   ],
+   "title": "EU kvota za hibride: Srbiji 19.353 vozila za 200 dana, analitičari vide glavni rizik za Kragujevac u neizvesnosti",
+   "summary": "Automobili iz kragujevačke fabrike Stelantisa imaju srpsko poreklo pa potpadaju pod kvotu; MAT ocenjuje da kratkoročni udar može biti ograničen ako se proizvodnja prilagodi.",
+   "body": [
+    "Evropska unija od 1. decembra primenjuje privremene kvote za uvoz hibridnih automobila, a Srbiji je za period od 200 dana dodeljeno 19.353 vozila, prenosi Biznis Kurir pozivajući se na Tanjug. Kvote su određene prema uvozu iz 2025. uvećanom za oko 15 odsto; Srbija je te godine u EU izvezla 30.515 hibrida.",
+    "Vozila iz Kragujevca imaju srpsko carinsko poreklo, pa se na njih primenjuje srpska kvota iako je Stelantis evropska kompanija. Fabrika proizvodi hibridne, električne i benzinske modele i više od 90 odsto proizvodnje izvozi u EU, a hibridi čine 33 odsto vrednosti izvoza automobila – 694 miliona od ukupno 2,11 milijardi evra u poslednjih godinu dana do trećeg kvartala 2026.",
+    "Ivan Nikolić, autor analize u časopisu „Makroekonomske analize i trendovi“, smatra da kratkoročni efekat može biti ograničen ako se višak preusmeri na druga tržišta ili pogonske verzije. Glavni rizik on vidi u mogućnosti da privremena mera postane trajna ili da obuhvati i električna vozila, a ishod istrage EU pokazaće u kom obliku će mera ostati."
+   ],
+   "en": [
+    "EU hybrid quota: Serbia gets 19,353 cars for 200 days; analysts see uncertainty as the main risk for Kragujevac",
+    "Cars from Stellantis’ Kragujevac plant are of Serbian origin and fall under the quota; the MAT journal says the short-term impact may be limited if production adjusts.",
+    [
+     "Since 1 December the European Union has applied temporary quotas on imports of hybrid cars, and Serbia has been allocated 19,353 vehicles for a 200-day period, Biznis Kurir reports, citing Tanjug. The quotas are based on 2025 imports plus about 15 per cent; that year Serbia exported 30,515 hybrids to the EU.",
+     "Vehicles from Kragujevac have Serbian customs origin, so the Serbian quota applies to them even though Stellantis is a European company. The plant makes hybrid, electric and petrol models and exports more than 90 per cent of its output to the EU; hybrids account for 33 per cent of car-export value — €694 million out of €2.11 billion in the year to the third quarter of 2026.",
+     "Ivan Nikolić, author of an analysis in the journal Macroeconomic Analyses and Trends, believes the short-term effect may be limited if surplus output is shifted to other markets or powertrains. He sees the main risk in the temporary measure becoming permanent or being extended to electric cars; the outcome of the EU investigation will show what form the measure takes."
+    ]
+   ],
+   "ru": [
+    "Квота ЕС на гибриды: Сербии — 19 353 машины на 200 дней, аналитики видят главный риск для Крагуеваца в неопределённости",
+    "Автомобили с крагуевацкого завода Stellantis имеют сербское происхождение и подпадают под квоту; журнал MAT считает, что краткосрочный удар может быть ограниченным при адаптации производства.",
+    [
+     "С 1 декабря Европейский союз применяет временные квоты на ввоз гибридных автомобилей, и Сербии на 200 дней выделено 19 353 машины, сообщает Biznis Kurir со ссылкой на Танюг. Квоты рассчитаны по импорту 2025 года плюс около 15 процентов; в том году Сербия экспортировала в ЕС 30 515 гибридов.",
+     "Машины из Крагуеваца имеют сербское таможенное происхождение, поэтому на них распространяется сербская квота, хотя Stellantis — европейская компания. Завод выпускает гибридные, электрические и бензиновые модели и более 90 процентов продукции экспортирует в ЕС; на гибриды приходится 33 процента стоимости экспорта автомобилей — 694 млн из 2,11 млрд евро за год до третьего квартала 2026 года.",
+     "Иван Николич, автор анализа в журнале «Макроэкономический анализ и тренды», считает, что краткосрочный эффект может быть ограниченным, если излишки перенаправить на другие рынки или версии. Главный риск он видит в том, что временная мера станет постоянной или распространится на электромобили; итоги расследования ЕС покажут, в какой форме она останется."
+    ]
+   ]
+  },
+  {
+   "id": "kg-477-zaposlenja-posle-izbora",
+   "sec": "kg",
+   "place": "Kragujevac",
+   "tag": [
+    "Lokalna samouprava",
+    "Local government",
+    "Местное самоуправление"
+   ],
+   "d": "2026-12-09",
+   "src": [
+    [
+     "Glas Šumadije",
+     "https://www.glassumadije.rs/jedanaest-dana-posle-izbora-grad-je-trazio-477-stalnih-zaposlenja-303-u-jednom-preduzecu/"
+    ]
+   ],
+   "title": "Posle izbora Grad Kragujevac tražio saglasnost za 477 stalnih zaposlenja, 303 samo u JKP „Šumadija“",
+   "summary": "Gradsko veće je početkom novembra, nekoliko dana posle parlamentarnih izbora, od ministarstva zatražilo saglasnost da na neodređeno primi 477 ljudi, od toga 303 u JKP „Šumadija“, piše Glas Šumadije. Grad tvrdi da je reč o ljudima koji već rade na određeno, a dve gradske službe dale su različite brojke.",
+   "body": [
+    "Gradsko veće Kragujevca odlučivalo je 4, 5. i 10. novembra, na tri elektronske sednice, o zahtevima da se ministarstvu uputi molba za saglasnost za 477 stalnih zaposlenja, piše Glas Šumadije, pozivajući se na odgovore Gradskog veća i gradske uprave za ljudske resurse. Prema tim podacima, 108 mesta traženo je za gradske uprave i službe, a 369 za javna preduzeća i ustanove čiji je osnivač Grad. Čak 303 zahteva odnose se na jedno preduzeće, JKP „Šumadija“.",
+    "Na prvoj sednici osam članova Veća glasalo je za, a jedan protiv, dok su ostale dve odluke donete jednoglasno. Grad nije želeo da otkrije ko je bio protiv i odbio je da dostavi zapisnike, pozivajući se na Zakon o opštem upravnom postupku; prema saznanjima redakcije, protiv je glasao član Veća Dušan Aleksić iz udruženja „300 Kragujevčana“. List ukazuje i na neslaganje u brojkama: uprava za ljudske resurse navodi 140 traženih mesta u gradskim upravama, a Veće 108.",
+    "Iz Grada poručuju da se ne radi o novim ljudima, već o onima koji već rade na određeno vreme, pa dodatni novac za plate nije potreban. Gradsko veće naglašava i da sam zahtev nije odobrenje, jer konačnu reč daje komisija Vlade Srbije za saglasnost za novo zapošljavanje. Za sada su raspisani konkursi za četiri radna mesta u gradskim upravama, koji bi trebalo da budu završeni do kraja godine ili u prvom tromesečju 2027."
+   ],
+   "en": [
+    "After the election, Kragujevac sought approval for 477 permanent jobs, 303 at the Šumadija utility",
+    "In early November, days after the parliamentary election, the City Council asked the ministry for consent to hire 477 people on permanent contracts, 303 of them at the JKP Šumadija utility, Glas Šumadije reports. The city says these are people already on fixed-term contracts, while two city offices gave different figures.",
+    [
+     "Kragujevac City Council decided at three electronic sessions on 4, 5 and 10 November to ask the ministry for consent for 477 permanent positions, Glas Šumadije reports, citing replies from the council and the city's human resources office. According to those figures, 108 posts were requested for city departments and services and 369 for public companies and institutions founded by the city. As many as 303 of the requests concern a single company, the JKP Šumadija utility.",
+     "At the first session eight council members voted in favour and one against, while the other two decisions were unanimous. The city declined to say who voted against and refused to release the minutes, citing the Law on General Administrative Procedure; according to the paper, the vote against came from council member Dušan Aleksić of the association \"300 Kragujevčana\". The paper also points to a mismatch in the figures: the human resources office cites 140 requested posts in city departments, the council 108.",
+     "The city says these are not new people but staff already working on fixed-term contracts, so no extra money for salaries is needed. The council also stresses that a request is not an approval, since the final say lies with a Serbian government commission on new hiring. So far, competitions have been announced for four posts in city departments, due to be completed by the end of the year or in the first quarter of 2027."
+    ]
+   ],
+   "ru": [
+    "После выборов Крагуевац запросил согласие на 477 постоянных рабочих мест, 303 — в ЖКП «Шумадия»",
+    "В начале ноября, через несколько дней после парламентских выборов, городское вече запросило у министерства согласие на бессрочный наём 477 человек, из них 303 — в ЖКП «Шумадия», пишет Glas Šumadije. В городе утверждают, что речь идёт о людях, уже работающих по срочным договорам, а две городские службы привели разные цифры.",
+    [
+     "Городское вече Крагуеваца 4, 5 и 10 ноября на трёх электронных заседаниях решило направить в министерство запрос о согласии на 477 постоянных должностей, пишет Glas Šumadije со ссылкой на ответы вече и городского управления по кадрам. По этим данным, 108 мест запрошено для городских управлений и служб, 369 — для городских предприятий и учреждений. Целых 303 запроса касаются одного предприятия — ЖКП «Шумадия».",
+     "На первом заседании восемь членов вече проголосовали «за» и один «против», два других решения приняты единогласно. Город отказался назвать, кто голосовал против, и не предоставил протоколы, сославшись на Закон об общем административном производстве; по данным редакции, против был член вече Душан Алексич из объединения «300 крагуевчан». Газета указывает и на расхождение: управление по кадрам называет 140 запрошенных мест в городских управлениях, а вече — 108.",
+     "В городе заявляют, что речь не о новых людях, а о тех, кто уже работает по срочным договорам, поэтому дополнительных средств на зарплаты не требуется. Вече подчёркивает, что запрос — ещё не разрешение: окончательное решение принимает правительственная комиссия по согласию на новый наём. Пока объявлены конкурсы на четыре должности в городских управлениях, которые должны завершиться до конца года или в первом квартале 2027 года."
     ]
    ]
   },
@@ -251,48 +845,6 @@
    ]
   },
   {
-   "id": "kg-tribina-van-kadra",
-   "sec": "kg",
-   "place": "Kragujevac",
-   "tag": [
-    "Mediji",
-    "Media",
-    "СМИ"
-   ],
-   "d": "2026-12-09",
-   "src": [
-    [
-     "Glas Šumadije",
-     "https://www.glassumadije.rs/kakva-je-buducnost-profesionalnog-novinarstva-tema-je-tribine-odrzane-u-kragujevcu/"
-    ]
-   ],
-   "title": "Tribina „Van kadra“ u Kragujevcu: bivši novinari N1 o budućnosti nezavisnog novinarstva",
-   "summary": "Novinari i producenti koji su nedavno napustili N1 govorili su u kragujevačkoj Kući 1900 o finansiranju medija, položaju lokalnih redakcija i dopisničkim mrežama, a tribina se seli i u druge gradove, piše Glas Šumadije.",
-   "body": [
-    "Novinari i producenti koji su nedavno napustili beogradsku redakciju N1 održali su u Kragujevcu, u kafeu Kuća 1900, tribinu o medijima posle političkih promena, piše Glas Šumadije. Među učesnicima su bili Nataša Miljković, Danica Vučenić, Žaklina Tatalović i Žana Bulajić, a govorili su i dopisnici TV Nova iz Čačka i Šapca.",
-    "Razgovaralo se o značaju dopisničkih mreža, uz osvrt na nedavnu obustavu rada dopisnika Nove zbog neisplaćenih honorara, kao i o tome kako izgraditi nezavisne medije i izbeći politički uticaj. Bilo je reči i o finansiranju i teškom položaju lokalnih medija, a publika je mogla da postavlja pitanja.",
-    "Poruka tribine bila je da građanima trebaju profesionalni novinari koji rade u interesu istine bez obzira na to ko je na vlasti. Posle Kragujevca, tribina pod nazivom „Van kadra“ planirana je i u drugim gradovima Srbije."
-   ],
-   "en": [
-    "\"Out of Frame\" panel in Kragujevac: former N1 journalists on the future of independent journalism",
-    "Journalists and producers who recently left N1 spoke at Kragujevac's Kuća 1900 café about media funding, the position of local newsrooms and correspondent networks, and the panel is moving on to other cities, Glas Šumadije reports.",
-    [
-     "Journalists and producers who recently left N1's Belgrade newsroom held a panel in Kragujevac, at the Kuća 1900 café, on the media after political change, Glas Šumadije reports. Participants included Nataša Miljković, Danica Vučenić, Žaklina Tatalović and Žana Bulajić, along with TV Nova correspondents from Čačak and Šabac.",
-     "They discussed the importance of correspondent networks, mentioning the recent work stoppage by Nova correspondents over unpaid fees, and how to build independent media and avoid political influence. Media funding and the difficult position of local outlets were also discussed, and the audience could ask questions.",
-     "The message was that citizens need professional journalists working in the interest of truth regardless of who is in power. After Kragujevac, the \"Out of Frame\" panel is planned in other Serbian cities."
-    ]
-   ],
-   "ru": [
-    "Дискуссия «Вне кадра» в Крагуеваце: бывшие журналисты N1 о будущем независимой журналистики",
-    "Журналисты и продюсеры, недавно покинувшие N1, в крагуевацком кафе «Кућа 1900» говорили о финансировании СМИ, положении местных редакций и сетях корреспондентов; дискуссия пройдёт и в других городах, пишет Glas Šumadije.",
-    [
-     "Журналисты и продюсеры, недавно ушедшие из белградской редакции N1, провели в Крагуеваце, в кафе «Кућа 1900», дискуссию о СМИ после политических перемен, пишет Glas Šumadije. Среди участников были Наташа Милькович, Даница Вученич, Жаклина Таталович и Жана Булаич, выступили и корреспонденты TV Nova из Чачака и Шабаца.",
-     "Говорили о значении корреспондентских сетей, упомянув недавнюю приостановку работы корреспондентов Nova из-за невыплаченных гонораров, а также о том, как строить независимые СМИ и избегать политического влияния. Обсуждались финансирование и тяжёлое положение местных СМИ; зрители могли задавать вопросы.",
-     "Главная мысль: гражданам нужны профессиональные журналисты, работающие в интересах правды независимо от того, кто у власти. После Крагуеваца дискуссия «Вне кадра» запланирована и в других городах Сербии."
-    ]
-   ]
-  },
-  {
    "id": "s-gm-parking-kazne-euprava",
    "sec": "sum",
    "place": "Gornji Milanovac",
@@ -423,45 +975,6 @@
    ]
   },
   {
-   "id": "kg-pozar-bresnica",
-   "sec": "kg",
-   "place": "Kragujevac",
-   "tag": [
-    "Hronika",
-    "Crime",
-    "Происшествия"
-   ],
-   "d": "2026-12-08",
-   "src": [
-    [
-     "Glas Šumadije",
-     "https://www.glassumadije.rs/pozar-na-stambenom-objektu-u-naselju-bresnica-u-kragujevcu/"
-    ]
-   ],
-   "title": "Požar zahvatio porodičnu kuću u Bresnici, povređenih nema",
-   "summary": "Četrnaest vatrogasaca-spasilaca sa četiri vozila gasilo je u utorak popodne požar na porodičnoj kući u Ulici Milića Radovanovića u kragujevačkom naselju Bresnica; povređenih nije bilo, javlja Glas Šumadije.",
-   "body": [
-    "Operativni centar Uprave za vanredne situacije u Kragujevcu primio je u utorak u 16.17 dojavu o požaru na porodičnoj kući u Ulici Milića Radovanovića u naselju Bresnica, piše Glas Šumadije. Na teren je odmah upućeno 14 vatrogasaca-spasilaca sa četiri vozila.",
-    "Po dolasku je utvrđeno da je požar u razvijenoj fazi i da su zahvaćeni sprat i tavan kuće. Vatra je lokalizovana i stavljena pod kontrolu, a njeno dalje širenje sprečeno, nakon čega su vatrogasci nastavili rad na potpunom gašenju. U požaru niko nije povređen, dok uzrok i šteta nisu saopšteni."
-   ],
-   "en": [
-    "Fire engulfs family house in Bresnica, no injuries",
-    "Fourteen firefighters with four vehicles tackled a fire at a family house in Milića Radovanovića Street in Kragujevac's Bresnica neighbourhood on Tuesday afternoon; no one was hurt, Glas Šumadije reports.",
-    [
-     "The operations centre of the emergency management directorate in Kragujevac received a report at 4.17 p.m. on Tuesday of a fire at a family house in Milića Radovanovića Street in Bresnica, Glas Šumadije reports. Fourteen firefighters with four vehicles were sent immediately.",
-     "On arrival, they found the fire well developed, affecting the upper floor and attic. It was contained and brought under control, preventing further spread, after which firefighters continued work to put it out completely. No one was injured; the cause and damage have not been announced."
-    ]
-   ],
-   "ru": [
-    "Пожар охватил частный дом в Бреснице, пострадавших нет",
-    "Четырнадцать пожарных-спасателей на четырёх машинах во вторник днём тушили пожар в частном доме на улице Милича Радовановича в крагуевацком районе Бресница; никто не пострадал, сообщает Glas Šumadije.",
-    [
-     "Оперативный центр Управления по чрезвычайным ситуациям в Крагуеваце во вторник в 16:17 получил сообщение о пожаре в частном доме на улице Милича Радовановича в Бреснице, пишет Glas Šumadije. На место сразу направили 14 пожарных-спасателей на четырёх машинах.",
-     "По прибытии выяснилось, что пожар находится в развитой фазе и охватил этаж и чердак дома. Огонь локализовали и взяли под контроль, не дав ему распространиться, после чего пожарные продолжили полное тушение. Никто не пострадал; причина и ущерб не сообщаются."
-    ]
-   ]
-  },
-  {
    "id": "s-gm-povrede-led",
    "sec": "sum",
    "place": "Gornji Milanovac",
@@ -500,154 +1013,6 @@
      "С пятницы, 4 декабря, по вторник, 8 декабря, медицинский центр Горни-Милановаца принял 23 пациента, травмированных при падениях на льду, пишет GMinfo. Трое пожилых людей сломали шейку бедра, у одного человека перелом в области голеностопа, его лечат без операции, у остальных ушибы, растяжения и вывихи.",
      "Директор центра д-р Предраг Шутич рассказал порталу, что зимой ортопедических травм всегда больше, но затяжной мороз и минусовые температуры, которые держатся около десяти дней, ещё увеличили их число. По его словам, такого мороза давно не было.",
      "Шутич советует жителям без крайней необходимости не выходить, пока погода не улучшится, а дороги и тротуары не высохнут, поскольку дождь снова покрывает их льдом даже после расчистки и посыпки солью и щебнем."
-    ]
-   ]
-  },
-  {
-   "id": "kg-uhapseni-komunalna-milicija",
-   "sec": "kg",
-   "place": "Kragujevac",
-   "tag": [
-    "Hronika",
-    "Crime",
-    "Происшествия"
-   ],
-   "d": "2026-12-08",
-   "src": [
-    [
-     "Glas Šumadije",
-     "https://www.glassumadije.rs/uhapsen-nacelnik-komunalne-milicije-u-kragujevcu-zbog-zloupotrebe-ovlascenja/"
-    ],
-    [
-     "Kragujevačke novine",
-     "https://kragujevacke.rs/aktuelno/mup-uhapseni-celnik-gradske-uprave-za-komunalnu-miliciju-i-rukovodilac-inspekcija-u-kragujevcu/"
-    ],
-    [
-     "Glas Šumadije – potvrda Grada",
-     "https://www.glassumadije.rs/iz-grada-potvrdjeno-da-su-dvoje-danas-privedenih-zaposleni-u-gradskoj-upravi-za-inspekcijske-poslove-i-komunalnu-miliciju/"
-    ],
-    [
-     "Glas Šumadije – prva vest",
-     "https://www.glassumadije.rs/nezvanicno-uhapseni-koordinator-i-zaposlena-u-gradskoj-upravi-za-inspekcijske-poslove/"
-    ]
-   ],
-   "title": "Uhapšeni rukovodioci kragujevačke Komunalne milicije, sumnja se da su naređivali da se prekršaji ne kažnjavaju",
-   "summary": "Policija je po nalogu kraljevačkog tužilaštva za borbu protiv korupcije uhapsila čelnicu gradske uprave za inspekcijske poslove i komunalnu miliciju i koordinatora te službe. Prema MUP-u, od novembra 2023. do januara 2026. pismeno su nalagali komunalnim milicionerima da ne pišu prekršajne naloge, čime je gradski budžet oštećen, pišu Glas Šumadije i Kragujevačke novine.",
-   "body": [
-    "Pripadnici Službe za borbu protiv korupcije MUP-a uhapsili su u utorak, 8. decembra, dvoje rukovodilaca iz kragujevačke Gradske uprave za inspekcijske poslove i komunalnu miliciju. Akcija je sprovedena po nalogu Posebnog odeljenja za suzbijanje korupcije Višeg javnog tužilaštva u Kraljevu, a Glas Šumadije, pozivajući se na nezvanične informacije, prvi je objavio da su privedeni koordinator i jedna zaposlena u toj upravi.",
-    "Prema saopštenju MUP-a koje prenosi Glas Šumadije, osumnjičeni su B. V. (1984), nekadašnja prva načelnica Komunalne milicije i kasnije vršilac dužnosti načelnika gradske uprave, i M. M. (1983), koordinator inspekcijskog nadzora i poslova komunalne milicije. Grad je potvrdio da su oboje zaposleni u toj upravi, a list ih navodi kao Bojanu Vukotić i Milana Mutavdžića.",
-    "Sumnja se da su od novembra 2023. do januara 2026. izdavali pismene naloge komunalnim milicionerima da ne podnose prekršajne naloge protiv građana zatečenih u kršenju gradske odluke o komunalnom redu, iako su za te prekršaje propisane fiksne kazne. Time su, kako navodi policija, pojedincima pribavili korist, a budžet Grada oštetili za iznos nenaplaćenih kazni. Iznos štete nije saopšten.",
-    "Glas Šumadije podseća da je komunalni inspektor Vladisav Bosić još u junu tvrdio da je premešten, da mu je smanjena plata i da je protiv njega pokrenut disciplinski postupak jer je odbio da poništi dve kazne izrečene privatnim firmama, a da tužilaštvo proverava više od sto prijava protiv zaposlenih u toj službi. Nije poznato da li su hapšenja povezana sa tim proverama. Osumnjičeni će uz krivičnu prijavu biti privedeni nadležnom tužilaštvu."
-   ],
-   "en": [
-    "Heads of Kragujevac's municipal warden service arrested on suspicion of ordering that offences go unfined",
-    "Acting on orders from the Kraljevo anti-corruption prosecutors, police arrested the head of the city administration for inspections and municipal wardens and the service's coordinator. According to the interior ministry, from November 2023 to January 2026 they issued written orders telling wardens not to write misdemeanour tickets, damaging the city budget, Glas Šumadije and Kragujevačke novine report.",
-    [
-     "Officers of the interior ministry's anti-corruption service on Tuesday, 8 December, arrested two managers from Kragujevac's city administration for inspections and the municipal warden service (Komunalna milicija). The operation was ordered by the Special Anti-Corruption Department of the Higher Public Prosecutor's Office in Kraljevo, and Glas Šumadije, citing unofficial information, was first to report that a coordinator and an employee of the administration had been detained.",
-     "According to the ministry statement carried by Glas Šumadije, the suspects are B. V. (born 1984), the first head of the warden service and later acting head of the city administration, and M. M. (born 1983), coordinator of inspection and warden work. The city confirmed that both work in that administration, and the paper names them as Bojana Vukotić and Milan Mutavdžić.",
-     "They are suspected of issuing written orders between November 2023 and January 2026 instructing wardens not to file misdemeanour tickets against people caught breaching the city's public-order ordinance, even though those offences carry fixed fines. In doing so, police say, they secured a benefit for individuals and cost the city budget the uncollected fines. The amount has not been disclosed.",
-     "Glas Šumadije recalls that municipal inspector Vladisav Bosić claimed in June that he had been transferred, had his pay cut and faced disciplinary proceedings after refusing to cancel two fines issued to private firms, and that prosecutors are examining more than a hundred complaints against staff of the service. It is not known whether the arrests are linked to those checks. The suspects will be brought before the prosecutor together with a criminal complaint."
-    ]
-   ],
-   "ru": [
-    "В Крагуеваце арестованы руководители коммунальной милиции: их подозревают в приказах не штрафовать нарушителей",
-    "По поручению антикоррупционной прокуратуры Кралева полиция задержала начальницу городского управления инспекций и коммунальной милиции и координатора этой службы. По данным МВД, с ноября 2023 по январь 2026 года они письменно запрещали сотрудникам выписывать штрафы, чем нанесли ущерб городскому бюджету, пишут Glas Šumadije и Kragujevačke novine.",
-    [
-     "Сотрудники антикоррупционной службы МВД во вторник, 8 декабря, задержали двух руководителей городского управления Крагуеваца по инспекционным делам и коммунальной милиции. Операция проведена по поручению Специального отдела по борьбе с коррупцией Высшей прокуратуры в Кралеве; Glas Šumadije со ссылкой на неофициальные данные первым сообщил о задержании координатора и сотрудницы управления.",
-     "Согласно заявлению МВД, которое приводит Glas Šumadije, подозреваемые — Б. В. (1984 г. р.), первая начальница коммунальной милиции, позднее исполнявшая обязанности главы управления, и М. М. (1983 г. р.), координатор инспекционного надзора и работы коммунальной милиции. Город подтвердил, что оба работают в этом управлении; газета называет их Бояной Вукотич и Миланом Мутавджичем.",
-     "Их подозревают в том, что с ноября 2023 по январь 2026 года они письменно указывали сотрудникам коммунальной милиции не составлять протоколы на граждан, нарушивших городское постановление о коммунальном порядке, хотя за эти нарушения предусмотрены фиксированные штрафы. По версии полиции, так они обеспечили выгоду отдельным лицам, а бюджет города лишился невзысканных штрафов. Сумма ущерба не названа.",
-     "Glas Šumadije напоминает, что коммунальный инспектор Владислав Бошич ещё в июне заявлял, что его перевели на другую должность, урезали зарплату и начали дисциплинарное производство после отказа аннулировать два штрафа частным фирмам, а прокуратура проверяет более ста жалоб на сотрудников службы. Связаны ли аресты с этими проверками, неизвестно. Подозреваемых доставят в прокуратуру вместе с уголовным заявлением."
-    ]
-   ]
-  },
-  {
-   "id": "kg-ukc-252-ortopedija",
-   "sec": "kg",
-   "place": "Kragujevac",
-   "tag": [
-    "Zdravlje",
-    "Health",
-    "Здоровье"
-   ],
-   "d": "2026-12-08",
-   "src": [
-    [
-     "Glas Šumadije",
-     "https://www.glassumadije.rs/ukc-kragujevac-vise-od-250-pacijenata-se-javilo-ortopedima-zbog-povreda-na-poledici/"
-    ],
-    [
-     "Kragujevačke novine – vikend bilans",
-     "https://kragujevacke.rs/vesti/ukc-kragujevac-zbog-poledice-povecan-broj-pregleda-kod-ortopeda/"
-    ]
-   ],
-   "title": "UKC Kragujevac: zbog povreda na poledici ortopedima se javilo 252 pacijenta, troje hitno operisano",
-   "summary": "Na Klinici za ortopediju i traumatologiju UKC Kragujevac pregledana su 252 pacijenta povređena padom na ledu, 18 je zadržano na lečenju, a troje je hitno operisano, saopštio je Klinički centar, prenosi Glas Šumadije. Na neurohirurgiji su 7. decembra primljena još dvojica pacijenata.",
-   "body": [
-    "Talas poledice koji je prethodnih dana okovao Kragujevac napunio je ambulante Univerzitetskog kliničkog centra. Kako je UKC saopštio u utorak ujutru, a prenosi Glas Šumadije, lekari Klinike za ortopediju i traumatologiju pregledali su 252 pacijenta sa povredama nastalim padom na zaleđenim površinama.",
-    "Od tog broja, 18 pacijenata je zadržano na bolničkom lečenju, a troje je moralo hitno na operaciju. Na Klinici za neurohirurgiju su 7. decembra hospitalizovana još dva pacijenta sa povredama glave i kičme zadobijenim u padovima na ledu.",
-    "Prema podacima Kliničkog centra, mlađi pacijenti najčešće su dolazili sa povredama skočnog zgloba i nadlaktice, dok su kod starijih sugrađana preovladavali prelomi kuka. Kragujevačke novine su dan ranije, pozivajući se na UKC, javile da je od petka do ponedeljka ujutru pregledano 196 povređenih, od kojih je 23 zadržano, a desetoro hitno operisano, dok je hitna ortopedska ambulanta imala 60 odsto više pregleda nego inače. To pokazuje da je broj pacijenata nastavio da raste i posle vikenda."
-   ],
-   "en": [
-    "Kragujevac Clinical Centre: 252 patients saw orthopaedists after falls on ice, three operated on urgently",
-    "The Orthopaedics and Traumatology Clinic of Kragujevac University Clinical Centre examined 252 patients injured in falls on ice; 18 were admitted and three operated on urgently, the centre said, Glas Šumadije reports. Two more patients were admitted to neurosurgery on 7 December.",
-    [
-     "The ice that gripped Kragujevac in recent days has filled the clinics of the University Clinical Centre. As the centre announced on Tuesday morning, reported by Glas Šumadije, doctors at the Orthopaedics and Traumatology Clinic examined 252 patients with injuries from falls on icy surfaces.",
-     "Of these, 18 were kept in hospital and three needed emergency surgery. The Neurosurgery Clinic admitted two more patients on 7 December with head and spinal injuries from falls on ice.",
-     "According to the clinical centre, younger patients mostly came in with ankle and upper-arm injuries, while hip fractures dominated among older residents. A day earlier Kragujevačke novine, citing the centre, reported that 196 injured people were examined from Friday to Monday morning, 23 of them admitted and ten operated on urgently, and that the emergency orthopaedic clinic handled 60 percent more examinations than usual. This shows that the number kept rising after the weekend."
-    ]
-   ],
-   "ru": [
-    "Клинический центр Крагуеваца: к ортопедам обратились 252 человека после падений на льду, трое срочно прооперированы",
-    "В клинике ортопедии и травматологии Университетского клинического центра Крагуеваца осмотрели 252 пациента, травмированных при падении на льду; 18 госпитализированы, трое срочно прооперированы, сообщил центр, передаёт Glas Šumadije. 7 декабря в нейрохирургию поступили ещё двое.",
-    [
-     "Гололёд последних дней заполнил приёмные Университетского клинического центра Крагуеваца. Как сообщил центр во вторник утром (передаёт Glas Šumadije), врачи клиники ортопедии и травматологии осмотрели 252 пациента с травмами, полученными при падении на обледеневших поверхностях.",
-     "Из них 18 человек оставлены в больнице, троим потребовалась срочная операция. В клинику нейрохирургии 7 декабря поступили ещё двое пациентов с травмами головы и позвоночника после падений на льду.",
-     "По данным центра, у молодых пациентов чаще всего травмированы голеностоп и плечо, у пожилых преобладают переломы бедра. Накануне Kragujevačke novine со ссылкой на центр сообщили, что с пятницы до утра понедельника осмотрено 196 пострадавших, 23 госпитализированы, десять срочно прооперированы, а нагрузка на неотложный ортопедический приём была на 60 процентов выше обычной. Это значит, что число пациентов продолжило расти и после выходных."
-    ]
-   ]
-  },
-  {
-   "id": "kg-mz-izbori-zborovi",
-   "sec": "kg",
-   "place": "Kragujevac",
-   "tag": [
-    "Lokalna samouprava",
-    "Local government",
-    "Местное самоуправление"
-   ],
-   "d": "2026-12-08",
-   "src": [
-    [
-     "Glas Šumadije",
-     "https://www.glassumadije.rs/ujedinjeni-zborovi-kragujevca-povodom-izbora-za-savete-mz-nismo-duzni-da-obavljamo-posao-opozicionih-stranaka-niti-da-snosimo-posledice-njihove-neaktivnosti/"
-    ]
-   ],
-   "title": "Ujedinjeni zborovi o odloženim izborima za savete MZ: opozicija nije predložila članove biračkih odbora, ali vlast je imala godinu dana",
-   "summary": "Izbori za savete mesnih zajednica u Kragujevcu, zakazani za 24. januar, odloženi su na neodređeno jer nema dovoljno predloženih članova biračkih odbora. Ujedinjeni zborovi Kragujevca kritikuju opozicione odborničke grupe koje nisu predložile svoje članove, ali i skupštinsku većinu, koja za godinu dana nije rešila organizacione probleme, piše Glas Šumadije.",
-   "body": [
-    "Izbori za savete mesnih zajednica u Kragujevcu, koji kasne već godinu dana i bili su zakazani za 24. januar, odloženi su na neodređeno vreme. Kako piše Glas Šumadije, razlog je nedovoljan broj predloženih članova biračkih odbora, koje po gradskoj odluci predlažu odborničke grupe u Skupštini grada, a rok za predloge bio je 4. decembar.",
-    "Predloge su dostavile samo tri grupe – „Aleksandar Vučić – Kragujevac ne sme da stane“, „300 Kragujevčana“ i Socijalistička partija Srbije. Opozicione odborničke grupe nisu predložile nikoga, uz obrazloženje da 120 mesta u odborima koja im pripadaju prepuštaju građanima, a rad u odborima je volonterski.",
-    "Udruženje Ujedinjeni zborovi Kragujevca saopštilo je da je posebno poražavajuće što opozicija nije popunila svoja mesta, ali i da zborovi građana nisu dužni da obavljaju posao opozicionih stranaka. Zborovi istovremeno pitaju šta je skupštinska većina radila prethodnih godinu dana, zašto nije izmenila statut kako bi otklonila organizacione probleme i ko je predlagao članove odbora na izborima 2021. godine.",
-    "Prema rečima predstavnika zborova, građani ne smeju biti taoci prebacivanja odgovornosti između političkih aktera, pa traže da se obezbede uslovi i odredi jasan datum izbora. Novi termin za sada nije poznat."
-   ],
-   "en": [
-    "United Assemblies on postponed local council elections: opposition named no polling-board members, but the majority had a year",
-    "Elections for Kragujevac's local community councils, set for 24 January, have been postponed indefinitely because too few polling-board members were nominated. The United Assemblies of Kragujevac criticise opposition council groups for not nominating their members, but also the assembly majority for failing to fix organisational problems in a year, Glas Šumadije reports.",
-    [
-     "Elections for Kragujevac's local community councils, already a year late and scheduled for 24 January, have been postponed indefinitely. According to Glas Šumadije, the reason is a shortage of nominated polling-board members, who under the city ordinance are proposed by the council groups in the City Assembly; the deadline was 4 December.",
-     "Only three groups submitted nominations – \"Aleksandar Vučić – Kragujevac Must Not Stop\", \"300 Kragujevčani\" and the Socialist Party of Serbia. The opposition council groups nominated no one, saying they were leaving their 120 board seats to citizens; board work is unpaid.",
-     "The United Assemblies of Kragujevac (Ujedinjeni zborovi) said it was especially damaging that the opposition did not fill its seats, but that citizens' assemblies are not obliged to do the opposition parties' work. At the same time, the group asks what the assembly majority did over the past year, why it did not amend the statute to fix organisational problems, and who nominated board members in the 2021 elections.",
-     "According to the group, citizens must not become hostages to political actors shifting blame, and it is demanding that conditions be secured and a clear election date set. No new date has been announced."
-    ]
-   ],
-   "ru": [
-    "«Объединённые собрания» об отложенных выборах советов МЗ: оппозиция не выдвинула членов комиссий, но у власти был год",
-    "Выборы советов местных общин в Крагуеваце, назначенные на 24 января, отложены на неопределённый срок из-за нехватки кандидатов в члены избирательных комиссий. «Объединённые собрания Крагуеваца» критикуют оппозиционные фракции, не выдвинувшие своих членов, и большинство в скупщине, не решившее организационные проблемы за год, пишет Glas Šumadije.",
-    [
-     "Выборы советов местных общин Крагуеваца, опоздавшие уже на год и назначенные на 24 января, отложены на неопределённый срок. Как пишет Glas Šumadije, причина — недостаточное число предложенных членов избирательных комиссий, которых по городскому решению выдвигают фракции городской скупщины; срок истёк 4 декабря.",
-     "Предложения подали только три группы — «Александр Вучич – Крагуевац не должен останавливаться», «300 крагуевчан» и Социалистическая партия Сербии. Оппозиционные фракции никого не выдвинули, заявив, что оставляют принадлежащие им 120 мест гражданам; работа в комиссиях — добровольная.",
-     "Объединение «Объединённые собрания Крагуеваца» заявило, что особенно удручает то, что оппозиция не заполнила свои места, но гражданские собрания не обязаны делать работу оппозиционных партий. Одновременно они спрашивают, чем занималось большинство в скупщине последний год, почему не изменило устав, чтобы устранить организационные проблемы, и кто выдвигал членов комиссий на выборах 2021 года.",
-     "По словам представителей собраний, граждане не должны становиться заложниками перекладывания ответственности между политиками; они требуют создать условия и назначить чёткую дату выборов. Новая дата пока не объявлена."
     ]
    ]
   },
@@ -803,55 +1168,6 @@
    ]
   },
   {
-   "id": "pol-rik-nestorovic-tuzilastvo",
-   "sec": "pol",
-   "place": "Srbija",
-   "tag": [
-    "Izbori",
-    "Elections",
-    "Выборы"
-   ],
-   "d": "2026-12-08",
-   "src": [
-    [
-     "Novosti",
-     "https://www.novosti.rs/vesti/politika/1678906/rik-oglasio-povodom-kandidature-nestorovica-vise-polovine-potpisa-nevazece-dat-rok-48-sati"
-    ],
-    [
-     "Radio Slobodna Evropa",
-     "https://www.slobodnaevropa.org/a/srbija-predsednicki-izbori-kandidati/33914766.html"
-    ]
-   ],
-   "title": "RIK: više od polovine potpisa za Nestorovića nevažeće, tužilaštvo će biti obavešteno o overama u Vlasotincu",
-   "summary": "Republička izborna komisija utvrdila je da je od 8.251 potpisa podrške Branimiru Nestoroviću pravno valjano 4.877, pa predlagač u roku od 48 sati mora da dostavi još najmanje 5.123 overene izjave. RIK je jednoglasno odlučio da obavesti tužilaštvo o nepravilnostima pri overi potpisa u Vlasotincu, prenose Novosti.",
-   "body": [
-    "Republička izborna komisija je na večernjoj sednici u utorak razmatrala kandidaturu Branimira Nestorovića za predsednika Srbije. Kako prenose Novosti, predlagač je podneo 8.251 potpis, a RIK je kao pravno valjane prihvatio 4.877, što znači da je više od polovine odbačeno.",
-    "Predlagaču je dat rok od 48 sati da dostavi još najmanje 5.123 overene izjave birača, overene zaključno sa 6. decembrom, kao i pismenu saglasnost pokreta „Mi – snaga naroda“ za korišćenje njegovog imena u nazivu grupe građana. Prema pisanju Novosti, 3.943 potpisa overila je opštinska uprava u Vlasotincu, a većina potpisnika navodno živi u Beogradu.",
-    "Izvestiteljka Marija Jovanović rekla je da su članovi komisije posumnjali u autentičnost potpisa, pa je RIK uputio dopis načelniku opštinske uprave u Vlasotincu. Na predlog člana Tanasija Marinkovića komisija je jednoglasno odlučila da o nepravilnostima obavesti javno tužilaštvo, što je Sofija Mandić pohvalila kao dobru praksu. Stav Nestorovića i njegovog tima u tekstu nije objavljen.",
-    "Do sada su proglašene kandidature Radomira Saičića i Ivice Dačića, kao i Bogoljuba Karića, dok je Zorani Mihajlović ranije naloženo da dopuni potpise. Žreb za redosled na glasačkom listiću treba da bude održan do 11. decembra, a izbori su 27. decembra."
-   ],
-   "en": [
-    "Electoral commission: over half of Nestorović's signatures invalid, prosecutors to be told about certifications in Vlasotince",
-    "The Republic Electoral Commission found that 4,877 of the 8,251 signatures backing Branimir Nestorović are legally valid, giving his nominator 48 hours to submit at least 5,123 more certified statements. The commission voted unanimously to inform prosecutors of irregularities in certifying signatures in Vlasotince, Novosti reports.",
-    [
-     "At an evening session on Tuesday, the Republic Electoral Commission (RIK) reviewed Branimir Nestorović's presidential candidacy. According to Novosti, his nominator submitted 8,251 signatures, of which the RIK accepted 4,877 as legally valid – meaning more than half were rejected.",
-     "The nominator has 48 hours to submit at least 5,123 more voter statements certified no later than 6 December, as well as written consent from the movement \"We – Strength of the People\" to use its name in the citizens' group's title. Novosti reports that 3,943 signatures were certified by the municipal administration in Vlasotince, and that most of the signatories reportedly live in Belgrade.",
-     "Rapporteur Marija Jovanović said commission members doubted the signatures' authenticity, and the RIK wrote to the head of the Vlasotince municipal administration. On a proposal by member Tanasije Marinković, the commission voted unanimously to inform the public prosecutor of the irregularities, which Sofija Mandić praised as good practice. No response from Nestorović or his team was published.",
-     "So far the candidacies of Radomir Saičić, Ivica Dačić and Bogoljub Karić have been confirmed, while Zorana Mihajlović was earlier told to top up her signatures. The draw for the order on the ballot is due by 11 December, and the election is on 27 December."
-    ]
-   ],
-   "ru": [
-    "РИК: более половины подписей за Несторовича недействительны, о заверениях во Власотинце сообщат прокуратуре",
-    "Республиканская избирательная комиссия признала действительными 4877 из 8251 подписи в поддержку Бранимира Несторовича; у выдвиженца есть 48 часов, чтобы представить ещё не менее 5123 заверенных заявлений. РИК единогласно решила сообщить прокуратуре о нарушениях при заверении подписей во Власотинце, передают Novosti.",
-    [
-     "На вечернем заседании во вторник Республиканская избирательная комиссия (РИК) рассмотрела кандидатуру Бранимира Несторовича на пост президента Сербии. Как передают Novosti, выдвиженец представил 8251 подпись, из которых РИК признала юридически действительными 4877, то есть более половины отклонены.",
-     "Выдвиженцу дано 48 часов, чтобы представить ещё не менее 5123 заявлений избирателей, заверенных не позднее 6 декабря, а также письменное согласие движения «Мы — сила народа» на использование его названия в имени группы граждан. По данным Novosti, 3943 подписи заверила администрация общины Власотинце, причём большинство подписантов, по имеющимся сведениям, живут в Белграде.",
-     "Докладчик Мария Йованович сказала, что у членов комиссии возникли сомнения в подлинности подписей, и РИК направила письмо главе администрации Власотинце. По предложению члена комиссии Танасие Маринковича РИК единогласно решила уведомить прокуратуру о нарушениях, что София Мандич назвала хорошей практикой. Позиция Несторовича и его команды не приводится.",
-     "Пока зарегистрированы кандидатуры Радомира Саичича, Ивицы Дачича и Боголюба Карича, а Зоране Михайлович ранее поручили дополнить подписи. Жеребьёвка порядка в бюллетене должна пройти до 11 декабря, выборы — 27 декабря."
-    ]
-   ]
-  },
-  {
    "id": "e-eps-nis-acimovic",
    "sec": "eko",
    "place": "Srbija",
@@ -900,90 +1216,6 @@
      "Электроэнергетическая компания EPS подала правительству, работающему в техническом мандате, требование о возмещении ущерба от ограничения цен на передачу и распределение электроэнергии с января 2025 по сентябрь 2026 года. Профессор экономического факультета Белградского университета Слободан Ачимович в интервью RTS, которое приводит Danas, назвал требование необоснованным, поскольку руководство EPS заранее знало, как формируются цены и почему они контролируются.",
      "По его словам, засуха снизила выработку ГЭС, но проблемы EPS глубже и вызваны многолетним недоинвестированием. Ссылаясь на профессора Баньца, Ачимович сказал, что за 14 лет производство электроэнергии в Сербии упало примерно на десять процентов, а потребление выросло на столько же, поэтому стране нужен детальный анализ работы EPS и долгосрочная стратегия.",
      "Говоря о NIS, где российской стороне принадлежит 56 процентов, Ачимович считает, что Сербии следует воспользоваться преимущественным правом покупки и как можно скорее сообщить об этом российским партнёрам. Он ожидает продления лицензии NIS, истекающей 11 декабря, и полагает, что США и ЕС, вероятно, не будут возражать против выкупа. Вопрос собственности NIS, по его мнению, нужно решать вместе с газовым контрактом, истекающим 31 декабря."
-    ]
-   ]
-  },
-  {
-   "id": "kg-poskurica-policija-deca",
-   "sec": "kg",
-   "place": "Kragujevac",
-   "tag": [
-    "Zima",
-    "Winter",
-    "Зима"
-   ],
-   "d": "2026-12-08",
-   "src": [
-    [
-     "Glas Šumadije",
-     "https://www.glassumadije.rs/beba-od-sest-meseci-u-zaglavljenom-autu-policajci-su-decu-nosili-na-rukama/"
-    ]
-   ],
-   "title": "Beba od šest meseci u zaglavljenom autu kod Poskurice, saobraćajci decu nosili na rukama",
-   "summary": "Ana Mančić zaglavila se u nedelju uveče automobilom sa decom, među kojima je i beba od šest meseci, na putu preko Poskurice, piše Glas Šumadije. Saobraćajna policija i radnici JKP „Šumadija“ odvezli su porodicu kući, a zatim pomogli i ostalim zaglavljenim vozačima.",
-   "body": [
-    "Ana Mančić vraćala se u nedelju uveče kući kada je njen automobil zaglavio na zaleđenom putu preko Poskurice, u kom su bila njena deca, među njima i beba od šest meseci. Kako prenosi Glas Šumadije, na istom mestu zaglavila su se još tri automobila.",
-    "Mančić je pozvala policiju, koja ju je uputila na saobraćajnu policiju. Saobraćajci su, zajedno sa radnicima JKP „Šumadija“, došli po nju i decu, odvezli ih kući, a zatim se vratili po njenog supruga i pomogli ostalima koji su ostali zaglavljeni.",
-    "Detalje je Mančić podelila na društvenim mrežama, gde je, prema pisanju lista, navela da su policajci tokom celog puta smirivali decu i nosili ih na rukama. Zvanične izjave policije u tekstu nema."
-   ],
-   "en": [
-    "Six-month-old baby in car stuck near Poskurica; traffic officers carried the children in their arms",
-    "Ana Mančić got stuck on Sunday evening on the road over Poskurica with her children in the car, including a six-month-old baby, Glas Šumadije reports. Traffic police and workers from the JKP Šumadija utility drove the family home and then helped other stranded drivers.",
-    [
-     "Ana Mančić was driving home on Sunday evening when her car got stuck on the icy road over Poskurica with her children inside, among them a six-month-old baby. According to Glas Šumadije, three other cars were stuck at the same spot.",
-     "Mančić called the police, who referred her to the traffic police. Traffic officers, together with workers from the JKP Šumadija utility, came for her and the children, drove them home, then went back for her husband and helped the others who were stranded.",
-     "Mančić shared the details on social media, where, according to the paper, she said the officers calmed the children throughout the journey and carried them in their arms. The article contains no official police statement."
-    ]
-   ],
-   "ru": [
-    "Шестимесячный малыш в застрявшей машине у Поскурицы: дорожные полицейские несли детей на руках",
-    "В воскресенье вечером Ана Манчич застряла на дороге через Поскурицу с детьми в машине, среди них шестимесячный младенец, пишет Glas Šumadije. Дорожная полиция и работники коммунального предприятия «Шумадия» отвезли семью домой, а затем помогли другим застрявшим водителям.",
-    [
-     "Ана Манчич в воскресенье вечером возвращалась домой, когда её машина с детьми, среди которых был шестимесячный младенец, застряла на обледеневшей дороге через Поскурицу. Как сообщает Glas Šumadije, в том же месте застряли ещё три автомобиля.",
-     "Манчич позвонила в полицию, где её направили в дорожную полицию. Полицейские вместе с работниками коммунального предприятия «Шумадия» приехали за ней и детьми, отвезли их домой, а затем вернулись за её мужем и помогли остальным застрявшим.",
-     "Подробности Манчич рассказала в соцсетях: по данным газеты, она написала, что полицейские всю дорогу успокаивали детей и несли их на руках. Официального заявления полиции в материале нет."
-    ]
-   ]
-  },
-  {
-   "id": "kg-dz-palijativna-fizikalna",
-   "sec": "kg",
-   "place": "Kragujevac",
-   "tag": [
-    "Zdravlje",
-    "Health",
-    "Здоровье"
-   ],
-   "d": "2026-12-08",
-   "src": [
-    [
-     "Glas Šumadije",
-     "https://www.glassumadije.rs/dom-zdravlja-poceo-fizikalnu-terapiju-za-nepokretne-pacijente-u-prvom-mesecu-obuhvaceno-14-ljudi/"
-    ]
-   ],
-   "title": "Dom zdravlja Kragujevac počeo fizikalnu terapiju za nepokretne pacijente, u prvom mesecu 14 ljudi",
-   "summary": "Služba za fizikalnu medicinu i rehabilitaciju Doma zdravlja Kragujevac 23. oktobra pokrenula je program palijativnog fizikalnog tretmana za nepokretne pacijente, piše Glas Šumadije. U prvom mesecu programom je obuhvaćeno 14 pacijenata.",
-   "body": [
-    "Dom zdravlja Kragujevac uveo je novu uslugu za pacijente koji zbog bolesti ne mogu da se kreću. Kako piše Glas Šumadije, Služba za fizikalnu medicinu i rehabilitaciju 23. oktobra pokrenula je program palijativnog fizikalnog tretmana, kojim je u prvom mesecu obuhvaćeno 14 pacijenata.",
-    "Deo programa namenjen je članovima porodice i negovateljima, koji uče vežbe protiv ukočenosti zglobova i higijenske mere za sprečavanje dekubitusa. Prema navodima lista, pojedini pacijenti su uz terapiju uspeli da u krevetu zauzmu polusedeći ili sedeći položaj, što olakšava hranjenje, higijenu i svakodnevnu negu.",
-    "Poseban deo programa obuhvatio je šest pacijentkinja posle preloma kuka i operacije. Glas Šumadije navodi da je cilj programa da nepokretnim pacijentima i njihovim porodicama olakša život kod kuće."
-   ],
-   "en": [
-    "Kragujevac Health Centre starts physiotherapy for bedridden patients, 14 people in the first month",
-    "The physical medicine and rehabilitation service of the Kragujevac Health Centre launched a palliative physiotherapy programme for immobile patients on 23 October, Glas Šumadije reports. In its first month the programme covered 14 patients.",
-    [
-     "The Kragujevac Health Centre has introduced a new service for patients who cannot move because of illness. According to Glas Šumadije, its physical medicine and rehabilitation service launched a palliative physiotherapy programme on 23 October, covering 14 patients in its first month.",
-     "Part of the programme is aimed at family members and carers, who learn exercises against joint stiffness and hygiene measures to prevent bedsores. According to the paper, with therapy some patients have been able to sit half-upright or upright in bed, making feeding, hygiene and daily care easier.",
-     "A separate part of the programme covered six women patients after hip fractures and surgery. Glas Šumadije says the aim is to make life at home easier for bedridden patients and their families."
-    ]
-   ],
-   "ru": [
-    "Дом здоровья Крагуеваца начал физиотерапию для лежачих пациентов, за первый месяц — 14 человек",
-    "Служба физической медицины и реабилитации Дома здоровья Крагуеваца 23 октября запустила программу паллиативной физиотерапии для обездвиженных пациентов, пишет Glas Šumadije. За первый месяц программой охвачены 14 пациентов.",
-    [
-     "Дом здоровья Крагуеваца ввёл новую услугу для пациентов, которые из-за болезни не могут передвигаться. Как пишет Glas Šumadije, служба физической медицины и реабилитации 23 октября запустила программу паллиативной физиотерапии, которой за первый месяц охвачены 14 пациентов.",
-     "Часть программы рассчитана на членов семьи и сиделок: их обучают упражнениям против тугоподвижности суставов и гигиеническим мерам для профилактики пролежней. По данным газеты, благодаря терапии некоторые пациенты смогли занимать в постели полусидячее или сидячее положение, что облегчает кормление, гигиену и ежедневный уход.",
-     "Отдельная часть программы охватила шесть пациенток после перелома шейки бедра и операции. Glas Šumadije отмечает, что цель программы — облегчить жизнь лежачих больных и их семей дома."
     ]
    ]
   },
@@ -1082,58 +1314,6 @@
    ]
   },
   {
-   "id": "e-prijava-mali-sitax",
-   "sec": "eko",
-   "place": "Srbija",
-   "tag": [
-    "Porezi",
-    "Taxes",
-    "Налоги"
-   ],
-   "d": "2026-12-07",
-   "fig": [
-    "63 mil. €",
-    "€63m",
-    "63 млн €"
-   ],
-   "figLabel": [
-    "navodna šteta prema prijavi",
-    "alleged damage in complaint",
-    "ущерб по версии заявителя"
-   ],
-   "src": [
-    [
-     "Danas (Nova.rs)",
-     "https://www.danas.rs/vesti/ekonomija/podneta-krivicna-prijava-jtok-u-protiv-sinise-malog-zbog-sete-nanete-drzavi-u-visini-od-63-miliona-evra/"
-    ]
-   ],
-   "title": "Bivši glavni poreski inspektor podneo krivičnu prijavu protiv Siniše Malog zbog novog poreskog softvera",
-   "summary": "Penzionisani glavni poreski inspektor Duško Vuksanović prijavio je Tužilaštvu za organizovani kriminal odlazećeg ministra finansija Sinišu Malog i dvoje čelnika Poreske uprave, tvrdeći da je ugovorom o američkom sistemu SiTax državi naneta šteta od 63 miliona evra, piše Danas prenoseći Nova.rs. Prijavljeni se u tekstu ne oglašavaju.",
-   "body": [
-    "Duško Vuksanović, penzionisani glavni poreski inspektor, podneo je Tužilaštvu za organizovani kriminal krivičnu prijavu protiv odlazećeg ministra finansija Siniše Malog, direktorke Poreske uprave Dragane Marković i pomoćnika direktora za transformaciju Rada Ševića. Kako piše Danas, prenoseći Nova.rs, prijava se odnosi na projekat modernizacije Poreske uprave i ugovor potpisan u januaru 2026. sa američkom firmom Fast Enterprises za sistem „SiTax“.",
-    "Prema navodima iz prijave, projekat je od 2023. pripreman netransparentno, iako Srbija već ima domaći sistem koji je, kako tvrdi podnosilac, i do deset puta jeftiniji za razvoj i održavanje. Vuksanović procenjuje štetu na 63 miliona evra, a ukupne troškove, sa licencama i održavanjem, na više od 100 miliona. On tvrdi i da je zaposlenima vršen pritisak da nepotpuno testiranje prve faze proglase uspešnim kako bi sistem počeo da radi 15. januara 2027.",
-    "U prijavi se dalje navodi da strani izvođač već ima pristup poreskoj bazi bez bezbednosnih provera i procene uticaja na zaštitu podataka, uz upozorenje da bi američki CLOUD Act mogao da omogući pristup podacima o gotovo svim zaposlenima i firmama u Srbiji. Reč je o tvrdnjama podnosioca prijave koje nisu utvrđene; reakcija Malog, Marković i Ševića u tekstu nije objavljena."
-   ],
-   "en": [
-    "Former chief tax inspector files criminal complaint against Siniša Mali over new tax software",
-    "Retired chief tax inspector Duško Vuksanović has reported outgoing finance minister Siniša Mali and two Tax Administration officials to the organised-crime prosecutors, claiming the contract for the US SiTax system cost the state €63 million, Danas reports citing Nova.rs. Those named have not commented in the report.",
-    [
-     "Duško Vuksanović, a retired chief tax inspector, has filed a criminal complaint with the Prosecutor's Office for Organised Crime against outgoing finance minister Siniša Mali, Tax Administration director Dragana Marković and assistant director for transformation Rade Šević. Danas, citing Nova.rs, reports that the complaint concerns the tax administration modernisation project and a contract signed in January 2026 with the US firm Fast Enterprises for the \"SiTax\" system.",
-     "According to the complaint, the project was prepared non-transparently from 2023, even though Serbia already has a domestic system which, the complainant says, is up to ten times cheaper to develop and maintain. Vuksanović puts the damage at €63 million and the total cost, including licences and maintenance, at over €100 million. He also claims staff were pressured to certify incomplete first-phase testing as successful so the system could go live on 15 January 2027.",
-     "The complaint further alleges that the foreign contractor already has access to the tax database without security checks or a data-protection impact assessment, warning that the US CLOUD Act could give access to data on nearly all workers and companies in Serbia. These are the complainant's allegations and have not been established; no response from Mali, Marković or Šević was published."
-    ]
-   ],
-   "ru": [
-    "Бывший главный налоговый инспектор подал уголовное заявление на Синишу Малого из-за нового налогового ПО",
-    "Вышедший на пенсию главный налоговый инспектор Душко Вуксанович обратился в прокуратуру по оргпреступности с заявлением на уходящего министра финансов Синишу Малого и двух руководителей Налоговой службы, утверждая, что контракт на американскую систему SiTax нанёс государству ущерб в 63 млн евро, пишет Danas со ссылкой на Nova.rs. Комментариев упомянутых лиц нет.",
-    [
-     "Душко Вуксанович, главный налоговый инспектор в отставке, подал в Прокуратуру по организованной преступности уголовное заявление на уходящего министра финансов Синишу Малого, директора Налоговой службы Драгану Маркович и помощника директора по трансформации Раде Шевича. Как пишет Danas со ссылкой на Nova.rs, заявление касается проекта модернизации Налоговой службы и контракта, подписанного в январе 2026 года с американской компанией Fast Enterprises на систему SiTax.",
-     "Согласно заявлению, проект с 2023 года готовился непрозрачно, хотя в Сербии уже есть отечественная система, которая, по словам заявителя, до десяти раз дешевле в разработке и обслуживании. Вуксанович оценивает ущерб в 63 млн евро, а общие расходы с лицензиями и обслуживанием — более чем в 100 млн. Он также утверждает, что на сотрудников давили, чтобы неполное тестирование первой фазы признали успешным и система заработала 15 января 2027 года.",
-     "В заявлении также говорится, что иностранный подрядчик уже имеет доступ к налоговой базе без проверок безопасности и оценки влияния на защиту данных, а американский CLOUD Act может открыть доступ к данным почти всех работников и компаний Сербии. Это утверждения заявителя, они не установлены; реакция Малого, Маркович и Шевича не опубликована."
-    ]
-   ]
-  },
-  {
    "id": "srb-optuznica-dronovi-eksploziv",
    "sec": "srb",
    "place": "Subotica",
@@ -1215,156 +1395,6 @@
      "По словам Йованович, члены комитета ожидают трудный политический период, в котором партия будет бороться за свои цели в Народной скупщине, а также в Крагуеваце и других общинах и городах. Она назвала СНС государствообразующей партией с сильным демократическим потенциалом.",
      "Предложение рассмотрит Скупщина СНС, назначенная на 13 декабря. Glas Šumadije напоминает, что Главный комитет партии ранее единогласно решил не участвовать в президентских выборах 27 декабря."
     ]
-   ]
-  },
-  {
-   "id": "pol-rik-karic-potvrden",
-   "sec": "pol",
-   "place": "Srbija",
-   "tag": [
-    "Izbori 2026",
-    "Election 2026",
-    "Выборы 2026"
-   ],
-   "d": "2026-12-07",
-   "src": [
-    [
-     "RTK",
-     "https://rtk.co.rs/rik-potvrdio-kandidaturu-bogoljuba-karica-za-predsednika-srbije/"
-    ],
-    [
-     "Interfax",
-     "https://www.interfax.ru/world/1133774"
-    ]
-   ],
-   "title": "RIK proglasio kandidaturu Bogoljuba Karića: od 10.802 potpisa važeće 10.505",
-   "summary": "Republička izborna komisija potvrdila je kandidaturu Bogoljuba Karića, koga je predložio Pokret snaga Srbije – BK, javlja RTK. Od 10.802 predata potpisa, RIK je kao važeće prihvatio 10.505.",
-   "body": [
-    "Bogoljub Karić, preduzetnik iz Sopota, i zvanično je kandidat na predsedničkim izborima 27. decembra. Kako javlja RTK, Republička izborna komisija proglasila je njegovu kandidaturu, koju je predložio Pokret snaga Srbije – BK.",
-    "Karić je predao 10.802 potpisa birača, od kojih je RIK kao pravno valjane prihvatio 10.505, nešto iznad zakonskog minimuma od 10.000. Interfax je dan ranije javio da je komisija do tada potvrdila Radomira Saičića sa Studentske liste i Ivicu Dačića, dok su dokumentaciju predali još troje kandidata.",
-    "RIK još odlučuje o preostalim predatim kandidaturama, a konačna lista kandidata i redosled na glasačkom listiću treba da budu poznati do 11. decembra. SNS je ranije saopštila da neće imati svog kandidata."
-   ],
-   "en": [
-    "Electoral commission confirms Bogoljub Karić's candidacy: 10,505 of 10,802 signatures valid",
-    "The Republic Electoral Commission has confirmed the candidacy of Bogoljub Karić, nominated by the Strength of Serbia Movement – BK, RTK reports. Of 10,802 signatures submitted, 10,505 were accepted as valid.",
-    [
-     "Bogoljub Karić, a businessman from Sopot, is now officially a candidate in the 27 December presidential election. RTK reports that the Republic Electoral Commission confirmed his candidacy, nominated by the Strength of Serbia Movement – BK.",
-     "Karić submitted 10,802 voter signatures, of which the commission accepted 10,505 as legally valid, just above the legal minimum of 10,000. Interfax reported a day earlier that the commission had by then confirmed Radomir Saičić of the Student List and Ivica Dačić, while three more candidates had filed papers.",
-     "The commission is still ruling on the remaining submissions, and the final list of candidates and their order on the ballot are due by 11 December. The SNS has said it will not field a candidate."
-    ]
-   ],
-   "ru": [
-    "РИК зарегистрировала кандидатуру Боголюба Карича: из 10 802 подписей действительны 10 505",
-    "Республиканская избирательная комиссия утвердила кандидатуру Боголюба Карича, выдвинутого Движением «Сила Сербии – БК», сообщает RTK. Из 10 802 поданных подписей действительными признаны 10 505.",
-    [
-     "Боголюб Карич, предприниматель из Сопота, официально стал кандидатом на президентских выборах 27 декабря. Как сообщает RTK, Республиканская избирательная комиссия зарегистрировала его кандидатуру, выдвинутую Движением «Сила Сербии – БК».",
-     "Карич сдал 10 802 подписи избирателей, из которых РИК признала юридически действительными 10 505 — чуть больше установленного законом минимума в 10 000. Interfax днём ранее сообщил, что к тому моменту комиссия зарегистрировала Радомира Саичича от Студенческого списка и Ивицу Дачича, а документы подали ещё три кандидата.",
-     "РИК ещё принимает решения по остальным поданным кандидатурам; окончательный список кандидатов и порядок в бюллетене должны быть известны до 11 декабря. СНС ранее заявила, что своего кандидата выдвигать не будет."
-    ]
-   ]
-  },
-  {
-   "id": "e-glamocic-podsticaji-102",
-   "sec": "eko",
-   "place": "Srbija",
-   "tag": [
-    "Poljoprivreda",
-    "Agriculture",
-    "Сельское хозяйство"
-   ],
-   "d": "2026-12-07",
-   "src": [
-    [
-     "Tanjug",
-     "https://tanjug.rs/ekonomija/srbija/304330/glamocic-do-sada-isplaceno-102-milijarde-dinara-podsticaja-za-poljoprivrednike/vest"
-    ]
-   ],
-   "title": "Glamočić: poljoprivrednicima isplaćeno 102 od 113 milijardi dinara podsticaja",
-   "summary": "Ministar poljoprivrede u tehničkom mandatu Dragan Glamočić rekao je Tanjugu da je preko Uprave za agrarna plaćanja do sada isplaćeno 102 milijarde dinara podsticaja, od 113 milijardi planiranih budžetom. U toku je isplata premija za mleko za treći kvartal.",
-   "body": [
-    "Ministar poljoprivrede Dragan Glamočić, koji obavlja dužnost u tehničkom mandatu, izjavio je za Tanjug da je preko Uprave za agrarna plaćanja do sada isplaćeno 102 milijarde dinara podsticaja poljoprivrednicima. Budžetom je za tu namenu predviđeno 113 milijardi dinara.",
-    "Glamočić je govorio posle petočasovne sednice skupštinskog Odbora za poljoprivredu. Prema njegovim rečima, podsticaji se svakodnevno unose u sistem i isplaćuju, a trenutno su u toku isplate premija za mleko za treći kvartal.",
-    "Ministar je naveo i da na poljoprivredu odlazi 53 odsto svih podsticaja u Srbiji. Prema njegovoj računici, 17 odsto ide drumskom saobraćaju, 12 odsto oblastima vezanim za strane investitore i privredu, 10 odsto železnici, a preostalih osam odsto nauci, kulturi i drugim oblastima."
-   ],
-   "en": [
-    "Glamočić: farmers have been paid 102 of 113 billion dinars in subsidies",
-    "Caretaker agriculture minister Dragan Glamočić told Tanjug that 102 billion dinars in subsidies have so far been paid through the Agrarian Payments Directorate, out of 113 billion budgeted. Third-quarter milk premiums are being paid out.",
-    [
-     "Agriculture minister Dragan Glamočić, who is serving in a caretaker capacity, told Tanjug that 102 billion dinars in subsidies have so far been paid to farmers through the Agrarian Payments Directorate. The budget earmarks 113 billion dinars for this purpose.",
-     "Glamočić was speaking after a five-hour session of the parliamentary agriculture committee. He said subsidies are entered into the system and paid out daily, and that third-quarter milk premiums are currently being paid.",
-     "The minister also said agriculture receives 53 percent of all subsidies in Serbia. By his breakdown, 17 percent goes to road transport, 12 percent to areas linked to foreign investors and business, 10 percent to rail, and the remaining 8 percent to science, culture and other areas."
-    ]
-   ],
-   "ru": [
-    "Гламочич: аграриям выплачено 102 из 113 млрд динаров субсидий",
-    "Министр сельского хозяйства в техническом мандате Драган Гламочич сообщил Tanjug, что через Управление аграрных выплат уже выплачено 102 млрд динаров субсидий из 113 млрд, предусмотренных бюджетом. Идут выплаты премий за молоко за третий квартал.",
-    [
-     "Министр сельского хозяйства Драган Гламочич, исполняющий обязанности в техническом мандате, заявил Tanjug, что через Управление аграрных выплат аграриям уже выплачено 102 млрд динаров субсидий. Бюджетом на эти цели предусмотрено 113 млрд динаров.",
-     "Гламочич выступил после пятичасового заседания парламентского комитета по сельскому хозяйству. По его словам, субсидии ежедневно вносятся в систему и выплачиваются, сейчас идут выплаты премий за молоко за третий квартал.",
-     "Министр также отметил, что на сельское хозяйство приходится 53 процента всех субсидий в Сербии. По его подсчётам, 17 процентов идёт на автомобильный транспорт, 12 — на сферы, связанные с иностранными инвесторами и экономикой, 10 — на железную дорогу, оставшиеся 8 процентов — на науку, культуру и другие области."
-    ]
-   ],
-   "fig": [
-    "102 mlrd.",
-    "RSD 102bn",
-    "102 млрд"
-   ],
-   "figLabel": [
-    "dinara podsticaja isplaćeno",
-    "dinars in subsidies paid",
-    "динаров субсидий выплачено"
-   ]
-  },
-  {
-   "id": "e-plate-javni-sektor-neizvesno",
-   "sec": "eko",
-   "place": "Srbija",
-   "tag": [
-    "Plate",
-    "Wages",
-    "Зарплаты"
-   ],
-   "d": "2026-12-07",
-   "src": [
-    [
-     "Euronews Srbija",
-     "https://euronews.rs/biznis/biznis-vesti/254722/povecanje-plata-u-javnom-sektoru-pod-znakom-pitanja-da-li-je-obecanje-palo-u-vodu/vest"
-    ]
-   ],
-   "title": "Povećanje plata u javnom sektoru od decembra pod znakom pitanja, sindikati upozoravaju",
-   "summary": "Sindikati imaju informacije da najavljeno povećanje plata u javnom sektoru od decembra, od 8 i 12 odsto u pojedinim oblastima, za sada neće biti sprovedeno, piše Euronews Srbija. Predsednik SSSS Zoran Mihajlović kaže da bi odlaganje pogodilo oko 700.000 zaposlenih.",
-   "body": [
-    "Vlada je najavila povećanje plata u javnom sektoru od decembra, uključujući 8 i 12 odsto u socijalnoj zaštiti od 1. decembra, ali sindikati sada imaju informacije da do povećanja za sada neće doći, piše Euronews Srbija. Prema istom izvoru, povećanje bi moglo biti odloženo na neodređeno vreme.",
-    "Predsednik Saveza samostalnih sindikata Srbije Zoran Mihajlović rekao je da su zaposleni u javnom sektoru među najvećim gubitnicima trenutnog vakuuma vlasti i da bi odlaganje pogodilo blizu 700.000 ljudi u zdravstvu, prosveti, energetici i državnoj upravi. Upozorio je da bi nova povećanja mogla da stignu tek u aprilu ili maju, a da povećanje od 8 odsto vidi kao usklađivanje sa inflacijom, a ne kao stvarni rast.",
-    "Studenti u blokadi, prema pisanju portala, smatraju da vlada u tehničkom mandatu ne može bez zakonskog i budžetskog osnova da odlučuje o povećanjima za 2027, dok šef poslaničke grupe SNS Aleksandar Vučić tvrdi da je Studentska lista sprečila povišice. Mihajlović kaže da povećanje minimalne zarade nije ugroženo jer je već objavljeno u Službenom glasniku."
-   ],
-   "en": [
-    "December public-sector pay rise in doubt, unions warn",
-    "Unions have information that the public-sector pay rise announced from December, 8 and 12 percent in some areas, will not go ahead for now, Euronews Serbia reports. Zoran Mihajlović, head of the SSSS union confederation, says a delay would affect around 700,000 employees.",
-    [
-     "The government had announced public-sector pay rises from December, including 8 and 12 percent in social services from 1 December, but unions now have information that the rise will not happen for now, Euronews Serbia reports. According to the same source, it could be postponed indefinitely.",
-     "Zoran Mihajlović, president of the Confederation of Autonomous Trade Unions of Serbia, said public-sector workers are among the biggest losers of the current power vacuum and that a delay would hit nearly 700,000 people in health, education, energy and state administration. He warned that new rises might not come until April or May, and said he sees the 8 percent as an inflation adjustment rather than a real increase.",
-     "Students in the blockade, according to the portal, argue that a caretaker government cannot decide on 2027 pay rises without a legal and budgetary basis, while SNS parliamentary group leader Aleksandar Vučić claims the Student List blocked the rises. Mihajlović says the minimum-wage increase is not at risk because it has already been published in the Official Gazette."
-    ]
-   ],
-   "ru": [
-    "Повышение зарплат в госсекторе с декабря под вопросом, предупреждают профсоюзы",
-    "У профсоюзов есть информация, что объявленное с декабря повышение зарплат в госсекторе — на 8 и 12 процентов в отдельных сферах — пока проведено не будет, пишет Euronews Srbija. Председатель Союза независимых профсоюзов Зоран Михайлович говорит, что отсрочка коснётся около 700 000 работников.",
-    [
-     "Правительство объявило о повышении зарплат в госсекторе с декабря, в том числе на 8 и 12 процентов в социальной сфере с 1 декабря, однако у профсоюзов теперь есть информация, что повышения пока не будет, пишет Euronews Srbija. По тем же данным, его могут отложить на неопределённый срок.",
-     "Председатель Союза независимых профсоюзов Сербии Зоран Михайлович заявил, что работники госсектора — среди главных проигравших от нынешнего вакуума власти, и отсрочка затронет почти 700 000 человек в здравоохранении, образовании, энергетике и госуправлении. Он предупредил, что новые повышения могут прийти лишь в апреле или мае, а 8 процентов считает скорее компенсацией инфляции, чем реальным ростом.",
-     "Студенты, участвующие в блокаде, по данным портала, считают, что правительство в техническом мандате не может без правовой и бюджетной основы решать о повышениях на 2027 год, а глава парламентской группы СНС Александр Вучич утверждает, что повышению помешал Студенческий список. Михайлович отмечает, что рост минимальной зарплаты не под угрозой, так как он уже опубликован в официальном вестнике."
-    ]
-   ],
-   "fig": [
-    "700.000",
-    "700,000",
-    "700 000"
-   ],
-   "figLabel": [
-    "zaposlenih čeka povećanje",
-    "employees awaiting a rise",
-    "работников ждут повышения"
    ]
   },
   {
@@ -1456,139 +1486,6 @@
    ]
   },
   {
-   "id": "kg-bez-izbora-mesne-zajednice",
-   "sec": "kg",
-   "place": "Kragujevac",
-   "tag": [
-    "Lokalna samouprava",
-    "Local government",
-    "Местное самоуправление"
-   ],
-   "d": "2026-12-06",
-   "src": [
-    [
-     "Glas Šumadije",
-     "https://www.glassumadije.rs/ipak-bez-izbora-za-savete-mesnih-zajednica-u-kragujevcu/"
-    ]
-   ],
-   "title": "Izbori za savete mesnih zajednica u Kragujevcu 24. januara ipak neće biti održani",
-   "summary": "Komisija za sprovođenje izbora utvrdila je da nema dovoljno predloženih članova biračkih odbora, pa izbori za savete građana mesnih zajednica u januaru otpadaju, piše Glas Šumadije. Predlog je podnelo samo tri od 20 odborničkih grupa.",
-   "body": [
-    "Izbori za savete građana u mesnim zajednicama Kragujevca, zakazani za 24. januar 2027. posle godinu dana odlaganja, ipak neće biti održani, piše Glas Šumadije. To je postalo jasno posle sednice Komisije za sprovođenje izbora 5. decembra, a potvrdio je i predsednik Skupštine grada Ivica Momčilović, koji te izbore raspisuje.",
-    "Članove biračkih odbora predlažu odborničke grupe, a do roka 4. decembra predloge je dostavilo samo tri od 20 grupa: vladajuća grupa „Aleksandar Vučić – Kragujevac ne sme da stane“ (256), „300 Kragujevčana“ (32) i SPS (15). Ukupno je popunjeno 378 mesta, a za sve biračke odbore potrebno ih je 820. Četiri opozicione grupe ranije su najavile da svojih 120 mesta prepuštaju građanima i neformalnim grupama, uz obrazloženje da stranke ne treba da učestvuju u ovim izborima.",
-    "Momčilović je, prema pisanju lista, rekao da Komisija nije mogla drugo nego da konstatuje da izbori ne mogu da se održe i da grupe koje nisu predložile članove treba to da objasne građanima. Opozicione grupe ostaju pri stavu da partije ne treba da budu deo ovih izbora.",
-    "Komisija predlaže izmenu gradske odluke o mesnoj samoupravi, uključujući rezervni mehanizam po kome bi članove odbora mogla da imenuje iz redova zaposlenih u gradskoj upravi ili birača. Kada će izbori biti ponovo raspisani, za sada je teško predvideti."
-   ],
-   "en": [
-    "Kragujevac local community council elections on 24 January will not go ahead after all",
-    "The election commission found there are not enough nominated polling-board members, so the January elections for local community councils are off, Glas Šumadije reports. Only three of the 20 council groups submitted nominations.",
-    [
-     "Elections for citizens' councils in Kragujevac's local communities, set for 24 January 2027 after a year's delay, will not be held after all, Glas Šumadije reports. This became clear after a meeting of the election commission on 5 December and was confirmed by City Assembly speaker Ivica Momčilović, who calls the elections.",
-     "Polling-board members are nominated by the assembly's council groups, and by the 4 December deadline only three of the 20 groups had done so: the ruling group \"Aleksandar Vučić – Kragujevac Must Not Stop\" (256), \"300 Kragujevčani\" (32) and the SPS (15). That filled 378 seats, while 820 are needed for all polling boards. Four opposition groups had said earlier they would leave their 120 seats to citizens and informal groups, arguing that parties should not take part in these elections.",
-     "According to the paper, Momčilović said the commission could only conclude that the elections cannot be held and that the groups that made no nominations should explain this to citizens. The opposition groups maintain that parties should not be part of these elections.",
-     "The commission proposes amending the city decision on local self-government, including a fallback under which it could appoint board members from city administration staff or voters. When the elections will be called again is hard to predict for now."
-    ]
-   ],
-   "ru": [
-    "Выборы советов местных общин Крагуеваца 24 января всё же не состоятся",
-    "Избирательная комиссия установила, что предложенных членов избирательных комиссий участков недостаточно, поэтому январские выборы советов местных общин отменяются, пишет Glas Šumadije. Кандидатуры подали только три из 20 депутатских групп.",
-    [
-     "Выборы гражданских советов местных общин Крагуеваца, назначенные на 24 января 2027 года после года отсрочки, всё же не состоятся, пишет Glas Šumadije. Это стало ясно после заседания комиссии по проведению выборов 5 декабря, что подтвердил и председатель городской скупщины Ивица Момчилович, который назначает эти выборы.",
-     "Членов участковых комиссий предлагают депутатские группы, и к сроку 4 декабря это сделали лишь три из 20: правящая группа «Александр Вучич – Крагуевац не должен остановиться» (256), «300 крагуевчан» (32) и СПС (15). Всего заполнено 378 мест, тогда как для всех участков нужно 820. Четыре оппозиционные группы ранее заявили, что уступают свои 120 мест гражданам и неформальным группам, поскольку партии не должны участвовать в этих выборах.",
-     "По словам Момчиловича, которые приводит издание, комиссии оставалось лишь констатировать, что выборы провести невозможно, а группы, не предложившие членов, должны объяснить это гражданам. Оппозиционные группы настаивают, что партии не должны участвовать в этих выборах.",
-     "Комиссия предлагает изменить городское решение о местном самоуправлении, в том числе ввести резервный механизм, по которому она могла бы назначать членов комиссий из числа сотрудников городской администрации или избирателей. Когда выборы будут назначены вновь, пока предсказать трудно."
-    ]
-   ]
-  },
-  {
-   "id": "kg-radnicki-partizan-cetvrtak",
-   "sec": "kg",
-   "place": "Kragujevac",
-   "tag": [
-    "Sport",
-    "Sport",
-    "Спорт"
-   ],
-   "d": "2026-12-06",
-   "src": [
-    [
-     "Glas Šumadije",
-     "https://www.glassumadije.rs/odlozena-utakmica-radnicki-1923-partizan-igrace-se-u-cetvrtak/"
-    ]
-   ],
-   "title": "Odložena utakmica Radnički 1923 – Partizan igra se u četvrtak u 13 časova",
-   "summary": "Meč 18. kola Superlige, odložen zbog leda na terenu stadiona „Čika Dača“, igraće se u četvrtak, 10. decembra, u 13 časova u Kragujevcu, javlja Glas Šumadije.",
-   "body": [
-    "Utakmica 18. kola Superlige između Radničkog 1923 i Partizana, koja je trebalo da bude odigrana u nedelju u Kragujevcu, dobila je novi termin: četvrtak u 13 časova, javlja Glas Šumadije. Susret je odložen jer je teren stadiona „Čika Dača“ bio prekriven ledom.",
-    "Iz kluba su, kako prenosi list, poručili da su činili sve da očiste teren, ali da je reč o višoj sili i da je bezbednost igrača na prvom mestu. Klub je dan ranije pozivao i navijače da pomognu u uklanjanju leda.",
-    "Radnički 1923 pred ovaj meč zauzima šesto mesto na tabeli sa 26 bodova iz 17 utakmica, dok je Partizan deveti sa 20 bodova."
-   ],
-   "en": [
-    "Postponed Radnički 1923 v Partizan to be played on Thursday at 1 p.m.",
-    "The round-18 Super League match, postponed because of ice on the Čika Dača pitch, will be played on Thursday 10 December at 1 p.m. in Kragujevac, Glas Šumadije reports.",
-    [
-     "The round-18 Super League match between Radnički 1923 and Partizan, which was due to be played on Sunday in Kragujevac, has a new date: Thursday at 1 p.m., Glas Šumadije reports. The game was postponed because the Čika Dača pitch was covered in ice.",
-     "The club said, as quoted by the paper, that it had done everything to clear the pitch but that this was force majeure and player safety came first. A day earlier the club had also asked fans to help remove the ice.",
-     "Ahead of the match Radnički 1923 are sixth in the table with 26 points from 17 games, while Partizan are ninth with 20 points."
-    ]
-   ],
-   "ru": [
-    "Перенесённый матч «Раднички 1923» – «Партизан» сыграют в четверг в 13:00",
-    "Матч 18-го тура Суперлиги, перенесённый из-за льда на поле стадиона «Чика Дача», состоится в четверг, 10 декабря, в 13:00 в Крагуеваце, сообщает Glas Šumadije.",
-    [
-     "Матч 18-го тура Суперлиги между «Раднички 1923» и «Партизаном», который должен был пройти в воскресенье в Крагуеваце, получил новую дату: четверг, 13:00, сообщает Glas Šumadije. Игру перенесли, потому что поле стадиона «Чика Дача» было покрыто льдом.",
-     "В клубе, как передаёт издание, заявили, что делали всё, чтобы очистить поле, но это форс-мажор, и безопасность игроков на первом месте. За день до этого клуб просил болельщиков помочь убрать лёд.",
-     "Перед матчем «Раднички 1923» занимает шестое место с 26 очками в 17 играх, «Партизан» — девятый с 20 очками."
-    ]
-   ]
-  },
-  {
-   "id": "pol-saicic-kragujevac-jezero",
-   "sec": "pol",
-   "place": "Kragujevac",
-   "tag": [
-    "Izbori 2026",
-    "Election 2026",
-    "Выборы-2026"
-   ],
-   "d": "2026-12-06",
-   "src": [
-    [
-     "Glas Šumadije",
-     "https://www.glassumadije.rs/radomir-saicic-u-kragujevcu-blog-video/"
-    ],
-    [
-     "Ritam grada KG (preko Naslovi.net)",
-     "https://naslovi.net/2026-12-06/ritam-grada-kg/saicic-porucio-u-kragujevcu-bicu-predsednik-svih-gradjana-srbije/42703442"
-    ]
-   ],
-   "title": "Saičić u hali „Jezero“: borba protiv korupcije prioritet, biću predsednik svih građana",
-   "summary": "Predsednički kandidat Studentske liste Radomir Saičić razgovarao je u nedelju sa Kragujevčanima u hali „Jezero“. Kako prenosi Glas Šumadije, govorio je o korupciji, podršci malim i srednjim preduzećima i ulozi predsednika koji predstavlja sve građane.",
-   "body": [
-    "Radomir Saičić, kandidat Studentske liste na predsedničkim izborima 27. decembra, gostovao je u nedelju u kragujevačkoj hali „Jezero“ u okviru kampanje „Krećemo u obilazak Srbije“, javlja Glas Šumadije u blogu sa skupa. Skup je počeo u 17 časova, a Saičića, koji je došao sa suprugom, okupljeni su dočekali aplauzom.",
-    "Prema izveštaju lista, Saičić je ocenio da je borba protiv korupcije prvi zadatak i kao primere naveo rast troškova Moravskog koridora i nadstrešnice u Novom Sadu. Govorio je i o potrebi da se podstiču mala i srednja preduzeća, a ne samo strane kompanije, i rekao da bi podržao zakon o lustraciji.",
-    "Na pitanje iz publike da li Kragujevac treba ponovo da postane prestonica, odgovorio je da o tome odlučuje Narodna skupština i da želi da bude predsednik svih građana, a ne samo jednog grada. Kritikovao je i tehničku vladu i najavio da borba ne staje posle izbora, pominjući lokalne izbore krajem sledeće godine. Skup je završen oko 19.10."
-   ],
-   "en": [
-    "Saičić at Jezero hall: fighting corruption is the priority, I will be president of all citizens",
-    "Student List presidential candidate Radomir Saičić met Kragujevac residents at Jezero hall on Sunday. As Glas Šumadije reports, he spoke about corruption, support for small and medium-sized firms and the role of a president who represents all citizens.",
-    [
-     "Radomir Saičić, the Student List candidate in the 27 December presidential election, appeared at Kragujevac's Jezero hall on Sunday as part of the campaign \"We're touring Serbia\", Glas Šumadije reports in a live blog. The event began at 5 p.m., and Saičić, who arrived with his wife, was greeted with applause.",
-     "According to the report, Saičić said fighting corruption was the first task, citing the rising costs of the Morava Corridor and the Novi Sad canopy as examples. He also spoke of the need to support small and medium-sized businesses, not only foreign companies, and said he would back a lustration law.",
-     "Asked by the audience whether Kragujevac should again become the capital, he said that is for the National Assembly to decide and that he wants to be president of all citizens, not of one city. He also criticised the technical government and said the struggle does not stop after the election, mentioning local elections at the end of next year. The event ended at around 7:10 p.m."
-    ]
-   ],
-   "ru": [
-    "Саичич в зале «Езеро»: борьба с коррупцией — приоритет, буду президентом всех граждан",
-    "Кандидат в президенты от Студенческого списка Радомир Саичич в воскресенье встретился с жителями Крагуеваца в зале «Езеро». Как передаёт Glas Šumadije, он говорил о коррупции, поддержке малого и среднего бизнеса и роли президента, представляющего всех граждан.",
-    [
-     "Радомир Саичич, кандидат Студенческого списка на президентских выборах 27 декабря, в воскресенье выступил в крагуевацком зале «Езеро» в рамках кампании «Отправляемся в поездку по Сербии», сообщает Glas Šumadije в онлайн-блоге. Встреча началась в 17:00, Саичича, пришедшего с супругой, встретили аплодисментами.",
-     "По данным издания, Саичич назвал борьбу с коррупцией первой задачей, приведя в пример рост стоимости Моравского коридора и навеса в Нови-Саде. Он также говорил о необходимости поддерживать малые и средние предприятия, а не только иностранные компании, и заявил, что поддержал бы закон о люстрации.",
-     "На вопрос из зала, должен ли Крагуевац вновь стать столицей, он ответил, что это решает Народная скупщина, и что хочет быть президентом всех граждан, а не одного города. Он также раскритиковал техническое правительство и заявил, что борьба не заканчивается выборами, упомянув местные выборы в конце следующего года. Встреча завершилась около 19:10."
-    ]
-   ]
-  },
-  {
    "id": "sum-skole-topola-arandjelovac-lapovo-batocina",
    "sec": "sum",
    "place": "Šumadija",
@@ -1635,54 +1532,48 @@
    ]
   },
   {
-   "id": "e-stelantis-veselinovic",
-   "sec": "eko",
+   "id": "pol-saicic-kragujevac-jezero",
+   "sec": "pol",
    "place": "Kragujevac",
    "tag": [
-    "Auto-industrija",
-    "Car industry",
-    "Автопром"
+    "Izbori 2026",
+    "Election 2026",
+    "Выборы-2026"
    ],
-   "d": "2026-12-05",
-   "fig": [
-    "5.000",
-    "5,000",
-    "5 000"
-   ],
-   "figLabel": [
-    "radnika u fabrici Stelantisa",
-    "workers at the Stellantis plant",
-    "работников завода Stellantis"
-   ],
+   "d": "2026-12-06",
    "src": [
     [
-     "Naslovi.net / RTV (Tanjug)",
-     "https://naslovi.net/2026-12-05/rtv/veselinovic-seljenje-stelantisa-iz-kragujevca-imalo-bi-dugorocne-posledice-po-privredu/42700343"
+     "Glas Šumadije",
+     "https://www.glassumadije.rs/radomir-saicic-u-kragujevcu-blog-video/"
+    ],
+    [
+     "Ritam grada KG (preko Naslovi.net)",
+     "https://naslovi.net/2026-12-06/ritam-grada-kg/saicic-porucio-u-kragujevcu-bicu-predsednik-svih-gradjana-srbije/42703442"
     ]
    ],
-   "title": "Profesor Veselinović: seljenje Stelantisa iz Kragujevca imalo bi dugoročne posledice",
-   "summary": "Profesor Ekonomskog fakulteta u Kragujevcu Petar Veselinović rekao je Tanjugu da bi eventualno izmeštanje proizvodnje pogodilo i grad i Srbiju, jer fabrika zapošljava oko 5.000 ljudi i važan je izvoznik.",
+   "title": "Saičić u hali „Jezero“: borba protiv korupcije prioritet, biću predsednik svih građana",
+   "summary": "Predsednički kandidat Studentske liste Radomir Saičić razgovarao je u nedelju sa Kragujevčanima u hali „Jezero“. Kako prenosi Glas Šumadije, govorio je o korupciji, podršci malim i srednjim preduzećima i ulozi predsednika koji predstavlja sve građane.",
    "body": [
-    "Eventualno izmeštanje proizvodnje Stelantisa iz Kragujevca imalo bi dugoročne posledice po privredu grada, ali i cele Srbije, ocenio je za Tanjug Petar Veselinović, profesor Ekonomskog fakulteta Univerziteta u Kragujevcu, prenosi RTV.",
-    "Veselinović navodi da fabrika zapošljava oko 5.000 radnika i da čini značajan deo domaće proizvodnje i izvoza. Prema njegovim rečima, pogon trenutno radi u tri smene, uključujući i vikend, i ispunjava porudžbine za tržišta Evropske unije i Velike Britanije.",
-    "Profesor ističe da izvozni klaster automobilske industrije ima udeo veći od 15,5 odsto, pa bi svako premeštanje kapaciteta značajno uticalo na nacionalnu ekonomiju. Priče o mogućem prebacivanju proizvodnje Pande u Tursku pojavile su se krajem novembra, a sindikat je tada rekao da o tome nema nikakvih informacija."
+    "Radomir Saičić, kandidat Studentske liste na predsedničkim izborima 27. decembra, gostovao je u nedelju u kragujevačkoj hali „Jezero“ u okviru kampanje „Krećemo u obilazak Srbije“, javlja Glas Šumadije u blogu sa skupa. Skup je počeo u 17 časova, a Saičića, koji je došao sa suprugom, okupljeni su dočekali aplauzom.",
+    "Prema izveštaju lista, Saičić je ocenio da je borba protiv korupcije prvi zadatak i kao primere naveo rast troškova Moravskog koridora i nadstrešnice u Novom Sadu. Govorio je i o potrebi da se podstiču mala i srednja preduzeća, a ne samo strane kompanije, i rekao da bi podržao zakon o lustraciji.",
+    "Na pitanje iz publike da li Kragujevac treba ponovo da postane prestonica, odgovorio je da o tome odlučuje Narodna skupština i da želi da bude predsednik svih građana, a ne samo jednog grada. Kritikovao je i tehničku vladu i najavio da borba ne staje posle izbora, pominjući lokalne izbore krajem sledeće godine. Skup je završen oko 19.10."
    ],
    "en": [
-    "Professor Veselinović: moving Stellantis out of Kragujevac would have long-term consequences",
-    "Petar Veselinović, a professor at Kragujevac's Faculty of Economics, told Tanjug that any relocation of production would hurt both the city and Serbia, as the plant employs about 5,000 people and is a major exporter.",
+    "Saičić at Jezero hall: fighting corruption is the priority, I will be president of all citizens",
+    "Student List presidential candidate Radomir Saičić met Kragujevac residents at Jezero hall on Sunday. As Glas Šumadije reports, he spoke about corruption, support for small and medium-sized firms and the role of a president who represents all citizens.",
     [
-     "A possible relocation of Stellantis production from Kragujevac would have long-term consequences for the economy of the city and of Serbia as a whole, Petar Veselinović, a professor at the University of Kragujevac's Faculty of Economics, told Tanjug, as reported by RTV.",
-     "Veselinović said the plant employs about 5,000 workers and accounts for a significant share of domestic production and exports. According to him, it is currently running three shifts, including weekends, filling orders for the EU and UK markets.",
-     "The professor noted that the car industry's export cluster accounts for a share of more than 15.5%, so any relocation of capacity would significantly affect the national economy. Talk of Panda production possibly moving to Turkey surfaced in late November, when the union said it had no information about such plans."
+     "Radomir Saičić, the Student List candidate in the 27 December presidential election, appeared at Kragujevac's Jezero hall on Sunday as part of the campaign \"We're touring Serbia\", Glas Šumadije reports in a live blog. The event began at 5 p.m., and Saičić, who arrived with his wife, was greeted with applause.",
+     "According to the report, Saičić said fighting corruption was the first task, citing the rising costs of the Morava Corridor and the Novi Sad canopy as examples. He also spoke of the need to support small and medium-sized businesses, not only foreign companies, and said he would back a lustration law.",
+     "Asked by the audience whether Kragujevac should again become the capital, he said that is for the National Assembly to decide and that he wants to be president of all citizens, not of one city. He also criticised the technical government and said the struggle does not stop after the election, mentioning local elections at the end of next year. The event ended at around 7:10 p.m."
     ]
    ],
    "ru": [
-    "Профессор Веселинович: уход Stellantis из Крагуеваца имел бы долгосрочные последствия",
-    "Профессор экономического факультета в Крагуеваце Петар Веселинович сказал Tanjug, что возможный перенос производства ударил бы и по городу, и по Сербии, поскольку на заводе работают около 5000 человек и он является крупным экспортёром.",
+    "Саичич в зале «Езеро»: борьба с коррупцией — приоритет, буду президентом всех граждан",
+    "Кандидат в президенты от Студенческого списка Радомир Саичич в воскресенье встретился с жителями Крагуеваца в зале «Езеро». Как передаёт Glas Šumadije, он говорил о коррупции, поддержке малого и среднего бизнеса и роли президента, представляющего всех граждан.",
     [
-     "Возможный перенос производства Stellantis из Крагуеваца имел бы долгосрочные последствия для экономики города и всей Сербии, заявил агентству Tanjug Петар Веселинович, профессор экономического факультета Крагуевацкого университета, сообщает RTV.",
-     "По словам Веселиновича, на заводе работают около 5000 человек, и он обеспечивает значительную часть отечественного производства и экспорта. Сейчас предприятие работает в три смены, включая выходные, выполняя заказы для рынков ЕС и Великобритании.",
-     "Профессор отметил, что доля экспортного кластера автопрома превышает 15,5%, поэтому любой перенос мощностей существенно отразился бы на национальной экономике. Разговоры о возможном переносе производства Panda в Турцию появились в конце ноября; тогда профсоюз заявил, что не располагает такой информацией."
+     "Радомир Саичич, кандидат Студенческого списка на президентских выборах 27 декабря, в воскресенье выступил в крагуевацком зале «Езеро» в рамках кампании «Отправляемся в поездку по Сербии», сообщает Glas Šumadije в онлайн-блоге. Встреча началась в 17:00, Саичича, пришедшего с супругой, встретили аплодисментами.",
+     "По данным издания, Саичич назвал борьбу с коррупцией первой задачей, приведя в пример рост стоимости Моравского коридора и навеса в Нови-Саде. Он также говорил о необходимости поддерживать малые и средние предприятия, а не только иностранные компании, и заявил, что поддержал бы закон о люстрации.",
+     "На вопрос из зала, должен ли Крагуевац вновь стать столицей, он ответил, что это решает Народная скупщина, и что хочет быть президентом всех граждан, а не одного города. Он также раскритиковал техническое правительство и заявил, что борьба не заканчивается выборами, упомянув местные выборы в конце следующего года. Встреча завершилась около 19:10."
     ]
    ]
   },
@@ -1903,51 +1794,6 @@
      "Община Лапово запустила ряд инфраструктурных проектов и планирует реконструкцию двух улиц, сообщает RTK. Первая — улица Капитана Кочи Анджелковича, обновление которой предусмотрено в рамках Проекта развития местной инфраструктуры и институционального укрепления органов местного самоуправления.",
      "Эта улица соединяет дорогу Лапово–Свилайнац с дорогой у магазина Lidl и Промзоной 3. По данным RTK, реконструкция облегчит доступ к Промзоне 4, работу компаний на этом участке и движение пешеходов; также предусмотрено 25 новых опор со светодиодным освещением.",
      "Для улицы Короля Александра Обреновича община подготовила эскизный проект: проезжая часть и тротуары, новое освещение, дорожные знаки и озеленение на участке около 930 метров. Цель — лучше связать промзоны 2 и 3 с развязкой на автомагистрали и вывести тяжёлый транспорт из центра города. Стоимость и сроки работ в сюжете не названы."
-    ]
-   ]
-  },
-  {
-   "id": "r-rts-srdic",
-   "sec": "srb",
-   "place": "Beograd",
-   "tag": [
-    "Mediji",
-    "Media",
-    "СМИ"
-   ],
-   "d": "2026-12-04",
-   "src": [
-    [
-     "Danas",
-     "https://www.danas.rs/vesti/drustvo/srdic-preuzeo-rukovodjenje-pokusacemo-da-rts-uvedemo-u-mirne-tokove-i-vratimo-dostojanstvo-ove-kuce/"
-    ]
-   ],
-   "title": "Milan Srdić preuzeo Informativni program RTS-a, Uskoković predao dužnost",
-   "summary": "Borivoje Uskoković predao je u petak dužnost Milanu Srdiću, kog je RTS imenovao za v. d. urednika Informativnog programa, piše Danas. Advokat RTS-a Slobodan Kremenjak kaže da je odluka obavezujuća dok eventualno sud ne odluči drugačije.",
-   "body": [
-    "Sektor za ljudske resurse RTS-a saopštio je da je Milan Srdić jedini ovlašćen da rukovodi Informativnim programom, pozivajući se na odluke od 2. i 3. decembra o razrešenju Borivoja Uskokovića i imenovanju Srdića, piše Danas. Uskoković je, prema istom izvoru, dužnost predao u petak po podne, bez kamera.",
-    "Advokat RTS-a Slobodan Kremenjak izjavio je da je odluka u ovom trenutku obavezujuća i da svako ko smatra da su mu prava povređena može da se obrati sudu, koji bi imao poslednju reč. On je naveo i da javni servis od leta nema upravna tela, jer je većini članova Upravnog odbora istekao mandat, a generalni direktor je kasnije podneo ostavku.",
-    "Srdić je, kako prenosi Danas, rekao da mu je cilj da RTS „uvede u mirne tokove“ dok se ne izaberu novi Upravni odbor i glavni urednik. Tvrdio je i da je Uskoković zaustavio emitovanje „Trećeg dnevnika“ u četvrtak, koji se u petak vraća u program.",
-    "Uskoković nije želeo da komentariše odluku i nedavne događaje, a Danas ne navodi njegov odgovor na Srdićeve tvrdnje."
-   ],
-   "en": [
-    "Milan Srdić takes over RTS news programme as Uskoković hands over duties",
-    "Borivoje Uskoković on Friday handed over his duties to Milan Srdić, whom RTS has appointed acting editor of its News Programme, Danas reports. RTS lawyer Slobodan Kremenjak says the decision is binding unless a court rules otherwise.",
-    [
-     "The RTS Human Resources Sector said Milan Srdić is the only person authorised to run the News Programme, citing decisions of 2 and 3 December on Borivoje Uskoković's dismissal and Srdić's appointment, Danas writes. According to the same source, Uskoković handed over on Friday afternoon, without cameras.",
-     "RTS lawyer Slobodan Kremenjak said the decision is currently binding and that anyone who believes their rights have been violated can go to court, which would have the final say. He also said the public broadcaster has had no governing bodies since the summer, as most Management Board members' terms expired and the director general later resigned.",
-     "Srdić, as quoted by Danas, said his aim is to bring RTS 'into calmer waters' until a new Management Board and editor-in-chief are chosen. He also claimed that Uskoković had stopped Thursday's broadcast of 'Treći dnevnik', which returns to the schedule on Friday.",
-     "Uskoković declined to comment on the decision and recent events, and Danas does not carry his response to Srdić's claims."
-    ]
-   ],
-   "ru": [
-    "Милан Срдич возглавил информационную программу RTS, Ускокович передал дела",
-    "Боривое Ускокович в пятницу передал дела Милану Срдичу, которого RTS назначил исполняющим обязанности редактора информационной программы, пишет Danas. Адвокат RTS Слободан Кременяк говорит, что решение обязательно к исполнению, пока суд не решит иначе.",
-    [
-     "Отдел кадров RTS сообщил, что единственным уполномоченным руководить информационной программой является Милан Срдич, сославшись на решения от 2 и 3 декабря об отстранении Боривое Ускоковича и назначении Срдича, пишет Danas. По тем же данным, Ускокович передал дела в пятницу днём, без камер.",
-     "Адвокат RTS Слободан Кременяк заявил, что решение на данный момент обязательно и что каждый, кто считает свои права нарушенными, может обратиться в суд, за которым будет последнее слово. Он также отметил, что с лета у общественного вещателя нет органов управления: у большинства членов правления истёк мандат, а генеральный директор позже подал в отставку.",
-     "Срдич, как передаёт Danas, заявил, что его цель — «ввести RTS в спокойное русло» до избрания нового правления и главного редактора. Он также утверждал, что Ускокович остановил выход «Третьего дневника» в четверг; в пятницу выпуск возвращается в эфир.",
-     "Ускокович отказался комментировать решение и последние события, а Danas не приводит его ответа на заявления Срдича."
     ]
    ]
   },
@@ -2306,52 +2152,52 @@
  ],
  "services": {
   "stamp": [
-   "Stanje: 10. decembar 2026.",
-   "As of 10 December 2026",
-   "На 10 декабря 2026 г."
+   "Stanje: 11. decembar 2026.",
+   "As of 11 December 2026",
+   "На 11 декабря 2026 г."
   ],
   "weather": [
    [
     [
-     "Srbija, četvrtak",
-     "Serbia, Thursday",
-     "Сербия, четверг"
+     "Srbija, petak",
+     "Serbia, Friday",
+     "Сербия, пятница"
     ],
-    "−3° do 8°",
+    "−3° do 10°",
     [
-     "Espreso prema RHMZ: oblačno, povremeno kiša, u centralnim, južnim i istočnim krajevima do podneva moguća ledena kiša; na planinama sneg.",
-     "Espreso citing RHMZ: cloudy with occasional rain; freezing rain possible until noon in central, southern and eastern areas; snow in the mountains.",
-     "Espreso со ссылкой на RHMZ: облачно, временами дождь; в центральных, южных и восточных районах до полудня возможен ледяной дождь; в горах снег."
+     "Informer prema RHMZ: oblačno, u većini krajeva kiša; uveče i noću na brdima jugozapada, juga i jugoistoka sneg ili susnežica. Padavine prestaju najpre na severu, zatim u centralnim krajevima.",
+     "Informer citing RHMZ: cloudy with rain in most areas; snow or sleet on the hills of the south-west, south and south-east in the evening and night. Precipitation ends first in the north, then in central areas.",
+     "Informer со ссылкой на RHMZ: облачно, в большинстве районов дождь; вечером и ночью на возвышенностях юго-запада, юга и юго-востока снег или мокрый снег. Осадки сначала прекратятся на севере, затем в центральных районах."
     ]
    ],
    [
     [
-     "Beograd, četvrtak",
-     "Belgrade, Thursday",
-     "Белград, четверг"
+     "Beograd, petak",
+     "Belgrade, Friday",
+     "Белград, пятница"
     ],
-    "1° do 7°",
+    "5° do 10°",
     [
-     "Espreso prema RHMZ: oblačno, do podne slaba kiša, uveče kratkotrajno razvedravanje.",
-     "Espreso citing RHMZ: cloudy, light rain until noon, brief clearing in the evening.",
-     "Espreso со ссылкой на RHMZ: облачно, до полудня слабый дождь, вечером кратковременные прояснения."
+     "Informer prema RHMZ: oblačno sa kišom, uveče prestanak padavina i delimično razvedravanje.",
+     "Informer citing RHMZ: cloudy with rain, clearing partly in the evening as the rain stops.",
+     "Informer со ссылкой на RHMZ: облачно, дождь; вечером осадки прекратятся, местами прояснения."
     ]
    ],
    [
     [
-     "Srbija, petak–nedelja",
-     "Serbia, Friday–Sunday",
-     "Сербия, пятница–воскресенье"
+     "Srbija, vikend",
+     "Serbia, weekend",
+     "Сербия, выходные"
     ],
-    "postepeno toplije",
+    "bez veće promene",
     [
-     "Espreso prema RHMZ: u petak kišovito, na planinama sneg; na jugu sneg moguć i za vikend, od nedelje postepen porast temperature.",
-     "Espreso citing RHMZ: rainy on Friday with mountain snow; snow possible in the south at the weekend, gradually warmer from Sunday.",
-     "Espreso со ссылкой на RHMZ: в пятницу дождливо, в горах снег; на юге снег возможен и в выходные, с воскресенья постепенное потепление."
+     "Informer prema RHMZ: pretežno oblačno i uglavnom suvo, ujutru slab do umeren mraz; dnevna temperatura bez veće promene.",
+     "Informer citing RHMZ: mostly cloudy and largely dry, weak to moderate morning frost; daytime temperatures little changed.",
+     "Informer со ссылкой на RHMZ: преимущественно облачно и в основном сухо, утром слабые и умеренные заморозки; дневная температура почти без изменений."
     ]
    ]
   ],
-  "weatherSrc": "Espreso (RHMZ)",
+  "weatherSrc": "Informer (RHMZ)",
   "air": [
    [
     [
@@ -2375,12 +2221,21 @@
   "outages": [
    [
     [
+     "Stanovo (Ciglana), Veliko Polje (Kula), Donje Polje",
+     "Stanovo (Ciglana), Veliko Polje (Kula), Donje Polje",
+     "Станово (Циглана), Велико-Поле (Кула), Доне-Поле"
+    ],
+    "power",
+    "11.12. · 08–16"
+   ],
+   [
+    [
      "Grošnica, Vinjišta, Trešnjevak",
      "Grošnica, Vinjišta, Trešnjevak",
      "Грошница, Виньишта, Трешнёвак"
     ],
     "power",
-    "10.12. · 08–16"
+    "11.12. · 08–16"
    ],
    [
     [
@@ -2389,28 +2244,28 @@
      "Горне-Комарице"
     ],
     "power",
-    "10.12. · 09–16"
+    "11.12. · 09–16"
    ]
   ],
-  "outSrc": "Elektrodistribucija Srbije preko Glasa Šumadije (10. decembar); u Gornjem Milanovcu najavljeno isključenje za 10. decembar otkazano (GMinfo); za 11. decembar još nema objava",
-  "rate": "117,6728",
-  "rateDate": "2026-12-10",
+  "outSrc": "Elektrodistribucija Srbije preko Glasa Šumadije (11. decembar); za 12. decembar još nema objava",
+  "rate": "117,7042",
+  "rateDate": "2026-12-11",
   "countdown": {
    "d": "2026-12-27",
    "sr": [
     "Odbrojavanje",
     "dana do predsedničkih izbora, 27. decembra",
-    "Žreb za redosled na listiću i promene u biračkom spisku: do 11. decembra. Proglašeni su Saičić, Dačić, Karić i Mihajlović; Nestoroviću je RIK dao rok da dopuni potpise."
+    "Žreb za redosled kandidata na listiću: petak, 11. decembar. Branimir Nestorović je 10. decembra odustao od kandidature."
    ],
    "en": [
     "Countdown",
     "days to the presidential election on 27 December",
-    "Ballot-order draw and voter-register changes: by 11 December. Saičić, Dačić, Karić and Mihajlović are confirmed; the electoral commission gave Nestorović a deadline to top up signatures."
+    "Draw for the order of candidates on the ballot: Friday, 11 December. Branimir Nestorović withdrew his candidacy on 10 December."
    ],
    "ru": [
     "Обратный отсчёт",
     "дней до президентских выборов 27 декабря",
-    "Жеребьёвка порядка в бюллетене и изменения в списке избирателей — до 11 декабря. Зарегистрированы Саичич, Дачич, Карич и Михайлович; Несторовичу РИК дал срок для дополнения подписей."
+    "Жеребьёвка порядка кандидатов в бюллетене — пятница, 11 декабря. Бранимир Несторович 10 декабря снял свою кандидатуру."
    ]
   }
  },
@@ -2458,8 +2313,8 @@
  },
  "sport": {
   "league": "Mozzart Bet Super liga Srbije 2026/27",
-  "round": 17,
-  "asOf": "2026-12-07",
+  "round": 18,
+  "asOf": "2026-12-10",
   "table": [
    [
     1,
@@ -2514,15 +2369,25 @@
    [
     6,
     "Radnički 1923",
-    17,
+    18,
     8,
     2,
-    7,
-    4,
+    8,
+    2,
     26
    ],
    [
     7,
+    "Partizan",
+    18,
+    7,
+    2,
+    9,
+    1,
+    23
+   ],
+   [
+    8,
     "Radnik",
     17,
     6,
@@ -2532,7 +2397,7 @@
     23
    ],
    [
-    8,
+    9,
     "Novi Pazar",
     17,
     6,
@@ -2540,16 +2405,6 @@
     7,
     -2,
     22
-   ],
-   [
-    9,
-    "Partizan",
-    17,
-    6,
-    2,
-    9,
-    -1,
-    20
    ],
    [
     10,
@@ -2604,29 +2459,25 @@
   ],
   "home": "Radnički 1923",
   "last": {
-   "d": "2026-11-30",
-   "txt": "Zemun – Radnički 1923  1:4"
+   "d": "2026-12-10",
+   "txt": "Radnički 1923 – Partizan  1:3"
   },
   "next": {
-   "d": "2026-12-10",
+   "d": "2026-12-11",
    "txt": [
-    "Radnički 1923 – Partizan (18. kolo, odložena utakmica), četvrtak u 13 h, „Čika Dača“",
-    "Radnički 1923 v Partizan (round 18, postponed match), Thursday 1 p.m., Čika Dača",
-    "«Раднички 1923» – «Партизан» (18-й тур, перенесённый матч), четверг, 13:00, «Чика Дача»"
+    "Zimska pauza – Radnički 1923 prezimljava na 6. mestu; termin nastavka prvenstva još nije objavljen",
+    "Winter break – Radnički 1923 sixth at the break; restart date not yet announced",
+    "Зимний перерыв — «Раднички 1923» зимует на 6-м месте; дата возобновления чемпионата пока не объявлена"
    ]
   },
   "src": [
    [
+    "Nogomania – Radnički 1923 – Partizan 1:3",
+    "https://www.nogomania.rs/Vest/Partizan-preokretom-zavrsio-jesen-Milan-Vukotic-briljirao-u-Kragujevcu-Jurcevic-stavio-tacku-na-pobedu"
+   ],
+   [
     "FSS – tabela Mozzart Bet Super lige 26/27",
     "https://fss.rs/takmicenje/mozzart-bet-super-liga-srbije-26-27/?script=lat"
-   ],
-   [
-    "Nova – tabela posle 18. kola",
-    "https://nova.rs/sport/fudbal/tabela-18-kolo-superliga-srbija-sezona-2026-27"
-   ],
-   [
-    "Glas Šumadije – novi termin Radnički 1923 – Partizan",
-    "https://www.glassumadije.rs/odlozena-utakmica-radnicki-1923-partizan-igrace-se-u-cetvrtak/"
    ]
   ]
  },
@@ -2776,12 +2627,6 @@
   ],
   "items": [
    [
-    "Konobar/-ica",
-    "Balkan Bet d.o.o.",
-    "2026-12-10",
-    "Kragujevac + 8 mesta"
-   ],
-   [
     "Prodavac – kasir",
     "Aman d.o.o.",
     "2026-12-12",
@@ -2839,6 +2684,15 @@
     ],
     "2026-12-13",
     "https://rc.gradjanske.org/otvoren-besplatni-konkurs-za-program-doprinesi-kroz-svoj-posao/"
+   ],
+   [
+    [
+     "Lokalna fondacija Kragujevac: 650.000 din za inicijative građana (50.000–110.000 po projektu)",
+     "Kragujevac Local Foundation: 650,000 RSD for citizens’ initiatives (50,000–110,000 per project)",
+     "Местный фонд Крагуеваца: 650 000 динаров на инициативы граждан (50 000–110 000 на проект)"
+    ],
+    "2027-01-02",
+    "https://pulssumadije.com/vesti/lokalna-fondacija-kragujevac-deli-650-000-dinara-za-lokalne-inicijative-prijave-do-2-januara/"
    ]
   ]
  },
@@ -3180,6 +3034,25 @@
   ],
   "items": [
    {
+    "lang": "RU",
+    "outlet": "RuSerbia",
+    "country": "Srbija (ruski)",
+    "d": "2026-12-10",
+    "url": "https://ruserbia.com/politika/branimir-nestorovich-otkazalsya-ot-uchastiya-v-prezidentskih-vyborah/",
+    "sr": [
+     "Nestorović odustao od predsedničke trke",
+     "Portal RuSerbia piše da je lider pokreta „Mi – snaga naroda“ odustao jer za dva dana nije mogao da prikupi nedostajuće potpise, i da sumnja na sabotažu oko potpisa overenih u Vlasotincu. List navodi i da je RIK od 8.251 potpisa priznao 4.877."
+    ],
+    "en": [
+     "Nestorović quits the presidential race",
+     "RuSerbia reports that the leader of the “We – the Power of the People” movement withdrew because he could not collect the missing signatures in two days, and that he suspects sabotage over signatures certified in Vlasotince. The site adds that the electoral commission accepted 4,877 of 8,251 signatures."
+    ],
+    "ru": [
+     "Несторович снялся с президентской гонки",
+     "Портал RuSerbia пишет, что лидер движения «Мы — сила народа» отказался от участия, так как за два дня не смог собрать недостающие подписи, и подозревает саботаж с подписями, заверенными во Власотинце. По данным издания, РИК признал 4877 из 8251 подписи."
+    ]
+   },
+   {
     "lang": "EN",
     "outlet": "Euronews",
     "country": "EU",
@@ -3310,25 +3183,6 @@
     "ru": [
      "Карич подал документы: «Победит кандидат с лучшей программой»",
      "N1 на английском пишет, что Движение «Сила Сербии» сдало в РИК более 10 000 подписей за Боголюба Карича. По данным портала, Карич назвал единственным реальным соперником кандидата Студенческого списка, а первой задачей — сотрудничество с исполнительной властью."
-    ]
-   },
-   {
-    "lang": "RU",
-    "outlet": "RuSerbia",
-    "country": "Srbija (ruski)",
-    "d": "2026-12-05",
-    "url": "https://ruserbia.com/politika/dachich-sdal-podpisi-dlya-uchastiya-v-prezidentskoj-gonke/",
-    "sr": [
-     "Dačić predao potpise za učešće u predsedničkoj trci",
-     "RuSerbia piše da je lider SPS-a Ivica Dačić predao Republičkoj izbornoj komisiji 17.396 potpisa za izbore 27. decembra. Prema pisanju portala, Dačić je rekao da Srbiji treba politička ravnoteža, a ne dominacija jedne stranke, i kritikovao je aktuelnu vlast zbog hapšenja i pritisaka."
-    ],
-    "en": [
-     "Dačić submits signatures to join the presidential race",
-     "RuSerbia reports that SPS leader Ivica Dačić filed 17,396 signatures with the Republic Electoral Commission for the 27 December vote. According to the portal, Dačić said Serbia needs political balance rather than one-party dominance and criticised the current authorities over arrests and pressure."
-    ],
-    "ru": [
-     "Дачич сдал подписи для участия в президентской гонке",
-     "RuSerbia пишет, что лидер СПС Ивица Дачич сдал в Республиканскую избирательную комиссию 17 396 подписей для участия в выборах 27 декабря. По данным портала, Дачич заявил, что Сербии нужен политический баланс, а не доминирование одной партии, и раскритиковал нынешнюю власть за аресты и давление."
     ]
    }
   ]
