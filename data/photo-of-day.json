@@ -454,5 +454,24 @@
    "Высокие сосны в Большом парке Крагуеваца",
    "Стройные стволы старых сосен поднимаются над просторной зелёной лужайкой, а между ними виднеются кроны лиственных деревьев и кусты с красной листвой. Асфальтовая дорожка вьётся через парк под облачным небом поздней весны. Большой парк находится в самом центре Крагуеваца и любим горожанами как место для прогулок, отдыха и встреч в тени деревьев."
   ]
+ },
+ {
+  "kind": "photo",
+  "theme": "Zimski zalazak sunca nad Batočinom",
+  "src": "images/a975d016b90fdeb7d2ac2ab81bbf857d.jpg",
+  "author": "Marko Stanojević",
+  "license": "CC BY-SA 4.0",
+  "file": "Zalazak_sunca_u_Batočini.jpg",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zalazak_sunca_u_Batočini.jpg",
+  "desc": "Februarsko predveče u Batočini: nebo je prošarano ružičastim, ljubičastim i zlatnim oblacima, a ispod njih se ocrtavaju tamne siluete golih krošnji i blago brdo na obzoru. U daljini svetluca nekoliko prvih svetala. Batočina leži u dolini reke Lepenice, između Kragujevca i Lapova, okružena njivama i šumovitim brdima.",
+  "date": "2026-12-12",
+  "en": [
+   "A winter sunset over Batočina",
+   "A February evening in Batočina: the sky is streaked with pink, violet and golden clouds, while the dark silhouettes of bare treetops and a gentle hill stand out against the horizon below. A few early lights twinkle in the distance. Batočina lies in the valley of the Lepenica River, between Kragujevac and Lapovo, surrounded by fields and wooded hills."
+  ],
+  "ru": [
+   "Зимний закат над Баточиной",
+   "Февральский вечер в Баточине: небо расчерчено розовыми, лиловыми и золотистыми облаками, а под ними темнеют силуэты голых крон и пологий холм на горизонте. Вдали мерцают первые огоньки. Баточина лежит в долине реки Лепеница, между Крагуевацем и Лапово, в окружении полей и лесистых холмов."
+  ]
  }
 ]
