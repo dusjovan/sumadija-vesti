@@ -511,5 +511,24 @@
    "Монастырь Врачевшница в осенней долине близ Горни-Милановаца",
    "Сквозь тёмные ветви фруктовых деревьев на переднем плане открывается вид на лесистые холмы в осенних жёлтых, зелёных и медных тонах, а глубоко в долине солнце освещает белые стены и красные крыши монастыря Врачевшница. Этот монастырь близ Горни-Милановаца был возведён в первой половине XV века как задужбина сербского вельможи Радича Поступовича."
   ]
+ },
+ {
+  "kind": "photo",
+  "theme": "Put ka Gružanskom jezeru kroz polja kod Knića",
+  "src": "images/c9cccf60c7200b7caf5d329ab6d8b54a.jpg",
+  "author": "Milinkovic.miroslav",
+  "license": "CC BY-SA 4.0",
+  "file": "Prelepo_Gruzansko_jezero.jpg",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prelepo_Gruzansko_jezero.jpg",
+  "desc": "Uzan asfaltni put, kojim prolazi usamljeni motociklista, vijuga između kukuruza, livada i tek pooranih njiva ka plavoj vodi Gružanskog jezera. Nekoliko kuća sa crvenim krovovima skriveno je među drvećem uz obalu, a iza jezera se pod vedrim nebom nižu blaga šumadijska brda. Jezero je nastalo pregrađivanjem reke Gruže i važan je izvor pijaće vode za Kragujevac.",
+  "date": "2026-12-15",
+  "en": [
+   "The road to Gruža Lake through the fields near Knić",
+   "A narrow paved road, with a lone motorcyclist on it, winds between maize, meadows and freshly ploughed fields towards the blue water of Gruža Lake. A few red-roofed houses are tucked among the trees by the shore, and beyond the lake the gentle hills of Šumadija line up under a clear sky. The lake was created by damming the Gruža river and is an important source of drinking water for Kragujevac."
+  ],
+  "ru": [
+   "Дорога к Гружанскому озеру среди полей близ Книча",
+   "Узкая асфальтовая дорога, по которой едет одинокий мотоциклист, вьётся между кукурузой, лугами и свежевспаханными полями к синей воде Гружанского озера. Несколько домов с красными крышами прячутся среди деревьев у берега, а за озером под ясным небом тянутся пологие холмы Шумадии. Озеро возникло после сооружения плотины на реке Груже и служит важным источником питьевой воды для Крагуеваца."
+  ]
  }
 ]
