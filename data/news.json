@@ -1,13 +1,13 @@
 {
  "updated": {
-  "iso": "2026-12-16T07:10",
-  "sr": "sreda, 16. decembar 2026, 07:10",
-  "en": "Wednesday, 16 December 2026, 07:10",
-  "ru": "среда, 16 декабря 2026 г., 07:10"
+  "iso": "2026-12-17T07:15",
+  "sr": "četvrtak, 17. decembar 2026, 07:15",
+  "en": "Thursday, 17 December 2026, 07:15",
+  "ru": "четверг, 17 декабря 2026 г., 07:15"
  },
  "stories": [
   {
-   "id": "kg-skupstina-budzet-2027-danas",
+   "id": "kg-budzet-2027-usvojen",
    "sec": "kg",
    "place": "Kragujevac",
    "tag": [
@@ -18,48 +18,888 @@
    "d": "2026-12-16",
    "src": [
     [
-     "Glas Šumadije",
-     "https://www.glassumadije.rs/danas-sednica-skupstine-kragujevca-budzet-nove-direktorke-koraka-i-spomen-parka-dejan-milenkovic-novi-odbornik/"
-    ],
-    [
-     "Glas Šumadije",
-     "https://www.glassumadije.rs/budzet-od-152-milijarde-pred-odbornicima-skupstina-grada-zaseda-u-sredu/"
-    ],
-    [
      "RTK",
-     "https://rtk.co.rs/kako-ce-kragujevac-raspolagati-novcem-u-2027-godini/"
+     "https://rtk.co.rs/sta-donosi-novi-budzet-kragujevca-i-na-sta-ce-biti-potroseno-vise-od-15-milijardi-dinara/"
     ],
     [
-     "Danas",
-     "https://www.danas.rs/vesti/ekonomija/usvajanje-budzeta-grada-kragujevca-za-2027-godinu-zakazana-redovna-20-sednica-skupstine-grada/"
+     "N1 (Beta)",
+     "https://n1info.rs/biznis/kragujevacka-skupstina-usvojila-budzet-za-2027-uprkos-negodovanju-opozicije"
+    ],
+    [
+     "Serbian News Media",
+     "https://snm.rs/kragujevac-usvojio-budzet-za-2027-od-152-milijarde/"
     ]
    ],
-   "title": "Skupština Kragujevca danas o budžetu od 15,2 milijarde dinara i novim imenovanjima",
-   "summary": "Na dnevnom redu su i promene na čelu „Koraka“ i Spomen-parka, novi odbornik i komisija za inspekcijski nadzor.",
+   "title": "Kragujevac usvojio budžet od 15,2 milijarde dinara posle četvoročasovne rasprave",
+   "summary": "Za je glasalo 48 odbornika, protiv sedam. Vlast ističe malu zaduženost, opozicija zamera visoke subvencije javnim preduzećima.",
    "body": [
-    "Odbornici Skupštine grada Kragujevca sastaju se u sredu, 16. decembra, u 9 časova na 20. redovnoj sednici, a glavna tačka je budžet za 2027. godinu. Ukupni prihodi i primanja planirani su na 15.207.784.000 dinara, od čega 84,92 odsto čine opšti prihodi, a 15,08 odsto ostali izvori, pišu Glas Šumadije i RTK. Sednicu prenosi TV Kragujevac.",
-    "Predsednik Skupštine Ivica Momčilović ocenio je, prema pisanju Danasa, da je ovo najvažnije zasedanje u budžetskoj godini i da iznos od preko 15 milijardi potvrđuje pozitivna privredna kretanja u gradu. Odbornici će razmatrati i lokalni akcioni plan za socijalno uključivanje Roma od 2026. do 2028, izmene odluke o lokalnim administrativnim taksama i finansijske planove ustanova kulture i socijalne zaštite.",
-    "Glas Šumadije navodi da je za Spomen-park „Kragujevački oktobar“ odbornička grupa SNS-a umesto Marijane Stanković predložila Kristinu Jorgić Stepanović. Za vršiteljku dužnosti direktora Ustanove kulture „Koraci“ predložena je ekonomistkinja Marija Rakić Jevtić, umesto Aleksandre Tijanić. Dejan Dulenac Milenković, predsednik Mesne zajednice Duleni, postaje odbornik umesto Dragana Karajovića, koji je podneo ostavku.",
-    "Pred odbornicima je i obrazovanje komisije za koordinaciju inspekcijskog nadzora, na čijem bi čelu bio gradonačelnik Nikola Dašić, a zamenik bi mu bio Dejan Ružić. List skreće pažnju da je u predlogu kao članica navedena i v. d. načelnica uprave za inspekcijske poslove i komunalnu miliciju, kojoj je nedavno određen pritvor do 30 dana."
+    "Skupština grada Kragujevca usvojila je u sredu, 16. decembra, budžet za 2027. godinu od 15.207.784.000 dinara. Rasprava o toj tački trajala je četiri sata, a glasalo je 48 odbornika za, sedam protiv i jedan uzdržan, javlja RTK. Sednica je počela odavanjem pošte stradalima u Bariču.",
+    "Gradska kasa biće oko milijardu dinara veća od prvobitnog plana za 2026, a oko 170 miliona veća od budžeta posle rebalansa, prenosi N1. Za puteve je predviđeno više od milijardu dinara, za kapitalne projekte oko dve milijarde, a za vodovod i kanalizaciju preko 300 miliona. Od toga je, prema portalu SNM, 240 miliona za obnovu vodovodne mreže, a 65 miliona za zamenu azbestnih cevi. Među većim projektima su uređenje Mašinske radionice u Kneževom arsenalu i novi objekat vrtića „Bubamara“.",
+    "Član Gradskog veća za finansije Nenad Stanišić kaže da rast budžeta prati veće zarade i zaposlenost i da grad uredno izmiruje obaveze. Za otplatu kredita planirano je 30 miliona dinara, dok je ranijih godina odlazilo i više od 600 miliona. Gradonačelnik Nikola Dašić istakao je, prema RTK, da je nivo zaduženosti posebno važan, a novo zaduživanje nije planirano.",
+    "Opozicioni odbornici kritikovali su visoke subvencije javnim preduzećima. Ocenili su i da je budžet stabilan na strani prihoda, ali da nije razvojni jer ne može da odgovori na potrebe građana."
    ],
    "en": [
-    "Kragujevac Assembly debates RSD 15.2 billion budget and new appointments today",
-    "Also on the agenda: changes at the helm of Koraci and the Memorial Park, a new councillor and an inspection oversight commission.",
+    "Kragujevac adopts RSD 15.2 billion budget after four-hour debate",
+    "Forty-eight councillors voted for and seven against. The ruling side points to low debt, the opposition objects to high subsidies for public companies.",
     [
-     "Kragujevac city councillors meet on Wednesday, 16 December, at 9 a.m. for their 20th regular session, with the 2027 budget as the main item. Total revenue and receipts are planned at 15,207,784,000 dinars, of which 84.92 per cent is general revenue and 15.08 per cent comes from other sources, Glas Šumadije and RTK report. TV Kragujevac is broadcasting the session.",
-     "Assembly speaker Ivica Momčilović called it the most important session of the budget year and said the figure of more than 15 billion confirms positive economic trends in the city, according to Danas. Councillors will also consider a local action plan for Roma inclusion for 2026–2028, changes to local administrative fees, and the financial plans of cultural and social care institutions.",
-     "Glas Šumadije says the SNS council group has proposed Kristina Jorgić Stepanović to replace Marijana Stanković at the Kragujevac October Memorial Park. Economist Marija Rakić Jevtić is proposed as acting director of the Koraci cultural institution in place of Aleksandra Tijanić. Dejan Dulenac Milenković, head of the Duleni local community, becomes a councillor in place of Dragan Karajović, who resigned.",
-     "Councillors will also decide on a commission to coordinate inspection oversight, to be chaired by Mayor Nikola Dašić with Dejan Ružić as his deputy. The paper points out that the proposal also lists as a member the acting head of the inspection and communal militia department, who was recently ordered into detention for up to 30 days."
+     "The Kragujevac City Assembly adopted a 2027 budget of 15,207,784,000 dinars on Wednesday, 16 December. The debate on the item lasted four hours and ended with 48 votes for, seven against and one abstention, RTK reports. The session opened with a tribute to the victims in Barič.",
+     "The city treasury will be about one billion dinars larger than the original 2026 plan and about 170 million larger than the revised one, according to N1. More than a billion dinars is set aside for roads, about two billion for capital projects and over 300 million for water and sewerage. Of that, SNM says, 240 million is for renewing the water network and 65 million for replacing asbestos pipes. Larger projects include the revival of the Machine Workshop in the Prince’s Arsenal and a new building for the Bubamara kindergarten.",
+     "City Council member for finance Nenad Stanišić says budget growth follows higher wages and employment and that the city meets its obligations on time. Loan repayments are planned at 30 million dinars, compared with more than 600 million in some earlier years. Mayor Nikola Dašić stressed the importance of the debt level, according to RTK, and no new borrowing is planned.",
+     "Opposition councillors criticised the high subsidies to public companies. They also said the budget is stable on the revenue side but not development-oriented, because it cannot meet citizens’ needs."
     ]
    ],
    "ru": [
-    "Скупщина Крагуеваца сегодня рассматривает бюджет в 15,2 млрд динаров и новые назначения",
-    "В повестке также смена руководства «Кораци» и Мемориального парка, новый депутат и комиссия по инспекционному надзору.",
+    "Крагуевац принял бюджет в 15,2 млрд динаров после четырёхчасовых дебатов",
+    "За проголосовали 48 депутатов, против — семь. Власть указывает на низкий долг, оппозиция критикует большие субсидии муниципальным предприятиям.",
     [
-     "Депутаты городской скупщины Крагуеваца собираются в среду, 16 декабря, в 9 часов на 20-е очередное заседание; главный вопрос — бюджет на 2027 год. Общие доходы и поступления запланированы в размере 15 207 784 000 динаров, из них 84,92 процента — общие доходы, 15,08 процента — другие источники, пишут Glas Šumadije и RTK. Заседание транслирует ТВ «Крагуевац».",
-     "Председатель скупщины Ивица Момчилович, по данным Danas, назвал заседание важнейшим в бюджетном году и заявил, что сумма свыше 15 миллиардов подтверждает положительную экономическую динамику в городе. Депутаты рассмотрят и план социальной интеграции рома на 2026–2028 годы, изменения местных административных сборов и финансовые планы учреждений культуры и соцзащиты.",
-     "Как сообщает Glas Šumadije, в Мемориальном парке «Крагуевацкий октябрь» фракция СНС предложила заменить Марияну Станкович на Кристину Йоргич Степанович. Исполняющей обязанности директора учреждения культуры «Кораци» предложена экономист Мария Ракич Евтич вместо Александры Тиянич. Деян Дуленац Миленкович, глава местной общины Дулени, станет депутатом вместо подавшего в отставку Драгана Караёвича.",
-     "Предстоит решить и вопрос о комиссии по координации инспекционного надзора, которую возглавил бы мэр Никола Дашич, а его заместителем стал бы Деян Ружич. Издание обращает внимание, что в проекте членом комиссии указана и исполняющая обязанности начальницы управления инспекций и коммунальной милиции, недавно заключённая под стражу на срок до 30 дней."
+     "Скупщина Крагуеваца в среду, 16 декабря, приняла бюджет на 2027 год в размере 15 207 784 000 динаров. Обсуждение этого пункта длилось четыре часа; 48 депутатов проголосовали за, семь — против, один воздержался, сообщает RTK. Заседание началось с почтения памяти погибших в Бариче.",
+     "Городская казна будет примерно на миллиард динаров больше первоначального плана на 2026 год и примерно на 170 миллионов больше уточнённого, передаёт N1. На дороги предусмотрено более миллиарда динаров, на капитальные проекты — около двух миллиардов, на водопровод и канализацию — свыше 300 миллионов. Из них, по данным SNM, 240 миллионов пойдут на обновление водопроводной сети, 65 миллионов — на замену асбестовых труб. Среди крупных проектов — обновление Машинной мастерской в Княжеском арсенале и новое здание детского сада «Бубамара».",
+     "Член городского веча по финансам Ненад Станишич говорит, что рост бюджета отражает увеличение зарплат и занятости, а город исправно выполняет обязательства. На погашение кредитов запланировано 30 миллионов динаров, тогда как в некоторые прежние годы уходило более 600 миллионов. Мэр Никола Дашич, по данным RTK, подчеркнул важность уровня задолженности; новые займы не планируются.",
+     "Оппозиционные депутаты критиковали большие субсидии муниципальным предприятиям. По их оценке, бюджет стабилен по доходам, но не является бюджетом развития, поскольку не отвечает потребностям граждан."
+    ]
+   ]
+  },
+  {
+   "id": "kg-ginekoloski-pregledi-2612",
+   "sec": "kg",
+   "place": "Kragujevac",
+   "tag": [
+    "Zdravlje",
+    "Health",
+    "Здоровье"
+   ],
+   "d": "2026-12-17",
+   "src": [
+    [
+     "Glas Šumadije",
+     "https://www.glassumadije.rs/besplatni-preventivni-ginekoloski-pregledi-u-subotu-26-decembra/"
+    ]
+   ],
+   "title": "Besplatni ginekološki pregledi u Domu zdravlja u subotu 26. decembra",
+   "summary": "Pregledi su od 8 do 16 časova u centru i Bresnici, i za žene bez zdravstvenog osiguranja.",
+   "body": [
+    "Dom zdravlja Kragujevac organizuje besplatne preventivne ginekološke preglede u subotu, 26. decembra, od 8 do 16 časova, piše Glas Šumadije. Pozvane su sve zainteresovane žene, bez obzira na to da li imaju zdravstveno osiguranje.",
+    "Radiće tri ekipe: dve u Centralnom ženskom dispanzeru u Ulici Svetozara Markovića 23 i jedna u ambulanti u Bresnici, u Čegarskoj ulici.",
+    "Uz pregled se uzima bris grlića materice radi ranog otkrivanja raka, a može da se zakaže i mamografija u okviru skrininga raka dojke. Iz Doma zdravlja podsećaju na značaj prevencije i pozivaju žene da na vreme misle na svoje zdravlje."
+   ],
+   "en": [
+    "Free gynaecological check-ups in Kragujevac on Saturday, 26 December",
+    "Examinations run from 8 a.m. to 4 p.m. in the centre and Bresnica, including for women without health insurance.",
+    [
+     "The Kragujevac Health Centre is offering free preventive gynaecological check-ups on Saturday, 26 December, from 8 a.m. to 4 p.m., Glas Šumadije reports. All interested women are invited, whether or not they have health insurance.",
+     "Three teams will be working: two at the Central Women’s Clinic at 23 Svetozara Markovića Street and one at the Bresnica clinic in Čegarska Street.",
+     "The check-up includes a cervical swab for early cancer detection, and a mammogram can be booked as part of breast cancer screening. The centre stresses the importance of prevention and urges women to look after their health in good time."
+    ]
+   ],
+   "ru": [
+    "Бесплатные гинекологические осмотры в Крагуеваце в субботу, 26 декабря",
+    "Приём с 8 до 16 часов в центре и в Бреснице, в том числе для женщин без медицинской страховки.",
+    [
+     "Поликлиника «Дом здравля» в Крагуеваце проводит бесплатные профилактические гинекологические осмотры в субботу, 26 декабря, с 8 до 16 часов, пишет Glas Šumadije. Приглашают всех желающих женщин независимо от наличия медицинской страховки.",
+     "Работать будут три бригады: две в Центральном женском диспансере на улице Светозара Марковича, 23, и одна в амбулатории в Бреснице на Чегарской улице.",
+     "На осмотре берут мазок с шейки матки для раннего выявления рака; можно также записаться на маммографию в рамках скрининга рака груди. В учреждении напоминают о значении профилактики и призывают женщин вовремя заботиться о здоровье."
+    ]
+   ]
+  },
+  {
+   "id": "kg-radnicki-recco-20-9",
+   "sec": "kg",
+   "place": "Kragujevac",
+   "tag": [
+    "Sport",
+    "Sport",
+    "Спорт"
+   ],
+   "d": "2026-12-17",
+   "src": [
+    [
+     "Glas Šumadije",
+     "https://www.glassumadije.rs/osecamo-sramotu-i-stid-radnicki-primio-dvadeset-golova-u-djenovi-pa-ipak-ide-u-cetvrtfinale/"
+    ]
+   ],
+   "title": "Radnički ubedljivo poražen od Pro Reka u Đenovi, u četvrtfinale ide kao drugi",
+   "summary": "Vaterpolisti iz Kragujevca izgubili su 20:9. Protivnika u četvrtfinalu Lige šampiona saznaće na žrebu u petak.",
+   "body": [
+    "Vaterpolisti Radničkog izgubili su u Đenovi od Pro Reka 20:9 u poslednjem kolu grupne faze Lige šampiona, piše Glas Šumadije. Pro Reko je tako osvojio prvo mesto u grupi B, a Radnički drugo.",
+    "Kragujevački tim je i pored teškog poraza u četvrtfinalu. Ime protivnika biće poznato posle žreba u petak.",
+    "Reprezentativac Strahinja Rašović kazao je da nema reči za ovakav poraz i da ekipa oseća sramotu i stid. Po njegovom mišljenju, propuštene prilike u napadu odrazile su se i na odbranu. Dodao je da Radnički hitno mora da popravi igru na strani, jer se do osvajanja finalnog turnira stiže i pobedama u gostima."
+   ],
+   "en": [
+    "Radnički heavily beaten by Pro Recco in Genoa, reach quarter-finals in second place",
+    "The Kragujevac water polo side lost 20–9. They learn their Champions League quarter-final opponent in Friday’s draw.",
+    [
+     "Radnički’s water polo team lost 20–9 to Pro Recco in Genoa in the last round of the Champions League group stage, Glas Šumadije reports. Pro Recco therefore won Group B and Radnički finished second.",
+     "Despite the heavy defeat, the Kragujevac side are in the quarter-finals. Their opponent will be known after Friday’s draw.",
+     "Serbia international Strahinja Rašović said he had no words for such a loss and that the team feel shame and embarrassment. In his view, missed chances in attack also hurt the defence. He added that Radnički urgently need to improve away from home, since winning the final tournament also takes victories on the road."
+    ]
+   ],
+   "ru": [
+    "«Раднички» крупно проиграл «Про Рекко» в Генуе, но вышел в четвертьфинал вторым",
+    "Ватерполисты из Крагуеваца уступили 9:20. Соперника по четвертьфиналу Лиги чемпионов назовёт жеребьёвка в пятницу.",
+    [
+     "Ватерполисты «Радничког» проиграли в Генуе «Про Рекко» со счётом 9:20 в последнем туре группового этапа Лиги чемпионов, пишет Glas Šumadije. «Про Рекко» занял первое место в группе B, «Раднички» — второе.",
+     "Несмотря на тяжёлое поражение, команда из Крагуеваца вышла в четвертьфинал. Соперник станет известен после жеребьёвки в пятницу.",
+     "Игрок сборной Сербии Страхиня Рашович сказал, что у него нет слов и что команда испытывает стыд. По его мнению, упущенные моменты в атаке сказались и на обороне. Он добавил, что «Радничком» срочно нужно улучшить игру на выезде: для победы в финальном турнире надо выигрывать и в гостях."
+    ]
+   ]
+  },
+  {
+   "id": "kg-putevi-bez-posla",
+   "sec": "kg",
+   "place": "Kragujevac",
+   "tag": [
+    "Javna preduzeća",
+    "Public companies",
+    "Муниципальные предприятия"
+   ],
+   "d": "2026-12-16",
+   "src": [
+    [
+     "Glas Šumadije",
+     "https://www.glassumadije.rs/putevi-kragujevac-firma-ima-direktora-i-subvencije-a-ne-radi-nista/"
+    ]
+   ],
+   "title": "Spor o „Putevima Kragujevac“: opozicija tvrdi da firma ne radi, SNS da vraća stare dugove",
+   "summary": "Delatnost preduzeća preneta je JKP „Šumadija“ još 2021. Odbornik Barać navodi da je grad od 2022. uplatio 74 miliona dinara.",
+   "body": [
+    "Tokom skupštinske rasprave o planovima poslovanja javnih preduzeća opozicija je osporila svrhu JP „Putevi Kragujevac“, piše Glas Šumadije. Marko Barać iz Nove snage Kragujevca rekao je da firma godinama ne radi, jer je Skupština grada 10. decembra 2021. njene poslove prenela na JKP „Šumadija“. Grad joj je, prema njegovim rečima, od 2022. uplatio 74 miliona dinara.",
+    "Barać je naveo da po planu poslovanja preduzeće postoji dok ne otplati javni dug od 33.608.000 dinara i da Elektrodistribuciji duguje oko 21,5 miliona. Ljubiša Nektarijević iz pokreta „Volim selo svoje“ pitao je kako firma koja se potpuno finansira iz budžeta posluje sa gubitkom. Odbornik Saša Marković rekao je da je prosečna zarada u preduzeću 243.446 dinara.",
+    "Slavica Radenković iz SNS-a odgovorila je da „Putevi“ još otplaćuju dugove nastale pre dolaska te stranke na vlast u gradu i da im je to jedini zadatak. Odbacila je tvrdnje da se novac iz firme izvlači."
+   ],
+   "en": [
+    "Row over Putevi Kragujevac: opposition says firm is idle, SNS says it is repaying old debts",
+    "Its work passed to JKP Šumadija back in 2021. Councillor Barać says the city has paid it 74 million dinars since 2022.",
+    [
+     "During the assembly debate on public companies’ business plans, the opposition questioned the purpose of the public roads company Putevi Kragujevac, Glas Šumadije writes. Marko Barać of Nova snaga Kragujevca said it has been idle for years, because the City Assembly transferred its work to JKP Šumadija on 10 December 2021. He says the city has paid it 74 million dinars since 2022.",
+     "Barać said the business plan keeps the company alive until it repays a public debt of 33,608,000 dinars, and that it owes the power distributor about 21.5 million. Ljubiša Nektarijević of the Volim selo svoje movement asked how a firm funded entirely from the budget can run at a loss. Councillor Saša Marković put the average salary there at 243,446 dinars.",
+     "Slavica Radenković of the SNS replied that Putevi is still repaying debts from before the party came to power in the city, and that this is its only task. She rejected claims that money is being siphoned out of the company."
+    ]
+   ],
+   "ru": [
+    "Спор о «Путеви Крагуевац»: оппозиция говорит, что фирма не работает, СНС — что она гасит старые долги",
+    "Функции предприятия ещё в 2021 году передали JKP «Шумадия». По словам депутата Барача, с 2022 года город перечислил ему 74 млн динаров.",
+    [
+     "Во время обсуждения планов муниципальных предприятий оппозиция поставила под сомнение смысл существования предприятия «Путеви Крагуевац», пишет Glas Šumadije. Марко Барач из «Новой силы Крагуеваца» заявил, что фирма годами не работает: 10 декабря 2021 года скупщина передала её функции JKP «Шумадия». По его словам, с 2022 года город перечислил ей 74 миллиона динаров.",
+     "Барач сказал, что по плану предприятие существует до погашения государственного долга в 33 608 000 динаров и должно электросетевой компании около 21,5 миллиона. Любиша Нектариевич из движения «Волим село свое» спросил, как фирма, полностью финансируемая из бюджета, может быть убыточной. Депутат Саша Маркович назвал среднюю зарплату на предприятии — 243 446 динаров.",
+     "Славица Раденкович из СНС ответила, что «Путеви» до сих пор выплачивает долги, возникшие до прихода партии к власти в городе, и в этом его единственная задача. Утверждения о выводе денег она отвергла."
+    ]
+   ]
+  },
+  {
+   "id": "kg-dasic-o-nacelnici",
+   "sec": "kg",
+   "place": "Kragujevac",
+   "tag": [
+    "Gradska uprava",
+    "City administration",
+    "Городская администрация"
+   ],
+   "d": "2026-12-16",
+   "src": [
+    [
+     "Glas Šumadije",
+     "https://www.glassumadije.rs/nikola-dasic-o-uhapsenoj-nacelnici-komunalne-milicije-u-kragujevcu-majka-troje-dece-medijski-privedena/"
+    ]
+   ],
+   "title": "Dašić: načelnica komunalne milicije izložena javnosti pre bilo kakve presude",
+   "summary": "Gradonačelnik kaže da je nije razrešio svih dužnosti. Ona je u pritvoru do 30 dana, a predložena je i u komisiju za inspekcijski nadzor.",
+   "body": [
+    "Gradonačelnik Kragujevca Nikola Dašić izjavio je da je v. d. načelnica uprave za inspekcijske poslove i komunalnu miliciju „medijski privedena“, u prizoru nalik rijalitiju, piše Glas Šumadije. Izrazio je nadu da se u zemlji poštuje pretpostavka nevinosti.",
+    "Dašić je rekao da je mogao da je razreši svih dužnosti, ali da to kao čovek ne bi smatrao ispravnim. Dodao je da svako treba da odgovara za svoje postupke, ali da je ljudski pogrešno što je majka troje dece javno izložena pre presude. Prema njegovim rečima, istraga je vođena i prošle godine.",
+    "Povod je predlog da se obrazuje komisija za koordinaciju inspekcijskog nadzora, u kojoj bi Dašić bio predsednik, njegov zamenik Dejan Ružić zamenik predsednika, a uhapšena načelnica član. Sudija za prethodni postupak posebnog antikorupcijskog odeljenja Višeg suda u Kraljevu odredio je osumnjičenim čelnicima kragujevačke komunalne milicije pritvor do 30 dana."
+   ],
+   "en": [
+    "Mayor Dašić: communal militia chief was put on public display before any verdict",
+    "He says he did not strip her of all duties. She is in detention for up to 30 days and was also proposed for an inspection oversight commission.",
+    [
+     "Kragujevac mayor Nikola Dašić said the acting head of the inspection and communal militia department was “taken in by the media” in a reality-show-like spectacle, Glas Šumadije writes. He expressed hope that the presumption of innocence is respected in the country.",
+     "Dašić said he could have removed her from all duties but would not consider that right as a human being. Everyone should answer for their actions, he added, but it is humanly wrong for a mother of three to be exposed publicly before a verdict. He said the investigation had also been under way last year.",
+     "The occasion was a proposal to form a commission to coordinate inspection oversight, with Dašić as chair, his deputy Dejan Ružić as deputy chair and the arrested department head as a member. A pre-trial judge of the special anti-corruption department of the Higher Court in Kraljevo ordered detention of up to 30 days for the suspected heads of the Kragujevac communal militia."
+    ]
+   ],
+   "ru": [
+    "Мэр Дашич: начальницу коммунальной милиции выставили напоказ до приговора",
+    "Он говорит, что не освобождал её от всех должностей. Она под стражей на срок до 30 дней и была предложена в комиссию по инспекционному надзору.",
+    [
+     "Мэр Крагуеваца Никола Дашич заявил, что исполняющую обязанности начальницы управления инспекций и коммунальной милиции «задержали медийно», в духе реалити-шоу, пишет Glas Šumadije. Он выразил надежду, что в стране соблюдается презумпция невиновности.",
+     "Дашич сказал, что мог освободить её от всех должностей, но по-человечески не счёл бы это правильным. По его словам, каждый должен отвечать за свои поступки, однако неправильно публично выставлять мать троих детей до приговора. Он добавил, что расследование велось и в прошлом году.",
+     "Поводом стал проект создания комиссии по координации инспекционного надзора: председателем был бы Дашич, его заместителем — вице-мэр Деян Ружич, а членом — арестованная начальница. Судья по предварительному производству специального антикоррупционного отдела Высшего суда в Кралево назначил подозреваемым руководителям коммунальной милиции Крагуеваца арест на срок до 30 дней."
+    ]
+   ]
+  },
+  {
+   "id": "kg-vozovi-do-6-marta",
+   "sec": "kg",
+   "place": "Kragujevac",
+   "tag": [
+    "Saobraćaj",
+    "Transport",
+    "Транспорт"
+   ],
+   "d": "2026-12-16",
+   "src": [
+    [
+     "Kragujevčani",
+     "https://kragujevcani.rs/vozovi-iz-kragujevca-ne-saobracaju-do-6-marta-2027-godine/"
+    ]
+   ],
+   "title": "Kragujevac bez vozova do 6. marta zbog radova na pruzi",
+   "summary": "Zatvorena je deonica Badnjevac–Jovanovac. Najbliža stanica sa vozovima za Beograd je Lapovo, a zamenski autobus nije najavljen.",
+   "body": [
+    "Iz Kragujevca vozovi ne saobraćaju jer je deonica pruge između Badnjevca i Jovanovca zatvorena zbog radova do 6. marta 2027, piše portal Kragujevčani. Zatvaranje je odobrila Infrastruktura železnice Srbije. Prema novom redu vožnje, koji važi od 13. decembra, vozovi na relaciji Lapovo–Kraljevo–Lapovo ne idu do daljeg.",
+    "Putnicima je najbliža stanica Lapovo, na glavnoj pruzi Beograd–Niš. Odatle u 4.15 polazi voz za Beograd Centar, a ka Beogradu idu i vozovi iz Niša. Zamenski autobus za Kragujevac, prema portalu, nije najavljen.",
+    "Portal podseća da je Srbijavoz 10. decembra upozorio Vladu na finansijske teškoće i mogućnost obustave saobraćaja ako ne stigne 383 miliona dinara novembarskih subvencija. Preduzeće je kasnije navelo da je pismo bilo redovna prepiska, a ne zahtev za dodatni novac. Putnicima se savetuje da pre polaska provere red vožnje."
+   ],
+   "en": [
+    "No trains from Kragujevac until 6 March because of track works",
+    "The Badnjevac–Jovanovac section is closed. Lapovo is the nearest station with trains to Belgrade, and no replacement bus has been announced.",
+    [
+     "No trains are running from Kragujevac because the line between Badnjevac and Jovanovac is closed for works until 6 March 2027, the Kragujevčani portal writes. Serbian Railways Infrastructure approved the closure. Under the new timetable, in force since 13 December, trains on the Lapovo–Kraljevo–Lapovo route are suspended until further notice.",
+     "The nearest station for passengers is Lapovo, on the main Belgrade–Niš line. A train leaves there for Belgrade Centre at 4.15 a.m., and trains from Niš also run to Belgrade. According to the portal, no replacement bus for Kragujevac has been announced.",
+     "The portal recalls that on 10 December Srbijavoz warned the government of financial difficulties and a possible halt to services if 383 million dinars in November subsidies did not arrive. The company later said the letter was routine correspondence, not a request for extra money. Passengers are advised to check the timetable before travelling."
+    ]
+   ],
+   "ru": [
+    "Из Крагуеваца не будет поездов до 6 марта из-за работ на линии",
+    "Закрыт участок Бадневац — Йовановац. Ближайшая станция с поездами на Белград — Лапово, замещающий автобус не объявлен.",
+    [
+     "Поезда из Крагуеваца не ходят: участок между Бадневацем и Йовановацем закрыт на работы до 6 марта 2027 года, пишет портал Kragujevčani. Закрытие одобрила «Инфраструктура железных дорог Сербии». По новому расписанию, действующему с 13 декабря, движение на маршруте Лапово — Кралево — Лапово приостановлено до дальнейшего уведомления.",
+     "Ближайшая станция для пассажиров — Лапово на главной линии Белград — Ниш. Оттуда в 4:15 отправляется поезд до станции «Белград-Центр», в Белград идут и поезда из Ниша. Замещающий автобус для Крагуеваца, по данным портала, не объявлен.",
+     "Портал напоминает, что 10 декабря «Србиявоз» предупредил правительство о финансовых трудностях и возможной остановке движения, если не поступят 383 миллиона динаров ноябрьских субсидий. Позже компания заявила, что письмо было обычной перепиской, а не просьбой о дополнительных деньгах. Пассажирам советуют проверять расписание перед поездкой."
+    ]
+   ]
+  },
+  {
+   "id": "kg-crepovi-za-baric",
+   "sec": "kg",
+   "place": "Kragujevac",
+   "tag": [
+    "Solidarnost",
+    "Solidarity",
+    "Солидарность"
+   ],
+   "d": "2026-12-16",
+   "src": [
+    [
+     "iKragujevac",
+     "https://www.ikragujevac.com/vesti/86691-za-baric-prikupljeno-7-000-crepova-sleper-pomoci-krece-17-decembra-3743de5a8473fec3.html"
+    ]
+   ],
+   "title": "Sedam hiljada crepova iz Kragujevca večeras kreće za Barič",
+   "summary": "Akciju je pokrenuo Dalibor Ajetović iz Maršića, a pridružili su se meštani Malih Pčelica, Erdeča i Batočine.",
+   "body": [
+    "Za popravku oštećenih krovova u Bariču prikupljeno je 7.000 crepova, a šleper sa pomoći polazi u četvrtak, 17. decembra, uveče, javlja iKragujevac. Akciju je pokrenuo Dalibor Ajetović iz Maršića.",
+    "Pridružili su se i stanovnici Malih Pčelica, Erdeča i Batočine. Prevoz su obezbedile firme „Jasmin šped“ iz Novog Pazara i „Es lojal šped“ iz Kragujevca, a u kamionu su i drugi građevinski materijal i odeća.",
+    "Pomoć će biti podeljena domaćinstvima u Bariču, pre svega porodicama koje bi popravke teško platile same. Organizatori ističu da materijal treba brzo da stigne do najugroženijih, kako bi radovi počeli bez odlaganja."
+   ],
+   "en": [
+    "Seven thousand roof tiles leave Kragujevac for Barič this evening",
+    "Dalibor Ajetović of Maršić started the drive, joined by residents of Male Pčelice, Erdeč and Batočina.",
+    [
+     "Seven thousand tiles have been collected to repair damaged roofs in Barič, and the aid lorry leaves on the evening of Thursday, 17 December, iKragujevac reports. The drive was started by Dalibor Ajetović of Maršić.",
+     "Residents of Male Pčelice, Erdeč and Batočina joined in. Transport was provided by the firms Jasmin šped of Novi Pazar and Es lojal šped of Kragujevac, and the lorry is also carrying other building materials and clothing.",
+     "The aid will go to households in Barič, above all to families who would struggle to pay for repairs themselves. The organisers stress that the materials must reach those worst affected quickly so that work can start without delay."
+    ]
+   ],
+   "ru": [
+    "Семь тысяч черепиц из Крагуеваца сегодня вечером отправляются в Барич",
+    "Акцию начал Далибор Аетович из Маршича, к ней присоединились жители Мале-Пчелице, Эрдеча и Баточины.",
+    [
+     "Для ремонта повреждённых крыш в Бариче собрали 7000 черепиц, грузовик с помощью выезжает вечером в четверг, 17 декабря, сообщает iKragujevac. Акцию начал Далибор Аетович из Маршича.",
+     "К ней присоединились жители Мале-Пчелице, Эрдеча и Баточины. Перевозку обеспечили фирмы «Ясмин шпед» из Нови-Пазара и «Ес лояль шпед» из Крагуеваца; в грузовике также другие стройматериалы и одежда.",
+     "Помощь раздадут семьям в Бариче, прежде всего тем, кому трудно самостоятельно оплатить ремонт. Организаторы подчёркивают, что материалы должны быстро дойти до наиболее пострадавших, чтобы работы начались без задержки."
+    ]
+   ]
+  },
+  {
+   "id": "kg-plan-kulture-2030",
+   "sec": "kg",
+   "place": "Kragujevac",
+   "tag": [
+    "Kultura",
+    "Culture",
+    "Культура"
+   ],
+   "d": "2026-12-16",
+   "src": [
+    [
+     "iKragujevac",
+     "https://www.ikragujevac.com/vesti/86690-usvojen-plan-razvoja-kulture-kragujevca-za-period-do-2030-godine-b50d1d8b45f70ec2.html"
+    ]
+   ],
+   "title": "Kragujevac dobio plan razvoja kulture do 2030. i nove čelnike ustanova",
+   "summary": "Kristina Jorgić Stepanović vodi Spomen-park, Marija Rakić Jevtić „Korake“, a Ljubica Milekić Apotekarsku ustanovu.",
+   "body": [
+    "Skupština grada usvojila je 16. decembra Plan razvoja kulture Kragujevca od 2026. do 2030. godine, javlja iKragujevac. Plan predviđa jaču ulogu kulture u razvoju grada, bolje kadrove i infrastrukturu i međunarodnu saradnju. Cilj je da Kragujevac i van Srbije bude prepoznat kao jedan od važnih kulturnih centara regiona.",
+    "Posle ostavki dotadašnjih vršilaca dužnosti, istoričarka dr Kristina Jorgić Stepanović imenovana je za v. d. direktora Spomen-parka „Kragujevački oktobar“, a ekonomistkinja Marija Rakić Jevtić za v. d. direktora Ustanove kulture „Koraci“. Posle javnog konkursa, direktorka Apotekarske ustanove Kragujevac postala je Ljubica Milekić, koja ju je i do sada vodila kao v. d.",
+    "Odbornici su usvojili i plan generalne regulacije za naselja Metino brdo, Bresnica i Košutnjački vis, izmene dela plana za radnu zonu i Lokalni akcioni plan za socijalno uključivanje Roma od 2026. do 2028."
+   ],
+   "en": [
+    "Kragujevac gets a culture plan to 2030 and new heads of institutions",
+    "Kristina Jorgić Stepanović takes over the Memorial Park, Marija Rakić Jevtić Koraci and Ljubica Milekić the city pharmacies.",
+    [
+     "On 16 December the City Assembly adopted Kragujevac’s culture development plan for 2026–2030, iKragujevac reports. It foresees a stronger role for culture in the city’s development, better staffing and infrastructure, and international cooperation. The aim is for Kragujevac to be recognised beyond Serbia as one of the region’s important cultural centres.",
+     "Following the resignations of the previous acting directors, historian Dr Kristina Jorgić Stepanović was appointed acting director of the Kragujevac October Memorial Park and economist Marija Rakić Jevtić acting director of the Koraci cultural institution. After a public competition, Ljubica Milekić became director of the Kragujevac Pharmacy Institution, which she had been running in an acting capacity.",
+     "Councillors also adopted the general regulation plan for the Metino brdo, Bresnica and Košutnjački vis neighbourhoods, changes to part of the plan for the industrial zone, and a local action plan for Roma inclusion for 2026–2028."
+    ]
+   ],
+   "ru": [
+    "Крагуевац получил план развития культуры до 2030 года и новых руководителей учреждений",
+    "Кристина Йоргич Степанович возглавила Мемориальный парк, Мария Ракич Евтич — «Кораци», Любица Милекич — городские аптеки.",
+    [
+     "Скупщина города 16 декабря приняла План развития культуры Крагуеваца на 2026–2030 годы, сообщает iKragujevac. Он предусматривает усиление роли культуры в развитии города, улучшение кадров и инфраструктуры и международное сотрудничество. Цель — чтобы Крагуевац и за пределами Сербии признавали одним из важных культурных центров региона.",
+     "После отставки прежних исполняющих обязанности историк Кристина Йоргич Степанович назначена и. о. директора Мемориального парка «Крагуевацкий октябрь», а экономист Мария Ракич Евтич — и. о. директора учреждения культуры «Кораци». По итогам конкурса директором Аптечного учреждения Крагуеваца стала Любица Милекич, которая уже руководила им как и. о.",
+     "Депутаты также приняли план генеральной регуляции для районов Метино-Брдо, Бресница и Кошутнячки-Вис, изменения части плана промышленной зоны и местный план социальной интеграции рома на 2026–2028 годы."
+    ]
+   ]
+  },
+  {
+   "id": "kg-smak-arena-odrzan",
+   "sec": "kg",
+   "place": "Kragujevac",
+   "tag": [
+    "Muzika",
+    "Music",
+    "Музыка"
+   ],
+   "d": "2026-12-16",
+   "src": [
+    [
+     "Tanjug",
+     "https://www.tanjug.rs/kultura/muzika/307175/smak-nastupio-u-beogradskoj-areni/vest"
+    ],
+    [
+     "Glas Šumadije",
+     "https://www.glassumadije.rs/sve-spremno-za-veliki-koncert-legendarne-grupe-smak-veceras-u-areni/"
+    ]
+   ],
+   "title": "Kragujevački Smak svirao u punoj Beogradskoj areni",
+   "summary": "Koncert je počeo minutom ćutanja za stradale u Bariču, a deo prihoda namenjen je postradalima.",
+   "body": [
+    "Kragujevačka grupa Smak održala je u sredu, 16. decembra, koncert u punoj Beogradskoj areni, javlja Tanjug. Publika je pre početka minutom ćutanja odala poštu stradalima u Bariču, a prva je izvedena instrumentalna „Zajdi, zajdi“.",
+    "Program je obuhvatio celu karijeru grupe, od najvećih hitova do nekoliko pesama koje su prvi put svirane uživo. Najavljeno je bilo oko tri sata muzike, a deo prihoda namenjen je porodicama stradalih i drugima pogođenim tragedijom, naveo je Glas Šumadije.",
+    "U najavljenom sastavu bili su članovi prve postave: gitarista Radomir Mihailović Točak, bubnjar Slobodan Stojanović Kepa i basista Zoran Milanović, uz pevače Dejana Najdanovića i Jovana Pantića. Smak je u Areni prethodno svirao 2012. godine."
+   ],
+   "en": [
+    "Kragujevac’s Smak play to a full Belgrade Arena",
+    "The concert opened with a minute’s silence for the Barič victims, and part of the proceeds goes to those affected.",
+    [
+     "Kragujevac rock band Smak played to a full Belgrade Arena on Wednesday, 16 December, Tanjug reports. The audience first observed a minute’s silence for the victims in Barič, and the opening number was the instrumental “Zajdi, zajdi”.",
+     "The set spanned the band’s whole career, from its biggest hits to a few songs played live for the first time. About three hours of music had been announced, with part of the proceeds going to victims’ families and others hit by the tragedy, according to Glas Šumadije.",
+     "The announced line-up featured original members Radomir Mihailović Točak on guitar, Slobodan Stojanović Kepa on drums and Zoran Milanović on bass, with singers Dejan Najdanović and Jovan Pantić. Smak had previously played the Arena in 2012."
+    ]
+   ],
+   "ru": [
+    "Крагуевацкая группа Smak выступила в заполненной «Белградской арене»",
+    "Концерт начался с минуты молчания в память о погибших в Бариче, часть выручки пойдёт пострадавшим.",
+    [
+     "Крагуевацкая рок-группа Smak в среду, 16 декабря, выступила в заполненной «Белградской арене», сообщает Танюг. Перед началом зрители минутой молчания почтили погибших в Бариче, а первой прозвучала инструментальная «Зайди, зайди».",
+     "Программа охватила всю карьеру группы — от главных хитов до нескольких песен, впервые исполненных вживую. Заранее объявляли около трёх часов музыки; часть выручки предназначена семьям погибших и другим пострадавшим, писал Glas Šumadije.",
+     "В анонсе значились участники первого состава: гитарист Радомир Михайлович Точак, барабанщик Слободан Стоянович Кепа и басист Зоран Миланович, а также певцы Деян Найданович и Йован Пантич. Предыдущий концерт Smak в «Арене» состоялся в 2012 году."
+    ]
+   ]
+  },
+  {
+   "id": "s-batocina-gradac-ubojna-sredstva",
+   "sec": "sum",
+   "place": "Batočina",
+   "tag": [
+    "Bezbednost",
+    "Safety",
+    "Безопасность"
+   ],
+   "d": "2026-12-16",
+   "src": [
+    [
+     "iKragujevac",
+     "https://www.ikragujevac.com/vesti/86687-u-selu-gradac-17-decembra-unistavaju-neeksplodirana-ubojna-sredstva-a2892e72b5dd176d.html"
+    ]
+   ],
+   "title": "U Gradcu kod Batočine danas se uništavaju stare granate i bombe",
+   "summary": "Posao traje od 10 do 14 časova u kamenolomu „Korman puta“, na lokaciji Straževica.",
+   "body": [
+    "U selu Gradac, u opštini Batočina, u četvrtak, 17. decembra, od 10 do 14 časova uništavaju se neeksplodirana ubojna sredstva, javlja iKragujevac. Predviđeno mesto je kamenolom preduzeća „Korman put“, na lokaciji Straževica.",
+    "Reč je o četiri artiljerijska projektila, tri ručne bombe, jednoj minobacačkoj mini i jednom pancirnom artiljerijskom zrnu. Pronađeni su na području Šumadijskog i Zlatiborskog okruga.",
+    "Preuzimanje, prevoz i uništavanje obavlja Odeljenje za civilnu zaštitu i upravljanje rizikom Uprave za vanredne situacije u Kragujevcu."
+   ],
+   "en": [
+    "Old shells and grenades being destroyed today in Gradac near Batočina",
+    "The work runs from 10 a.m. to 2 p.m. at the Korman put quarry, at the Straževica site.",
+    [
+     "Unexploded ordnance is being destroyed in the village of Gradac, Batočina municipality, on Thursday, 17 December, from 10 a.m. to 2 p.m., iKragujevac reports. The site is the quarry of the company Korman put, at Straževica.",
+     "The items are four artillery projectiles, three hand grenades, one mortar round and one armour-piercing artillery shell. They were found in the Šumadija and Zlatibor districts.",
+     "Collection, transport and destruction are handled by the civil protection and risk management department of the Emergency Management Administration in Kragujevac."
+    ]
+   ],
+   "ru": [
+    "В Градаце близ Баточины сегодня уничтожают старые снаряды и гранаты",
+    "Работы идут с 10 до 14 часов в карьере фирмы «Корман пут», в местности Стражевица.",
+    [
+     "В селе Градац в общине Баточина в четверг, 17 декабря, с 10 до 14 часов уничтожают неразорвавшиеся боеприпасы, сообщает iKragujevac. Место — карьер предприятия «Корман пут» в местности Стражевица.",
+     "Речь идёт о четырёх артиллерийских снарядах, трёх ручных гранатах, одной миномётной мине и одном бронебойном артиллерийском снаряде. Их нашли в Шумадийском и Златиборском округах.",
+     "Сбором, перевозкой и уничтожением занимается отдел гражданской защиты и управления рисками Управления по чрезвычайным ситуациям в Крагуеваце."
+    ]
+   ]
+  },
+  {
+   "id": "srb-gasic-saslusan",
+   "sec": "srb",
+   "place": "Barič",
+   "tag": [
+    "Istraga",
+    "Investigation",
+    "Расследование"
+   ],
+   "d": "2026-12-16",
+   "src": [
+    [
+     "Glas Srpske",
+     "https://www.glassrpske.com/cir/novosti/srbija/gasic-saslusan-zbog-eksplozije-u-baricu-oduzet-mu-telefon/667022"
+    ],
+    [
+     "Glas Šumadije",
+     "https://www.glassumadije.rs/bratislav-gasic-saslusan-u-slucaju-eksplozije-u-baricu-oduzet-mu-telefon-zbog-vestacenja/"
+    ],
+    [
+     "Glas Šumadije",
+     "https://www.glassumadije.rs/ponos-o-razlicitim-tvrdnjama-direktora-prve-iskre-ministarstva-odbrane-i-vba-sram-vas-bilo/"
+    ]
+   ],
+   "title": "Ministar odbrane Gašić saslušan o eksploziji u Bariču, uzet mu telefon",
+   "summary": "Saslušan je kao građanin, na zahtev Tužilaštva za organizovani kriminal. Fabrika i ministarstvo iznose suprotne tvrdnje o skladištenju.",
+   "body": [
+    "Ministar odbrane u tehničkom mandatu Bratislav Gašić saslušan je u sredu, 16. decembra, u Službi za borbu protiv terorizma povodom eksplozije u fabrici „Prva iskra“ u Bariču, prenosi Glas Srpske. Razgovor je tražilo Tužilaštvo za organizovani kriminal, koje vodi istragu. Dan ranije, piše Glas Šumadije, saslušan je direktor fabrike Stanoje Biočanin.",
+    "Gašiću je oduzet mobilni telefon radi pretresa i veštačenja. On je za Tanjug rekao da je dao izjavu kao građanin i da nadležni treba da utvrde sve okolnosti na osnovu činjenica i dokaza.",
+    "Institucije se u međuvremenu spore o odgovornosti. Rukovodstvo „Prve iskre“ tvrdi da je Ministarstvo odbrane ignorisalo njihove zahteve za dodatni skladišni prostor, dok ministarstvo to negira i ukazuje na upravu fabrike i Sektor za vanredne situacije MUP-a. Vojnobezbednosna agencija navodi da je nadležna samo za proizvodnju za vojsku. Nekadašnji načelnik Generalštaba Zdravko Ponoš oštro je kritikovao takva međusobna prebacivanja."
+   ],
+   "en": [
+    "Defence minister Gašić questioned over Barič blast, phone seized",
+    "He was questioned as a citizen at the request of organised crime prosecutors. The factory and the ministry give conflicting accounts on storage.",
+    [
+     "Caretaker defence minister Bratislav Gašić was questioned on Wednesday, 16 December, at the Counter-Terrorism Service about the explosion at the Prva iskra factory in Barič, Glas Srpske reports. The interview was requested by the Prosecutor’s Office for Organised Crime, which is leading the investigation. Factory director Stanoje Biočanin was questioned the day before, Glas Šumadije writes.",
+     "Gašić’s mobile phone was taken for search and forensic examination. He told Tanjug he had given a statement as a citizen and that the authorities should establish all the circumstances on the basis of facts and evidence.",
+     "Meanwhile the institutions disagree over responsibility. Prva iskra’s management claims the Defence Ministry ignored its requests for extra storage space; the ministry denies this and points to the factory’s management and the Interior Ministry’s emergency sector. The Military Security Agency says it is responsible only for production for the army. Former chief of the General Staff Zdravko Ponoš sharply criticised the mutual finger-pointing."
+    ]
+   ],
+   "ru": [
+    "Министра обороны Гашича допросили о взрыве в Бариче и изъяли телефон",
+    "Его опросили как гражданина по запросу прокуратуры по оргпреступности. Завод и министерство дают противоречивые версии о хранении.",
+    [
+     "Исполняющего обязанности министра обороны Братислава Гашича в среду, 16 декабря, опросили в Службе по борьбе с терроризмом в связи со взрывом на заводе «Прва искра» в Бариче, передаёт Glas Srpske. Этого потребовала прокуратура по организованной преступности, ведущая расследование. Днём ранее, пишет Glas Šumadije, допросили директора завода Станое Биочанина.",
+     "У Гашича изъяли мобильный телефон для осмотра и экспертизы. Танюгу он сказал, что дал показания как гражданин и что компетентные органы должны установить все обстоятельства на основании фактов и доказательств.",
+     "Тем временем ведомства спорят об ответственности. Руководство «Првой искры» утверждает, что Министерство обороны игнорировало просьбы о дополнительных складах; министерство это отрицает и указывает на руководство завода и сектор МВД по чрезвычайным ситуациям. Военное агентство безопасности заявляет, что отвечает только за продукцию для армии. Бывший начальник Генштаба Здравко Понош резко раскритиковал взаимные обвинения."
+    ]
+   ]
+  },
+  {
+   "id": "srb-fon-der-lajen-poseta",
+   "sec": "srb",
+   "place": "Beograd",
+   "tag": [
+    "EU",
+    "EU",
+    "ЕС"
+   ],
+   "d": "2026-12-16",
+   "src": [
+    [
+     "Vreme",
+     "https://vreme.com/vesti/fon-der-lajen-marta-kos-poseta-srbija-baric-evropska-unija/"
+    ],
+    [
+     "New Union Post",
+     "https://newunionpost.eu/2026/12/15/von-der-leyen-eu-serbia-baric-explosion/"
+    ],
+    [
+     "ABC News / AP",
+     "https://abcnews.com/International/wireStory/rescuers-continue-searching-site-serbian-arms-factory-blast-138969032"
+    ]
+   ],
+   "title": "Ursula fon der Lajen i Marta Kos danas u Beogradu zbog tragedije u Bariču",
+   "summary": "Predviđeni su obilazak povređenih u Urgentnom centru, susret sa evakuisanima na Sajmu i razgovor sa Aleksandrom Čupićem.",
+   "body": [
+    "Predsednica Evropske komisije Ursula fon der Lajen i komesarka za proširenje Marta Kos dolaze u četvrtak, 17. decembra, u Beograd, piše Vreme. Prvo obilaze Urgentni centar, gde se leči većina povređenih, a zatim Beogradski sajam, gde su smešteni evakuisani meštani Bariča.",
+    "U Skupštini će razgovarati sa vršiocem dužnosti predsednika Republike Aleksandrom Čupićem o pomoći EU i obnovi Bariča, a najavljena je i zajednička konferencija za novinare. Fon der Lajen je posetu nazvala izrazom evropske solidarnosti. To joj je, prema portalu New Union Post, prvi dolazak u Srbiju posle oktobarskih izbora.",
+    "Srbija je pomoć zatražila preko Mehanizma civilne zaštite EU. Agencija AP prenosi da će timovi iz Slovenije, Rumunije i Italije proveriti da li je zemljište zagađeno i da li meštani mogu bezbedno da se vrate. Na Sajmu je, prema gradskim vlastima, smešteno više od 360 ljudi."
+   ],
+   "en": [
+    "Ursula von der Leyen and Marta Kos in Belgrade today over Barič tragedy",
+    "The programme includes visiting the injured at the Emergency Centre, meeting evacuees at the Fair and talks with Aleksandar Čupić.",
+    [
+     "European Commission President Ursula von der Leyen and Enlargement Commissioner Marta Kos are due in Belgrade on Thursday, 17 December, Vreme writes. They first visit the Emergency Centre, where most of the injured are being treated, and then the Belgrade Fair, where evacuated Barič residents are housed.",
+     "At the National Assembly they will discuss EU aid and the rebuilding of Barič with acting president Aleksandar Čupić, and a joint press conference is planned. Von der Leyen called the visit an expression of European solidarity. According to New Union Post, it is her first visit to Serbia since the October elections.",
+     "Serbia requested help through the EU Civil Protection Mechanism. AP reports that teams from Slovenia, Romania and Italy will check whether the ground is contaminated and whether residents can return safely. City officials say more than 360 people are staying at the Fair."
+    ]
+   ],
+   "ru": [
+    "Урсула фон дер Ляйен и Марта Кос сегодня в Белграде из-за трагедии в Бариче",
+    "В программе — посещение раненых, встреча с эвакуированными на Белградской ярмарке и переговоры с Александром Чупичем.",
+    [
+     "Председатель Еврокомиссии Урсула фон дер Ляйен и еврокомиссар по расширению Марта Кос в четверг, 17 декабря, приезжают в Белград, пишет Vreme. Сначала они посетят Центр неотложной помощи, где лечится большинство пострадавших, затем Белградскую ярмарку, где разместили эвакуированных жителей Барича.",
+     "В скупщине они обсудят с исполняющим обязанности президента Александром Чупичем помощь ЕС и восстановление Барича; запланирована совместная пресс-конференция. Фон дер Ляйен назвала визит выражением европейской солидарности. По данным New Union Post, это её первый приезд в Сербию после октябрьских выборов.",
+     "Сербия запросила помощь через Механизм гражданской защиты ЕС. Как передаёт AP, группы из Словении, Румынии и Италии проверят, загрязнена ли почва и могут ли жители безопасно вернуться. По данным городских властей, на ярмарке размещены более 360 человек."
+    ]
+   ]
+  },
+  {
+   "id": "pol-mandatar-23-decembra",
+   "sec": "pol",
+   "place": "Srbija",
+   "tag": [
+    "Vlada",
+    "Government",
+    "Правительство"
+   ],
+   "d": "2026-12-16",
+   "src": [
+    [
+     "Vreme",
+     "https://vreme.com/vesti/aleksandar-cupic-ime-mandatar-23-decembar/"
+    ],
+    [
+     "021.rs / FoNet",
+     "https://www.021.rs/info/srbija/464834/studentska-lista-i-studentski-pokret-do-22-decembra-po-novom-modelu-predlazu-mandatara"
+    ]
+   ],
+   "title": "Čupić očekuje ime mandatara 23. decembra, Studentska lista usvojila novi način izbora",
+   "summary": "Glasanje plenuma i svih 250 kandidata sa liste treba da se završi do 22. decembra.",
+   "body": [
+    "Predsednik Skupštine i vršilac dužnosti predsednika Republike Aleksandar Čupić očekuje da će 23. decembra ujutru imati ime kandidata za mandatara, preneo je nedeljnik Vreme njegovu izjavu za TV Nova. Posle toga sledi izbor ministara. Ako predlog ne bude gotov do 27. decembra, mandatara će, kako je rekao, predložiti novi predsednik.",
+    "Savet svih delegata, glavno telo studentskog pokreta, potvrdio je novi model izbora, navodi 021.rs pozivajući se na FoNet. U odlučivanju, uz studente, učestvuje i svih 250 kandidata sa Studentske liste. U uži krug ulazi onaj koga podrži najmanje deset visokoškolskih ustanova ili najmanje 30 kandidata, a glas jednog plenuma vredi kao tri glasa kandidata.",
+    "U ranijem krugu studenti su glasali o Jugoslavu Gašiću, Sanji Fric, Vesni Spasojević Brkić i Milici Vasiljević Blagojević. Vlada mora da bude izabrana u roku od 90 dana od konstituisanja Skupštine. Studentska lista je najavila manje ministarstava od sadašnjih 25."
+   ],
+   "en": [
+    "Čupić expects PM-designate’s name on 23 December as Student List adopts new selection method",
+    "Voting by plenums and all 250 candidates on the list should finish by 22 December.",
+    [
+     "Assembly speaker and acting president Aleksandar Čupić expects to have the name of the prime minister-designate on the morning of 23 December, the weekly Vreme reports, citing his TV Nova interview. The choice of ministers follows. If there is no proposal by 27 December, he said, the new president will put one forward.",
+     "The Council of All Delegates, the student movement’s main body, has confirmed the new selection model, 021.rs writes, citing FoNet. Alongside students, all 250 candidates on the Student List take part. A nominee makes the shortlist with the backing of at least ten higher education institutions or at least 30 candidates, and one plenum vote counts as three candidate votes.",
+     "In an earlier round students voted on Jugoslav Gašić, Sanja Fric, Vesna Spasojević Brkić and Milica Vasiljević Blagojević. A government must be elected within 90 days of the Assembly’s constitution. The Student List has announced fewer ministries than the current 25."
+    ]
+   ],
+   "ru": [
+    "Чупич ждёт имя кандидата в премьеры 23 декабря, «Студенческий список» утвердил новый порядок выбора",
+    "Голосование пленумов и всех 250 кандидатов списка должно завершиться к 22 декабря.",
+    [
+     "Председатель скупщины и исполняющий обязанности президента Александар Чупич рассчитывает утром 23 декабря получить имя кандидата в премьеры, передаёт еженедельник Vreme его слова в эфире TV Nova. Затем последует выбор министров. Если предложения не будет до 27 декабря, по его словам, кандидата выдвинет новый президент.",
+     "Совет всех делегатов, главный орган студенческого движения, подтвердил новую модель выбора, пишет 021.rs со ссылкой на FoNet. Вместе со студентами решают все 250 кандидатов «Студенческого списка». В короткий список попадает тот, кого поддержат не менее десяти вузов или не менее 30 кандидатов; голос одного пленума равен трём голосам кандидатов.",
+     "В предыдущем туре студенты голосовали по кандидатурам Югослава Гашича, Сани Фриц, Весны Спасоевич Бркич и Милицы Василевич Благоевич. Правительство должно быть избрано в течение 90 дней после конституирования скупщины. «Студенческий список» обещал меньше министерств, чем нынешние 25."
+    ]
+   ]
+  },
+  {
+   "id": "pol-vucic-izbori-skupstina-sns",
+   "sec": "pol",
+   "place": "Srbija",
+   "tag": [
+    "SNS",
+    "SNS",
+    "СНС"
+   ],
+   "d": "2026-12-16",
+   "src": [
+    [
+     "Tanjug",
+     "https://tanjug.rs/srbija/politika/307050/vucic-u-baricu-nenadoknadivi-gubici-zivota-tesko-nadoknadivo-za-namensku-industriju/vest"
+    ],
+    [
+     "Srbija Danas",
+     "https://sd.rs/vesti/info/vucic-o-nesreci-u-baricu-nikakve-istrage-me-nece-ubediti-da-se-tamo-nije-dogodilo-nesto-cudno-2026-12-16"
+    ]
+   ],
+   "title": "Vučić pozvao građane da ne glasaju 27. decembra, SNS danas menja rukovodstvo",
+   "summary": "Na Skupštini stranke od 15 časova biće, kako je najavio, zamenjeni svi potpredsednici.",
+   "body": [
+    "Aleksandar Vučić pozvao je građane da ne izađu na predsedničke izbore 27. decembra, jer bi se, kako tvrdi, glasanjem dao legitimitet onome što naziva „terorom“ u Srbiji, prenosi Tanjug. Rekao je i da se unapred zna ko će pobediti.",
+    "Skupština SNS-a zakazana je za četvrtak, 17. decembra, u 15 časova. Vučić je najavio da će svi potpredsednici stranke biti zamenjeni, da će Izvršni odbor pretrpeti mnogo izmena i da će biti formiran Politički savet.",
+    "O eksploziji u Bariču kaže da nije uveren da je reč samo o nesreći. Prema njegovim rečima, Agencija za borbu protiv korupcije saopštila je SNS-u da kao stranka ne sme da daje pomoć, pa će pomagati preko članova, privrednika i građevinskih firmi. Kritikovao je i odluku REM-a da se TV Informer isključi na najmanje sedam dana, tvrdeći da je vreme izabrano zbog skupštine stranke."
+   ],
+   "en": [
+    "Vučić urges citizens not to vote on 27 December as SNS changes leadership today",
+    "He says all party vice-presidents will be replaced at the party assembly starting at 3 p.m.",
+    [
+     "Aleksandar Vučić has called on citizens not to vote in the 27 December presidential election, claiming that voting would legitimise what he calls “terror” in Serbia, Tanjug reports. He also said it is already known who will win.",
+     "The SNS assembly is scheduled for Thursday, 17 December, at 3 p.m. Vučić announced that all party vice-presidents will be replaced, that the Executive Board will see many changes and that a Political Council will be formed.",
+     "On the Barič explosion, he says he is not convinced it was merely an accident. According to him, the Anti-Corruption Agency told the SNS that it may not give aid as a party, so it will help through members, businesspeople and construction firms. He also criticised the media regulator REM’s decision to take TV Informer off air for at least seven days, claiming it was timed around the party assembly."
+    ]
+   ],
+   "ru": [
+    "Вучич призвал граждан не голосовать 27 декабря, СНС сегодня меняет руководство",
+    "На съезде партии, который начнётся в 15 часов, по его словам, сменят всех вице-председателей.",
+    [
+     "Александар Вучич призвал граждан не ходить на президентские выборы 27 декабря: по его утверждению, голосование придало бы легитимность тому, что он называет «террором» в Сербии, передаёт Танюг. Он также сказал, что победитель известен заранее.",
+     "Съезд СНС назначен на четверг, 17 декабря, на 15 часов. Вучич сообщил, что сменят всех вице-председателей партии, в Исполнительном комитете будет много изменений и появится Политический совет.",
+     "О взрыве в Бариче он сказал, что не убеждён, будто это просто несчастный случай. По его словам, Агентство по борьбе с коррупцией сообщило СНС, что партия не вправе оказывать помощь, поэтому она будет помогать через своих членов, предпринимателей и строительные фирмы. Он также раскритиковал решение регулятора REM отключить TV Informer минимум на семь дней, утверждая, что момент выбран из-за съезда."
+    ]
+   ]
+  },
+  {
+   "id": "pol-karic-duel-saicic",
+   "sec": "pol",
+   "place": "Srbija",
+   "tag": [
+    "Predsednički izbori",
+    "Presidential election",
+    "Президентские выборы"
+   ],
+   "d": "2026-12-16",
+   "src": [
+    [
+     "Republika",
+     "https://www.republika.rs/vesti/politika/789318/bogoljub-karic-radomir-saicic-tv-duel"
+    ],
+    [
+     "Alo / Tanjug",
+     "https://www.alo.rs/izbori-2026/17097632/pocelo-stampanje-glasackih-listica-za-predsednicke-izbore-27-decembra.html"
+    ]
+   ],
+   "title": "Karić pozvao Saičića na televizijski duel uoči predsedničkih izbora",
+   "summary": "Predlaže susret na RTS-u u 20 časova. Saičićev odgovor u tekstu nije naveden. Listići se već štampaju.",
+   "body": [
+    "Predsednički kandidat Bogoljub Karić javno je pozvao protivkandidata Radomira Saičića na televizijski duel, piše Republika. Predložio je da se sastanu i dogovore o zajedničkom nastupu na RTS-u, na kojem bi predstavili programe. Smatra da bi Saičićeva podrška pomogla da se dobije termin u 20 časova. Odgovor drugog kandidata u tekstu nije naveden.",
+    "Na listiću su tri kandidata: Karić iz pokreta Snaga Srbije, Ivica Dačić kao kandidat koalicije SPS-a, Jedinstvene Srbije i Zelenih Srbije, i akademik Saičić, kandidat grupe građana „Studenti ponovo pobeđuju“.",
+    "Štampanje 6.448.062 glasačka listića počelo je u nedelju, 13. decembra, u Službenom glasniku, preneo je Alo vest Tanjuga. Glasaće se na 8.307 mesta, od čega na 81 u 39 država. Listići su krem boje i štampaju se u 29 jezičkih varijanti."
+   ],
+   "en": [
+    "Karić challenges Saičić to a TV debate ahead of the presidential election",
+    "He proposes RTS at 8 p.m. The report does not carry a reply from Saičić. Ballots are already being printed.",
+    [
+     "Presidential candidate Bogoljub Karić has publicly invited his rival Radomir Saičić to a television debate, Republika writes. He proposed that they meet and agree on a joint appearance on RTS to present their programmes. He believes Saičić’s support would help secure the 8 p.m. slot. The report does not include a reply from the other candidate.",
+     "There are three names on the ballot: Karić of the Strength of Serbia movement, Ivica Dačić for the coalition of the SPS, United Serbia and the Greens of Serbia, and academician Saičić, nominated by the citizens’ group “Students Win Again”.",
+     "Printing of 6,448,062 ballots began on Sunday, 13 December, at Službeni glasnik, Alo reported, citing Tanjug. Voting will take place at 8,307 polling stations, 81 of them in 39 countries abroad. The ballots are cream-coloured and come in 29 language versions."
+    ]
+   ],
+   "ru": [
+    "Карич вызвал Саичича на теледебаты перед президентскими выборами",
+    "Он предлагает эфир RTS в 20 часов. Ответа Саичича в материале нет. Бюллетени уже печатают.",
+    [
+     "Кандидат в президенты Боголюб Карич публично пригласил соперника Радомира Саичича на теледебаты, пишет Republika. Он предложил встретиться и договориться о совместном эфире на RTS, чтобы представить программы. По его мнению, поддержка Саичича помогла бы получить время в 20 часов. Ответ второго кандидата в материале не приводится.",
+     "В бюллетене три имени: Карич от движения «Сила Сербии», Ивица Дачич от коалиции СПС, «Единой Сербии» и «Зелёных Сербии» и академик Саичич, выдвинутый группой граждан «Студенты снова побеждают».",
+     "Печать 6 448 062 бюллетеней началась в воскресенье, 13 декабря, в типографии «Службени гласник», сообщило издание Alo со ссылкой на Танюг. Голосование пройдёт на 8307 участках, из них 81 — в 39 странах. Бюллетени кремового цвета печатают в 29 языковых вариантах."
+    ]
+   ]
+  },
+  {
+   "id": "pol-djajic-ostavka",
+   "sec": "pol",
+   "place": "Srbija",
+   "tag": [
+    "Skupština",
+    "Parliament",
+    "Скупщина"
+   ],
+   "d": "2026-12-16",
+   "src": [
+    [
+     "021.rs",
+     "https://www.021.rs/info/srbija/464865/zoran-djajic-podneo-ostavku-na-mesto-poslanika"
+    ],
+    [
+     "Vreme",
+     "https://vreme.com/vesti/aleksandar-cupic-ime-mandatar-23-decembar/"
+    ]
+   ],
+   "title": "Poslanik Studentske liste Zoran Đajić podneo ostavku posle objave na mreži X",
+   "summary": "Deo studentskih grupa ogradio se od njegovih stavova, a Studentski pokret pozdravio je odluku.",
+   "body": [
+    "Poslanik Studentske liste Zoran Đajić podneo je ostavku na mesto u Narodnoj skupštini posle reakcija na njegovu objavu na mreži X, javlja 021.rs. U ponedeljak je napisao da budućnost Srbije nije u industriji oružja, već u informacionim tehnologijama i poljoprivredi, a najviše kritika izazvao je deo poruke upućen desničarima.",
+    "Korisnici mreža podsećali su da su za Studentsku listu glasali i birači desnice. Studenti pojedinih fakulteta ogradili su se, navodeći da to nisu stavovi pokreta. Studentski pokret pozdravio je to što je Đajić preuzeo odgovornost i poručio da takve ostavke treba da postanu pravilo.",
+    "Predsednik Skupštine Aleksandar Čupić rekao je, kako prenosi Vreme, da ne zna Đajićeve motive i da sa njim nije razgovarao. Ako je prepiska na mrežama zaista dovela do ostavke, on u tome vidi novu kulturu odgovornosti."
+   ],
+   "en": [
+    "Student List MP Zoran Đajić resigns after a post on X",
+    "Some student groups distanced themselves from his views, and the Student Movement welcomed the decision.",
+    [
+     "Student List MP Zoran Đajić has resigned his seat in the National Assembly following reactions to his post on X, 021.rs reports. On Monday he wrote that Serbia’s future lies not in the arms industry but in information technology and agriculture; the part of the message addressed to right-wingers drew the most criticism.",
+     "Social media users pointed out that right-wing voters had also backed the Student List. Students of some faculties distanced themselves, saying these were not the movement’s views. The Student Movement welcomed Đajić’s taking responsibility and said such resignations should become the rule.",
+     "Assembly speaker Aleksandar Čupić said, according to Vreme, that he does not know Đajić’s motives and has not spoken to him. If an online exchange really led to the resignation, he sees it as a sign of a new culture of accountability."
+    ]
+   ],
+   "ru": [
+    "Депутат «Студенческого списка» Зоран Джаич подал в отставку после публикации в X",
+    "Часть студенческих групп дистанцировалась от его взглядов, Студенческое движение решение приветствовало.",
+    [
+     "Депутат «Студенческого списка» Зоран Джаич сложил мандат после реакции на свою публикацию в X, сообщает 021.rs. В понедельник он написал, что будущее Сербии не в оружейной промышленности, а в информационных технологиях и сельском хозяйстве; больше всего критики вызвала часть, обращённая к правым.",
+     "Пользователи напоминали, что за «Студенческий список» голосовали и правые избиратели. Студенты отдельных факультетов дистанцировались, заявив, что это не позиция движения. Студенческое движение приветствовало то, что Джаич взял на себя ответственность, и отметило, что такие отставки должны стать правилом.",
+     "Председатель скупщины Александар Чупич, как передаёт Vreme, сказал, что не знает мотивов Джаича и не говорил с ним. Если к отставке действительно привела переписка в соцсетях, он видит в этом новую культуру ответственности."
+    ]
+   ]
+  },
+  {
+   "id": "pol-novakovic-vlada-baric",
+   "sec": "pol",
+   "place": "Srbija",
+   "tag": [
+    "Opozicija",
+    "Opposition",
+    "Оппозиция"
+   ],
+   "d": "2026-12-16",
+   "src": [
+    [
+     "Glas Šumadije",
+     "https://www.glassumadije.rs/borislav-novakovic-posle-novog-sada-i-barica-niko-ne-sme-da-izbegne-odgovornost/"
+    ]
+   ],
+   "title": "Novaković (NPS): vlada bi trebalo da bude formirana do kraja godine, bez pritiska na studente",
+   "summary": "Potpredsednik Narodnog pokreta Srbije traži da se utvrdi odgovornost za Barič i podržava kandidaturu Radomira Saičića.",
+   "body": [
+    "Potpredsednik Narodnog pokreta Srbije Borislav Novaković smatra da bi nova vlada trebalo da bude formirana u razumnom roku, najbolje do kraja godine, preneo je Glas Šumadije njegovo gostovanje na Newsmax Balkans. Dodao je da Studentsku listu ne treba pritiskati niti požurivati u pogrešne poteze.",
+    "Povodom eksplozije u Bariču kaže da posle solidarnosti mora da usledi razgovor o odgovornosti i da na mnoga pitanja treba da odgovore uprava fabrike i ministar odbrane Bratislav Gašić. Njegova stranka, kako navodi, podržava ulaganja u namensku industriju, ali bezbednost radnika mora da bude na prvom mestu.",
+    "Novaković je pohvalio Radomira Saičića kao predsedničkog kandidata koji bi mogao da donese mirniju političku atmosferu, a SNS-u je zamerio da je 14 godina negovao kulturu sukoba. Za pristupanje EU rekao je da je pravi put, uz očuvanje odnosa sa Vašingtonom, Moskvom, Briselom i Pekingom."
+   ],
+   "en": [
+    "Novaković (NPS): government should be formed by year’s end, without pressuring students",
+    "The People’s Movement of Serbia vice-president wants responsibility for Barič established and backs Radomir Saičić’s candidacy.",
+    [
+     "People’s Movement of Serbia vice-president Borislav Novaković believes a new government should be formed within a reasonable time, ideally by the end of the year, Glas Šumadije reports from his appearance on Newsmax Balkans. He added that the Student List should not be pressured or rushed into mistakes.",
+     "On the Barič explosion, he says solidarity must be followed by a discussion of responsibility, and that the factory’s management and defence minister Bratislav Gašić should answer many questions. His party supports investment in the defence industry, he says, but worker safety must come first.",
+     "Novaković praised Radomir Saičić as a presidential candidate who could bring a calmer political atmosphere, and accused the SNS of cultivating a culture of conflict for 14 years. He called EU accession the right path, while keeping relations with Washington, Moscow, Brussels and Beijing."
+    ]
+   ],
+   "ru": [
+    "Новакович (НПС): правительство стоит сформировать до конца года, не давя на студентов",
+    "Вице-председатель Народного движения Сербии требует установить ответственность за Барич и поддерживает кандидатуру Радомира Саичича.",
+    [
+     "Вице-председатель Народного движения Сербии Борислав Новакович считает, что новое правительство следует сформировать в разумный срок, лучше всего до конца года, передаёт Glas Šumadije его выступление на Newsmax Balkans. По его словам, на «Студенческий список» нельзя давить или подталкивать его к ошибкам.",
+     "О взрыве в Бариче он сказал, что за солидарностью должен последовать разговор об ответственности и что на многие вопросы должны ответить руководство завода и министр обороны Братислав Гашич. Его партия, по его словам, поддерживает инвестиции в оборонную промышленность, но безопасность рабочих должна быть на первом месте.",
+     "Новакович похвалил Радомира Саичича как кандидата, способного принести более спокойную политическую атмосферу, и упрекнул СНС в том, что она 14 лет культивировала культуру конфликта. Вступление в ЕС он назвал верным путём при сохранении отношений с Вашингтоном, Москвой, Брюсселем и Пекином."
+    ]
+   ]
+  },
+  {
+   "id": "e-inflacija-ocekivanja",
+   "sec": "eko",
+   "place": "Srbija",
+   "tag": [
+    "Inflacija",
+    "Inflation",
+    "Инфляция"
+   ],
+   "d": "2026-12-16",
+   "src": [
+    [
+     "Telegraf Biznis",
+     "https://biznis.telegraf.rs/info-biz/4452885-privrednici-i-finansijeri-ocekuju-dalji-rast-cena-inflacija-ce-se-za-godinu-dana-kretati-od-41-do-6-odsto"
+    ]
+   ],
+   "title": "Privreda očekuje inflaciju od šest odsto, finansijski sektor oko četiri",
+   "summary": "Očekivanja privrednika porasla su prvi put od aprila, dok građani mesecima računaju na deset odsto.",
+   "body": [
+    "Privrednici u Srbiji očekuju da će inflacija za godinu dana biti šest odsto, pokazuje novembarska anketa Ninamedije koju je objavila Narodna banka Srbije, a prenosi Telegraf Biznis. U oktobru su očekivali pet odsto, pa je ovo, kako navodi NBS, prvi porast od aprila.",
+    "Finansijski sektor je umereniji. U istoj anketi za godinu dana očekuje 4,3 odsto, umesto oktobarskih četiri, a u decembarskoj anketi Blumberga 4,1 odsto, naspram ranijih 3,9. Za tri godine i dalje očekuje tri odsto.",
+    "Očekivanja građana ostala su na deset odsto, gde su, prema NBS, već nekoliko meseci. Privrednici za dve godine očekuju pet odsto, a za tri 5,1 odsto, manje nego u prethodnoj anketi."
+   ],
+   "en": [
+    "Businesses expect 6% inflation, the financial sector about 4%",
+    "Business expectations rose for the first time since April, while citizens have been counting on 10% for months.",
+    [
+     "Businesses in Serbia expect inflation of six per cent a year from now, according to the November Ninamedija survey published by the National Bank of Serbia and reported by Telegraf Biznis. In October they expected five per cent; the NBS says this is the first rise since April.",
+     "The financial sector is more moderate. In the same survey it expects 4.3 per cent in a year, up from four in October, and in Bloomberg’s December survey 4.1 per cent, up from 3.9. Its three-year expectation is unchanged at three per cent.",
+     "Citizens’ expectations stayed at ten per cent, where, according to the NBS, they have been for several months. Businesses expect five per cent in two years and 5.1 per cent in three, the latter lower than in the previous survey."
+    ]
+   ],
+   "ru": [
+    "Бизнес ожидает инфляцию в 6%, финансовый сектор — около 4%",
+    "Ожидания предпринимателей выросли впервые с апреля, а граждане уже несколько месяцев рассчитывают на 10%.",
+    [
+     "Предприятия Сербии ожидают, что через год инфляция составит шесть процентов, показал ноябрьский опрос Ninamedija, опубликованный Народным банком Сербии; о нём пишет Telegraf Biznis. В октябре ожидали пять процентов; по данным НБС, это первый рост с апреля.",
+     "Финансовый сектор настроен умереннее. В том же опросе он ждёт через год 4,3 процента вместо октябрьских четырёх, а в декабрьском опросе Bloomberg — 4,1 процента вместо 3,9. Прогноз на три года прежний — три процента.",
+     "Ожидания граждан остались на уровне десяти процентов, где, по данным НБС, держатся уже несколько месяцев. Бизнес ждёт пять процентов через два года и 5,1 процента через три — последнее ниже, чем в предыдущем опросе."
+    ]
+   ],
+   "fig": [
+    "6%",
+    "6%",
+    "6%"
+   ],
+   "figLabel": [
+    "inflacija koju privreda očekuje za godinu dana",
+    "inflation businesses expect in a year",
+    "инфляция, которую бизнес ждёт через год"
+   ]
+  },
+  {
+   "id": "d-melburn-zajedno-za-baric",
+   "sec": "dij",
+   "place": "Melburn",
+   "tag": [
+    "Solidarnost",
+    "Solidarity",
+    "Солидарность"
+   ],
+   "d": "2026-12-16",
+   "src": [
+    [
+     "RTS",
+     "https://rts.rs/rts/dijaspora/vesti/6107671/od-australije-do-amerike-i-kanade-srbi-sirom-sveta-pokrenuli-pomoc-za-baric.html"
+    ]
+   ],
+   "title": "Srbi u Melburnu pripremaju humanitarno veče za Barič, prikuplja se i u Americi i Kanadi",
+   "summary": "Srpski sportski centar u Kizborou posvetiće postradalima i doček Nove godine.",
+   "body": [
+    "Srpske zajednice u Australiji, Sjedinjenim Državama i Kanadi pokrenule su prikupljanje pomoći posle eksplozije u Bariču, javlja RTS. Akcije se vode pod sloganima „Ujedinjeni za Barič“ i „Zajedno za Barič“.",
+    "Srpski sportski centar u Kizborou, u Melburnu, najavio je humanitarno veče. Postradalima će biti posvećen i doček Nove godine 31. decembra, na kojem nastupaju Milomir Miljanić i Raška Spasojević.",
+    "U Čikagu pomoć prikuplja zajednica okupljena oko srpskog Sabornog hrama, a uključile su se i parohije u okolini, u Viskonsinu i Indijani. U Kanadi su kanali dijaspore na Jutjubu vodili humanitarne prenose uživo. Iznosi prikupljenog novca nisu navedeni."
+   ],
+   "en": [
+    "Serbs in Melbourne plan charity evening for Barič, with drives in the US and Canada too",
+    "The Serbian Sports Centre in Keysborough will also dedicate its New Year’s Eve party to those affected.",
+    [
+     "Serbian communities in Australia, the United States and Canada have started collecting aid after the Barič explosion, RTS reports. The drives run under the slogans “United for Barič” and “Together for Barič”.",
+     "The Serbian Sports Centre in Keysborough, Melbourne, has announced a charity evening. Its New Year’s Eve party on 31 December, with Milomir Miljanić and Raška Spasojević performing, will also be dedicated to those affected.",
+     "In Chicago, the community around the Serbian cathedral is collecting aid, joined by parishes in the wider area, in Wisconsin and Indiana. In Canada, diaspora YouTube channels ran live charity streams. No totals were given."
+    ]
+   ],
+   "ru": [
+    "Сербы Мельбурна готовят благотворительный вечер для Барича, помощь собирают также в США и Канаде",
+    "Сербский спортивный центр в Кисборо посвятит пострадавшим и встречу Нового года.",
+    [
+     "Сербские общины Австралии, США и Канады начали сбор помощи после взрыва в Бариче, сообщает RTS. Акции проходят под лозунгами «Объединённые ради Барича» и «Вместе ради Барича».",
+     "Сербский спортивный центр в Кисборо, Мельбурн, объявил о благотворительном вечере. Пострадавшим посвятят и встречу Нового года 31 декабря, где выступят Миломир Милянич и Рашка Спасоевич.",
+     "В Чикаго помощь собирает община при сербском кафедральном храме, присоединились и приходы в округе, в Висконсине и Индиане. В Канаде YouTube-каналы диаспоры провели благотворительные прямые эфиры. Собранные суммы не указаны."
+    ]
+   ]
+  },
+  {
+   "id": "d-dinara-superkup-cikago",
+   "sec": "dij",
+   "place": "Čikago",
+   "tag": [
+    "Fudbal",
+    "Football",
+    "Футбол"
+   ],
+   "d": "2026-12-16",
+   "src": [
+    [
+     "RTS",
+     "https://rts.rs/rts/dijaspora/vesti/6107087/fudbal-solidarnost-i-secanje-na-stradale-u-baricu.html"
+    ]
+   ],
+   "title": "Srpski klub Dinara osvojio Superkup u Čikagu i najavio pomoć Bariču",
+   "summary": "Tim srpske zajednice iz Indijane pobedio je poljsku Visloku 6:2, a pre utakmice je održan minut ćutanja.",
+   "body": [
+    "Fudbaleri Dinare, kluba srpske zajednice iz severozapadne Indijane, pobedili su poljski tim Visloka 6:2 i osvojili evropski Superkup u Čikagu, javlja RTS. Vodili su tokom cele utakmice.",
+    "Pre početka je održan minut ćutanja za stradale u Bariču, a intonirane su himne Poljske, Srbije i SAD. Predsednik Dinare Vasil Kolar zahvalio je ligi i protivničkom klubu na podršci i najavio da će klub organizovati pomoć postradalima.",
+    "Član kluba Dejan Ranković rekao je da dijaspora u ovom trenutku može da pomogne samo novcem i da je uz ljude u otadžbini. Među okupljenima su bili i oni koji poznaju ljude iz Bariča koji su povređeni ili ostali bez doma."
+   ],
+   "en": [
+    "Serbian club Dinara win Super Cup in Chicago and pledge help for Barič",
+    "The Serbian community side from Indiana beat Poland’s Wisłoka 6–2 after a minute’s silence.",
+    [
+     "Dinara, a football club of the Serbian community in north-west Indiana, beat the Polish side Wisłoka 6–2 to win the European Super Cup in Chicago, RTS reports. They led throughout the match.",
+     "A minute’s silence was held beforehand for the Barič victims, and the anthems of Poland, Serbia and the US were played. Dinara president Vasil Kolar thanked the league and the opposing club for their support and said the club will organise help for those affected.",
+     "Club member Dejan Ranković said the diaspora can currently help only with money and that it stands with people at home. Some of those present know people from Barič who were injured or lost their homes."
+    ]
+   ],
+   "ru": [
+    "Сербский клуб «Динара» выиграл Суперкубок в Чикаго и пообещал помощь Баричу",
+    "Команда сербской общины из Индианы победила польскую «Вислоку» 6:2, перед матчем прошла минута молчания.",
+    [
+     "Футболисты «Динары», клуба сербской общины северо-запада Индианы, обыграли польскую «Вислоку» 6:2 и завоевали европейский Суперкубок в Чикаго, сообщает RTS. Они вели в счёте весь матч.",
+     "Перед игрой прошла минута молчания в память о погибших в Бариче, прозвучали гимны Польши, Сербии и США. Президент «Динары» Васил Колар поблагодарил лигу и клуб соперников за поддержку и сообщил, что клуб организует помощь пострадавшим.",
+     "Член клуба Деян Ранкович сказал, что диаспора сейчас может помочь только деньгами и что она рядом с людьми на родине. Некоторые из собравшихся знают жителей Барича, которые пострадали или лишились дома."
     ]
    ]
   },
@@ -152,48 +992,6 @@
    ]
   },
   {
-   "id": "kg-sindikat-inspekcija-bez-naloga",
-   "sec": "kg",
-   "place": "Kragujevac",
-   "tag": [
-    "Gradska uprava",
-    "City administration",
-    "Городская администрация"
-   ],
-   "d": "2026-12-15",
-   "src": [
-    [
-     "Glas Šumadije",
-     "https://www.glassumadije.rs/sindikat-inspekcija-u-kragujevcu-sest-dana-bez-naloga-i-bez-nacelnika/"
-    ]
-   ],
-   "title": "Sindikat: kragujevačka inspekcija i komunalna milicija šest dana bez radnih naloga",
-   "summary": "ASNS tvrdi da uprava nema načelnika od hapšenja i traži da gradonačelnik Dašić hitno imenuje zamenu.",
-   "body": [
-    "Gradska uprava za inspekcijske poslove i komunalnu miliciju od 8. do 13. decembra nije izdala nijedan nalog za nadzor, tvrdi sindikat ASNS gradskih uprava i stručnih službi Kragujevca, a prenosi Glas Šumadije. Kao razlog sindikat navodi to što uprava nema rukovodioca: v. d. načelnice je u pritvoru, a zamena nije imenovana.",
-    "Sindikat pita ko je bio zadužen za kontrole u danima žalosti, kada je trebalo proveravati zabranu muzike u lokalima. Kao primer zašto službe moraju biti spremne za vanredne situacije naveo je i požar u fabrici „Zastava Tervo“.",
-    "Postupanje gradonačelnika Nikole Dašića sindikat ocenjuje kao opstrukciju rada uprave. Traži hitno imenovanje v. d. načelnika, vraćanje službe u pun rad i javno objašnjenje zašto mesto još nije popunjeno. Odgovor gradonačelnika u tekstu nije naveden."
-   ],
-   "en": [
-    "Union: Kragujevac inspectors and communal militia six days without work orders",
-    "The ASNS union says the department has had no head since the arrests and wants Mayor Dašić to name a replacement urgently.",
-    [
-     "The city department for inspections and communal militia issued no oversight orders from 8 to 13 December, according to the ASNS union of Kragujevac city administration staff, Glas Šumadije reports. The union says the reason is that the department has no head: the acting head is in detention and no replacement has been named.",
-     "The union asks who was responsible for checks during the days of mourning, when a ban on music in bars and restaurants had to be enforced. It also cited the fire at the Zastava Tervo plant as an example of why the services must be ready for emergencies.",
-     "The union describes Mayor Nikola Dašić’s conduct as obstruction of the administration’s work. It demands the urgent appointment of an acting head, a return to full operation and a public explanation of why the post is still vacant. The article does not include a response from the mayor."
-    ]
-   ],
-   "ru": [
-    "Профсоюз: инспекция и коммунальная милиция Крагуеваца шесть дней без нарядов",
-    "ASNS утверждает, что после арестов у управления нет начальника, и требует от мэра Дашича срочно назначить замену.",
-    [
-     "Городское управление инспекций и коммунальной милиции с 8 по 13 декабря не выдало ни одного наряда на проверки, утверждает профсоюз ASNS работников городской администрации Крагуеваца, сообщает Glas Šumadije. Причиной профсоюз называет отсутствие руководителя: исполняющая обязанности начальника под стражей, а замена не назначена.",
-     "Профсоюз спрашивает, кто отвечал за проверки в дни траура, когда следовало контролировать запрет музыки в заведениях. Как пример того, почему службы должны быть готовы к чрезвычайным ситуациям, приведён и пожар на заводе «Застава Терво».",
-     "Действия мэра Николы Дашича профсоюз оценивает как препятствование работе администрации. Он требует срочно назначить исполняющего обязанности начальника, полностью восстановить работу и публично объяснить, почему должность до сих пор вакантна. Ответ мэра в статье не приводится."
-    ]
-   ]
-  },
-  {
    "id": "kg-cumic-sest-sestara-iz-barica",
    "sec": "kg",
    "place": "Kragujevac",
@@ -240,48 +1038,6 @@
    ]
   },
   {
-   "id": "kg-spasioci-cetvrti-dan-baric",
-   "sec": "kg",
-   "place": "Kragujevac",
-   "tag": [
-    "Spasioci",
-    "Rescuers",
-    "Спасатели"
-   ],
-   "d": "2026-12-15",
-   "src": [
-    [
-     "Glas Šumadije",
-     "https://www.glassumadije.rs/kocovic-kragujevacki-tim-i-danas-pretrazuje-najugrozeniji-deo-barica/"
-    ]
-   ],
-   "title": "Kragujevački spasilački tim četvrti dan pretraživao najugroženiji deo Bariča",
-   "summary": "Načelnik Uprave za vanredne situacije Zoran Kočović kaže da tim radi u izuzetno teškim uslovima.",
-   "body": [
-    "Specijalistički tim za potragu i spasavanje Uprave za vanredne situacije u Kragujevcu i u utorak je bio na terenu u Bariču, četvrti dan zaredom, piše Glas Šumadije. Pretražuje deo naselja koji je u eksploziji najteže pogođen.",
-    "Tim je upućen odmah posle eksplozije, zajedno sa drugim jedinicama Sektora za vanredne situacije.",
-    "Načelnik kragujevačke uprave Zoran Kočović rekao je da njegovi ljudi rade na najugroženijem području kako bi pomogli stanovnicima i doprineli stabilizaciji prilika. Prema njegovim rečima, rad u veoma teškim uslovima pokazuje obučenost tima i potvrđuje koliko su specijalističke jedinice važne u sistemu zaštite i spasavanja."
-   ],
-   "en": [
-    "Kragujevac rescue team spends fourth day searching worst-hit part of Barič",
-    "Emergency administration head Zoran Kočović says the team is working in extremely difficult conditions.",
-    [
-     "A specialist search-and-rescue team from Kragujevac’s emergency administration was in the field in Barič again on Tuesday, for the fourth day running, Glas Šumadije writes. It is searching the part of the town hit hardest by the explosion.",
-     "The team was sent immediately after the blast, together with other units of the Emergency Situations Sector.",
-     "Zoran Kočović, head of the Kragujevac administration, said his people are working in the most endangered area to help residents and contribute to stabilising the situation. He said working in very difficult conditions shows how well trained the team is and confirms the importance of specialist units in the protection and rescue system."
-    ]
-   ],
-   "ru": [
-    "Спасатели из Крагуеваца четвёртый день обследовали самую пострадавшую часть Барича",
-    "Начальник Управления по чрезвычайным ситуациям Зоран Кочович говорит, что команда работает в крайне тяжёлых условиях.",
-    [
-     "Специализированная поисково-спасательная группа крагуевацкого Управления по чрезвычайным ситуациям и во вторник работала в Бариче — четвёртый день подряд, пишет Glas Šumadije. Она обследует часть посёлка, сильнее всего пострадавшую от взрыва.",
-     "Группу направили сразу после взрыва вместе с другими подразделениями Сектора по чрезвычайным ситуациям.",
-     "Начальник крагуевацкого управления Зоран Кочович сказал, что его люди работают в самой опасной зоне, чтобы помочь жителям и способствовать стабилизации обстановки. По его словам, работа в очень тяжёлых условиях показывает подготовку группы и подтверждает значение специализированных подразделений в системе защиты и спасения."
-    ]
-   ]
-  },
-  {
    "id": "kg-dalekovod-ciglana-nikoljdan",
    "sec": "kg",
    "place": "Kragujevac",
@@ -324,52 +1080,6 @@
    ]
   },
   {
-   "id": "kg-radnicki-recco-prvo-mesto",
-   "sec": "kg",
-   "place": "Kragujevac",
-   "tag": [
-    "Sport",
-    "Sport",
-    "Спорт"
-   ],
-   "d": "2026-12-15",
-   "src": [
-    [
-     "Glas Šumadije",
-     "https://www.glassumadije.rs/radnicki-u-djenovi-igra-za-prvo-mesto-u-grupi/"
-    ],
-    [
-     "Kragujevačke novine",
-     "https://kragujevacke.rs/sport/vaterpolo-radnicki-u-djenovi-po-prvo-mesto-u-grupi/"
-    ]
-   ],
-   "title": "Vaterpolisti Radničkog večeras u Đenovi igraju za prvo mesto u grupi Lige šampiona",
-   "summary": "Protivnik je Pro Reko od 20.30. Oba tima su već među osam najboljih i imaju po 12 bodova.",
-   "body": [
-    "Vaterpolisti Radničkog gostuju u sredu, 16. decembra, u 20.30 kod Pro Reka u Đenovi, u šestom i poslednjem kolu grupne faze Lige šampiona. Prenos je, prema Glasu Šumadije, na RTS 2 i Arena sportu 8.",
-    "Oba tima su obezbedila plasman među osam najboljih, sa po četiri pobede, jednim porazom i 12 bodova. Pobednik osvaja prvo mesto u grupi B i povoljniji položaj u žrebu za četvrtfinale. U Kragujevcu je sredinom novembra Radnički dobio Pro Reko 16:14, uz pet golova Angelosa Vlahopulosa.",
-    "Ekipa Uroša Stevanovića je na prethodnom evropskom gostovanju izgubila od Breše 11:16, čime je prekinut niz od 24 pobede. Duško Pijetlović, koji je sa Rekom osvojio dve evropske titule, kaže da tim tada nije bio dovoljno koncentrisan i da u Đenovu putuje po pobedu. Nikola Dedović smatra da će ključ biti čvrsta odbrana. Obojica su uputila poruke podrške zbog tragedije u Bariču."
-   ],
-   "en": [
-    "Radnički water polo team plays for top spot in Champions League group tonight in Genoa",
-    "The opponent is Pro Recco at 8.30 p.m. Both teams are already in the last eight and level on 12 points.",
-    [
-     "Radnički’s water polo players visit Pro Recco in Genoa on Wednesday, 16 December, at 8.30 p.m. in the sixth and final round of the Champions League group stage. According to Glas Šumadije, RTS 2 and Arena Sport 8 are showing the match.",
-     "Both teams have already secured a place in the last eight, with four wins, one defeat and 12 points each. The winner takes first place in Group B and a better position in the quarter-final draw. In mid-November Radnički beat Pro Recco 16:14 in Kragujevac, with five goals from Angelos Vlahopoulos.",
-     "Uroš Stevanović’s team lost 11:16 at Brescia in its previous European away game, ending a run of 24 wins. Duško Pijetlović, who won two European titles with Recco, says the side was not focused enough then and is travelling to Genoa to win. Nikola Dedović believes solid defence will be the key. Both sent messages of support over the tragedy in Barič."
-    ]
-   ],
-   "ru": [
-    "Ватерполисты «Радничкого» сегодня в Генуе играют за первое место в группе Лиги чемпионов",
-    "Соперник — «Про Рекко», начало в 20:30. Обе команды уже в числе восьми лучших и имеют по 12 очков.",
-    [
-     "Ватерполисты «Радничкого» в среду, 16 декабря, в 20:30 играют в гостях у «Про Рекко» в Генуе в шестом, последнем туре группового этапа Лиги чемпионов. По данным Glas Šumadije, трансляция — на RTS 2 и Arena Sport 8.",
-     "Обе команды уже вышли в число восьми лучших: у каждой по четыре победы, одно поражение и 12 очков. Победитель займёт первое место в группе B и получит более выгодное положение при жеребьёвке четвертьфинала. В середине ноября в Крагуеваце «Раднички» обыграл «Про Рекко» 16:14, пять мячей забросил Ангелос Влахопулос.",
-     "В предыдущем европейском выезде команда Уроша Стевановича уступила «Брешии» 11:16, прервав серию из 24 побед. Душко Пьетлович, выигравший с «Рекко» два европейских титула, говорит, что тогда команде не хватило концентрации и в Геную она едет за победой. Никола Дедович считает, что ключом будет надёжная оборона. Оба выразили поддержку в связи с трагедией в Бариче."
-    ]
-   ]
-  },
-  {
    "id": "kg-sofija-mijatovic-lazarov",
    "sec": "kg",
    "place": "Kragujevac",
@@ -408,48 +1118,6 @@
      "Актриса театра и телевидения София Миятович Лазаров умерла в возрасте 32 лет после долгой болезни, пишет Glas Šumadije со ссылкой на белградские СМИ, сообщившие об этом в понедельник вечером.",
      "Она родилась в 1994 году в Крагуеваце и выросла в Груже. Окончила Первую крагуевацкую гимназию, затем актёрское отделение Академии искусств в Нови-Саде в классе Любослава Майеры, получив диплом в 2017 году.",
      "Она состояла в сербской драматической труппе Народного театра в Суботице, играла также в Сомборе, Панчево и Нови-Саде. За роль в спектакле «Я — Акико» получала фестивальные награды, а телезрители знали её по сериалу «Složna braća – Next Đeneration». С ней простились труппы театров Суботицы и Сомбора."
-    ]
-   ]
-  },
-  {
-   "id": "kg-tri-macete-vojvode-misica",
-   "sec": "kg",
-   "place": "Kragujevac",
-   "tag": [
-    "Hronika",
-    "Incidents",
-    "Происшествия"
-   ],
-   "d": "2026-12-15",
-   "src": [
-    [
-     "Glas Šumadije",
-     "https://www.glassumadije.rs/tri-macete-u-automobilu-zaustavljenom-u-centru-kragujevca/"
-    ]
-   ],
-   "title": "Policija u automobilu u centru Kragujevca našla tri mačete",
-   "summary": "Četvorica mladića pobegla su iz vozila u Ulici vojvode Mišića, a jedan mladić je ubrzo pronađen i zadržan.",
-   "body": [
-    "Policija je u ponedeljak oko 23 časa u Ulici vojvode Mišića u Kragujevcu zaustavila automobil u kojem su pronađene tri mačete, sa sečivima od 30, 30 i 40 centimetara, piše Glas Šumadije.",
-    "Kada je vozilo stalo, iz njega su istrčala četvorica mladića sa rančevima i pobegla ka Ulici Luja Pastera. U potragu su poslate sve raspoložive patrole. Nedugo zatim, u Ulici Janka Veselinovića pronađen je mladić iz Kragujevca koji je odgovarao opisu i koji je rekao da su mačete njegove.",
-    "On je zadržan radi skraćenog prekršajnog postupka, po prijavi zasnovanoj na Zakonu o oružju i municiji. Utvrđeno je i da tablice ne pripadaju automobilu i da je registracija istekla, pa je vozilo oduzeto po nalogu javnog tužioca."
-   ],
-   "en": [
-    "Police find three machetes in car stopped in central Kragujevac",
-    "Four young men ran from the vehicle in Vojvode Mišića Street; one young man was found soon after and held.",
-    [
-     "On Monday at around 11 p.m. police stopped a car in Vojvode Mišića Street in Kragujevac and found three machetes inside, with blades of 30, 30 and 40 centimetres, Glas Šumadije writes.",
-     "When the car stopped, four young men with backpacks ran out and fled towards Luja Pastera Street. All available patrols were sent to search. Shortly afterwards a young man from Kragujevac who matched the description was found in Janka Veselinovića Street and said the machetes were his.",
-     "He was held for fast-track misdemeanour proceedings on a complaint under the Weapons and Ammunition Act. Police also established that the plates did not belong to the car and that its registration had expired, so it was seized on the public prosecutor’s order."
-    ]
-   ],
-   "ru": [
-    "Полиция нашла три мачете в машине в центре Крагуеваца",
-    "Четверо молодых людей убежали из автомобиля на улице Воеводы Мишича; одного вскоре нашли и задержали.",
-    [
-     "В понедельник около 23 часов полиция остановила на улице Воеводы Мишича в Крагуеваце автомобиль, в котором нашли три мачете с лезвиями 30, 30 и 40 сантиметров, пишет Glas Šumadije.",
-     "Когда машина остановилась, из неё выбежали четверо молодых людей с рюкзаками и скрылись в сторону улицы Луи Пастера. На поиски направили все свободные патрули. Вскоре на улице Янка Веселиновича нашли подходившего под описание молодого жителя Крагуеваца, который сказал, что мачете принадлежат ему.",
-     "Его задержали для ускоренного производства об административном правонарушении по закону об оружии и боеприпасах. Выяснилось также, что номера не принадлежат машине, а её регистрация истекла, поэтому автомобиль изъяли по распоряжению прокурора."
     ]
    ]
   },
@@ -642,52 +1310,6 @@
    ]
   },
   {
-   "id": "pol-mandatar-do-27-decembra",
-   "sec": "pol",
-   "place": "Srbija",
-   "tag": [
-    "Vlada",
-    "Government",
-    "Правительство"
-   ],
-   "d": "2026-12-15",
-   "src": [
-    [
-     "Mondo",
-     "https://mondo.rs/Info/Politika/a2326609/poslanici-studentske-liste-sinoc-bili-na-sastanku-tri-sata.html"
-    ],
-    [
-     "NIN",
-     "https://www.nin.rs/politika/vesti/132305/formiranje-nove-vlade-srbije-do-kraja-godine-poslanici-studentske-liste-traze-da-se-proce"
-    ]
-   ],
-   "title": "Poslanici Studentske liste žele mandatara do 27. decembra i vladu do kraja godine",
-   "summary": "Na plenumima se glasalo o novom načinu izbora, u kojem bi učestvovali svi kandidati sa liste.",
-   "body": [
-    "Poslanici Studentske liste žele da kandidat za mandatara bude izabran najkasnije do predsedničkih izbora 27. decembra, a nova vlada formirana do kraja godine, pišu Mondo i NIN posle njihovog trosatnog sastanka u ponedeljak uveče. Kako se navodi, čekanje da novi predsednik države stupi na dužnost moglo bi da pomeri postupak u narednu godinu.",
-    "Plenumi su do ponoći 15. decembra glasali o modelu „Biramo zajedno“, koji je predložio Elektrotehnički fakultet u Beogradu. Po tom modelu mandatara bi predlagali i birali svi kandidati sa liste, a ne samo poslanici; glas kandidata vredi jedan bod, a glas plenuma tri. Plenum Medicinskog fakulteta smatra da je metod neprecizan i da može da izazove nove sporove.",
-    "Pokretanjem glasanja o novom modelu poništen je raniji krug u kojem je najviše bodova imao Jugoslav Gašić. Poslanici žele i da predlog zakona o vladi i ministarstvima stigne u Skupštinu naredne nedelje. Najavljuju da će do izbora vlade kroz odbore i poslanička pitanja pratiti trošenje novca sa računa za pomoć Bariču."
-   ],
-   "en": [
-    "Student List MPs want a PM-designate by 27 December and a government by year’s end",
-    "Plenums voted on a new selection method in which all the list’s candidates would take part.",
-    [
-     "Student List MPs want a candidate for prime minister-designate chosen no later than the presidential election on 27 December, and a new government formed by the end of the year, Mondo and NIN write after their three-hour meeting on Monday evening. Waiting for a new head of state to take office could push the process into next year, the reports say.",
-     "Until midnight on 15 December the plenums were voting on a model called “We Choose Together”, proposed by Belgrade’s Faculty of Electrical Engineering. Under it, all the list’s candidates, not only MPs, would nominate and elect the designate; a candidate’s vote is worth one point and a plenum’s three. The Medical Faculty considers the method imprecise and likely to cause new disputes.",
-     "Putting the new model to a vote annulled an earlier round in which Jugoslav Gašić had the most points. The MPs also want a bill on the government and ministries to reach parliament next week. Until a government is elected, they say they will use committees and parliamentary questions to monitor spending from the Barič aid account."
-    ]
-   ],
-   "ru": [
-    "Депутаты Студенческого списка хотят назвать кандидата в премьеры до 27 декабря, а правительство — до конца года",
-    "Пленумы голосовали за новый способ выбора с участием всех кандидатов списка.",
-    [
-     "Депутаты Студенческого списка хотят, чтобы кандидат в премьер-министры был выбран не позднее президентских выборов 27 декабря, а новое правительство сформировано до конца года, пишут Mondo и NIN после их трёхчасовой встречи в понедельник вечером. Если ждать вступления в должность нового главы государства, процесс, как отмечается, может перейти на следующий год.",
-     "До полуночи 15 декабря пленумы голосовали о модели «Выбираем вместе», предложенной Электротехническим факультетом Белграда. По ней кандидата выдвигали бы и избирали все кандидаты списка, а не только депутаты; голос кандидата стоит одно очко, голос пленума — три. Медицинский факультет считает метод неточным и чреватым новыми спорами.",
-     "Голосование по новой модели аннулировало предыдущий раунд, в котором больше всего очков набрал Югослав Гашич. Депутаты также хотят, чтобы законопроект о правительстве и министерствах поступил в Скупщину на следующей неделе. До избрания правительства они обещают через комитеты и депутатские запросы следить за расходованием средств со счёта помощи Баричу."
-    ]
-   ]
-  },
-  {
    "id": "pol-vlada-30-dana-odsustva",
    "sec": "pol",
    "place": "Srbija",
@@ -768,48 +1390,6 @@
      "Партия «Сербия центр» (SRCE) потребовала от уходящего правительства объяснить, почему рядом с «Првой искрой» в Бариче разрешили построить завод автодеталей «Мейта», пишет Glas Šumadije. По данным партии, пострадало много рабочих завода: они были на третьей смене или спали в зданиях на территории комплекса.",
      "Как утверждает SRCE, «Мейта» открыла первый цех в 2017 году, второй — в 2019-м на земле, принадлежавшей «Првой искре», при большой поддержке тогдашнего президента Александра Вучича. Расстояние до системы хранения взрывчатки партия оценивает в 150–250 метров; на заводе, по её данным, работают около 1000 человек из Сербии, а также рабочие из Китая и других стран.",
      "Партия спрашивает, соблюдались ли протоколы безопасности, менялись ли правила пожарной, водной и электрической защиты и кто проверял иностранных рабочих. Ответ правительства в статье не приводится."
-    ]
-   ]
-  },
-  {
-   "id": "pol-ponos-obezbedjenje-fabrike",
-   "sec": "pol",
-   "place": "Srbija",
-   "tag": [
-    "Barič",
-    "Barič",
-    "Барич"
-   ],
-   "d": "2026-12-15",
-   "src": [
-    [
-     "Glas Šumadije",
-     "https://www.glassumadije.rs/ponos-neverovatno-je-da-je-prvu-iskru-nocu-cuvalo-samo-dva-cuvara/"
-    ]
-   ],
-   "title": "Ponoš: gotovo je neverovatno da su „Prvu iskru“ noću čuvala dva čuvara",
-   "summary": "Bivši načelnik Generalštaba traži odgovornost i van fabrike i dovodi u pitanje postupak izdavanja izvoznih dozvola.",
-   "body": [
-    "Zdravko Ponoš, general u penziji i bivši načelnik Generalštaba, rekao je za N1 da je gotovo neverovatno da su fabriku u Bariču noću obezbeđivala samo dva čuvara, prenosi Glas Šumadije. Smatra da bi uzrok mogli da pokažu snimci nadzornih kamera, ako su sačuvani na bezbednom serveru.",
-    "Po njegovom mišljenju, odgovornost treba da snose i oni koji su direktora fabrike doveli u položaj da prihvati skladištenje neprimerene količine eksploziva. Tvrdi da je postupak izdavanja izvoznih dozvola narušen i da je konačnu saglasnost davao Savet za nacionalnu bezbednost, što, kako navodi, ne piše u zakonu. Pita i za odgovornost Ministarstva odbrane, VBA i BIA.",
-    "Ako se razmatra diverzija, Ponoš kaže da treba pitati kome je eksploziv bio namenjen i kome bi odgovaralo da ne stigne. Navodi da je transport bio planiran za 14. decembar ka Horgošu i da dokument o tome nije bio označen kao poverljiv. Uzrok eksplozije zvanično nije utvrđen."
-   ],
-   "en": [
-    "Ponoš: almost unbelievable that two guards protected Prva Iskra at night",
-    "The former chief of the general staff wants accountability beyond the factory and questions how export permits were issued.",
-    [
-     "Zdravko Ponoš, a retired general and former chief of the general staff, told N1 it is almost unbelievable that only two guards protected the Barič plant at night, Glas Šumadije reports. He believes surveillance footage could show the cause if it was saved on a secure server.",
-     "In his view, those who put the factory director in a position to accept storing an improper quantity of explosives should also be held to account. He claims the export permit procedure was breached and that final consent was given by the National Security Council, which he says is not provided for in law. He also asks about the responsibility of the Defence Ministry and the VBA and BIA security agencies.",
-     "If sabotage is being considered, Ponoš says one should ask who the explosives were meant for and who would benefit if they never arrived. He says a shipment towards Horgoš was planned for 14 December and that the document about it was not marked confidential. The cause of the explosion has not been officially established."
-    ]
-   ],
-   "ru": [
-    "Понош: почти невероятно, что «Прву искру» ночью охраняли два сторожа",
-    "Бывший начальник Генштаба требует ответственности и за пределами завода и ставит под вопрос порядок выдачи экспортных разрешений.",
-    [
-     "Здравко Понош, генерал в отставке и бывший начальник Генштаба, сказал телеканалу N1, что почти невероятно, чтобы завод в Бариче ночью охраняли только два сторожа, сообщает Glas Šumadije. Он считает, что причину могли бы показать записи камер, если они сохранились на защищённом сервере.",
-     "По его мнению, отвечать должны и те, кто поставил директора завода в положение, когда он согласился хранить ненадлежащее количество взрывчатки. Он утверждает, что порядок выдачи экспортных разрешений был нарушен и окончательное согласие давал Совет национальной безопасности, чего, по его словам, нет в законе. Он спрашивает и об ответственности Министерства обороны, а также спецслужб VBA и BIA.",
-     "Если рассматривать диверсию, говорит Понош, следует спросить, кому предназначалась взрывчатка и кому выгодно, чтобы она не дошла. По его словам, перевозка в направлении Хоргоша планировалась на 14 декабря, а документ о ней не был помечен как секретный. Официально причина взрыва не установлена."
     ]
    ]
   },
@@ -1078,52 +1658,6 @@
      "Отменены все музыкальные и развлекательные программы фестиваля «Зимнее волшебство». Исключение — каток, предназначенный прежде всего для детей: он откроется по плану.",
      "Средства, предусмотренные на концерты и салют, город направит на помощь пострадавшим семьям по процедуре правительства Сербии и профильного министерства. Сумма не названа.",
      "Как говорится в сообщении города, это одна из мер, выражающих сочувствие и поддержку семьям погибших. При взрывах на заводе «Прва искра» в субботу утром погибли 14 человек, за медицинской помощью обратились более 1700, напоминает Glas Šumadije."
-    ]
-   ]
-  },
-  {
-   "id": "kg-vk-radnicki-knowit-10-miliona",
-   "sec": "kg",
-   "place": "Kragujevac",
-   "tag": [
-    "Solidarnost",
-    "Solidarity",
-    "Солидарность"
-   ],
-   "d": "2026-12-14",
-   "src": [
-    [
-     "Glas Šumadije",
-     "https://www.glassumadije.rs/vaterpolisti-radnickog-i-knowit-donirali-10-miliona-dinara-za-baric/"
-    ],
-    [
-     "Kragujevačke novine",
-     "https://kragujevacke.rs/sport/solidarnost-vk-radnicki-donira-10-milona-dinara-za-pomoc-mestanima-barica/"
-    ]
-   ],
-   "title": "Vaterpolisti Radničkog i KnowIT uplatili 10 miliona dinara za Barič",
-   "summary": "Igrači, stručni štab, uprava kluba i generalni sponzor uplatili su novac na namenski račun Crvenog krsta Srbije.",
-   "body": [
-    "Vaterpolo klub Radnički iz Kragujevca donirao je 10 miliona dinara za pomoć stanovnicima Bariča. U donaciji su učestvovali prvi tim, stručni štab, uprava kluba i generalni sponzor, kompanija KnowIT, pišu Glas Šumadije i Kragujevačke novine.",
-    "Novac je uplaćen na namenski račun Crvenog krsta Srbije. Prema navodima kluba, namenjen je najugroženijim porodicama, popravci oštećenih kuća i otklanjanju posledica nesreće.",
-    "Iz kluba poručuju da su svoje uspehe i medalje uvek posvećivali narodu i da ovim žele da pokažu da su uz njega i u najtežim trenucima. Pozvali su i druge vaterpolo klubove i pojedince da pomognu koliko mogu. Crveni krst je ranije saopštio da hranu i drugu robu za sada nije potrebno prikupljati, već da se pomoć uplaćuje na račun."
-   ],
-   "en": [
-    "Radnički water polo club and KnowIT donate 10 million dinars to Barič",
-    "Players, coaching staff, club management and the main sponsor paid the money into a dedicated Serbian Red Cross account.",
-    [
-     "The Radnički water polo club from Kragujevac has donated 10 million dinars to help the residents of Barič. The first team, the coaching staff, the club’s management and its main sponsor, the company KnowIT, all took part, Glas Šumadije and Kragujevačke novine report.",
-     "The money went to a dedicated account of the Red Cross of Serbia. According to the club, it is meant for the most vulnerable families, for repairing damaged homes and for dealing with the aftermath of the disaster.",
-     "The club says it has always dedicated its successes and medals to the people and wants to show it stands with them in the hardest moments too. It called on other water polo clubs and individuals to help as much as they can. The Red Cross had earlier said that food and other goods need not be collected for now and that aid should be paid into the account."
-    ]
-   ],
-   "ru": [
-    "Ватерполисты «Радничког» и KnowIT перечислили 10 миллионов динаров для Барича",
-    "Игроки, тренеры, руководство клуба и генеральный спонсор перевели деньги на целевой счёт Красного Креста Сербии.",
-    [
-     "Ватерпольный клуб «Раднички» из Крагуеваца пожертвовал 10 миллионов динаров на помощь жителям Барича. В сборе участвовали основная команда, тренерский штаб, руководство клуба и генеральный спонсор — компания KnowIT, пишут Glas Šumadije и Kragujevačke novine.",
-     "Деньги переведены на целевой счёт Красного Креста Сербии. По словам клуба, они предназначены для наиболее нуждающихся семей, ремонта повреждённых домов и устранения последствий трагедии.",
-     "В клубе отмечают, что всегда посвящали свои успехи и медали народу и хотят показать, что остаются рядом и в самые трудные минуты. Клуб призвал другие ватерпольные команды и отдельных людей помочь кто чем может. Красный Крест ранее сообщил, что продукты и вещи пока собирать не нужно, а помощь следует переводить на счёт."
     ]
    ]
   },
@@ -1417,214 +1951,6 @@
    ]
   },
   {
-   "id": "pol-saicic-saucesce-baric",
-   "sec": "pol",
-   "place": "Srbija",
-   "tag": [
-    "Izbori 2026",
-    "Election 2026",
-    "Выборы 2026"
-   ],
-   "d": "2026-12-13",
-   "src": [
-    [
-     "Nova.rs / Beta",
-     "https://nova.rs/vesti/politika/predsednicki-kandidat-saicic-izrazio-saucesce-porodicama-stradalih-u-baricu"
-    ]
-   ],
-   "title": "Saičić izrazio saučešće porodicama stradalih u Bariču i pozvao na solidarnost",
-   "summary": "Kandidat grupe građana „Studenti ponovo pobeđuju“ oglasio se preko sajta Studentskog pokreta.",
-   "body": [
-    "Predsednički kandidat grupe građana „Studenti ponovo pobeđuju“ Radomir Saičić izrazio je saučešće porodicama koje su u eksploziji u Bariču ostale bez svojih članova, prenosi Nova.rs pozivajući se na agenciju Beta. Saopštenje je objavljeno na sajtu Studentskog pokreta.",
-    "Saičić je poželeo brz oporavak povređenima i pozvao na solidarnost i pomoć pogođenima. Prema podacima ministra zdravlja u tehničkom mandatu Zlatibora Lončara, posle eksplozije je pregledano 1.727 ljudi, među njima 149 dece, navodi isti izvor."
-   ],
-   "en": [
-    "Saičić offers condolences to Barič victims’ families and calls for solidarity",
-    "The candidate of the “Students Win Again” citizens’ group issued a statement on the Student Movement’s website.",
-    [
-     "Radomir Saičić, presidential candidate of the citizens’ group “Students Win Again”, expressed condolences to families who lost relatives in the explosion in Barič, Nova.rs reports, citing the Beta agency. The statement was published on the Student Movement’s website.",
-     "Saičić wished the injured a quick recovery and called for solidarity and help for those affected. According to caretaker Health Minister Zlatibor Lončar, 1,727 people were examined after the explosion, including 149 children, the same source says."
-    ]
-   ],
-   "ru": [
-    "Саичич выразил соболезнования семьям погибших в Бариче и призвал к солидарности",
-    "Кандидат группы граждан «Студенты снова побеждают» выступил с заявлением на сайте Студенческого движения.",
-    [
-     "Кандидат в президенты от группы граждан «Студенты снова побеждают» Радомир Саичич выразил соболезнования семьям, потерявшим близких при взрыве в Бариче, передаёт Nova.rs со ссылкой на агентство Beta. Заявление опубликовано на сайте Студенческого движения.",
-     "Саичич пожелал пострадавшим скорейшего выздоровления и призвал к солидарности и помощи. По данным и. о. министра здравоохранения Златибора Лончара, после взрыва осмотрели 1727 человек, среди них 149 детей, сообщает тот же источник."
-    ]
-   ]
-  },
-  {
-   "id": "d-patrijarh-njujork-pomen",
-   "sec": "dij",
-   "place": "Njujork",
-   "tag": [
-    "Crkva",
-    "Church",
-    "Церковь"
-   ],
-   "d": "2026-12-13",
-   "src": [
-    [
-     "B92",
-     "https://www.b92.net/zivot/aktuelno/293225/patrijarh-porfirije-sluzice-danas-u-njujorku-molitveni-pomen-postradalima-u-baricu/vest"
-    ]
-   ],
-   "title": "Patrijarh Porfirije u Njujorku služio pomen stradalima u Bariču",
-   "summary": "Liturgija i pomen održani su u Sabornom hramu Svetog Save, a istog dana i pomen u Beogradu.",
-   "body": [
-    "Patrijarh srpski Porfirije služio je u nedelju, 13. decembra, liturgiju i pomen stradalima u Bariču u Sabornom hramu Svetog Save u Njujorku, prenosi B92. Posle službe prisustvovao je godišnjoj skupštini tamošnje parohije.",
-    "Pomen je održan i u Hramu Svetog Save u Beogradu, a služio ga je episkop lipljanski Dositej. Okupio se veliki broj vernika koji su ispred hrama palili sveće, a postavljena je i kutija za priloge stanovnicima Bariča."
-   ],
-   "en": [
-    "Patriarch Porfirije serves memorial for Barič victims in New York",
-    "The liturgy and memorial were held at the Cathedral of Saint Sava, with a service in Belgrade the same day.",
-    [
-     "Serbian Patriarch Porfirije served a liturgy and a memorial for the victims of Barič at the Cathedral of Saint Sava in New York on Sunday, 13 December, B92 reports. Afterwards he attended the annual assembly of the local parish.",
-     "A memorial was also held at the Church of Saint Sava in Belgrade, led by Bishop Dositej of Lipljan. Many believers came and lit candles outside, and a donation box was set up for the residents of Barič."
-    ]
-   ],
-   "ru": [
-    "Патриарх Порфирий отслужил в Нью-Йорке панихиду по погибшим в Бариче",
-    "Литургия и панихида прошли в соборе Святого Саввы, в тот же день молились и в Белграде.",
-    [
-     "Патриарх Сербский Порфирий в воскресенье, 13 декабря, отслужил литургию и панихиду по погибшим в Бариче в соборе Святого Саввы в Нью-Йорке, передаёт B92. После службы он присутствовал на ежегодном собрании местного прихода.",
-     "Панихида прошла и в храме Святого Саввы в Белграде, её отслужил епископ Липлянский Досифей. Собралось много верующих, которые зажигали свечи перед храмом; там же установили ящик для пожертвований жителям Барича."
-    ]
-   ]
-  },
-  {
-   "id": "d-eparhija-kanadska-baric",
-   "sec": "dij",
-   "place": "Toronto",
-   "tag": [
-    "Solidarnost",
-    "Solidarity",
-    "Солидарность"
-   ],
-   "d": "2026-12-13",
-   "src": [
-    [
-     "Srpska dijaspora / Rasejanje.info",
-     "https://www.srpskadijaspora.info/eparhija-kanadska-poziva-vernike-da-pomognu-stradalima-u-baricu/"
-    ]
-   ],
-   "title": "Eparhija kanadska prikuplja pomoć za stradale u Bariču, uključio se i Vankuver",
-   "summary": "Mitropolit Mitrofan pozvao je parohije da na liturgiji obaveste vernike i prikupe priloge.",
-   "body": [
-    "Srpska pravoslavna eparhija kanadska počela je da prikuplja novac za stradale u eksploziji u fabrici „Prva iskra“, piše portal Srpska dijaspora pozivajući se na Rasejanje.info. Poziv je 12. decembra iz Miltona kod Toronta uputio mitropolit kanadski Mitrofan.",
-    "Sveštenstvo i uprave crkveno-školskih opština zamoljeni su da o tome obaveste vernike na nedeljnoj liturgiji i pozovu ih na dobrovoljne priloge. Novac se uplaćuje na račun eparhije, uz naznaku da je reč o pomoći stradalima u Obrenovcu.",
-    "Posebno prikupljanje organizovala je i parohija Svetog Save u Vankuveru, koja priloge prima elektronskim transferom ili čekom."
-   ],
-   "en": [
-    "Serbian diocese in Canada collects aid for Barič, with Vancouver joining in",
-    "Metropolitan Mitrofan asked parishes to inform worshippers at the liturgy and collect donations.",
-    [
-     "The Serbian Orthodox Diocese of Canada has begun raising money for victims of the explosion at the Prva Iskra factory, the Srpska dijaspora portal writes, citing Rasejanje.info. Metropolitan Mitrofan of Canada issued the appeal on 12 December from Milton, near Toronto.",
-     "Clergy and church-school boards were asked to inform worshippers at the Sunday liturgy and invite voluntary donations. The money goes to the diocese’s account, marked as aid for the victims in Obrenovac.",
-     "The parish of Saint Sava in Vancouver has organised its own collection, accepting donations by e-transfer or cheque."
-    ]
-   ],
-   "ru": [
-    "Канадская епархия собирает помощь пострадавшим в Бариче, присоединился и Ванкувер",
-    "Митрополит Митрофан попросил приходы сообщить верующим на литургии и собрать пожертвования.",
-    [
-     "Сербская православная епархия в Канаде начала сбор средств для пострадавших при взрыве на заводе «Прва искра», пишет портал Srpska dijaspora со ссылкой на Rasejanje.info. С призывом 12 декабря из Милтона под Торонто обратился митрополит Канадский Митрофан.",
-     "Духовенство и правления церковно-школьных общин попросили сообщить об этом верующим на воскресной литургии и призвать к добровольным пожертвованиям. Деньги переводят на счёт епархии с пометкой о помощи пострадавшим в Обреноваце.",
-     "Отдельный сбор организовал приход Святого Саввы в Ванкувере: пожертвования принимают электронным переводом или чеком."
-    ]
-   ]
-  },
-  {
-   "id": "d-savez-srba-italija-baric",
-   "sec": "dij",
-   "place": "Italija",
-   "tag": [
-    "Solidarnost",
-    "Solidarity",
-    "Солидарность"
-   ],
-   "d": "2026-12-13",
-   "src": [
-    [
-     "Vesti online",
-     "https://vesti-online.com/srpska-dijaspora-u-italiji-se-ujedinila-da-pomogne-baricu-otvoren-racun-za-donacije/"
-    ]
-   ],
-   "title": "Savez Srba u Italiji otvorio račun za pomoć porodicama iz Bariča",
-   "summary": "Poziv je upućen i udruženjima i prijateljima srpske zajednice.",
-   "body": [
-    "Savez Srba u Italiji prikuplja novac za porodice poginulih, povređene i ljude koji su posle eksplozija u Bariču ostali bez doma, pišu Vesti online. Prilozi se uplaćuju na račun Saveza, uz naznaku „Aiuto per Barič“.",
-    "Poziv je upućen i udruženjima, prijateljima srpske zajednice i svima koji žele da pomognu. Savez je porodicama stradalih izrazio saučešće, a povređenima poželeo brz oporavak.",
-    "Prikupljeni novac biće prebačen u Srbiju. Savez navodi da će sa saradnicima na terenu voditi računa da stigne do porodica kojima je najpotrebniji."
-   ],
-   "en": [
-    "Union of Serbs in Italy opens account to help Barič families",
-    "The appeal is also addressed to associations and friends of the Serbian community.",
-    [
-     "The Union of Serbs in Italy is raising money for the families of those killed, the injured and people left homeless by the explosions in Barič, Vesti online writes. Donations go to the Union’s account, marked “Aiuto per Barič”.",
-     "The appeal is also addressed to associations, friends of the Serbian community and anyone who wants to help. The Union expressed condolences to the bereaved families and wished the injured a quick recovery.",
-     "The money raised will be transferred to Serbia. The Union says that, with its partners on the ground, it will make sure it reaches the families who need it most."
-    ]
-   ],
-   "ru": [
-    "Союз сербов в Италии открыл счёт для помощи семьям из Барича",
-    "Призыв обращён также к объединениям и друзьям сербской общины.",
-    [
-     "Союз сербов в Италии собирает деньги для семей погибших, пострадавших и людей, оставшихся без жилья после взрывов в Бариче, пишет Vesti online. Пожертвования переводят на счёт Союза с пометкой «Aiuto per Barič».",
-     "Призыв обращён также к объединениям, друзьям сербской общины и всем, кто хочет помочь. Союз выразил соболезнования семьям погибших и пожелал пострадавшим скорейшего выздоровления.",
-     "Собранные средства переведут в Сербию. Союз сообщает, что вместе с помощниками на месте проследит, чтобы они дошли до самых нуждающихся семей."
-    ]
-   ]
-  },
-  {
-   "id": "pol-sns-novac-kampanje-baric",
-   "sec": "pol",
-   "place": "Srbija",
-   "tag": [
-    "Izbori",
-    "Election",
-    "Выборы"
-   ],
-   "d": "2026-12-13",
-   "src": [
-    [
-     "Beta",
-     "https://beta.rs/content/257614-vucevic-sns-ce-novac-planiran-za-predsednicku-kampanju-usmeriti-kao-pomoc-stradalima-u-baricu"
-    ],
-    [
-     "Tanjug",
-     "https://www.tanjug.rs/srbija/politika/306051/vucevic-sns-ce-doneti-odluku-da-novac-namenjen-za-kampanju-usmeri-kao-pomoc-baricu/vest"
-    ]
-   ],
-   "title": "Vučević: SNS će novac planiran za predsedničku kampanju usmeriti za pomoć Bariču",
-   "summary": "Predsednik naprednjaka kaže da će to biti urađeno u skladu sa propisima i poziva javne ličnosti na smirenost u izjavama; iznos nije naveden.",
-   "body": [
-    "Predsednik Srpske napredne stranke Miloš Vučević objavio je na mreži X da će stranka novac koji je bio planiran za predsedničku kampanju, na izborima na kojima je ranije odlučila da ne učestvuje, usmeriti kao pomoć stradalima u eksploziji u fabrici „Prva iskra“ u Bariču, prenosi Beta. Vučević je to nazvao „malim i skromnim doprinosom“ i rekao da će odluka biti sprovedena u skladu sa propisima; iznos nije saopšten.",
-    "On je, kako navodi Beta, pozvao javne ličnosti da budu smirene i odmerene u izjavama, a novu vlast da preuzme odgovornost. Ocenio je da nije primereno da se krivica pripisuje Aleksandru Vučiću, koji, kako je naveo, već tri meseca nije predsednik, i rekao da SNS očekuje da se u potpunosti utvrdi šta se dogodilo u fabrici.",
-    "Slične predloge iznose i drugi učesnici izbora: predsednički kandidat Bogoljub Karić pozvao je sve kandidate da se odreknu budžetskih sredstava za kampanju u korist Bariča."
-   ],
-   "en": [
-    "Vučević: SNS will redirect money planned for the presidential campaign to aid for Barič",
-    "The Progressive leader says this will be done in line with the rules and urges public figures to stay calm in their statements; no amount was given.",
-    [
-     "Serbian Progressive Party president Miloš Vučević said on X that the party will direct money it had planned for the presidential campaign — in an election it earlier decided not to contest — to help victims of the explosion at the Prva Iskra factory in Barič, Beta reports. Vučević called it a “small and modest contribution” and said the decision would be carried out in line with the regulations; no amount was announced.",
-     "According to Beta, he urged public figures to be calm and measured in their statements and called on the new government to take responsibility. He said it was inappropriate to blame Aleksandar Vučić, who he noted has not been president for three months, and that the SNS expects a full account of what happened at the factory.",
-     "Other election participants have made similar proposals: presidential candidate Bogoljub Karić called on all candidates to give up public campaign funds in favour of Barič."
-    ]
-   ],
-   "ru": [
-    "Вучевич: СНС направит деньги, запланированные на президентскую кампанию, на помощь Баричу",
-    "Лидер прогрессистов говорит, что это будет сделано по правилам, и призывает публичных лиц к сдержанности; сумма не названа.",
-    [
-     "Председатель Сербской прогрессивной партии Милош Вучевич написал в X, что партия направит деньги, запланированные на президентскую кампанию — на выборах, в которых она ранее решила не участвовать, — на помощь пострадавшим от взрыва на заводе «Прва искра» в Бариче, сообщает Beta. Вучевич назвал это «малым и скромным вкладом» и сказал, что решение будет выполнено в соответствии с правилами; сумма не сообщается.",
-     "По данным Beta, он призвал публичных лиц к спокойствию и взвешенности в заявлениях, а новую власть — взять на себя ответственность. Он счёл неуместным возлагать вину на Александра Вучича, который, как он отметил, уже три месяца не является президентом, и заявил, что СНС ожидает полного выяснения того, что произошло на заводе.",
-     "С похожими предложениями выступают и другие участники выборов: кандидат в президенты Богольюб Карич призвал всех кандидатов отказаться от бюджетных средств на кампанию в пользу Барича."
-    ]
-   ]
-  },
-  {
    "id": "e-izvoz-kragujevac-71",
    "sec": "eko",
    "place": "Kragujevac",
@@ -1674,60 +2000,6 @@
     "izvoza dva okruga ide iz Kragujevca",
     "of two districts’ exports from Kragujevac",
     "экспорта двух округов — из Крагуеваца"
-   ]
-  },
-  {
-   "id": "kg-tervo-pozar-lakirnica",
-   "sec": "kg",
-   "place": "Kragujevac",
-   "tag": [
-    "Hronika",
-    "Incidents",
-    "Происшествия"
-   ],
-   "d": "2026-12-12",
-   "src": [
-    [
-     "Glas Šumadije",
-     "https://www.glassumadije.rs/ugasen-pozar-u-fabrici-zastava-tervo/"
-    ],
-    [
-     "Kragujevačke novine",
-     "https://kragujevacke.rs/u-zizi/dasic-nema-opasnosti-po-gradjane-pozar-u-zastava-tervo-pod-kontrolom/"
-    ],
-    [
-     "Glas Šumadije – merenja vazduha",
-     "https://www.glassumadije.rs/institut-za-javno-zdravlje-nije-doslo-do-zagadjenja-vazduha-u-kragujevcu/"
-    ],
-    [
-     "Danas",
-     "https://www.danas.rs/vesti/drustvo/nesovic-o-izjavi-gasica-vojnobezednosna-agencija-nikome-nije-dala-informacije-i-nema-informacije-da-li-se-radi-o-diverziji/"
-    ]
-   ],
-   "title": "Požar u staroj lakirnici „Zastave Tervo“ ugašen posle šest sati, bez povređenih i bez prekoračenja zagađenja vazduha",
-   "summary": "Vatra je u subotu ujutru zahvatila halu u kojoj se demontirala oprema; gradonačelnik Dašić kaže da opasnosti po građane nije bilo, a VBA ispituje da li postoji veza sa eksplozijom u Bariču.",
-   "body": [
-    "U krugu fabrike „Zastava Tervo“ u Kragujevcu u subotu, 12. decembra, nešto pre 10 časova izbio je požar u staroj hali lakirnice. Prema rečima Zorana Kočovića, načelnika Uprave za vanredne situacije u Kragujevcu, dojava je stigla u 9.45, vatrogasci su na mesto stigli za manje od dva minuta, a na gašenju su bila 22 vatrogasca sa devet vozila. Kako prenose Kragujevačke novine, objekat ima oko 2.000 kvadrata, a vatra je zahvatila nekoliko stotina kvadrata, dok Glas Šumadije navodi da je oštećeno oko 300 kvadrata.",
-    "Gradonačelnik Nikola Dašić rekao je da nije bilo opasnosti od eksplozije i da građani nisu bili direktno ugroženi, uz napomenu da se u toj hali već mesec i po dana ne proizvodi, već se demontira oprema. Niko nije povređen. Vatrogasci su, piše Glas Šumadije, fabriku napustili u 16 časova, posle više od šest sati gašenja, i predali je rukovodstvu preduzeća, a uzrok požara utvrdiće uviđaj.",
-    "Merenja na lokacijama u Kosovskoj ulici, u centru grada i kod Pivare između 8 i 14 časova nisu pokazala prekoračenje dozvoljenih koncentracija praćenih zagađujućih materija, saopštio je Institut za javno zdravlje; rezultati Instituta „Batut“ očekuju se u nedelju. Dašić je zamolio da se požar ne povezuje sa tragedijom u Bariču, dok je direktor Vojnobezbednosne agencije Nenad Nešović, prema Danasu, rekao da VBA proverava moguću povezanost dva događaja, ali da za sada nema saznanja koja bi ih povezala."
-   ],
-   "en": [
-    "Fire in Zastava Tervo’s old paint shop put out after six hours, no injuries and no air-pollution exceedances",
-    "The blaze hit a hall where equipment was being dismantled on Saturday morning; Mayor Dašić says residents were never at risk, while military intelligence is checking for any link to the Barič explosion.",
-    [
-     "A fire broke out shortly before 10 a.m. on Saturday, 12 December, in the old paint-shop hall inside the Zastava Tervo factory in Kragujevac. According to Zoran Kočović, head of the Emergency Management Administration in Kragujevac, the alarm came at 9:45, firefighters reached the site in under two minutes, and 22 firefighters with nine vehicles fought the blaze. Kragujevačke novine reports that the building covers about 2,000 square metres and that the fire affected several hundred of them, while Glas Šumadije puts the damaged area at about 300 square metres.",
-     "Mayor Nikola Dašić said there was no risk of explosion and residents were not directly endangered, noting that the hall had not been in production for a month and a half and was being used to dismantle equipment. Nobody was injured. Firefighters left the factory at 4 p.m., after more than six hours of work, and handed it over to the company’s management, Glas Šumadije writes; an on-site investigation will establish the cause.",
-     "Measurements in Kosovska Street, the city centre and near the Pivara between 8 a.m. and 2 p.m. showed no exceedance of permitted concentrations of the monitored pollutants, the Institute of Public Health said; results from the Batut Institute are expected on Sunday. Dašić asked people not to link the fire to the Barič tragedy, while Military Security Agency director Nenad Nešović told MPs, according to Danas, that the agency is checking for a possible connection between the two events but has no information so far that would link them."
-    ]
-   ],
-   "ru": [
-    "Пожар в старом лакокрасочном цехе «Застава Терво» потушен через шесть часов, пострадавших и превышений загрязнения воздуха нет",
-    "Огонь в субботу утром охватил цех, где демонтировали оборудование; мэр Дашич говорит, что угрозы жителям не было, а военная контрразведка проверяет возможную связь со взрывом в Бариче.",
-    [
-     "В субботу, 12 декабря, незадолго до 10 часов на территории завода «Застава Терво» в Крагуеваце загорелся старый цех лакировки. По словам Зорана Кочовича, начальника Управления по чрезвычайным ситуациям в Крагуеваце, сигнал поступил в 9:45, пожарные прибыли менее чем через две минуты, тушение вели 22 пожарных на девяти машинах. Как пишет «Крагуевачке новине», площадь здания около 2000 кв. м, огонь охватил несколько сотен из них, а «Глас Шумадии» оценивает повреждённую площадь примерно в 300 кв. м.",
-     "Мэр Никола Дашич заявил, что опасности взрыва не было и жителям напрямую ничего не угрожало: в этом цехе уже полтора месяца нет производства, там демонтируют оборудование. Никто не пострадал. Пожарные, по данным «Глас Шумадии», покинули завод в 16 часов, после более чем шести часов работы, и передали его руководству предприятия; причину пожара установит осмотр места происшествия.",
-     "Замеры на улице Косовской, в центре города и у Пивары с 8 до 14 часов не показали превышения допустимых концентраций контролируемых загрязнителей, сообщил Институт общественного здоровья; результаты Института «Батут» ожидаются в воскресенье. Дашич попросил не связывать пожар с трагедией в Бариче, а директор Военной службы безопасности Ненад Нешович, по данным Danas, сказал, что служба проверяет возможную связь двух событий, но пока не располагает сведениями, которые позволили бы их связать."
-    ]
    ]
   },
   {
@@ -1874,52 +2146,6 @@
    ]
   },
   {
-   "id": "pol-rik-zreb-listic",
-   "sec": "pol",
-   "place": "Srbija",
-   "tag": [
-    "Izbori 2026",
-    "Election 2026",
-    "Выборы 2026"
-   ],
-   "d": "2026-12-11",
-   "src": [
-    [
-     "N1",
-     "https://n1info.rs/vesti/rik-zreb-redosled-kandidata-predsednicki-izbori/"
-    ],
-    [
-     "nova.rs",
-     "https://nova.rs/vesti/politika/rik-odredio-redosled-kandidata-na-glasackom-listicu-za-predsednicke-izbore-27-decembra"
-    ]
-   ],
-   "title": "RIK žrebom odredio redosled: Karić, Dačić i Saičić na listiću za predsedničke izbore",
-   "summary": "Proglašena su tri kandidata; izborna tišina počinje u ponoć između 24. i 25. decembra.",
-   "body": [
-    "Republička izborna komisija žrebom je 11. decembra utvrdila redosled kandidata na glasačkom listiću za predsedničke izbore 27. decembra, prenosi N1. Prvi je Bogoljub Karić (Pokret snaga Srbije), drugi Ivica Dačić (SPS), a treći Radomir Saičić, kandidat grupe građana „Studenti ponovo pobeđuju“.",
-    "Prema istom izvoru, RIK je odbio kandidaturu Branimira Nestorovića jer je predao 4.877 važećih potpisa umesto potrebnih 10.000, dok je Zorana Mihajlović odustala. Biračka mesta biće otvorena od 7 do 20 časova, a izborna tišina počinje u ponoć između 24. i 25. decembra.",
-    "Za pobedu u prvom krugu kandidat mora da osvoji više od polovine glasova izašlih birača. Ako to nikome ne pođe za rukom, drugi krug se održava u roku od 15 dana, po pravilu između dvojice kandidata sa najviše glasova."
-   ],
-   "en": [
-    "Electoral commission draws ballot order: Karić, Dačić and Saičić",
-    "Three candidates have been confirmed; the campaign silence starts at midnight between 24 and 25 December.",
-    [
-     "On 11 December the Republic Electoral Commission drew lots to set the order of candidates on the ballot for the 27 December presidential election, N1 reports. Bogoljub Karić (Movement of the Strength of Serbia) is first, Ivica Dačić (SPS) second and Radomir Saičić, candidate of the citizens’ group “Students Win Again”, third.",
-     "According to the same source, the commission rejected Branimir Nestorović’s candidacy because he submitted 4,877 valid signatures instead of the required 10,000, while Zorana Mihajlović withdrew. Polling stations will be open from 7 a.m. to 8 p.m., and the campaign silence begins at midnight between 24 and 25 December.",
-     "To win in the first round a candidate needs more than half of the votes cast. If no one does, a run-off is held within 15 days, normally between the two candidates with the most votes."
-    ]
-   ],
-   "ru": [
-    "РИК определил жеребьёвкой порядок: Карич, Дачич и Саичич в бюллетене на президентских выборах",
-    "Утверждены три кандидата; день тишины начинается в полночь с 24 на 25 декабря.",
-    [
-     "Республиканская избирательная комиссия 11 декабря жеребьёвкой определила порядок кандидатов в бюллетене на президентских выборах 27 декабря, сообщает N1. Первым идёт Боголюб Карич («Движение силы Сербии»), вторым — Ивица Дачич (СПС), третьим — Радомир Саичич, кандидат группы граждан «Студенты снова побеждают».",
-     "По данным того же источника, РИК отклонил кандидатуру Бранимира Несторовича, поскольку он сдал 4877 действительных подписей вместо необходимых 10 000, а Зорана Михайлович снялась с выборов. Участки будут открыты с 7:00 до 20:00, день тишины начинается в полночь с 24 на 25 декабря.",
-     "Для победы в первом туре кандидату нужно получить более половины голосов пришедших избирателей. Если этого не удастся никому, второй тур проводится в течение 15 дней, как правило, между двумя кандидатами, набравшими больше всего голосов."
-    ]
-   ]
-  },
-  {
    "id": "e-gorivo-jeftinije-1112",
    "sec": "eko",
    "place": "Srbija",
@@ -1965,48 +2191,6 @@
     [
      "Цены на топливо в Сербии с пятницы снизились, сообщает RTK: литр дизеля стоит 232 динара, на динар меньше, чем неделей ранее, а бензин — 195 динаров, на три динара дешевле. Новые цены действуют семь дней; они публикуются каждую пятницу до 15:00.",
      "В четверг правительство в техническом мандате продлило снижение акцизов на топливо на 25% до 20 декабря. Предыдущее решение действовало до 13 декабря."
-    ]
-   ]
-  },
-  {
-   "id": "srb-wolt-protest",
-   "sec": "srb",
-   "place": "Beograd",
-   "tag": [
-    "Rad",
-    "Labour",
-    "Труд"
-   ],
-   "d": "2026-12-11",
-   "src": [
-    [
-     "iKragujevac",
-     "https://www.ikragujevac.com/vesti/86452-dostavljaci-wolta-najavili-protest-u-beogradu-16-decembra-zbog-manjih-zarada-2a1772652f4a8453.html"
-    ]
-   ],
-   "title": "Dostavljači Wolta najavili protest u Beogradu 16. decembra zbog manjih zarada",
-   "summary": "Posle akcija u Novom Sadu i Kragujevcu, kuriri traže veće naknade i transparentno plaćanje kilometraže.",
-   "body": [
-    "Dostavljači platforme Wolt najavili su protest za sredu, 16. decembra, od 12 do 14 časova ispred Wolt centra u Beogradu, prenosi iKragujevac. Ranije su slični protesti održani u Novom Sadu i Kragujevcu.",
-    "Kuriri traže veće naknade za dostavu, bolje uslove rada i transparentno obračunavanje kilometraže, jer tvrde da su im zarade postepeno smanjivane promenama načina obračuna. Dostavljačica Snežana Bulić navodi da za osam sati rada i sličan broj porudžbina danas zarađuje oko hiljadu dinara manje nego ranije, a kuriri ističu i da su angažovani preko agencija, bez zdravstvenog osiguranja po tom osnovu.",
-    "Prema njihovoj proceni, u Novom Sadu radi oko 400 dostavljača, od kojih je više od polovine u znak protesta isključilo naloge. Poručuju da će akcije nastaviti ako zahtevi ne budu ispunjeni."
-   ],
-   "en": [
-    "Wolt couriers announce Belgrade protest on 16 December over lower earnings",
-    "After actions in Novi Sad and Kragujevac, couriers want higher fees and transparent mileage pay.",
-    [
-     "Couriers working for the Wolt platform have announced a protest for Wednesday, 16 December, from noon to 2 p.m. outside the Wolt centre in Belgrade, iKragujevac reports. Similar protests were held earlier in Novi Sad and Kragujevac.",
-     "The couriers want higher delivery fees, better working conditions and transparent mileage pay, saying their earnings have been cut gradually through changes to how pay is calculated. Courier Snežana Bulić says that for eight hours’ work and a similar number of orders she now earns about 1,000 dinars less than before; couriers also point out that they are hired through agencies and have no health insurance for this work.",
-     "By their estimate about 400 couriers work in Novi Sad, more than half of whom have switched off their accounts in protest. They say they will continue if their demands are not met."
-    ]
-   ],
-   "ru": [
-    "Курьеры Wolt объявили протест в Белграде 16 декабря из-за снижения заработков",
-    "После акций в Нови-Саде и Крагуевце курьеры требуют более высокой оплаты и прозрачного учёта километража.",
-    [
-     "Курьеры платформы Wolt объявили протест на среду, 16 декабря, с 12:00 до 14:00 у центра Wolt в Белграде, сообщает iKragujevac. Ранее подобные протесты прошли в Нови-Саде и Крагуевце.",
-     "Курьеры требуют повышения оплаты доставки, лучших условий труда и прозрачного учёта километража, утверждая, что их заработки постепенно снижались из-за изменений в порядке расчёта. Курьер Снежана Булич говорит, что за восемь часов работы и примерно столько же заказов теперь получает примерно на тысячу динаров меньше, чем раньше; курьеры также отмечают, что работают через агентства и не имеют по этой работе медицинской страховки.",
-     "По их оценке, в Нови-Саде работают около 400 курьеров, и более половины из них в знак протеста отключили свои аккаунты. Они заявляют, что продолжат акции, если требования не будут выполнены."
     ]
    ]
   },
@@ -2356,24 +2540,14 @@
    "Zrenjanin",
    "Zrenjanin",
    "Зренянин"
+  ],
+  "Melburn": [
+   "Melburn",
+   "Melbourne",
+   "Мельбурн"
   ]
  },
  "events": [
-  {
-   "d": "2026-12-16",
-   "sr": [
-    "Sednica Skupštine grada o budžetu za 2027, u 9 h",
-    "Skupština grada Kragujevca"
-   ],
-   "en": [
-    "City Assembly session on the 2027 budget, 9 a.m.",
-    "Kragujevac City Assembly"
-   ],
-   "ru": [
-    "Заседание городской скупщины по бюджету на 2027 год, 9:00",
-    "Скупщина города Крагуевац"
-   ]
-  },
   {
    "d": "2026-12-17",
    "sr": [
@@ -2435,6 +2609,21 @@
    ]
   },
   {
+   "d": "2026-12-26",
+   "sr": [
+    "Besplatni preventivni ginekološki pregledi, 8–16 h",
+    "Dom zdravlja Kragujevac, S. Markovića 23 i Bresnica"
+   ],
+   "en": [
+    "Free preventive gynaecological check-ups, 8 a.m.–4 p.m.",
+    "Kragujevac Health Centre, 23 S. Markovića St and Bresnica"
+   ],
+   "ru": [
+    "Бесплатные профилактические гинекологические осмотры, 8–16 ч",
+    "«Дом здравля» Крагуевац, ул. С. Марковича, 23, и Бресница"
+   ]
+  },
+  {
    "d": "2026-12-27",
    "sr": [
     "Predsednički izbori",
@@ -2452,52 +2641,52 @@
  ],
  "services": {
   "stamp": [
-   "Stanje: 16. decembar 2026.",
-   "As of 16 December 2026",
-   "На 16 декабря 2026 г."
+   "Stanje: 17. decembar 2026.",
+   "As of 17 December 2026",
+   "На 17 декабря 2026 г."
   ],
   "weather": [
-   [
-    [
-     "Srbija, sreda",
-     "Serbia, Wednesday",
-     "Сербия, среда"
-    ],
-    "−6° do 12°",
-    [
-     "RHMZ (Novosti): ujutru oblačno, ponegde magla i mraz; od prepodneva razvedravanje sa zapada, posle podne pretežno sunčano.",
-     "RHMZ (Novosti): cloudy morning with fog in places and frost; clearing from the west during the morning, mostly sunny in the afternoon.",
-     "RHMZ (Novosti): утром облачно, местами туман и мороз; в первой половине дня прояснение с запада, днём преимущественно солнечно."
-    ]
-   ],
-   [
-    [
-     "Beograd, sreda",
-     "Belgrade, Wednesday",
-     "Белград, среда"
-    ],
-    "1° do 12°",
-    [
-     "RHMZ (Novosti): oblačno do sredine dana, zatim razvedravanje. Do 23. decembra najviše dnevne uglavnom 12–17°.",
-     "RHMZ (Novosti): cloudy until midday, then clearing. Daytime highs mostly 12–17° until 23 December.",
-     "RHMZ (Novosti): до середины дня облачно, затем прояснение. До 23 декабря дневные максимумы в основном 12–17°."
-    ]
-   ],
    [
     [
      "Srbija, četvrtak",
      "Serbia, Thursday",
      "Сербия, четверг"
     ],
-    "−4° do 14°",
+    "−6° do 14°",
     [
-     "RTS: ponegde kratkotrajna jutarnja magla, zatim pretežno sunčano. U petak u centralnoj Srbiji do 15°, kiša malo verovatna.",
-     "RTS: brief morning fog in places, then mostly sunny. Up to 15° in central Serbia on Friday, rain unlikely.",
-     "RTS: местами кратковременный утренний туман, затем преимущественно солнечно. В пятницу в центральной Сербии до 15°, дождь маловероятен."
+     "RHMZ (RTS): ujutru magla po kotlinama i dolinama reka, zatim pretežno sunčano. U Beogradu oko 13°.",
+     "RHMZ (RTS): morning fog in basins and river valleys, then mostly sunny. About 13° in Belgrade.",
+     "RHMZ (RTS): утром туман в котловинах и долинах рек, затем преимущественно солнечно. В Белграде около 13°."
+    ]
+   ],
+   [
+    [
+     "Srbija, petak",
+     "Serbia, Friday",
+     "Сербия, пятница"
+    ],
+    "−5° do 15°",
+    [
+     "RHMZ (RTS): ujutru ponegde magla i slab mraz, tokom dana pretežno sunčano.",
+     "RHMZ (RTS): fog and light frost in places in the morning, mostly sunny during the day.",
+     "RHMZ (RTS): утром местами туман и слабый мороз, днём преимущественно солнечно."
+    ]
+   ],
+   [
+    [
+     "Srbija, subota",
+     "Serbia, Saturday",
+     "Сербия, суббота"
+    ],
+    "−4° do 17°",
+    [
+     "RHMZ (RTS): uglavnom suvo, uveče i noću jak vetar u košavskom području. U nedelju do 18°, ponegde slaba kiša.",
+     "RHMZ (RTS): mostly dry, strong wind in the evening and at night in the Košava area. Up to 18° on Sunday, light rain in places.",
+     "RHMZ (RTS): в основном сухо, вечером и ночью сильный ветер в зоне кошавы. В воскресенье до 18°, местами небольшой дождь."
     ]
    ]
   ],
-  "weatherSrc": "RHMZ (Novosti), RTS",
+  "weatherSrc": "RHMZ (RTS)",
   "air": [
    [
     [
@@ -2521,35 +2710,26 @@
   "outages": [
    [
     [
-     "Vinjišta",
-     "Vinjišta",
-     "Виништа"
+     "Grošnica, Vinjišta, Trešnjevak",
+     "Grošnica, Vinjišta, Trešnjevak",
+     "Грошница, Виништа, Трешневак"
     ],
     "power",
-    "16.12. · 08–16"
+    "17.12. · 08–16"
    ],
    [
     [
-     "Drača, Prekopeča",
-     "Drača, Prekopeča",
-     "Драча, Прекопеча"
+     "Gornje Komarice",
+     "Gornje Komarice",
+     "Горне-Комарице"
     ],
     "power",
-    "16.12. · 09–13"
-   ],
-   [
-    [
-     "Korman, Erovi, Rečani, Gornje Komarice",
-     "Korman, Erovi, Rečani, Gornje Komarice",
-     "Корман, Ерови, Речани, Горне-Комарице"
-    ],
-    "power",
-    "16.12. · 09–16"
+    "17.12. · 09–16"
    ]
   ],
-  "outSrc": "EDS, Glas Šumadije. Objave JKP ViK o isključenjima vode za 16. decembar i EDS-a za 17. decembar nisu pronađene.",
-  "rate": "117,7860",
-  "rateDate": "2026-12-16",
+  "outSrc": "EDS, Glas Šumadije. Objave JKP ViK o isključenjima vode za 17. decembar i EDS-a za 18. decembar nisu pronađene.",
+  "rate": "117,7827",
+  "rateDate": "2026-12-17",
   "countdown": {
    "d": "2026-12-27",
    "sr": [
@@ -2919,12 +3099,6 @@
     "Kragujevac (terenski rad)"
    ],
    [
-    "Stručni saradnik za program farmaceutike",
-    "Krka-Farma d.o.o.",
-    "2026-12-18",
-    "Šumadijski okrug (terenski rad)"
-   ],
-   [
     "Agent u call centru",
     "Benedictio d.o.o.",
     "2026-12-26",
@@ -2935,12 +3109,6 @@
     "Bimbo Adria (Don Don)",
     "2026-12-26",
     "Kragujevac + 4 mesta"
-   ],
-   [
-    "Kuvar",
-    "Kafeterija&Love&Brands d.o.o.",
-    "2026-12-17",
-    "Kragujevac, Beograd"
    ],
    [
     "Conversational AI Engineer",
@@ -2971,6 +3139,18 @@
     "Idea Marketi d.o.o.",
     "2026-12-31",
     "Kragujevac + 29 mesta"
+   ],
+   [
+    "Diplomirani farmaceut",
+    "Apoteka Maelia",
+    "2026-12-30",
+    "Kragujevac + 3 mesta"
+   ],
+   [
+    "Saradnik za upravljanje gotovinom",
+    "OTP banka Srbija",
+    "2026-12-29",
+    "Kragujevac, Novi Sad, Užice"
    ]
   ],
   "programs": [
@@ -3291,9 +3471,9 @@
    "Билет около 1000 дин в одну сторону, около 1600 — туда и обратно."
   ],
   "train": [
-   "Vozovi: od 13. decembra važi novi godišnji red vožnje Srbijavoza (2026/2027) — proverite polaske na srbvoz.rs.",
-   "Trains: Srbijavoz’s new annual timetable (2026/2027) has applied since 13 December — check departures at srbvoz.rs.",
-   "Поезда: с 13 декабря действует новое годовое расписание «Србиявоз» (2026/2027) — проверьте отправления на srbvoz.rs."
+   "Vozovi iz Kragujevca ne saobraćaju: pruga Badnjevac–Jovanovac zatvorena je zbog radova do 6. marta 2027. Najbliža stanica je Lapovo; zamenski autobus nije najavljen. Proverite polaske na srbvoz.rs.",
+   "No trains from Kragujevac: the Badnjevac–Jovanovac line is closed for works until 6 March 2027. The nearest station is Lapovo; no replacement bus has been announced. Check departures at srbvoz.rs.",
+   "Поезда из Крагуеваца не ходят: участок Бадневац — Йовановац закрыт на работы до 6 марта 2027 г. Ближайшая станция — Лапово; замещающий автобус не объявлен. Проверяйте отправления на srbvoz.rs."
   ],
   "src": [
    [
@@ -3307,6 +3487,10 @@
    [
     "polazak.rs",
     "https://polazak.rs/en/timetable/Kragujevac-RS/Beograd-RS/27.11.2026./08:26?settlementFirst=true"
+   ],
+   [
+    "Kragujevčani",
+    "https://kragujevcani.rs/vozovi-iz-kragujevca-ne-saobracaju-do-6-marta-2027-godine/"
    ]
   ],
   "note": [
@@ -3322,6 +3506,25 @@
    "Подборка иностранных СМИ из Google News — на английском, немецком, русском и французском. Заголовки и краткое содержание переведены и пересказаны; полный текст — у источника на языке оригинала."
   ],
   "items": [
+   {
+    "lang": "EN",
+    "outlet": "ABC News / AP",
+    "country": "SAD",
+    "d": "2026-12-16",
+    "url": "https://abcnews.com/International/wireStory/rescuers-continue-searching-site-serbian-arms-factory-blast-138969032",
+    "sr": [
+     "Spasioci i dalje pretražuju Barič, EU šalje stručnjake",
+     "Američki ABC News prenosi izveštaj agencije AP da se potraga nastavlja peti dan i da su meštani uz policiju mogli na pola sata da obiđu kuće. Prema AP-u, timovi iz Slovenije, Rumunije i Italije proveriće zagađenje, a uzrok eksplozije još nije utvrđen."
+    ],
+    "en": [
+     "Rescuers still searching Barič as EU sends experts",
+     "ABC News carries an AP report that the search is in its fifth day and that residents were allowed half-hour visits home under police escort. According to AP, teams from Slovenia, Romania and Italy will check for contamination, and the cause of the blast has not been established."
+    ],
+    "ru": [
+     "Спасатели продолжают поиски в Бариче, ЕС направляет экспертов",
+     "Американский ABC News публикует сообщение AP о том, что поиски идут пятый день, а жителям разрешили на полчаса посетить дома в сопровождении полиции. По данным AP, группы из Словении, Румынии и Италии проверят загрязнение, причина взрыва пока не установлена."
+    ]
+   },
    {
     "lang": "RU",
     "outlet": "RIA Novosti",
@@ -3342,6 +3545,25 @@
     ]
    },
    {
+    "lang": "EN",
+    "outlet": "New Union Post",
+    "country": "EU",
+    "d": "2026-12-15",
+    "url": "https://newunionpost.eu/2026/12/15/von-der-leyen-eu-serbia-baric-explosion/",
+    "sr": [
+     "Fon der Lajen stiže u Srbiju posle eksplozije u Bariču",
+     "Portal New Union Post iz Brisela piše da Ursula fon der Lajen i Marta Kos 17. decembra dolaze u Beograd da iskažu solidarnost. Navodi da je to prva poseta predsednice Komisije posle oktobarskih izbora i da tempo evropskih integracija sada zavisi od buduće vlade."
+    ],
+    "en": [
+     "Von der Leyen to visit Serbia after Barič explosion",
+     "The New Union Post writes that Ursula von der Leyen and Marta Kos are coming to Belgrade on 17 December to show solidarity. It notes that this is the Commission president’s first visit since the October elections and that the pace of EU integration now depends on the future government."
+    ],
+    "ru": [
+     "Фон дер Ляйен приедет в Сербию после взрыва в Бариче",
+     "Портал New Union Post пишет, что Урсула фон дер Ляйен и Марта Кос 17 декабря приедут в Белград, чтобы выразить солидарность. По его данным, это первый визит главы Еврокомиссии после октябрьских выборов, а темп евроинтеграции теперь зависит от будущего правительства."
+    ]
+   },
+   {
     "lang": "DE",
     "outlet": "SRF",
     "country": "Švajcarska",
@@ -3358,25 +3580,6 @@
     "ru": [
      "Что после взрывов в Сербии говорит в пользу диверсии, а что против",
      "Швейцарский SRF пишет, что причина неизвестна: ночное время и пожар на ещё одном оружейном заводе в тот же день усиливают подозрения в диверсии, но прежние претензии к безопасности и необъяснённые инциденты не позволяют исключить и аварию. Портал отмечает, что министр обороны Гашич не привёл конкретных доказательств диверсии."
-    ]
-   },
-   {
-    "lang": "EN",
-    "outlet": "PBS / AP",
-    "country": "SAD",
-    "d": "2026-12-13",
-    "url": "https://www.pbs.org/newshour/world/serbia-increases-security-at-military-facilities-following-deadly-blasts-acting-president-says",
-    "sr": [
-     "Srbija pojačala obezbeđenje vojnih objekata posle eksplozija",
-     "Američki PBS prenosi izveštaj agencije AP da je vršilac dužnosti predsednika Aleksandar Čupić posle sastanka o bezbednosti najavio jače obezbeđenje vojnih objekata i fabrika namenske industrije. Prema AP-u, Čupić je rekao da se nijedan uzrok ne odbacuje i da istraga traje."
-    ],
-    "en": [
-     "Serbia steps up security at military sites after the blasts",
-     "PBS carries an AP report that acting president Aleksandar Čupić announced tighter security at military facilities and defence plants after a security council meeting. According to AP, Čupić said no cause is being ruled out and the investigation is ongoing."
-    ],
-    "ru": [
-     "Сербия усилила охрану военных объектов после взрывов",
-     "Американский PBS приводит сообщение агентства AP о том, что исполняющий обязанности президента Александар Чупич после совещания по безопасности объявил об усилении охраны военных объектов и оборонных заводов. По данным AP, Чупич сказал, что ни одна версия не отвергается, а расследование продолжается."
     ]
    },
    {
@@ -3453,25 +3656,6 @@
     "ru": [
      "Новые детонации затрудняют доступ к месту взрыва в Сербии",
      "Euronews сообщает, что небольшие детонации и в понедельник не позволяли спасателям и прокурорам войти на завод, но, по словам властей, угрозы крупных взрывов больше нет. Издание отмечает, что 184 человека остаются в больнице, 15 из них в реанимации, а катастрофа произошла в период политического перехода после октябрьских выборов."
-    ]
-   },
-   {
-    "lang": "DE",
-    "outlet": "ZDFheute",
-    "country": "Nemačka",
-    "d": "2026-12-12",
-    "url": "https://www.zdfheute.de/politik/ausland/serbien-sprengstofffabrik-explosionen-100.html",
-    "sr": [
-     "Srbija: mrtvi i povređeni posle eksplozija u fabrici eksploziva",
-     "Nemački ZDF piše da je oko 340 ljudi ostalo bez doma i da je evakuisano oko 6.600 stanovnika, a da voda iz vodovoda u tom području nije za piće. Prema pisanju ZDF-a, ministar odbrane Gašić nije isključio diverziju, ali nije izneo konkretne dokaze, a saučešće su izrazili kancelar Merc i predsednik Štajnmajer."
-    ],
-    "en": [
-     "Serbia: dead and injured after explosions at an explosives factory",
-     "Germany’s ZDF reports that about 340 people lost their homes, some 6,600 residents were evacuated and tap water in the area is unsafe to drink. According to ZDF, Defence Minister Gašić did not rule out sabotage but offered no specific evidence, and Chancellor Merz and President Steinmeier expressed sympathy."
-    ],
-    "ru": [
-     "Сербия: погибшие и раненые после взрывов на заводе взрывчатки",
-     "Немецкий ZDF сообщает, что около 340 человек остались без жилья, эвакуированы около 6600 жителей, а водопроводная вода в районе непригодна для питья. По данным ZDF, министр обороны Гашич не исключил диверсию, но не привёл конкретных доказательств; соболезнования выразили канцлер Мерц и президент Штайнмайер."
     ]
    }
   ]
