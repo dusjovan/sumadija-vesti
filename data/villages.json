@@ -1120,5 +1120,47 @@
     "Разрастаясь, Аранджеловац занял значительную часть земель Буковика и соседней Врбицы, поэтому сегодня село и город тесно связаны. В селе сохранились записы — старые заветные деревья, среди которых Видоевича липа."
    ]
   }
+ },
+ {
+  "date": "2026-12-26",
+  "name": "Ljutovnica",
+  "muni": "Gornji Milanovac",
+  "img": "images/ef588f30ca8bae8ff5970bc98c498e65.jpg",
+  "author": "Dungodung",
+  "license": "CC BY-SA 3.0",
+  "file": "https://commons.wikimedia.org/wiki/File:Ljutovnica,_Crkva_brvnara,_01.jpg",
+  "label": "Wikipedia: Ljutovnica",
+  "url": "https://en.wikipedia.org/wiki/Ljutovnica",
+  "pop": "190 (2002)",
+  "sr": {
+   "title": "Ljutovnica — brdsko selo drvene crkve",
+   "cap": "Kamena kapija porte, iza nje drvena crkva u Ljutovnici",
+   "teaser": "Malo brdsko selo kod Gornjeg Milanovca, na 465 metara visine, čuva drvenu crkvu sa zvonikom. Njegovi ljudi bili su deo Srpske revolucije, a jedan meštanin nosio je barjak na Takovskom saboru.",
+   "body": [
+    "Ljutovnica je selo u opštini Gornji Milanovac, u Moravičkom okrugu, smešteno na oko 465 metara nadmorske visine u brdovitom kraju zapadne Šumadije. Prema popisu iz 2002. godine u selu je živelo 190 stanovnika, što ga svrstava među manja naselja ovog kraja.",
+    "Selo je dalo svoj doprinos Srpskoj revoluciji. U vreme Prvog srpskog ustanka (1804–1813) Ljutovnica je pripadala knežini Brusnica, poznatoj i kao Takovo. Među ustanicima iz sela pamte se Ranko, koji je nosio barjak na Takovskom saboru, zatim Marko Radosavljević i naoružani sveštenik Mijailo, koji je završio na kolcu.",
+    "Najprepoznatljivije mesto u selu je drvena crkva brvnara sa zvonikom, do koje se ulazi kroz kamenu kapiju porte. Meštani prepričavaju da se tokom Drugog svetskog rata u crkvi sklonila jedna četnička grupa, ali to predanje nije potvrđeno izvorima."
+   ]
+  },
+  "en": {
+   "title": "Ljutovnica — the hill village of the wooden church",
+   "cap": "The stone churchyard gate, with the wooden church behind it, in Ljutovnica",
+   "teaser": "A small hill village near Gornji Milanovac, at 465 metres above sea level, keeps a wooden church with a bell tower. Its people took part in the Serbian Revolution, and one local carried the banner at the Takovo Assembly.",
+   "body": [
+    "Ljutovnica is a village in the municipality of Gornji Milanovac, in the Moravica District, lying at about 465 metres above sea level in the hilly country of western Šumadija. According to the 2002 census, it had 190 inhabitants, making it one of the smaller settlements in the area.",
+    "The village played its part in the Serbian Revolution. During the First Serbian Uprising (1804–1813), Ljutovnica belonged to the knežina of Brusnica, also known as Takovo. Its remembered insurgents include Ranko, who carried the banner at the Takovo Assembly, Marko Radosavljević, and the armed priest Mijailo, who was impaled.",
+    "The village's best-known landmark is its wooden log church with a bell tower, reached through a stone churchyard gate. Locals say a group of Chetniks took shelter in the church during the Second World War, though the story is not confirmed by sources."
+   ]
+  },
+  "ru": {
+   "title": "Лютовница — горное село деревянной церкви",
+   "cap": "Каменные ворота церковного двора и деревянная церковь в Лютовнице",
+   "teaser": "Небольшое горное село близ Горни-Милановаца, на высоте 465 метров, хранит деревянную церковь с колокольней. Его жители участвовали в Сербской революции, а один из них нёс знамя на Таковском соборе.",
+   "body": [
+    "Лютовница — село в общине Горни-Милановац, в Моравичском округе, расположенное на высоте около 465 метров над уровнем моря среди холмов западной Шумадии. По переписи 2002 года здесь проживало 190 человек, так что это одно из небольших селений края.",
+    "Село внесло свой вклад в Сербскую революцию. Во время Первого сербского восстания (1804–1813) Лютовница входила в кнежину Брусница, известную также как Таково. Среди повстанцев из села помнят Ранко, который нёс знамя на Таковском соборе, Марко Радосавлевича и вооружённого священника Михаила, посаженного на кол.",
+    "Самое узнаваемое место в селе — деревянная церковь-брвнара с колокольней, вход к которой ведёт через каменные ворота церковного двора. Местные жители рассказывают, что во время Второй мировой войны в церкви укрывалась группа четников, однако источники это предание не подтверждают."
+   ]
+  }
  }
 ]
