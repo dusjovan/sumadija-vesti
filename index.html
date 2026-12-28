@@ -79,6 +79,7 @@
 <span style="font-family: Inter, system-ui, sans-serif; font-size: 12px; font-weight: 700; color: {{reader.color}}; text-transform: uppercase; letter-spacing: 1.5px">{{reader.kicker}}</span>
 <span style="font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 64px; line-height: 0.95; color: {{reader.color}}">{{reader.big}}</span>
 <h2 id="reader-title" style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 44px; line-height: 1.1">{{reader.title}}</h2>
+<sc-if value="{{reader.canShare}}" hint-placeholder-val="{{ true }}">
 <div style="display: flex; flex-direction: column; gap: 10px; font-family: Inter, system-ui, sans-serif">
 <button type="button" onClick="{{SH.toggle}}" aria-expanded="{{SH.expanded}}" aria-controls="share-panel" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; background: transparent; color: #141414; border: 1px solid #141414; padding: 0 16px; min-height: 40px; font: 700 13px Inter, system-ui, sans-serif; text-transform: uppercase; letter-spacing: 1px; cursor: pointer"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"></path></svg>{{SH.label}}</button>
 <sc-if value="{{SH.open}}" hint-placeholder-val="{{ false }}">
@@ -102,6 +103,7 @@
 </div>
 </sc-if>
 </div>
+</sc-if>
 <sc-if value="{{reader.hasImg}}" hint-placeholder-val="{{ true }}">
 <figure style="margin: 8px 0 0; display: flex; flex-direction: column; gap: 6px">
 <img src="{{reader.img}}" alt="{{reader.cap}}" style="width: 100%; max-height: 520px; object-fit: cover; display: block">
@@ -1015,25 +1017,9 @@
 </sc-for>
 </div>
 <div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
-<h2 style="margin: 0; font-family: Inter, system-ui, sans-serif; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; border-bottom: 2px solid #141414; padding-bottom: 6px">{{L.newsTitle}}</h2>
-<p style="margin: 0; font-size: 16px; line-height: 1.5">{{L.newsText}}</p>
-<sc-if value="{{notSubscribed}}" hint-placeholder-val="{{ true }}">
-<div style="display: flex; flex-direction: column; gap: 8px">
-<label for="nl-email" style="font-family: Inter, system-ui, sans-serif; font-size: 13px; font-weight: 600">{{L.emailLabel}}</label>
-<div style="display: flex; flex-wrap: wrap; gap: 8px">
-<input id="nl-email" type="email" placeholder="ime@primer.rs" style="flex: 1 1 180px; min-height: 44px; border: 1px solid #141414; background: #FFFFFF; padding: 0 12px; font: 400 15px Inter, system-ui, sans-serif">
-<button type="button" onClick="{{subscribe}}" style="min-height: 44px; border: 0; background: {{accent}}; color: #FFFFFF; padding: 0 18px; font: 700 13px Inter, system-ui, sans-serif; text-transform: uppercase; letter-spacing: 1px; cursor: pointer">{{L.subscribe}}</button>
-</div>
-</div>
-</sc-if>
-<sc-if value="{{subscribed}}" hint-placeholder-val="{{ false }}">
-<p style="margin: 0; padding: 12px; border: 1px solid #141414; font-size: 15px">{{L.thanks}}</p>
-</sc-if>
-</div>
-<div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
 <h2 style="margin: 0; font-family: Inter, system-ui, sans-serif; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; border-bottom: 2px solid #141414; padding-bottom: 6px">{{L.sourcesTitle}}</h2>
 <p style="margin: 0; font-size: 16px; line-height: 1.5">{{L.sourcesText}}</p>
-<a href="Sources.dc.html" style="font-family: Inter, system-ui, sans-serif; font-weight: 700; font-size: 14px; padding: 8px 0">{{L.sourcesLink}}</a>
+<button type="button" onClick="{{openSources}}" style="align-self: flex-start; background: transparent; border: 0; padding: 8px 0; min-height: 44px; color: #141414; font-family: Inter, system-ui, sans-serif; font-weight: 700; font-size: 14px; text-decoration: underline; text-underline-offset: 3px; cursor: pointer">{{L.sourcesLink}}</button>
 </div>
 </section>
 

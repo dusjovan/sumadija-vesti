@@ -480,10 +480,50 @@ class Component extends DCLogic {
     return Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 86400000);
   }
 
+  // the "Izvori" page: which outlets we follow, shown in the article view
+  sourcesPage(accent) {
+    var L3 = this.L3.bind(this);
+    var groups = [
+      [['Kragujevac', 'Kragujevac', 'Крагуевац'], 'Glas Šumadije, iKragujevac, RTK (Radio televizija Kragujevac), Kragujevačke novine, Pressek, Žig info, Respublica'],
+      [['Ostatak Šumadije', 'Rest of Šumadija', 'Остальная Шумадия'], 'RTV Šumadija (Aranđelovac), GMinfo (Gornji Milanovac), Google News: Topola, Rača, Knić, Batočina, Lapovo, Gornji Milanovac'],
+      [['Srbija', 'Serbia', 'Сербия'], 'RTS, N1, Danas, Politika, Večernje novosti, Nova, Vreme, B92, Informer, Kurir'],
+      [['Ekonomija', 'Economy', 'Экономика'], 'Biznis.rs, Privredni pregled, Narodna banka Srbije, Republički zavod za statistiku'],
+      [['Politika i institucije', 'Politics and institutions', 'Политика и институты'], 'Narodna skupština, Grad Kragujevac, Istinomer'],
+      [['Međunarodni mediji na srpskom', 'International media in Serbian', 'Международные СМИ на сербском'], 'Radio Slobodna Evropa, DW na srpskom, BBC na srpskom'],
+      [['Srbi u svetu', 'Serbs abroad', 'Сербы в мире'], 'Vesti, Novosti (Dijaspora), Telegraf (Dijaspora), American Srbobran, Glas kanadskih Srba, SBS na srpskom, Uprava za saradnju s dijasporom'],
+      [['Srbi u regionu', 'Serbs in the region', 'Сербы в регионе'], 'RTRS, Kosovo Online'],
+      [['Istorija i kultura', 'History and culture', 'История и культура'], 'Narodni muzej Kragujevac, Narodni muzej Aranđelovac, Zadužbina kralja Petra I, Spomen-park „Kragujevački oktobar“, Istorijski arhiv Šumadije, Spomenici kulture u Srbiji (SANU), Turistička organizacija Kragujevca, Wikipedia']
+    ];
+    var self = this;
+    var body = [{ text: L3(
+      'Lepenica prati lokalne, nacionalne, ekonomske i dijasporske izvore, a za manje opštine bez sopstvenog portala i Google News pretrage. Svaku vest prepričavamo našim rečima, uz ime izvora i link ka originalnom članku.',
+      'Lepenica follows local, national, business and diaspora sources, plus Google News searches for the smaller municipalities that have no news site of their own. We retell every story in our own words, with the source named and a link to the original article.',
+      'Lepenica следит за местными, общенациональными, экономическими и диаспорными источниками, а для небольших общин без своего портала — за поиском Google News. Каждую новость мы пересказываем своими словами, с названием источника и ссылкой на оригинал.') }]
+      .concat(groups.map(function (g) { return { text: L3(g[0][0], g[0][1], g[0][2]) + ': ' + (self.state.lang === 'sr' ? self.tr(g[1]) : g[1]) + '.' }; }))
+      .concat([{ text: L3(
+        'Rubrika „Svet piše o Srbiji“ nastaje iz Google News pretraga na engleskom, nemačkom, ruskom, francuskom i italijanskom: prevodimo samo naslov i kratak sažetak, uz ime medija i link na original.',
+        'The “The world on Serbia” section comes from Google News searches in English, German, Russian, French and Italian: we translate only the headline and a short summary, with the outlet named and a link to the original.',
+        'Рубрика «Мир пишет о Сербии» составляется по поиску Google News на английском, немецком, русском, французском и итальянском: мы переводим только заголовок и краткое содержание, с названием издания и ссылкой на оригинал.') }]);
+    var links = [
+      ['Glas Šumadije', 'https://www.glassumadije.rs/'], ['RTK', 'https://rtk.co.rs/'], ['Kragujevačke novine', 'https://kragujevacke.rs/'],
+      ['iKragujevac', 'https://www.ikragujevac.com/'], ['GMinfo', 'https://gminfo.rs/'], ['RTS', 'https://www.rts.rs/'], ['N1', 'https://n1info.rs/'],
+      ['Danas', 'https://www.danas.rs/'], ['Narodna banka Srbije', 'https://nbs.rs/'], ['Republički zavod za statistiku', 'https://www.stat.gov.rs/'],
+      ['Radio Slobodna Evropa', 'https://www.slobodnaevropa.org/'], ['DW na srpskom', 'https://www.dw.com/sr/'], ['BBC na srpskom', 'https://www.bbc.com/serbian/lat'],
+      ['Google News', 'https://news.google.com/search?hl=sr&gl=RS&ceid=RS:sr&q=Kragujevac']
+    ];
+    var read = L3('sajt', 'website', 'сайт');
+    return { hasImg: false, canShare: false, kicker: L3('O sajtu', 'About', 'О сайте'), big: '', title: L3('Izvori vesti', 'News sources', 'Источники новостей'),
+      img: '', cap: '', credit: '', photoUrl: '#', body: body, color: accent,
+      note: L3('Lepenica je agregator: ceo tekst uvek čitate kod izdavača.', 'Lepenica is an aggregator: you always read the full text at the publisher.', 'Lepenica — агрегатор: полный текст всегда читайте у издателя.'),
+      srcHead: L3('Sajtovi izvora', 'Source websites', 'Сайты источников'),
+      sources: links.map(function (x) { return { name: x[0], url: x[1], read: read }; }), url: '#', label: '' };
+  }
+
   readerFix(r) {
     r.hasSources = !!(r.sources && r.sources.length);
     r.oneLink = !r.hasSources;
-    r.srcHead = this.L3('Originalni članci', 'Original articles', 'Оригинальные статьи');
+    r.srcHead = r.srcHead || this.L3('Originalni članci', 'Original articles', 'Оригинальные статьи');
+    r.canShare = r.canShare !== false;
     return r;
   }
 
@@ -799,7 +839,7 @@ class Component extends DCLogic {
   tr(s) {
     if (!this.state.cyr || typeof s !== 'string') return s;
     var self = this;
-    var parts = s.split(/(\b[IVX]+\b|CC BY[\w\-. ]*|Wikimedia Commons|Wikipedia|Deep Purple)/);
+    var parts = s.split(/(\b[IVX]+\b|CC BY[\w\-. ]*|Wikimedia Commons|Wikipedia|Deep Purple|Google News|GMinfo|iKragujevac)/);
     if (parts.length > 1) {
       var st = this.state;
       return parts.map(function (p, i) { return i % 2 ? p : self.tr1(p); }).join('');
@@ -1230,11 +1270,6 @@ class Component extends DCLogic {
       sourcesTitle: t('Izvori'),
       sourcesText: t('Pratimo 38 lokalnih, nacionalnih, ekonomskih i dijasporskih izvora, plus Google News pretrage za svaku opštinu Šumadije.'),
       sourcesLink: t('Pogledaj sve izvore i feedove') + ' →',
-      newsTitle: t('Jutarnji pregled'),
-      newsText: t('Najvažnije vesti iz Šumadije svakog jutra u 7:00, u vašem sandučetu.'),
-      emailLabel: t('Vaša e-mail adresa'),
-      subscribe: t('Prijavi se'),
-      thanks: t('Hvala! Prvi pregled stiže sutra ujutru.'),
       footer: t('Lepenica je agregator: prikazujemo naslov, kratak sažetak i link ka izvoru. Ceo tekst uvek čitate kod izdavača.'),
       footerRight: 'Lepenica · 2026'
     };
@@ -1274,6 +1309,7 @@ class Component extends DCLogic {
       villages: self.villageItems(today, dayNum, iso).all,
       reader: self.readerFix((function () {
         if (!st.reader) return { body: [] };
+        if (st.reader === 'izvori') return self.sourcesPage(accent);
         if (/^n:/.test(st.reader)) {
           var sid = st.reader.slice(2), sx = ALL.filter(function (x) { return x.id === sid; })[0];
           if (sx) {
@@ -1338,9 +1374,7 @@ class Component extends DCLogic {
       latFg: st.cyr ? '#1A1A1A' : '#FFFFFF',
       cyrBg: st.cyr ? '#1A1A1A' : 'transparent',
       cyrFg: st.cyr ? '#FFFFFF' : '#1A1A1A',
-      subscribe: function () { self.setState({ sub: true }); },
-      notSubscribed: !st.sub,
-      subscribed: st.sub
+      openSources: function () { self.setState({ reader: 'izvori' }); window.scrollTo(0, 0); }
     };
   }
 }

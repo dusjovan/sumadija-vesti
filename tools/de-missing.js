@@ -40,7 +40,8 @@ function loadSite() {
     document: { addEventListener: noop },
     localStorage: { setItem: noop, getItem: function () { return null; } },
     location: { hash: '', pathname: '/', search: '' },
-    history: {}
+    history: {},
+    navigator: {}
   };
   vm.createContext(ctx);
   const code = fs.readFileSync(path.join(ROOT, 'app.js'), 'utf8');
