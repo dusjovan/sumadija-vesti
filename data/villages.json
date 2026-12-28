@@ -1207,5 +1207,47 @@
     "Пещеру взяли под охрану как археологический памятник ещё в 1953 году, а в 1979 году более широкий памятник Градац был признан культурным достоянием большого значения и внесён в список культурного наследия Сербии. С холма Ерины открывается красивый вид на село и долину Лепеницы."
    ]
   }
+ },
+ {
+  "date": "2026-12-28",
+  "name": "Brajići",
+  "muni": "Gornji Milanovac",
+  "img": "images/b9f000920093d7c8cfe036e87413d203.jpg",
+  "author": "BrankaVV",
+  "license": "CC BY-SA 4.0",
+  "file": "https://commons.wikimedia.org/wiki/File:Braji%C4%87i_kod_Gornjeg_Milanovca_(1).jpg",
+  "label": "Wikipedia: Brajići",
+  "url": "https://en.wikipedia.org/wiki/Braji%C4%87i_(Gornji_Milanovac)",
+  "pop": "67 (2002)",
+  "sr": {
+   "title": "Brajići — selo istorijskog sastanka iz 1941.",
+   "cap": "Stara kafana u Brajićima, u kojoj je u oktobru 1941. održan sastanak Tita i Draže Mihailovića",
+   "teaser": "Sićušno brdsko selo zapadno od Gornjeg Milanovca, sa svega 67 stanovnika, ušlo je u istoriju 27. oktobra 1941. godine. U staroj seoskoj kafani tada su se sastali Josip Broz Tito i Draža Mihailović.",
+   "body": [
+    "Brajići su selo u opštini Gornji Milanovac, u Moravičkom okrugu, smešteno u brdovitom kraju zapadno od grada. Prema popisu iz 2002. godine u selu je živelo svega 67 stanovnika, pa Brajići spadaju među najmanja naselja ove opštine.",
+    "Istorija sela vezana je za obe velike prekretnice srpske prošlosti. U vreme Prvog srpskog ustanka (1804–1813) Brajići su pripadali knežini Brusnica, poznatoj i kao Takovo, a iz sela je poticao ustanik Radovan Bojić. Mnogo kasnije, 27. oktobra 1941. godine, na početku Drugog svetskog rata u Jugoslaviji, u Brajićima je održan sastanak Josipa Broza Tita i Draže Mihailovića.",
+    "Svedok tog susreta i danas stoji u selu: stara kafana, bela kuća pod krovom od ćeramide, sa tremom na drvenim stubovima i podrumom od kamena. Na zidu pod tremom nalazi se spomen-ploča, a sama zgrada, okružena zelenilom uz seoski put, privlači one koje zanima prošlost ovog kraja."
+   ]
+  },
+  "en": {
+   "title": "Brajići — the village of the 1941 meeting",
+   "cap": "The old kafana in Brajići, where Tito and Draža Mihailović met in October 1941",
+   "teaser": "A tiny hill village west of Gornji Milanovac, home to just 67 people, entered the history books on 27 October 1941. That day, Josip Broz Tito and Draža Mihailović met in its old village kafana.",
+   "body": [
+    "Brajići is a village in the municipality of Gornji Milanovac, in the Moravica District, lying in the hilly country west of the town. According to the 2002 census, it had just 67 inhabitants, making it one of the smallest settlements in the municipality.",
+    "The village's history touches two great turning points of the Serbian past. During the First Serbian Uprising (1804–1813), Brajići belonged to the knežina of Brusnica, also known as Takovo, and the insurgent Radovan Bojić came from here. Much later, on 27 October 1941, early in the Second World War in Yugoslavia, Brajići hosted a meeting between Josip Broz Tito and Draža Mihailović.",
+    "A witness to that encounter still stands in the village: the old kafana, a white house with a tiled roof, a porch on wooden posts and a stone cellar. A memorial plaque hangs on the wall under the porch, and the building, set among greenery by the village road, draws visitors interested in the region's past."
+   ]
+  },
+  "ru": {
+   "title": "Браичи — село исторической встречи 1941 года",
+   "cap": "Старая кафана в Браичах, где в октябре 1941 года встретились Тито и Дража Михайлович",
+   "teaser": "Крошечное горное село к западу от Горни-Милановаца, где живут всего 67 человек, вошло в историю 27 октября 1941 года. В тот день в его старой сельской кафане встретились Иосип Броз Тито и Дража Михайлович.",
+   "body": [
+    "Браичи — село в общине Горни-Милановац, в Моравичском округе, расположенное в холмистой местности к западу от города. По переписи 2002 года здесь жили всего 67 человек, так что это одно из самых маленьких сёл общины.",
+    "История села связана с двумя великими поворотами сербского прошлого. Во время Первого сербского восстания (1804–1813) Браичи входили в кнежину Брусница, известную также как Таково, а отсюда был родом повстанец Радован Боич. Гораздо позже, 27 октября 1941 года, в начале Второй мировой войны в Югославии, в Браичах состоялась встреча Иосипа Броза Тито и Дражи Михайловича.",
+    "Свидетель той встречи и сегодня стоит в селе: старая кафана — белый дом под черепичной крышей, с крыльцом на деревянных столбах и каменным подвалом. На стене под навесом висит памятная доска, а само здание, окружённое зеленью у сельской дороги, привлекает тех, кого интересует прошлое края."
+   ]
+  }
  }
 ]
