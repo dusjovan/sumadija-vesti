@@ -484,8 +484,8 @@ class Component extends DCLogic {
   sourcesPage(accent) {
     var L3 = this.L3.bind(this);
     var groups = [
-      [['Kragujevac', 'Kragujevac', 'Крагуевац'], 'Glas Šumadije, iKragujevac, RTK (Radio televizija Kragujevac), Kragujevačke novine, Pressek, Žig info, Respublica'],
-      [['Ostatak Šumadije', 'Rest of Šumadija', 'Остальная Шумадия'], 'RTV Šumadija (Aranđelovac), GMinfo (Gornji Milanovac), Google News: Topola, Rača, Knić, Batočina, Lapovo, Gornji Milanovac'],
+      [['Kragujevac', 'Kragujevac', 'Крагуевац'], 'Glas Šumadije, RTK (Radio televizija Kragujevac), Kragujevačke novine, Ritam grada, SNM, Danas (dopisništvo iz Kragujevca), iKragujevac, Kragujevčani, InfoKG, Puls Šumadije, Pressek, Žig info, Respublica'],
+      [['Ostatak Šumadije', 'Rest of Šumadija', 'Остальная Шумадия'], 'RTV Sunce (Aranđelovac, Topola), RTV Šumadija (Aranđelovac), GMinfo (Gornji Milanovac), Hit plus televizija (Batočina), opštine Lapovo i Topola, Google News: Topola, Rača, Knić, Batočina, Lapovo, Gornji Milanovac'],
       [['Srbija', 'Serbia', 'Сербия'], 'RTS, N1, Danas, Politika, Večernje novosti, Nova, Vreme, B92, Informer, Kurir'],
       [['Ekonomija', 'Economy', 'Экономика'], 'Biznis.rs, Privredni pregled, Narodna banka Srbije, Republički zavod za statistiku'],
       [['Politika i institucije', 'Politics and institutions', 'Политика и институты'], 'Narodna skupština, Grad Kragujevac, Istinomer'],
@@ -503,10 +503,16 @@ class Component extends DCLogic {
       .concat([{ text: L3(
         'Rubrika „Svet piše o Srbiji“ nastaje iz Google News pretraga na engleskom, nemačkom, ruskom, francuskom i italijanskom: prevodimo samo naslov i kratak sažetak, uz ime medija i link na original.',
         'The “The world on Serbia” section comes from Google News searches in English, German, Russian, French and Italian: we translate only the headline and a short summary, with the outlet named and a link to the original.',
-        'Рубрика «Мир пишет о Сербии» составляется по поиску Google News на английском, немецком, русском, французском и итальянском: мы переводим только заголовок и краткое содержание, с названием издания и ссылкой на оригинал.') }]);
+        'Рубрика «Мир пишет о Сербии» составляется по поиску Google News на английском, немецком, русском, французском и итальянском: мы переводим только заголовок и краткое содержание, с названием издания и ссылкой на оригинал.') },
+        { text: L3(
+        'Portale bez impresuma ili sa nejasnim vlasništvom koristimo samo kao drugi izvor: vest objavljujemo tek kada je potvrdi još neki medij ili institucija.',
+        'Portals without an imprint or with unclear ownership are used only as a second source: we publish a story only once another outlet or an institution confirms it.',
+        'Порталы без выходных данных или с неясной принадлежностью мы используем только как второй источник: новость публикуется, лишь когда её подтверждает другое СМИ или учреждение.') }]);
     var links = [
       ['Glas Šumadije', 'https://www.glassumadije.rs/'], ['RTK', 'https://rtk.co.rs/'], ['Kragujevačke novine', 'https://kragujevacke.rs/'],
-      ['iKragujevac', 'https://www.ikragujevac.com/'], ['GMinfo', 'https://gminfo.rs/'], ['RTS', 'https://www.rts.rs/'], ['N1', 'https://n1info.rs/'],
+      ['Ritam grada', 'https://ritamgrada.rs/kragujevac/'], ['SNM', 'https://snm.rs/'], ['Danas (Kragujevac)', 'https://www.danas.rs/mesto/kragujevac/'],
+      ['RTV Sunce', 'https://rtvsunce.rs/'], ['GMinfo', 'https://gminfo.rs/'],
+      ['Grad Kragujevac', 'https://www.kragujevac.ls.gov.rs/'], ['Opština Lapovo', 'https://lapovo.ls.gov.rs/'], ['Opština Topola', 'https://topola.rs/'], ['RTS', 'https://www.rts.rs/'], ['N1', 'https://n1info.rs/'],
       ['Danas', 'https://www.danas.rs/'], ['Narodna banka Srbije', 'https://nbs.rs/'], ['Republički zavod za statistiku', 'https://www.stat.gov.rs/'],
       ['Radio Slobodna Evropa', 'https://www.slobodnaevropa.org/'], ['DW na srpskom', 'https://www.dw.com/sr/'], ['BBC na srpskom', 'https://www.bbc.com/serbian/lat'],
       ['Google News', 'https://news.google.com/search?hl=sr&gl=RS&ceid=RS:sr&q=Kragujevac']
@@ -1268,7 +1274,7 @@ class Component extends DCLogic {
       latest: t('Najnovije'),
       events: self.L3('Uskoro u Šumadiji', 'Coming up in Šumadija', 'Скоро в Шумадии'),
       sourcesTitle: t('Izvori'),
-      sourcesText: t('Pratimo 38 lokalnih, nacionalnih, ekonomskih i dijasporskih izvora, plus Google News pretrage za svaku opštinu Šumadije.'),
+      sourcesText: t('Pratimo 50 lokalnih, nacionalnih, ekonomskih i dijasporskih izvora, plus Google News pretrage za svaku opštinu Šumadije.'),
       sourcesLink: t('Pogledaj sve izvore i feedove') + ' →',
       footer: t('Lepenica je agregator: prikazujemo naslov, kratak sažetak i link ka izvoru. Ceo tekst uvek čitate kod izdavača.'),
       footerRight: 'Lepenica · 2026'
