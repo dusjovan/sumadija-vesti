@@ -1249,5 +1249,50 @@
     "Свидетель той встречи и сегодня стоит в селе: старая кафана — белый дом под черепичной крышей, с крыльцом на деревянных столбах и каменным подвалом. На стене под навесом висит памятная доска, а само здание, окружённое зеленью у сельской дороги, привлекает тех, кого интересует прошлое края."
    ]
   }
+ },
+ {
+  "date": "2026-12-29",
+  "name": "Žirovnica",
+  "muni": "Batočina",
+  "img": "images/61df81a1b627037af19c160bd52b446a.jpg",
+  "author": "Marko Stanojević",
+  "license": "CC BY-SA 4.0",
+  "file": "https://commons.wikimedia.org/wiki/File:Pogled_na_%C5%BDirovnicu.jpg",
+  "label": "Wikipedia: Žirovnica",
+  "url": "https://en.wikipedia.org/wiki/%C5%BDirovnica,_Bato%C4%8Dina",
+  "pop": "742 (2011)",
+  "sr": {
+   "title": "Žirovnica — selo Svete Ane među poljima",
+   "cap": "Pogled na Žirovnicu, kuće i polja u dolini",
+   "teaser": "Žirovnica je selo u opštini Batočina, smešteno na oko 211 metara nadmorske visine u brežuljkastom kraju Šumadije. Krasi ga crkva posvećena Svetoj Ani, a oko kuća se pružaju njive pod kupusom i kukuruzom.",
+   "body": [
+    "Žirovnica je selo u opštini Batočina, u Šumadijskom okrugu centralne Srbije, severoistočno od Kragujevca. Leži na oko 211 metara nadmorske visine, a prema popisu iz 2011. godine imala je 742 stanovnika.",
+    "Popisne knjige pokazuju kako se selo menjalo tokom druge polovine 20. veka. Godine 1948. i 1953. Žirovnica je imala po 1.216 žitelja, a zatim je broj stanovnika postepeno opadao, uz kratak rast između 1971. i 1981. godine. Popis iz 2002. zabeležio je 830 meštana, a sledeća decenija donela je novi pad.",
+    "Najpoznatije zdanje u selu je crkva posvećena Svetoj Ani. Seoska deca pohađaju osnovnu školu „Sveti Sava“, a pejzaž čine kuće rasute po padini i njive na kojima se gaje kupus i kukuruz.",
+    "Sa okolnih uzvišenja pruža se pogled na celo selo, polja u dolini i šumovita brda na obzorju. Žirovnica je tako pravo šumadijsko selo, mirno i okrenuto zemlji."
+   ]
+  },
+  "en": {
+   "title": "Žirovnica — St Anne's village among the fields",
+   "cap": "View of Žirovnica, its houses and the fields in the valley",
+   "teaser": "Žirovnica is a village in Batočina municipality, lying at about 211 metres above sea level in the rolling hills of Šumadija. It is graced by a church dedicated to St Anne, and its houses are surrounded by fields of cabbage and maize.",
+   "body": [
+    "Žirovnica is a village in the municipality of Batočina, in the Šumadija District of central Serbia, north-east of Kragujevac. It lies at about 211 metres above sea level, and the 2011 census recorded 742 inhabitants.",
+    "Census records show how the village changed during the second half of the 20th century. In 1948 and 1953 Žirovnica had 1,216 residents each time; after that the population slowly declined, apart from a brief rise between 1971 and 1981. The 2002 census counted 830 people, and the following decade brought another fall.",
+    "The best-known building in the village is the church dedicated to St Anne. Local children attend the „Sveti Sava“ (St Sava) primary school, while the landscape is made up of houses scattered along the slope and fields where cabbage and maize are grown.",
+    "From the surrounding heights there is a view over the whole village, the fields in the valley and the wooded hills on the horizon. Žirovnica is a true Šumadija village, quiet and devoted to the land."
+   ]
+  },
+  "ru": {
+   "title": "Жировница — село святой Анны среди полей",
+   "cap": "Вид на Жировницу, её дома и поля в долине",
+   "teaser": "Жировница — село в общине Баточина на высоте около 211 метров над уровнем моря, среди холмов Шумадии. Его украшает церковь святой Анны, а вокруг домов раскинулись поля с капустой и кукурузой.",
+   "body": [
+    "Жировница — село в общине Баточина Шумадийского округа в центральной Сербии, к северо-востоку от Крагуеваца. Оно расположено на высоте около 211 метров над уровнем моря, а по переписи 2011 года здесь жили 742 человека.",
+    "Данные переписей показывают, как менялось село во второй половине XX века. В 1948 и 1953 годах в Жировнице жили по 1216 человек, затем население постепенно сокращалось, если не считать короткого роста между 1971 и 1981 годами. Перепись 2002 года насчитала 830 жителей, а следующее десятилетие принесло новое снижение.",
+    "Самое известное здание села — церковь, посвящённая святой Анне. Местные дети учатся в начальной школе «Святой Савва», а пейзаж складывается из домов, разбросанных по склону, и полей, где выращивают капусту и кукурузу.",
+    "С окрестных возвышенностей открывается вид на всё село, поля в долине и лесистые холмы на горизонте. Жировница — настоящее шумадийское село, тихое и преданное земле."
+   ]
+  }
  }
 ]
