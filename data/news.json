@@ -1,11 +1,543 @@
 {
  "updated": {
-  "iso": "2026-12-29T06:50",
-  "sr": "utorak, 29. decembar 2026, 06:50",
-  "en": "Tuesday, 29 December 2026, 06:50",
-  "ru": "вторник, 29 декабря 2026 г., 06:50"
+  "iso": "2026-12-30T06:40",
+  "sr": "sreda, 30. decembar 2026, 06:40",
+  "en": "Wednesday, 30 December 2026, 06:40",
+  "ru": "среда, 30 декабря 2026 г., 06:40"
  },
  "stories": [
+  {
+   "id": "pol-kg-studenti-bia-ukidanje",
+   "sec": "pol",
+   "place": "Kragujevac",
+   "tag": [
+    "Studentski pokret",
+    "Student movement",
+    "Студенческое движение"
+   ],
+   "d": "2026-12-29",
+   "src": [
+    [
+     "Glas Šumadije",
+     "https://www.glassumadije.rs/predlog-kragujevackih-studenata-glogov-kolac-sada-i-zvanicno-stav-studentskog-pokreta/"
+    ]
+   ],
+   "title": "Predlog kragujevačkih studenata postao stav Studentskog pokreta: ukinuti BIA i otvoriti dosijee",
+   "summary": "Plenumi kragujevačkih fakulteta predložili su da se BIA ukine umesto da se reformiše, a Studentski pokret je to usvojio kao zvaničan stav. Traže smenu rukovodstva na prvoj sednici nove vlade, novu službu u roku od godinu dana i prenos dosijea u Državni arhiv.",
+   "body": [
+    "Plenumi više fakulteta Univerziteta u Kragujevcu potpisali su predlog da Studentski pokret javno podrži ukidanje Bezbednosno-informativne agencije (BIA) i otvaranje njenih dosijea, umesto reforme te službe. Kako piše Glas Šumadije, Studentski pokret je 29. decembra uveče na sajtu „Studenti pobeđuju“ objavio saopštenje kojim je predlog postao njegov zvaničan stav.",
+    "U saopštenju se navodi da tužilaštvo za organizovani kriminal razmatra krivičnu prijavu po kojoj su pripadnici BIA dobijali naloge da prikupljaju „sigurne glasove“ za SNS, kao i da postoje sumnje da su načelnici centara BIA u Kragujevcu, Paraćinu i Smederevu skupljali potpise za tu stranku. Studenti tvrde i da zahtevi skupštinskog odbora za kontrolu službe nisu dobijali odgovor, te da se njena suštinska struktura nije promenila ni posle 5. oktobra. Reč je o navodima iz saopštenja koje nadležni nisu potvrdili.",
+    "Predlaže se da nova vlada na prvoj sednici smeni direktora BIA, njegove zamenike i načelnike regionalnih centara, da novo rukovodstvo radi najviše 12 meseci i da potom zakonom bude ukinuta BIA i osnovana nova služba. Jedinice koje su, prema saopštenju, sprovodile represiju bile bi rasformirane, a ljudi i sredstva prebačeni u MUP, Ministarstvo odbrane i druge organe.",
+    "Dosijei BIA i službi koje su joj prethodile (RDB, SDB, UDB, OZNA) prešli bi u Državni arhiv i postepeno bili otvarani javnosti, uz zaštitu osetljivih podataka i nadzor istoričara, pravnika i drugih stručnjaka. Glas Šumadije ne prenosi reakciju Vlade ni BIA, a saopštenje predlog povezuje sa programom Studentske liste."
+   ],
+   "en": [
+    "Kragujevac students’ proposal becomes Student Movement policy: abolish the BIA and open its files",
+    "Plenums of Kragujevac faculties proposed that the BIA security agency be abolished rather than reformed, and the Student Movement adopted this as its official position. They want the leadership replaced at the new government’s first session, a new service within a year and the files moved to the State Archives.",
+    [
+     "Plenums of several faculties of the University of Kragujevac signed a proposal asking the Student Movement to publicly back abolishing the Security Intelligence Agency (BIA) and opening its files, rather than reforming it. As Glas Šumadije reports, on the evening of 29 December the Student Movement published a statement on its “Studenti pobeđuju” website making the proposal its official position.",
+     "The statement says the organised crime prosecutor is examining a criminal complaint alleging that BIA members were ordered to gather “safe votes” for the SNS, and that there are suspicions the heads of BIA centres in Kragujevac, Paraćin and Smederevo collected signatures for that party. The students also claim that requests from the parliamentary oversight committee went unanswered and that the agency’s core structure did not change even after 5 October. These are allegations from the statement and have not been confirmed by the authorities.",
+     "The proposal is for the new government to replace the BIA director, his deputies and the heads of regional centres at its first session, for the new leadership to serve no more than 12 months, and for a law then to abolish the BIA and create a new service. Units that, according to the statement, carried out repression would be disbanded and their staff and resources transferred to the Interior and Defence ministries and other bodies.",
+     "The files of the BIA and its predecessor services (RDB, SDB, UDB, OZNA) would go to the State Archives and gradually be opened to the public, with protection for sensitive data and oversight by historians, lawyers and other experts. Glas Šumadije reports no response from the government or the BIA, and the statement links the proposal to the Student List’s programme."
+    ]
+   ],
+   "ru": [
+    "Предложение студентов Крагуеваца стало позицией Студенческого движения: упразднить BIA и открыть досье",
+    "Пленумы факультетов Крагуеваца предложили упразднить спецслужбу BIA, а не реформировать её, и Студенческое движение приняло это как официальную позицию. Они требуют сменить руководство на первом заседании нового правительства, создать новую службу в течение года и передать досье в Государственный архив.",
+    [
+     "Пленумы нескольких факультетов Крагуевацкого университета подписали предложение, чтобы Студенческое движение публично поддержало упразднение Агентства безопасности и информации (BIA) и открытие его досье вместо реформы службы. Как пишет «Глас Шумадии», вечером 29 декабря Студенческое движение опубликовало на сайте «Studenti pobeđuju» заявление, сделавшее это предложение его официальной позицией.",
+     "В заявлении говорится, что прокуратура по делам организованной преступности рассматривает заявление о преступлении, согласно которому сотрудники BIA получали указания собирать «надёжные голоса» для СПП, а также что есть подозрения, будто начальники центров BIA в Крагуеваце, Парачине и Смедереве собирали подписи для этой партии. Студенты утверждают также, что запросы парламентского комитета по надзору оставались без ответа и что суть структуры службы не изменилась и после 5 октября. Это утверждения из заявления, не подтверждённые властями.",
+     "Предлагается, чтобы новое правительство на первом заседании сменило директора BIA, его заместителей и начальников региональных центров, чтобы новое руководство работало не более 12 месяцев, а затем законом BIA была упразднена и создана новая служба. Подразделения, которые, по заявлению, занимались репрессиями, были бы расформированы, а люди и ресурсы переданы МВД, Министерству обороны и другим органам.",
+     "Досье BIA и предшествовавших ей служб (RDB, SDB, UDB, OZNA) перешли бы в Государственный архив и постепенно открывались бы для общественности при защите чувствительных данных и под надзором историков, юристов и других экспертов. «Глас Шумадии» не приводит реакции правительства или BIA, а заявление связывает предложение с программой Студенческого списка."
+    ]
+   ]
+  },
+  {
+   "id": "kg-jkp-sumadija-praznici-parking",
+   "sec": "kg",
+   "place": "Kragujevac",
+   "tag": [
+    "Praznici",
+    "Holidays",
+    "Праздники"
+   ],
+   "d": "2026-12-30",
+   "src": [
+    [
+     "Telegraf",
+     "https://naslovi.net/2026-12-30/telegraf/radno-vreme-javnih-sluzbi-u-kragujevcu-za-praznike-izmene-od-31-decembra-do-7-januara/42807220"
+    ],
+    [
+     "iKragujevac",
+     "https://naslovi.net/2026-12-29/ikragujevac/radno-vreme-jkp-sumadija-za-praznike-izmene-od-31-decembra-2026-do-7-januara-2027/42806429"
+    ]
+   ],
+   "title": "Parking besplatan 1, 6. i 7. januara, garaža u Ulici kneza Miloša radi non-stop",
+   "summary": "JKP „Šumadija“ objavilo je izmenjeno radno vreme za praznike od 31. decembra do 7. januara. Prodajna mesta parking karata u TPC „Radnički“ i na pijaci Aerodrom neće raditi na praznične dane.",
+   "body": [
+    "JKP „Šumadija“ objavilo je izmenjeno radno vreme svojih sektora i javnog prevoza za novogodišnje i božićne praznike, od 31. decembra do 7. januara, prenosi Telegraf. Parkiranje na otvorenim i zatvorenim parkiralištima biće besplatno 1, 6. i 7. januara, a javna garaža u Ulici kneza Miloša radiće 24 časa bez prekida.",
+    "Prodajna mesta parking karata u TPC „Radnički“ i na pijaci Aerodrom neće raditi 1, 6. i 7. januara 2027. Služba za uklanjanje nepropisno parkiranih vozila radiće prema potrebama saobraćajne policije i komunalne inspekcije, a sektor čistoće prema ustaljenom planu."
+   ],
+   "en": [
+    "Free parking on 1, 6 and 7 January, Kneza Miloša garage open round the clock",
+    "JKP Šumadija has announced changed opening hours for the holidays from 31 December to 7 January. Parking ticket points at the Radnički shopping centre and Aerodrom market will be closed on the holidays.",
+    [
+     "JKP Šumadija has announced changed hours for its departments and public transport over the New Year and Christmas holidays, from 31 December to 7 January, Telegraf reports. Parking in open and closed car parks will be free on 1, 6 and 7 January, and the public garage in Kneza Miloša Street will be open 24 hours without a break.",
+     "Parking ticket points at the Radnički shopping centre and the Aerodrom market will be closed on 1, 6 and 7 January 2027. The towing service will operate as required by the traffic police and municipal inspectors, and the cleaning department will follow its usual plan."
+    ]
+   ],
+   "ru": [
+    "Бесплатная парковка 1, 6 и 7 января, гараж на улице Князя Милоша работает круглосуточно",
+    "ЖКП «Шумадия» объявило изменённый график работы на праздники с 31 декабря по 7 января. Пункты продажи парковочных билетов в ТПЦ «Раднички» и на рынке Аэродром в праздничные дни работать не будут.",
+    [
+     "ЖКП «Шумадия» объявило изменённый график работы своих служб и общественного транспорта на новогодние и рождественские праздники, с 31 декабря по 7 января, сообщает Telegraf. Парковка на открытых и закрытых стоянках будет бесплатной 1, 6 и 7 января, а общественный гараж на улице Князя Милоша будет работать круглосуточно без перерыва.",
+     "Пункты продажи парковочных билетов в ТПЦ «Раднички» и на рынке Аэродром не будут работать 1, 6 и 7 января 2027 года. Служба эвакуации неправильно припаркованных машин будет работать по запросам дорожной полиции и коммунальной инспекции, а служба уборки — по обычному плану."
+    ]
+   ]
+  },
+  {
+   "id": "kg-vjt-komisija-pregled-tuzilastva",
+   "sec": "kg",
+   "place": "Kragujevac",
+   "tag": [
+    "Pravosuđe",
+    "Judiciary",
+    "Правосудие"
+   ],
+   "d": "2026-12-30",
+   "src": [
+    [
+     "Glas Šumadije",
+     "https://www.glassumadije.rs/komisija-vrhovnog-javnog-tuzilastva-proveravace-rad-tuzilastava-u-novom-sadu-nisu-i-kragujevcu/"
+    ]
+   ],
+   "title": "Komisija Vrhovnog javnog tužilaštva u februaru pregleda predmete Višeg tužilaštva u Kragujevcu",
+   "summary": "Komisija će pregledati spise u višim javnim tužilaštvima u Nišu, Novom Sadu i Kragujevcu radi nadzora nad primenom opštih obaveznih uputstava. Niš je na redu od 15. do 31. januara, Kragujevac i Novi Sad u februaru.",
+   "body": [
+    "Komisija Vrhovnog javnog tužilaštva pregledaće spise predmeta u višim javnim tužilaštvima u Nišu, Novom Sadu i Kragujevcu, piše Glas Šumadije. Cilj je, kako se navodi, praćenje i usmeravanje rada tih tužilaštava i nadzor nad primenom opštih obaveznih uputstava.",
+    "Komisija je na sednici odlučila da pregled u Nišu obavi od 15. do 31. januara, dok su Novi Sad i Kragujevac planirani za februar. Posle toga nastaviće pregled spisa u višim, osnovnim i posebnim tužilaštvima."
+   ],
+   "en": [
+    "Supreme Public Prosecutor’s commission to review Kragujevac Higher Prosecutor’s cases in February",
+    "The commission will review case files at the higher public prosecutor’s offices in Niš, Novi Sad and Kragujevac to oversee compliance with general binding instructions. Niš is scheduled for 15–31 January, Kragujevac and Novi Sad for February.",
+    [
+     "A commission of the Supreme Public Prosecutor’s Office will review case files at the higher public prosecutor’s offices in Niš, Novi Sad and Kragujevac, Glas Šumadije reports. The stated aim is to monitor and guide the work of these offices and oversee the application of general binding instructions.",
+     "At its session the commission decided to review Niš from 15 to 31 January, while Novi Sad and Kragujevac are planned for February. After that it will continue reviewing files at higher, basic and special prosecutor’s offices."
+    ]
+   ],
+   "ru": [
+    "Комиссия Верховной прокуратуры в феврале проверит дела Высшей прокуратуры Крагуеваца",
+    "Комиссия изучит материалы дел в высших прокуратурах Ниша, Нови-Сада и Крагуеваца для надзора за выполнением общих обязательных инструкций. Ниш — с 15 по 31 января, Крагуевац и Нови-Сад — в феврале.",
+    [
+     "Комиссия Верховной публичной прокуратуры изучит материалы дел в высших прокуратурах Ниша, Нови-Сада и Крагуеваца, пишет «Глас Шумадии». Цель, как указывается, — мониторинг и направление работы этих прокуратур и надзор за применением общих обязательных инструкций.",
+     "Комиссия на заседании решила провести проверку в Нише с 15 по 31 января, а Нови-Сад и Крагуевац запланированы на февраль. После этого она продолжит изучение дел в высших, основных и специальных прокуратурах."
+    ]
+   ]
+  },
+  {
+   "id": "kg-univerzitet-master-diplome-odlika",
+   "sec": "kg",
+   "place": "Kragujevac",
+   "tag": [
+    "Univerzitet",
+    "University",
+    "Университет"
+   ],
+   "d": "2026-12-30",
+   "src": [
+    [
+     "Glas Šumadije",
+     "https://www.glassumadije.rs/urucene-diplome-studentima-master-akademskih-studija-pri-univerzitetu-u-kragujevcu-u-ime-diplomiranih-govorila-anastasija-delic/"
+    ]
+   ],
+   "title": "U Rektoratu uručene diplome za 25 master studenata koji su studije završili sa odlikom",
+   "summary": "Diplome su dobili studenti koji su master akademske studije završili od septembra 2025. do oktobra 2026, među njima iz informacionih tehnologija, veštačke inteligencije i psihologije. U ime diplomiranih govorila je Anastasija Delić.",
+   "body": [
+    "U Rektoratu Univerziteta u Kragujevcu uručene su diplome studentima koji su master akademske studije završili sa odlikom u periodu od septembra 2025. do oktobra 2026, piše Glas Šumadije. Diplome je dobilo 25 studenata, a u ime diplomiranih govorila je Anastasija Delić.",
+    "Među studijskim programima su informacione tehnologije, razvoj računarskih igara, veštačka inteligencija, veb dizajn i psihologija."
+   ],
+   "en": [
+    "Diplomas presented at the Rectorate to 25 master’s students who graduated with distinction",
+    "The diplomas went to students who completed master’s studies between September 2025 and October 2026, including in information technology, artificial intelligence and psychology. Anastasija Delić spoke on behalf of the graduates.",
+    [
+     "Diplomas were presented at the Rectorate of the University of Kragujevac to students who completed master’s academic studies with distinction between September 2025 and October 2026, Glas Šumadije reports. Twenty-five students received diplomas, and Anastasija Delić spoke on behalf of the graduates.",
+     "The programmes include information technology, computer game development, artificial intelligence, web design and psychology."
+    ]
+   ],
+   "ru": [
+    "В ректорате вручены дипломы 25 магистрантам, окончившим учёбу с отличием",
+    "Дипломы получили студенты, окончившие магистратуру с сентября 2025 по октябрь 2026 года, в том числе по информационным технологиям, искусственному интеллекту и психологии. От имени выпускников выступила Анастасия Делич.",
+    [
+     "В ректорате Крагуевацкого университета вручены дипломы студентам, окончившим магистратуру с отличием в период с сентября 2025 по октябрь 2026 года, пишет «Глас Шумадии». Дипломы получили 25 студентов, от имени выпускников выступила Анастасия Делич.",
+     "Среди учебных программ — информационные технологии, разработка компьютерных игр, искусственный интеллект, веб-дизайн и психология."
+    ]
+   ]
+  },
+  {
+   "id": "kg-martelo-koncert-baric",
+   "sec": "kg",
+   "place": "Kragujevac",
+   "tag": [
+    "Koncert",
+    "Concert",
+    "Концерт"
+   ],
+   "d": "2026-12-29",
+   "src": [
+    [
+     "Glas Šumadije",
+     "https://www.glassumadije.rs/davide-martelo-u-sredu-u-kragujevcu/"
+    ]
+   ],
+   "title": "Pijanista Davide Martelo danas od 17 časova svira na Trgu Radomira Putnika za Barič",
+   "summary": "Pijanista koji je iz Srbije udaljen posle nastupa na studentskom protestu u Nišu 2025. vratio se, kako su objavili horovi, da pomogne. Koncert je u sredu, 30. decembra, od 17 časova u centru Kragujevca.",
+   "body": [
+    "Pijanista Davide Martelo održaće u sredu, 30. decembra, od 17 časova koncert na Trgu Radomira Putnika u Kragujevcu, javlja Glas Šumadije. Ovog puta svira za Barič.",
+    "Martelo je iz Srbije udaljen posle nastupa na studentskom protestu u Nišu 2025. godine. Horovi su na društvenim mrežama objavili da se, iako je proteran, vratio da pomogne.",
+    "Glas Šumadije ne navodi pojedinosti o programu niti o tome kako će se prikupljati pomoć."
+   ],
+   "en": [
+    "Pianist Davide Martello plays for Barič on Radomir Putnik Square today from 5 p.m.",
+    "The pianist, who was removed from Serbia after playing at a student protest in Niš in 2025, has come back to help, choirs announced. The concert is on Wednesday, 30 December, from 5 p.m. in central Kragujevac.",
+    [
+     "Pianist Davide Martello will give a concert on Radomir Putnik Square in Kragujevac on Wednesday, 30 December, from 5 p.m., Glas Šumadije reports. This time he is playing for Barič.",
+     "Martello was removed from Serbia after performing at a student protest in Niš in 2025. Choirs announced on social media that, although he had been expelled, he came back to help.",
+     "Glas Šumadije gives no details of the programme or of how donations will be collected."
+    ]
+   ],
+   "ru": [
+    "Пианист Давиде Мартелло сегодня с 17:00 играет на площади Радомира Путника для Барича",
+    "Пианист, которого выдворили из Сербии после выступления на студенческом протесте в Нише в 2025 году, вернулся, чтобы помочь, сообщили хоры. Концерт — в среду, 30 декабря, с 17:00 в центре Крагуеваца.",
+    [
+     "Пианист Давиде Мартелло даст концерт на площади Радомира Путника в Крагуеваце в среду, 30 декабря, с 17:00, сообщает «Глас Шумадии». На этот раз он играет для Барича.",
+     "Мартелло был выдворен из Сербии после выступления на студенческом протесте в Нише в 2025 году. Хоры сообщили в соцсетях, что, несмотря на высылку, он вернулся, чтобы помочь.",
+     "«Глас Шумадии» не сообщает подробностей программы и того, как будет собираться помощь."
+    ]
+   ]
+  },
+  {
+   "id": "kg-crveni-krst-150-godina",
+   "sec": "kg",
+   "place": "Kragujevac",
+   "tag": [
+    "Humanitarno",
+    "Charity",
+    "Благотворительность"
+   ],
+   "d": "2026-12-29",
+   "src": [
+    [
+     "Glas Šumadije",
+     "https://www.glassumadije.rs/crveni-krst-kragujevac-obelezio-150-godina/"
+    ],
+    [
+     "RTK",
+     "https://rtk.co.rs/povodom-150-godina-postojanja-crvenog-krsta-kragujevac-najhumanijima-dodeljena-priznanja/"
+    ]
+   ],
+   "title": "Crveni krst Kragujevac obeležio 150 godina: priznanja volonterima, i timu koji je pomagao u Bariču",
+   "summary": "Na svečanoj sednici Skupštine Crvenog krsta Kragujevac dodeljeni su Srebrni znak i priznanja za volontera i volonterski tim godine. Sekretarka Nevenka Bogdanović zahvalila je volonterima i donatorima, a Grad je najavio dalju podršku.",
+   "body": [
+    "Crveni krst Kragujevac obeležio je 29. decembra 150 godina postojanja svečanom sednicom Skupštine, na kojoj su dodeljena priznanja pojedincima i kolektivima za humanitarni rad. Kako prenose Glas Šumadije i RTK, uručeni su Srebrni znak Crvenog krsta Srbije i priznanja za volontera i volonterski tim godine, a nagrađeni tim pomagao je ljudima pogođenim tragedijom u Bariču.",
+    "Nagrađeni su i najmlađi učesnici akcije „Jedan paketić, mnogo ljubavi“, kao i prosvetni radnici koji decu podstiču na kreativni i humanitarni rad. Sekretarka organizacije Nevenka Bogdanović zahvalila je volonterima, donatorima i prijateljima i rekla da je Crveni krst ponosan na volontere koji su u kriznim situacijama pokazali koliko je solidarnost važna.",
+    "Prema njenim rečima, godina na izmaku bila je puna izazova, a tragedija u Bariču pokazala je spremnost volontera da pomognu. Sednici je prisustvovala pomoćnica gradonačelnika Vasiljka Mikić, koja je, kako prenosi RTK, rekla da će Grad Kragujevac nastaviti da podržava rad ove organizacije."
+   ],
+   "en": [
+    "Kragujevac Red Cross marks 150 years: awards for volunteers, including the team that helped in Barič",
+    "At a ceremonial session of the Kragujevac Red Cross Assembly, the Silver Badge and Volunteer and Volunteer Team of the Year awards were presented. Secretary Nevenka Bogdanović thanked volunteers and donors, and the city pledged continued support.",
+    [
+     "The Kragujevac Red Cross marked 150 years on 29 December with a ceremonial session of its Assembly, where individuals and groups were honoured for humanitarian work. As Glas Šumadije and RTK report, the Silver Badge of the Red Cross of Serbia and the Volunteer and Volunteer Team of the Year awards were presented; the winning team helped people affected by the Barič tragedy.",
+     "The youngest participants in the “One Parcel, Lots of Love” campaign were also honoured, as were teachers who encourage children’s creative and humanitarian work. The organisation’s secretary Nevenka Bogdanović thanked volunteers, donors and friends and said the Red Cross is proud of volunteers who showed in crises how important solidarity is.",
+     "She said the year now ending had been full of challenges and that the Barič tragedy showed volunteers’ readiness to help. Assistant Mayor Vasiljka Mikić attended and, as RTK reports, said the City of Kragujevac will continue to support the organisation."
+    ]
+   ],
+   "ru": [
+    "Красный Крест Крагуеваца отметил 150 лет: награды волонтёрам, в том числе команде, помогавшей в Бариче",
+    "На торжественном заседании Скупщины Красного Креста Крагуеваца вручены Серебряный знак и награды волонтёру и волонтёрской команде года. Секретарь Невенка Богданович поблагодарила волонтёров и доноров, а город пообещал дальнейшую поддержку.",
+    [
+     "Красный Крест Крагуеваца 29 декабря отметил 150-летие торжественным заседанием Скупщины, на котором отдельные люди и коллективы были награждены за гуманитарную работу. Как передают «Глас Шумадии» и RTK, вручены Серебряный знак Красного Креста Сербии и награды волонтёру и волонтёрской команде года; награждённая команда помогала пострадавшим от трагедии в Бариче.",
+     "Награждены также самые юные участники акции «Один подарок — много любви» и педагоги, которые поощряют творческую и гуманитарную работу детей. Секретарь организации Невенка Богданович поблагодарила волонтёров, доноров и друзей и сказала, что Красный Крест гордится волонтёрами, показавшими в кризисных ситуациях важность солидарности.",
+     "По её словам, уходящий год был полон испытаний, а трагедия в Бариче показала готовность волонтёров помогать. На заседании присутствовала помощник мэра Васильки Микич, которая, как передаёт RTK, заявила, что город Крагуевац продолжит поддерживать организацию."
+    ]
+   ]
+  },
+  {
+   "id": "kg-kopitareva-medicinski-otpad",
+   "sec": "kg",
+   "place": "Kragujevac",
+   "tag": [
+    "Komunalno",
+    "Utilities",
+    "Коммунальные службы"
+   ],
+   "d": "2026-12-29",
+   "src": [
+    [
+     "Glas Šumadije",
+     "https://www.glassumadije.rs/u-kopitarevoj-u-kragujevcu-medicinski-otpad-na-kolovozu/"
+    ]
+   ],
+   "title": "Medicinski otpad na kolovozu u Kopitarevoj: rukavice, špricevi i delovi infuzionih sistema kraj bolničke rampe",
+   "summary": "Ekipa Glasa Šumadije zatekla je dve gomile medicinskog otpada nekoliko metara od vozila hitne pomoći, a deo je bio razbacan po asfaltu. Stanarka kaže da je slučaj prijavila inspekciji, a uputili su je da piše JKP „Šumadija“.",
+   "body": [
+    "Ekipa Glasa Šumadije zatekla je 29. decembra medicinski otpad na kolovozu Kopitareve ulice u Kragujevcu i u krugu obližnje bolnice, kod rampe. Uz ivičnjak, nekoliko metara od parkiranih vozila hitne pomoći, bile su dve gomile hirurških i jednokratnih rukavica, špriceva, delova infuzionih sistema sa crevima, tupfera i sterilnih pakovanja, a deo otpada bio je razbacan po asfaltu.",
+    "Među otpadom se, prema pisanju lista, nalazila i plastična flaša sa rukom ispisanom nalepnicom i datumom 28. decembar. Jedna stanarka Kopitareve rekla je da je slučaj već prijavila inspekciji, odakle su je uputili na JKP „Šumadija“, a tamo su joj rekli da prijavu pošalje mejlom.",
+    "Glas Šumadije podseća da Pravilnik o upravljanju medicinskim otpadom propisuje razvrstavanje na mestu nastanka, žute kese i posebne kontejnere za oštre predmete, kao i ograđen, zaključan i obeležen prostor za privremeno skladištenje. Za otpad odgovara ustanova u kojoj nastaje i koja ga predaje ovlašćenom prevozniku; list ne navodi odgovor bolnice, JKP „Šumadija“ ni inspekcije."
+   ],
+   "en": [
+    "Medical waste on the road in Kopitareva Street: gloves, syringes and drip parts by a hospital barrier",
+    "A Glas Šumadije crew found two piles of medical waste a few metres from ambulances, with some of it scattered on the asphalt. A resident says she reported it to an inspectorate and was told to write to the JKP Šumadija utility.",
+    [
+     "A Glas Šumadije crew on 29 December found medical waste on the roadway of Kopitareva Street in Kragujevac and inside the grounds of a nearby hospital, by the barrier. Along the kerb, a few metres from parked ambulances, there were two piles of surgical and disposable gloves, syringes, parts of drip sets with tubing, swabs and sterile packaging, and some of the waste was scattered on the asphalt.",
+     "According to the paper, the waste included a plastic bottle with a handwritten label dated 28 December. A Kopitareva resident said she had already reported the situation to an inspectorate, which referred her to JKP Šumadija, where she was told to send her complaint by email.",
+     "Glas Šumadije notes that the Rulebook on Medical Waste Management requires sorting at the point of origin, yellow bags and separate containers for sharps, and a fenced, locked and labelled area for temporary storage. The institution that produces the waste is responsible for it and must hand it to a licensed carrier; the paper reports no response from the hospital, JKP Šumadija or inspectors."
+    ]
+   ],
+   "ru": [
+    "Медицинские отходы на проезжей части улицы Копитарева: перчатки, шприцы и части капельниц у больничного шлагбаума",
+    "Корреспонденты «Глас Шумадии» обнаружили две кучи медицинских отходов в нескольких метрах от машин скорой помощи, часть была разбросана по асфальту. Жительница говорит, что сообщила в инспекцию, а её направили писать в ЖКП «Шумадия».",
+    [
+     "Корреспонденты «Глас Шумадии» 29 декабря обнаружили медицинские отходы на проезжей части улицы Копитарева в Крагуеваце и на территории соседней больницы, у шлагбаума. У бордюра, в нескольких метрах от припаркованных машин скорой помощи, лежали две кучи хирургических и одноразовых перчаток, шприцев, частей капельниц с трубками, тампонов и стерильных упаковок, а часть отходов была разбросана по асфальту.",
+     "По данным газеты, среди отходов была и пластиковая бутылка с написанной от руки этикеткой и датой 28 декабря. Жительница улицы Копитарева рассказала, что уже сообщила об этом в инспекцию, откуда её направили в ЖКП «Шумадия», где ей сказали отправить жалобу по электронной почте.",
+     "«Глас Шумадии» напоминает, что Правила обращения с медицинскими отходами требуют сортировки в месте образования, жёлтых пакетов и отдельных контейнеров для острых предметов, а также огороженного, запертого и маркированного места временного хранения. За отходы отвечает учреждение, в котором они образуются и которое передаёт их лицензированному перевозчику; газета не приводит ответа больницы, ЖКП «Шумадия» или инспекции."
+    ]
+   ]
+  },
+  {
+   "id": "kg-decak-gradiliste-tuzilastvo",
+   "sec": "kg",
+   "place": "Kragujevac",
+   "tag": [
+    "Hronika",
+    "Crime & incidents",
+    "Происшествия"
+   ],
+   "d": "2026-12-29",
+   "src": [
+    [
+     "Glas Šumadije",
+     "https://www.glassumadije.rs/tuzilastvo-o-padu-decaka-na-gradilistu-u-toku-su-provere-svih-okolnosti/"
+    ]
+   ],
+   "title": "Tužilaštvo proverava sve okolnosti pada dečaka na gradilištu u Ulici Dragoslava Srejovića",
+   "summary": "Osnovno javno tužilaštvo u Kragujevcu zatražilo je od policije da prikupi obaveštenja i tek tada će odlučiti o krivičnom postupku. Iz UKC-a kažu da je dečak u teškom, ali stabilnom stanju.",
+   "body": [
+    "Osnovno javno tužilaštvo u Kragujevcu saopštilo je da su u toku provere svih okolnosti pada dečaka na gradilištu u Ulici Dragoslava Srejovića, do kog je došlo 27. decembra, piše Glas Šumadije. Dežurni tužilac prisustvovao je uviđaju, a od Policijske uprave Kragujevac zatraženo je da prikupi potrebna obaveštenja.",
+    "Kada budu utvrđene činjenice, tužilaštvo će odlučiti da li će i protiv koga biti pokrenut krivični postupak. Dečak je prevezen u Univerzitetski klinički centar Kragujevac, gde su naveli da je u teškom, ali stabilnom stanju i da trenutno nije životno ugrožen."
+   ],
+   "en": [
+    "Prosecutors examine all circumstances of a boy’s fall at a building site in Dragoslava Srejovića Street",
+    "The Kragujevac Basic Public Prosecutor’s Office has asked police to gather information and will only then decide on criminal proceedings. The clinical centre says the boy is in a serious but stable condition.",
+    [
+     "The Basic Public Prosecutor’s Office in Kragujevac said checks are under way into all circumstances of a boy’s fall at a building site in Dragoslava Srejovića Street on 27 December, Glas Šumadije reports. The duty prosecutor attended the on-site investigation, and the Kragujevac police administration was asked to gather the necessary information.",
+     "Once the facts are established, the prosecutor’s office will decide whether criminal proceedings will be brought and against whom. The boy was taken to the University Clinical Centre Kragujevac, which said he is in a serious but stable condition and not currently in danger of dying."
+    ]
+   ],
+   "ru": [
+    "Прокуратура проверяет все обстоятельства падения мальчика на стройке на улице Драгослава Срейовича",
+    "Основная прокуратура Крагуеваца поручила полиции собрать сведения и лишь затем решит вопрос об уголовном деле. В Клиническом центре говорят, что мальчик в тяжёлом, но стабильном состоянии.",
+    [
+     "Основная публичная прокуратура Крагуеваца сообщила, что проводятся проверки всех обстоятельств падения мальчика на стройке на улице Драгослава Срейовича 27 декабря, пишет «Глас Шумадии». Дежурный прокурор присутствовал при осмотре места происшествия, а от полицейского управления Крагуеваца потребовали собрать необходимые сведения.",
+     "После установления фактов прокуратура решит, будет ли возбуждено уголовное дело и против кого. Мальчика доставили в Университетский клинический центр Крагуеваца, где сообщили, что он в тяжёлом, но стабильном состоянии и в данный момент его жизни ничто не угрожает."
+    ]
+   ]
+  },
+  {
+   "id": "e-uredba-privremeno-finansiranje-725",
+   "sec": "eko",
+   "place": "Srbija",
+   "tag": [
+    "Budžet",
+    "Budget",
+    "Бюджет"
+   ],
+   "d": "2026-12-29",
+   "fig": [
+    "725,78 mlrd",
+    "725.78bn",
+    "725,78 млрд"
+   ],
+   "figLabel": [
+    "planirani rashodi, januar–mart 2027.",
+    "planned spending, Jan–Mar 2027",
+    "плановые расходы, январь–март 2027"
+   ],
+   "src": [
+    [
+     "Glas Šumadije",
+     "https://www.glassumadije.rs/vlada-srbije-u-tehnickom-mandatu-usvojila-uredbu-o-privremenom-finansiranju/"
+    ]
+   ],
+   "title": "Uredba o privremenom finansiranju: za prva tri meseca 2027. planirano 725,8 milijardi dinara rashoda i 564,4 milijarde prihoda",
+   "summary": "Vlada u tehničkom mandatu usvojila je uredbu za period januar–mart 2027. U tom periodu država neće izdavati garancije niti se zaduživati po novim projektnim zajmovima.",
+   "body": [
+    "Vlada Srbije u tehničkom mandatu usvojila je Uredbu o privremenom finansiranju za period od januara do marta 2027, javlja Glas Šumadije prenoseći saopštenje Vlade. Ukupni planirani prihodi i primanja iznose 564,43 milijarde dinara, od čega su 494,75 milijardi poreski prihodi, 63,60 milijardi neporeski prihodi i primanja od prodaje nefinansijske imovine, a 6,08 milijardi donacije.",
+    "Ukupni rashodi i izdaci planirani su na 725,78 milijardi dinara, na nivou potrebnom da korisnici budžeta normalno funkcionišu u prvom kvartalu. U tom periodu Srbija neće izdavati garancije niti se zaduživati po novim projektnim zajmovima.",
+    "Prema saopštenju, projekcija prihoda je oprezna i zasnovana na naplati u 2026, posebno u poslednjem kvartalu. U obzir su uzeti trendovi potrošnje, stanje na tržištu rada, planirano povećanje minimalne zarade, viši neoporezivi iznos zarade i nastavak postojeće akcizne politike za naftne derivate."
+   ],
+   "en": [
+    "Temporary financing decree: 725.8bn dinars of spending and 564.4bn of revenue planned for the first three months of 2027",
+    "The caretaker government adopted the decree for January–March 2027. During that period the state will issue no guarantees and take on no new project loans.",
+    [
+     "Serbia’s caretaker government adopted a Decree on Temporary Financing for January to March 2027, Glas Šumadije reports, citing a government statement. Total planned revenues and receipts are 564.43 billion dinars, of which 494.75 billion are tax revenues, 63.60 billion non-tax revenues and proceeds from sales of non-financial assets, and 6.08 billion donations.",
+     "Total expenditure and outlays are planned at 725.78 billion dinars, the level needed for budget users to function normally in the first quarter. During that period Serbia will not issue guarantees or borrow under new project loans.",
+     "According to the statement, the revenue projection is cautious and based on 2026 collections, especially in the final quarter. It takes into account consumption trends, the labour market, a planned rise in the minimum wage, a higher non-taxable wage threshold and continued current excise policy on petroleum products."
+    ]
+   ],
+   "ru": [
+    "Указ о временном финансировании: на первые три месяца 2027 года запланировано 725,8 млрд динаров расходов и 564,4 млрд доходов",
+    "Правительство в статусе исполняющего обязанности приняло указ на январь–март 2027 года. В этот период государство не будет выдавать гарантии и брать новые проектные кредиты.",
+    [
+     "Правительство Сербии, исполняющее обязанности, приняло Указ о временном финансировании на период с января по март 2027 года, сообщает «Глас Шумадии» со ссылкой на заявление правительства. Общие плановые доходы и поступления составляют 564,43 млрд динаров, из них 494,75 млрд — налоговые доходы, 63,60 млрд — неналоговые доходы и поступления от продажи нефинансовых активов, 6,08 млрд — пожертвования.",
+     "Общие расходы запланированы в размере 725,78 млрд динаров — на уровне, необходимом для нормальной работы бюджетных учреждений в первом квартале. В этот период Сербия не будет выдавать гарантии и заимствовать по новым проектным кредитам.",
+     "Согласно заявлению, прогноз доходов осторожный и основан на сборах 2026 года, особенно в последнем квартале. Учтены тенденции потребления, ситуация на рынке труда, планируемое повышение минимальной зарплаты, более высокий необлагаемый порог зарплаты и сохранение нынешней акцизной политики на нефтепродукты."
+    ]
+   ]
+  },
+  {
+   "id": "srb-medijski-konkursi-odlaganje-2027",
+   "sec": "srb",
+   "place": "Srbija",
+   "tag": [
+    "Mediji",
+    "Media",
+    "СМИ"
+   ],
+   "d": "2026-12-29",
+   "src": [
+    [
+     "Glas Šumadije",
+     "https://www.glassumadije.rs/novinarska-i-medijska-udruzenja-pozivaju-lokalne-samouprave-da-odloze-raspisivanje-medijskih-konkursa-za-2027-godinu/"
+    ]
+   ],
+   "title": "Devet novinarskih udruženja traži od opština da odlože medijske konkurse za 2027. dok ne bude nove vlade",
+   "summary": "NUNS, ANEM, UNS i još šest organizacija traže da lokalne samouprave konkurse raspišu što kasnije zakon dozvoljava. Navode da se u Šumadiji nijedan od 80 podržanih projekata nije bavio korupcijom ni kontrolom vlasti.",
+   "body": [
+    "Devet novinarskih i medijskih udruženja i organizacija, među kojima su NUNS, ANEM, UNS, Asocijacija onlajn medija i Lokal pres, pozvali su lokalne samouprave da konkurse za sufinansiranje medijskih sadržaja za 2027. raspišu što kasnije zakon dozvoljava, prenosi Glas Šumadije pozivajući se na Betu. Prema NUNS-u, treba sačekati novu vladu i ministra informisanja sa punim mandatom.",
+    "Potpisnici navode da problemi u radu komisija, ocenjivanju projekata i raspodeli novca nisu rešeni uprkos ranijim upozorenjima. Po analizi UNS-a i ANEM-a, na 153 završena konkursa u 2026. raspodeljeno je 1,84 milijarde dinara, a izdavači tabloida „Alo“ i „Informer“ i s njima povezana pravna lica dobili su više od 185 miliona dinara, iako, kako navode, često krše Kodeks novinara Srbije.",
+    "Udeo ministarskih sredstava koji dobijaju članice Lokal presa pao je, prema potpisnicima, sa 6,38 odsto u 2023. na 1,07 odsto u 2026, a analiza konkursa u Šumadiji pokazala je da se nijedan od 80 podržanih projekata nije bavio korupcijom, javnom potrošnjom ni kontrolom institucija. Udruženja će o tome informisati skupštinski Odbor za kulturu i informisanje, a od Državne revizorske institucije traže reviziju zakonitosti i svrsishodnosti tog trošenja."
+   ],
+   "en": [
+    "Nine journalists’ associations ask municipalities to postpone 2027 media grant calls until a new government is in place",
+    "NUNS, ANEM, UNS and six other organisations want local authorities to announce the calls as late as the law allows. They say none of the 80 projects funded in Šumadija dealt with corruption or oversight of the authorities.",
+    [
+     "Nine journalists’ and media associations and organisations, including NUNS, ANEM, UNS, the Association of Online Media and Lokal Pres, have urged local authorities to announce their 2027 media co-financing calls as late as the law allows, Glas Šumadije reports, citing Beta. According to NUNS, they should wait for a new government and an information minister with a full mandate.",
+     "The signatories say problems with commissions, project evaluation and fund distribution have not been fixed despite earlier warnings. According to an analysis by UNS and ANEM, 153 completed calls in 2026 distributed 1.84 billion dinars, and the publishers of the tabloids Alo and Informer and related companies received more than 185 million dinars even though, they say, they frequently breach the Serbian Journalists’ Code.",
+     "The share of ministry funds going to Lokal Pres members fell, according to the signatories, from 6.38 per cent in 2023 to 1.07 per cent in 2026, and an analysis of calls in Šumadija found that none of the 80 funded projects dealt with corruption, public spending or oversight of institutions. The associations will brief parliament’s Culture and Information Committee and ask the State Audit Institution to audit whether this spending was lawful and purposeful."
+    ]
+   ],
+   "ru": [
+    "Девять журналистских объединений просят общины отложить медийные конкурсы на 2027 год до формирования нового правительства",
+    "NUNS, ANEM, UNS и ещё шесть организаций хотят, чтобы местные власти объявили конкурсы как можно позже, насколько позволяет закон. По их словам, ни один из 80 поддержанных в Шумадии проектов не касался коррупции или контроля над властью.",
+    [
+     "Девять журналистских и медийных объединений и организаций, среди которых NUNS, ANEM, UNS, Ассоциация онлайн-СМИ и «Локал пресс», призвали органы местного самоуправления объявить конкурсы софинансирования медийного контента на 2027 год как можно позже, насколько позволяет закон, передаёт «Глас Шумадии» со ссылкой на агентство Beta. По мнению NUNS, следует дождаться нового правительства и министра информации с полным мандатом.",
+     "Подписанты указывают, что проблемы в работе комиссий, оценке проектов и распределении средств не решены, несмотря на прежние предупреждения. По анализу UNS и ANEM, по итогам 153 завершённых конкурсов в 2026 году распределено 1,84 млрд динаров, а издатели таблоидов «Ало» и «Информер» и связанные с ними юрлица получили более 185 млн динаров, хотя, по словам подписантов, часто нарушают Кодекс журналистов Сербии.",
+     "Доля министерских средств, получаемых членами «Локал пресс», по данным подписантов, упала с 6,38% в 2023 году до 1,07% в 2026-м, а анализ конкурсов в Шумадии показал, что ни один из 80 поддержанных проектов не касался коррупции, государственных расходов или контроля над институтами. Объединения проинформируют парламентский комитет по культуре и информации и просят Государственный аудиторский институт проверить законность и целесообразность этих расходов."
+    ]
+   ]
+  },
+  {
+   "id": "pol-soskic-tajms-rusija-istraga-baric",
+   "sec": "pol",
+   "place": "Srbija",
+   "tag": [
+    "Barič",
+    "Barič",
+    "Барич"
+   ],
+   "d": "2026-12-29",
+   "src": [
+    [
+     "Morava Info (FoNet)",
+     "https://moravainfo.rs/soskic-razmotricemo-ucesce-rusije-u-istrazi-u-baricu/"
+    ],
+    [
+     "Glas Šumadije",
+     "https://www.glassumadije.rs/zdravko-ponos-da-li-je-pominjanje-oebs-u-istrazi-o-baricu-samo-nespretna-izjava/"
+    ],
+    [
+     "Arab News",
+     "https://www.arabnews.pk/world/serbias-incoming-pm-open-to-russian-help-in-blast-probe-he-tells-times-of-london-3011394"
+    ],
+    [
+     "TASS",
+     "https://tass.com/world/2242609"
+    ],
+    [
+     "Sputnjik",
+     "https://naslovi.net/rd/42778947"
+    ]
+   ],
+   "title": "Šoškić za „Tajms“ ne isključuje učešće Rusije u istrazi o Bariču, Ponoš upozorava na „internacionalizaciju“ slučaja",
+   "summary": "Kandidat za mandatara Dejan Šoškić rekao je britanskom listu da bi razmotrio rusku ponudu za učešće u istrazi i predložio uključivanje OEBS-a. General Zdravko Ponoš smatra da bi to bila međunarodna politika, ali dodaje da je možda reč o nespretnoj izjavi.",
+   "body": [
+    "Dejan Šoškić, kandidat Studentskog pokreta za mandatara nove vlade, rekao je u intervjuu britanskom „Tajmsu“ da bi razmotrio poziv Rusiji da se uključi u međunarodnu istragu eksplozije u fabrici „Prva iskra“ u Bariču, prenosi Morava info pozivajući se na FoNet. Rusku ponudu nazvao je „zanimljivom“, rekao da ne isključuje nijednu opciju i predložio uključivanje OEBS-a, organizacije od 57 članica među kojima je i Rusija.",
+    "Prema istom izveštaju, Šoškić je rekao da ga zapadne tvrdnje o ruskoj hibridnoj kampanji u Evropi nisu uverile, iako bi mogle biti tačne; ruska agencija TASS njegove reči prenosi kao ocenu da je reč o propagandi. Naveo je i da bi se protivio daljim isporukama srpske vojne robe Ukrajini, a da će Srbija poštovati postojeće sporazume, uključujući onaj o rusko-srpskom humanitarnom centru u Nišu, uz pravo da ih preispita.",
+    "General Zdravko Ponoš, bivši načelnik Generalštaba, rekao je, kako piše Glas Šumadije, da je traženje stručne pomoći EU jedno, a preporuka da se uključe članice OEBS-a nešto drugo – internacionalizacija slučaja i međunarodna politika. Na mreži X je dodao da je Šoškić možda samo nespretno izrazio misao o osetljivoj temi i preporučio predstavnicima nove vlasti da usaglase poruke.",
+    "Lider Pokreta socijalista Aleksandar Vulin ranije je, 23. decembra, prema pisanju Sputnjika, ocenio da nepozivanje Rusa i Kineza u istragu znači pripremu za raskid sa Rusijom. Šoškić očekuje da dužnost preuzme do sredine januara, kada bi parlament trebalo da potvrdi njegov program i sastav vlade."
+   ],
+   "en": [
+    "Šoškić tells The Times he does not rule out Russia joining the Barič probe; Ponoš warns of “internationalising” the case",
+    "Prime minister-designate candidate Dejan Šoškić told the British paper he would consider Russia’s offer to join the investigation and proposed involving the OSCE. General Zdravko Ponoš says that would be international politics, but adds it may have been a clumsy remark.",
+    [
+     "Dejan Šoškić, the Student Movement’s candidate to form the new government, told The Times of London he would consider inviting Russia to join the international investigation into the explosion at the Prva Iskra plant in Barič, Morava Info reports, citing FoNet. He called the Russian offer “interesting”, said he would not rule out any option and proposed involving the OSCE, a 57-member organisation that includes Russia.",
+     "According to the same report, Šoškić said Western claims of a Russian hybrid campaign in Europe had not convinced him, although they could be true; the Russian agency TASS renders his words as calling them propaganda. He also said he would oppose further deliveries of Serbian military goods to Ukraine and that Serbia would honour existing agreements, including the one on the Russian-Serbian humanitarian centre in Niš, while keeping the right to review them.",
+     "General Zdravko Ponoš, a former chief of the General Staff, said, as Glas Šumadije reports, that seeking expert help from the EU is one thing and recommending the involvement of OSCE members another – internationalising the case and international politics. On X he added that Šoškić may simply have phrased a sensitive point clumsily and advised the incoming government’s representatives to align their messages.",
+     "Earlier, on 23 December, Movement of Socialists leader Aleksandar Vulin said, according to Sputnik, that not inviting Russians and Chinese to the investigation amounts to preparing a break with Russia. Šoškić expects to take office by mid-January, when parliament is due to approve his programme and cabinet."
+    ]
+   ],
+   "ru": [
+    "Шошкич в интервью The Times не исключил участия России в расследовании в Бариче; Понош предупреждает об «интернационализации» дела",
+    "Кандидат в премьеры Деян Шошкич сказал британской газете, что рассмотрел бы предложение России присоединиться к расследованию, и предложил подключить ОБСЕ. Генерал Здравко Понош считает это международной политикой, но допускает, что это было неловкое высказывание.",
+    [
+     "Деян Шошкич, кандидат Студенческого движения на пост главы нового правительства, сказал в интервью лондонской The Times, что рассмотрел бы приглашение России к участию в международном расследовании взрыва на заводе «Прва искра» в Бариче, передаёт Morava Info со ссылкой на FoNet. Он назвал российское предложение «интересным», сказал, что не исключает ни одного варианта, и предложил подключить ОБСЕ — организацию из 57 государств, в которую входит и Россия.",
+     "По тем же данным, Шошкич сказал, что западные утверждения о гибридной кампании России в Европе его не убедили, хотя они могут быть верными; российское агентство ТАСС передаёт его слова как оценку, что это пропаганда. Он также заявил, что выступил бы против дальнейших поставок сербской военной продукции Украине и что Сербия будет соблюдать действующие соглашения, включая соглашение о российско-сербском гуманитарном центре в Нише, сохраняя право их пересмотреть.",
+     "Генерал Здравко Понош, бывший начальник Генштаба, сказал, как пишет «Глас Шумадии», что просить экспертной помощи ЕС — одно, а рекомендовать подключение государств — членов ОБСЕ — другое: это интернационализация дела и международная политика. В X он добавил, что Шошкич, возможно, просто неудачно выразился на чувствительную тему, и посоветовал представителям новой власти согласовывать свои заявления.",
+     "Ранее, 23 декабря, лидер Движения социалистов Александр Вулин, по данным «Спутника», заявил, что неприглашение русских и китайцев к расследованию означает подготовку к разрыву с Россией. Шошкич рассчитывает вступить в должность к середине января, когда парламент должен утвердить его программу и состав правительства."
+    ]
+   ]
+  },
+  {
+   "id": "s-gm-skupstina-17-sednica-planovi-2027",
+   "sec": "sum",
+   "place": "Gornji Milanovac",
+   "tag": [
+    "Skupština opštine",
+    "Municipal assembly",
+    "Скупщина общины"
+   ],
+   "d": "2026-12-29",
+   "src": [
+    [
+     "GMinfo",
+     "https://gminfo.rs/blog-poslednja-ovogodisnja-sednica-skupstine-opstine-gornji-milanovac-uzivo/"
+    ]
+   ],
+   "title": "Skupština Gornjeg Milanovca usvojila planove javnih preduzeća i ustanova za 2027, izabrana tri nova člana Opštinskog veća",
+   "summary": "Na poslednjoj ovogodišnjoj sednici, sa 31 tačkom dnevnog reda, većina je usvojila programe JKP i ustanova i izmene odluke o podršci za novorođenu decu. Opozicija je kritikovala planiranje vodosnabdevanja i finansije JKP.",
+   "body": [
+    "Odbornici Skupštine opštine Gornji Milanovac zasedali su 29. decembra na 17. redovnoj sednici, od oko 10 do 18.46 časova, sa 31 tačkom dnevnog reda, javlja GMinfo. Većinom glasova usvojeni su program poslovanja JKP za 2027, program subvencija tom preduzeću (38 glasova) i njegova srednjoročna strategija za period 2027–2031, kao i planovi JP za izgradnju, Kulturnog centra „Mija Aleksić“, Turističke organizacije, biblioteke, muzeja, sportskog centra, Centra za socijalni rad i vrtića „Sunce“.",
+    "Usvojene su i izmene odluke o finansijskoj podršci za novorođenu decu, dok je amandman o izjednačavanju broja rata odbijen. U Opštinsko veće izabrani su Saša Glišić, Veljko Vujović i Slavica Mihailović, svako sa 26 od 37 glasova, a direktorka Turističke organizacije Nevena Obradović razrešena je, pa ponovo imenovana kao jedini kandidat.",
+    "Opozicioni odbornici, uglavnom iz UZINAT-a i Demokratske stranke, kritikovali su planiranje vodosnabdevanja, finansijske izveštaje JKP i, kako su tvrdili, zapošljavanje stranačkih kadrova; odbornik Jevtović rekao je da se sa pet miliona dinara ne može zameniti veći deo vodovodne mreže. Predsednik opštine rekao je da radovi na brani Svračkovo neće biti nastavljeni početkom 2027. jer je vlada u tehničkom mandatu, a sednica je posle žustre rasprave bila prekinuta na deset minuta."
+   ],
+   "en": [
+    "Gornji Milanovac assembly adopts 2027 plans of public companies and institutions, elects three new municipal council members",
+    "At the last session of the year, with 31 agenda items, the majority adopted the plans of the public utility and institutions and changes to the newborn support decision. The opposition criticised water supply planning and the utility’s finances.",
+    [
+     "Gornji Milanovac municipal councillors held their 17th regular session on 29 December, from about 10 a.m. to 6.46 p.m., with 31 agenda items, GMinfo reports. By majority vote they adopted the public utility’s 2027 business programme, its subsidy programme (38 votes) and its 2027–2031 medium-term strategy, as well as the plans of the construction company, the Mija Aleksić Culture Centre, the Tourist Organisation, the library, museum, sports centre, Social Work Centre and the Sunce kindergarten.",
+     "Changes to the decision on financial support for newborns were also adopted, while an amendment to equalise the number of instalments was rejected. Saša Glišić, Veljko Vujović and Slavica Mihailović were elected to the municipal council with 26 of 37 votes each, and Tourist Organisation director Nevena Obradović was dismissed and then reappointed as the only candidate.",
+     "Opposition councillors, mainly from UZINAT and the Democratic Party, criticised water supply planning, the utility’s financial reports and what they called the hiring of party loyalists; councillor Jevtović said five million dinars cannot replace much of the water network. The mayor said work on the Svračkovo dam would not resume in early 2027 because the government is in a caretaker role, and the session was suspended for ten minutes after a heated exchange."
+    ]
+   ],
+   "ru": [
+    "Скупщина Горни-Милановаца приняла планы общественных предприятий и учреждений на 2027 год и избрала трёх новых членов муниципального совета",
+    "На последнем в году заседании с 31 пунктом повестки большинство приняло программы ЖКП и учреждений и изменения решения о поддержке новорождённых. Оппозиция критиковала планирование водоснабжения и финансы ЖКП.",
+    [
+     "Депутаты Скупщины общины Горни-Милановац 29 декабря провели 17-е очередное заседание, примерно с 10:00 до 18:46, с 31 пунктом повестки, сообщает GMinfo. Большинством голосов приняты программа работы ЖКП на 2027 год, программа субсидий предприятию (38 голосов) и его среднесрочная стратегия на 2027–2031 годы, а также планы строительного предприятия, Дома культуры «Мия Алексич», туристической организации, библиотеки, музея, спортивного центра, Центра социальной работы и детского сада «Сунце».",
+     "Приняты также изменения решения о финансовой поддержке новорождённых, а поправка о выравнивании числа выплат отклонена. В муниципальный совет избраны Саша Глишич, Велько Вуйович и Славица Михаилович — каждый 26 голосами из 37, а директор туристической организации Невена Обрадович была освобождена от должности и вновь назначена как единственный кандидат.",
+     "Оппозиционные депутаты, в основном от UZINAT и Демократической партии, критиковали планирование водоснабжения, финансовые отчёты ЖКП и, по их словам, приём на работу партийных кадров; депутат Евтович сказал, что пятью миллионами динаров нельзя заменить большую часть водопроводной сети. Глава общины заявил, что работы на плотине Сврачково не возобновятся в начале 2027 года, поскольку правительство исполняет обязанности, а заседание после бурной дискуссии прерывалось на десять минут."
+    ]
+   ]
+  },
   {
    "id": "kg-oruzari-zahtevi-rok-5-januar",
    "sec": "kg",
@@ -2075,52 +2607,6 @@
    ]
   },
   {
-   "id": "kg-skupstina-sednica-28-12",
-   "sec": "kg",
-   "place": "Kragujevac",
-   "tag": [
-    "Grad",
-    "City",
-    "Город"
-   ],
-   "d": "2026-12-22",
-   "src": [
-    [
-     "Kragujevčani",
-     "https://kragujevcani.rs/poslednja-sednica-skupstine-grada-kragujevca-u-2026-godini-zakazana-za-28/"
-    ],
-    [
-     "Tanjug",
-     "https://www.tanjug.rs/srbija/politika/308268/sednica-skupstine-grada-kragujevca-zakazana-za-28-decembar/vest"
-    ]
-   ],
-   "title": "Poslednja ovogodišnja sednica Skupštine grada danas u 9 časova: takse, naknade i programi javnih preduzeća za 2027.",
-   "summary": "Odbornici odlučuju o lokalnim komunalnim taksama, naknadi za korišćenje puteva i saglasnostima na programe poslovanja javnih preduzeća. Predsednik Skupštine Ivica Momčilović ne očekuje dugu sednicu.",
-   "body": [
-    "Skupština grada Kragujevca danas, 28. decembra, od 9 časova održava poslednju sednicu u 2026. godini. Sednicu je, kako piše portal Kragujevčani, zakazao predsednik Skupštine Ivica Momčilović posle konsultacija sa predsednicima odborničkih grupa.",
-    "Na dnevnom redu su predlozi odluka o lokalnim komunalnim taksama i o naknadi za korišćenje javnih puteva, zatim saglasnosti na programe poslovanja javnih preduzeća i društava za 2027. godinu, kao i izrada nekoliko planova detaljne regulacije koje je predložilo Odeljenje za razvoj i investicije.",
-    "Prema Momčilovićevim rečima, sednica ima uglavnom proceduralni karakter i ne očekuje se da dugo traje. Istog dana radnici „Zastava oružja“ najavili su protestnu šetnju do Gradske kuće."
-   ],
-   "en": [
-    "Last City Assembly session of the year today at 9 a.m.: fees, charges and 2027 plans of public companies",
-    "Councillors decide on local communal fees, road-use charges and consent to the business plans of public companies. Assembly speaker Ivica Momčilović does not expect a long session.",
-    [
-     "The Kragujevac City Assembly holds its last session of 2026 today, 28 December, from 9 a.m. According to the portal Kragujevčani, it was called by Assembly speaker Ivica Momčilović after consulting the heads of the councillors’ groups.",
-     "The agenda includes draft decisions on local communal fees and on charges for using public roads, consent to the 2027 business programmes of public companies, and the drafting of several detailed regulation plans proposed by the Department for Development and Investment.",
-     "Momčilović said the session is mostly procedural and is not expected to last long. On the same day Zastava Arms workers have announced a protest march to City Hall."
-    ]
-   ],
-   "ru": [
-    "Последнее в этом году заседание городской скупщины сегодня в 9:00: сборы, платежи и планы госпредприятий на 2027 год",
-    "Депутаты решают вопросы местных коммунальных сборов, платы за пользование дорогами и согласования программ работы городских предприятий. Председатель скупщины Ивица Момчилович не ожидает долгого заседания.",
-    [
-     "Городская скупщина Крагуеваца сегодня, 28 декабря, с 9:00 проводит последнее заседание в 2026 году. Как пишет портал Kragujevčani, его созвал председатель скупщины Ивица Момчилович после консультаций с руководителями депутатских групп.",
-     "В повестке — проекты решений о местных коммунальных сборах и о плате за пользование дорогами общего пользования, согласие на программы работы городских предприятий и обществ на 2027 год, а также разработка нескольких планов детальной регуляции, предложенных Отделом развития и инвестиций.",
-     "По словам Момчиловича, заседание носит в основном процедурный характер и не продлится долго. В тот же день работники «Заставы оружие» объявили протестный марш к мэрии."
-    ]
-   ]
-  },
-  {
    "id": "s-topola-petrova-kuca-oplenac",
    "sec": "sum",
    "place": "Topola",
@@ -2159,140 +2645,6 @@
      "Дом Петра в сердце комплекса на Опленаце возле Тополы — один из старейших музеев Сербии, он хранит память о короле Петре I Карагеоргиевиче, напоминает RTK в программе «Хроника региона».",
      "Дом построен в 1910 году по проекту архитектора Косты Йовановича, первоначально как временное здание для строителей и приходского священника церкви. Король жил в нём, делал записи и оттуда следил за строительством своей задужбины на Опленаце.",
      "Записи короля, отмечает RTK, сегодня — ценное свидетельство о жизни на Опленаце и о времени, когда создавался один из важнейших комплексов сербской истории и культуры."
-    ]
-   ]
-  },
-  {
-   "id": "pol-kg-sns-gradski-odbor-poverenistvo",
-   "sec": "pol",
-   "place": "Kragujevac",
-   "tag": [
-    "Politika",
-    "Politics",
-    "Политика"
-   ],
-   "d": "2026-12-22",
-   "src": [
-    [
-     "Danas",
-     "https://www.danas.rs/vesti/politika/vucic-sns-gradski-odbor-kragujevac-raspustanje/"
-    ]
-   ],
-   "title": "Danas: kragujevački Gradski odbor SNS već radi kao povereništvo, pa Vučićeva najava raspuštanja tamo ne izaziva potres",
-   "summary": "Prema pisanju lista, gradski odbor naprednjaka u Kragujevcu raspušten je još 3. novembra i od tada ga vodi povereništvo.",
-   "body": [
-    "Članovi Gradskog odbora Srpske napredne stranke u Kragujevcu mirno su dočekali najavu predsednika stranke Aleksandra Vučića da će raspustiti gradske odbore u Beogradu, Nišu, Novom Sadu i Kragujevcu, piše Danas.",
-    "Prema navodima lista, razlog nije ravnodušnost prema sudbini stranke, već činjenica da je kragujevački odbor zvanično raspušten 3. novembra i da od tada funkcioniše kao povereništvo. Danas dodaje da njegovi sagovornici uglavnom smatraju da je Vučić upoznat sa situacijom u Kragujevcu.",
-    "Vučić je najavio da će odbore u četiri grada raspustiti u sredu."
-   ],
-   "en": [
-    "Danas: Kragujevac SNS city board already runs as a commissioner body, so Vučić’s dissolution plan causes no stir there",
-    "According to the paper, the Progressives’ city board in Kragujevac was dissolved on 3 November and has since been run by a commissioner body.",
-    [
-     "Members of the Serbian Progressive Party’s city board in Kragujevac have reacted calmly to party leader Aleksandar Vučić’s announcement that he will dissolve the city boards in Belgrade, Niš, Novi Sad and Kragujevac, Danas reports.",
-     "According to the paper, the reason is not indifference to the party’s fate but the fact that the Kragujevac board was officially dissolved on 3 November and has since operated as a commissioner body. Danas adds that its sources mostly believe Vučić is aware of the situation in Kragujevac.",
-     "Vučić has said he will dissolve the boards in the four cities on Wednesday."
-    ]
-   ],
-   "ru": [
-    "Danas: горком СНП в Крагуеваце уже работает как уполномоченный орган, поэтому планы Вучича о роспуске не вызывают там потрясений",
-    "По данным газеты, городской комитет прогрессистов в Крагуеваце был распущен ещё 3 ноября и с тех пор им руководит уполномоченный орган.",
-    [
-     "Члены городского комитета Сербской прогрессивной партии в Крагуеваце спокойно восприняли заявление председателя партии Александара Вучича о роспуске городских комитетов в Белграде, Нише, Нови-Саде и Крагуеваце, пишет Danas.",
-     "По данным газеты, причина не в равнодушии к судьбе партии, а в том, что крагуевацкий комитет официально распущен 3 ноября и с тех пор работает как уполномоченный орган. Danas добавляет, что его собеседники в основном считают, что Вучич знает о ситуации в Крагуеваце.",
-     "Вучич заявил, что распустит комитеты в четырёх городах в среду."
-    ]
-   ]
-  },
-  {
-   "id": "pol-kg-barac-jp-putevi",
-   "sec": "pol",
-   "place": "Kragujevac",
-   "tag": [
-    "Politika",
-    "Politics",
-    "Политика"
-   ],
-   "d": "2026-12-22",
-   "src": [
-    [
-     "Kragujevačke novine",
-     "https://kragujevacke.rs/politika/marko-barac-nova-snaga-jp-putevi-firma-za-podmirivanje-kadrova-na-racun-gradjana/"
-    ],
-    [
-     "Glas Šumadije",
-     "https://naslovi.net/2026-12-16/glas-sumadije/putevi-kragujevac-firma-ima-direktora-i-subvencije-a-ne-radi-nista/42749996"
-    ]
-   ],
-   "title": "Barać (Nova snaga): JP „Putevi“ godinama ne obavlja delatnost, a i dalje postoji o trošku građana",
-   "summary": "Odbornik opozicije tvrdi da je upravljanje putevima od 2022. povereno JKP „Šumadija“, pa da preduzeće „Putevi“ skoro pet godina ne radi svoj osnovni posao.",
-   "body": [
-    "Marko Barać iz Nove snage Kragujevca tvrdi da javno preduzeće „Putevi“ već dugo ne obavlja nikakvu delatnost, a da i dalje postoji o trošku građana, prenose Kragujevačke novine. Barać ga naziva još jednom tvorevinom vladajuće većine u gradu.",
-    "Kako navodi, Skupština grada je 10. decembra 2021. odlučila da od 1. januara 2022. upravljanje putevima preuzme JKP „Šumadija“, pa „Putevi“ skoro pet godina ne obavljaju osnovnu delatnost. Barać kaže da iz dokumentacije do koje je došao proizlazi da preduzeće formalno i dalje postoji.",
-    "O istom preduzeću je pre nekoliko dana pisao i Glas Šumadije, navodeći da firma ima direktora i subvencije, a ne radi ništa. Odgovor gradske vlasti u ovim tekstovima nije objavljen."
-   ],
-   "en": [
-    "Barać (Nova Snaga): public company Putevi has done no work for years but still exists at taxpayers’ expense",
-    "The opposition councillor says road management was handed to JKP Šumadija in 2022, so Putevi has not done its core job for almost five years.",
-    [
-     "Marko Barać of Nova snaga Kragujevca says the public company Putevi has long carried out no activity yet still exists at citizens’ expense, Kragujevačke novine reports. Barać calls it another creation of the city’s ruling majority.",
-     "He says the City Assembly decided on 10 December 2021 that JKP Šumadija would take over road management from 1 January 2022, so Putevi has not performed its core business for almost five years. Barać says documents he obtained show the company formally still exists.",
-     "Glas Šumadije also wrote about the company a few days ago, saying it has a director and subsidies but does nothing. No response from the city authorities was published in these reports."
-    ]
-   ],
-   "ru": [
-    "Барач («Новая сила»): ОП «Путеви» годами не работает, но существует за счёт горожан",
-    "Оппозиционный депутат утверждает, что управление дорогами с 2022 года передано ЖКП «Шумадия», поэтому «Путеви» почти пять лет не выполняет основную работу.",
-    [
-     "Марко Барач из «Новой силы Крагуеваца» утверждает, что общественное предприятие «Путеви» давно не ведёт никакой деятельности, но продолжает существовать за счёт граждан, передают Kragujevačke novine. Барач называет его очередным детищем правящего большинства в городе.",
-     "По его словам, городская скупщина 10 декабря 2021 года решила, что с 1 января 2022 года управление дорогами переходит к ЖКП «Шумадия», поэтому «Путеви» почти пять лет не выполняет основную деятельность. Барач говорит, что из полученных им документов следует, что предприятие формально всё ещё существует.",
-     "Несколько дней назад об этом предприятии писал и Glas Šumadije, отмечая, что у фирмы есть директор и субсидии, но она ничего не делает. Ответа городских властей в этих публикациях нет."
-    ]
-   ]
-  },
-  {
-   "id": "srb-sapic-zadrzan-imovina",
-   "sec": "srb",
-   "place": "Beograd",
-   "tag": [
-    "Pravosuđe",
-    "Justice",
-    "Правосудие"
-   ],
-   "d": "2026-12-22",
-   "src": [
-    [
-     "GMinfo",
-     "https://gminfo.rs/tuzilastvo-objavilo-zbog-cega-je-sve-uhapsen-aleksandar-sapic/"
-    ],
-    [
-     "watson (sda/dpa)",
-     "https://www.watson.ch/international/gesellschaft-politik/830986253-buergermeister-von-serbiens-hauptstadt-belgrad-festgenommen"
-    ]
-   ],
-   "title": "Gradonačelnik Beograda Aleksandar Šapić zadržan do 48 sati zbog sumnje da nije prijavio svu imovinu",
-   "summary": "Po nalogu Trećeg osnovnog javnog tužilaštva Šapić je saslušan u Novom Beogradu; sumnja se da Agenciji za sprečavanje korupcije nije prijavio vilu kod Trsta i račune.",
-   "body": [
-    "Gradonačelnik Beograda Aleksandar Šapić saslušan je 22. decembra u policijskoj stanici na Novom Beogradu i zadržan do 48 sati, po nalogu Trećeg osnovnog javnog tužilaštva u Beogradu, prenosi GMinfo pozivajući se na saopštenje tužilaštva i nedeljnik Radar. Sumnja se da kao javni funkcioner nije u potpunosti prijavio imovinu i prihode Agenciji za sprečavanje korupcije.",
-    "Prema navodima tužilaštva, u izveštaju iz jula 2022. nisu navedeni vila kod Trsta, čija je kupovna cena bila 820.000 evra, garaža od 134 kvadrata i suvlasnički udeli u putu i šumskom zemljištu. Dinarski račun prijavljen je sa nulom, iako su provere navodno pokazale milionske iznose, a devizni račun nije prijavljen; proverava se i nekretnina na Novom Beogradu od 200.000 evra.",
-    "Švajcarski portal watson, prenoseći agencije sda i dpa, podseća da je Šapić gradonačelnik od 2022, uz kratak prekid, i da je donedavno bio potpredsednik SNS-a. Dan ranije u Novom Sadu uhapšen je bivši premijer Miloš Vučević. Šapić će u zakonskom roku biti priveden tužiocu na saslušanje; njegova izjava u izveštajima nije navedena."
-   ],
-   "en": [
-    "Belgrade Mayor Aleksandar Šapić held for up to 48 hours on suspicion of not declaring all his assets",
-    "On the orders of the Third Basic Public Prosecutor’s Office, Šapić was questioned in New Belgrade; he is suspected of failing to declare a villa near Trieste and bank accounts to the Anti-Corruption Agency.",
-    [
-     "Belgrade Mayor Aleksandar Šapić was questioned on 22 December at the New Belgrade police station and held for up to 48 hours on the orders of the Third Basic Public Prosecutor’s Office in Belgrade, GMinfo reports, citing the prosecutors’ statement and the weekly Radar. He is suspected of failing, as a public official, to fully declare his assets and income to the Anti-Corruption Agency.",
-     "According to the prosecutors, his July 2022 report omitted a villa near Trieste bought for €820,000, a 134 m² garage and co-ownership shares in a road and forest land. His dinar account was declared at zero although checks reportedly found millions, and a foreign-currency account was not declared; a €200,000 property in New Belgrade is also being examined.",
-     "The Swiss portal watson, citing the sda and dpa agencies, notes that Šapić has been mayor since 2022, with a short break, and until recently was an SNS vice-president. A day earlier former prime minister Miloš Vučević was arrested in Novi Sad. Šapić is to be brought before a prosecutor within the legal deadline; no statement from him was reported."
-    ]
-   ],
-   "ru": [
-    "Мэр Белграда Александар Шапич задержан на 48 часов по подозрению в том, что задекларировал не всё имущество",
-    "По распоряжению Третьей основной прокуратуры Шапич допрошен в Нови-Белграде; его подозревают в том, что он не сообщил Агентству по борьбе с коррупцией о вилле под Триестом и счетах.",
-    [
-     "Мэр Белграда Александар Шапич 22 декабря был допрошен в полицейском участке Нови-Белграда и задержан на срок до 48 часов по распоряжению Третьей основной прокуратуры Белграда, передаёт GMinfo со ссылкой на заявление прокуратуры и еженедельник Radar. Его подозревают в том, что как должностное лицо он не полностью задекларировал имущество и доходы в Агентстве по предупреждению коррупции.",
-     "По данным прокуратуры, в декларации за июль 2022 года не указаны вилла под Триестом стоимостью 820 000 евро, гараж площадью 134 кв. м и доли в дороге и лесном участке. Динаровый счёт был заявлен с нулевым остатком, хотя проверки, по имеющимся данным, выявили миллионы, а валютный счёт не был указан; проверяется и недвижимость в Нови-Белграде стоимостью 200 000 евро.",
-     "Швейцарский портал watson со ссылкой на агентства sda и dpa напоминает, что Шапич является мэром с 2022 года с небольшим перерывом и до недавнего времени был вице-председателем СНП. Накануне в Нови-Саде был задержан бывший премьер Милош Вучевич. Шапича в установленный законом срок доставят к прокурору на допрос; его заявления в публикациях не приводятся."
     ]
    ]
   },
@@ -2450,58 +2802,6 @@
      "Срок принятия республиканского бюджета на 2027 год истёк 20 декабря, поэтому с 1 января Сербия переходит на временное финансирование, сообщают RTK и Telegraf Biznis. Правительство в техническом мандате должно до конца декабря принять постановление о временном финансировании; министр финансов Синиша Мали ранее сообщил Танюгу, что оно будет принято между 20 и 31 декабря.",
      "По закону о бюджетной системе временное финансирование действует с 1 января по 31 марта, а если бюджет не будет принят до 15 марта, продлевается ещё на три месяца, до 30 июня. В этот период государство может тратить не более четверти прошлогодних расходов.",
      "Зарплаты и пенсии будут выплачиваться в обычном режиме, как и средства на текущие проекты и обслуживание долга, но новые проектные кредиты брать нельзя. Еженедельник Vreme ранее приводил оценку экономического редактора Radar Милана Чулибрка, согласно которой до 31 марта государство может потратить не более 721 млрд динаров."
-    ]
-   ]
-  },
-  {
-   "id": "e-severna-obilaznica-700-miliona",
-   "sec": "eko",
-   "place": "Kragujevac",
-   "tag": [
-    "Infrastruktura",
-    "Infrastructure",
-    "Инфраструктура"
-   ],
-   "d": "2026-12-19",
-   "fig": [
-    "700 mil.",
-    "700m",
-    "700 млн"
-   ],
-   "figLabel": [
-    "dinara više za severnu obilaznicu",
-    "extra RSD for the northern bypass",
-    "динаров дополнительно на северный обход"
-   ],
-   "src": [
-    [
-     "Serbian News Media",
-     "https://snm.rs/jos-700-miliona-dinara-za-severnu-obilaznicu-kragujevca/"
-    ]
-   ],
-   "title": "Još 700 miliona dinara za severnu obilaznicu Kragujevca",
-   "summary": "Vlada u tehničkom mandatu preusmerila je novac iz tekuće budžetske rezerve; radovi na drugoj i trećoj fazi se nastavljaju.",
-   "body": [
-    "Vlada Srbije, koja radi u tehničkom mandatu, odobrila je dodatnih 700 miliona dinara za severnu obilaznicu Kragujevca, javlja kragujevački portal Serbian News Media. Od toga je 400 miliona preusmereno sa projekta autoputa Preljina–Požega, a 300 miliona sa brze saobraćajnice E761 Beograd–Sarajevo.",
-    "Prva faza obilaznice, duga oko pet kilometara između Jovanovca i Petrovca, puštena je u saobraćaj u septembru. Na njoj su dve petlje, tri podvožnjaka i jedan most, a izgrađena su i dva izmeštanja opštinskih puteva u Jovanovcu i Petrovcu.",
-    "Iz Puteva Srbije poručuju da se radovi na drugoj i trećoj fazi nastavljaju. Rokovi za završetak tih faza u tekstu nisu navedeni."
-   ],
-   "en": [
-    "Another RSD 700 million for Kragujevac’s northern bypass",
-    "The caretaker government redirected money from the current budget reserve; work on phases two and three continues.",
-    [
-     "Serbia’s government, which is working in a caretaker capacity, has approved an additional RSD 700 million for Kragujevac’s northern bypass, reports the local portal Serbian News Media. Of that, 400 million was redirected from the Preljina–Požega motorway project and 300 million from the E761 Belgrade–Sarajevo expressway.",
-     "The first phase of the bypass, about five kilometres between Jovanovac and Petrovac, opened to traffic in September. It has two interchanges, three underpasses and one bridge, and two municipal roads were also realigned in Jovanovac and Petrovac.",
-     "Putevi Srbije says work on the second and third phases is continuing. No completion dates for those phases are given in the report."
-    ]
-   ],
-   "ru": [
-    "Ещё 700 млн динаров на северный обход Крагуеваца",
-    "Правительство в статусе технического перенаправило средства из текущего бюджетного резерва; работы на второй и третьей очереди продолжаются.",
-    [
-     "Правительство Сербии, работающее в техническом мандате, выделило дополнительно 700 млн динаров на северный обход Крагуеваца, сообщает местный портал Serbian News Media. Из них 400 млн перенаправлены с проекта автомагистрали Преля — Пожега, а 300 млн — со скоростной дороги E761 Белград — Сараево.",
-     "Первая очередь обхода длиной около пяти километров между Йовановацем и Петровацем открыта для движения в сентябре. На ней две развязки, три путепровода и один мост; кроме того, перенесены два участка муниципальных дорог в Йовановаце и Петроваце.",
-     "В «Путях Сербии» сообщают, что работы на второй и третьей очереди продолжаются. Сроки их завершения в сообщении не указаны."
     ]
    ]
   },
@@ -2883,6 +3183,21 @@
    ]
   },
   {
+   "d": "2026-12-30",
+   "sr": [
+    "Davide Martelo svira za Barič (17 h)",
+    "Trg Radomira Putnika, Kragujevac"
+   ],
+   "en": [
+    "Davide Martello plays for Barič (5 p.m.)",
+    "Radomir Putnik Square, Kragujevac"
+   ],
+   "ru": [
+    "Давиде Мартелло играет для Барича (17:00)",
+    "Площадь Радомира Путника, Крагуевац"
+   ]
+  },
+  {
    "d": "2027-01-05",
    "sr": [
     "Rok Štrajkačkog odbora „Zastava oružja“ za isplatu akontacije",
@@ -2930,52 +3245,65 @@
  ],
  "services": {
   "stamp": [
-   "Stanje: 29. decembar 2026.",
-   "As of 29 December 2026",
-   "На 29 декабря 2026 г."
+   "Stanje: 30. decembar 2026.",
+   "As of 30 December 2026",
+   "На 30 декабря 2026 г."
   ],
   "weather": [
    [
     [
-     "Kragujevac, 28. 12 – 3. 1.",
-     "Kragujevac, 28 Dec – 3 Jan",
-     "Крагуевац, 28.12–3.01"
+     "Srbija, 30. 12.",
+     "Serbia, 30 Dec",
+     "Сербия, 30.12"
     ],
-    "2° do 9°",
+    "sunčano",
     [
-     "Pressek (28. 12): danju u Srbiji oko 2 do 9°, iznad proseka za ovo doba godine; u ponedeljak oblačno, moguća kiša.",
-     "Pressek (28 Dec): daytime temperatures in Serbia about 2 to 9°, above the seasonal average; Monday cloudy with possible rain.",
-     "Pressek (28.12): днём в Сербии около 2–9°, выше нормы; в понедельник облачно, возможен дождь."
+     "RHMZ (Novosti, 28. 12): još jedan pretežno sunčan dan; u utorak je jutro bilo od 0 do 5°, a dan od 8 do 13°.",
+     "RHMZ (Novosti, 28 Dec): another mostly sunny day; on Tuesday mornings were 0 to 5° and daytime 8 to 13°.",
+     "RHMZ (Novosti, 28.12): ещё один преимущественно солнечный день; во вторник утром 0–5°, днём 8–13°."
     ]
    ],
    [
     [
-     "Srbija, 29–30. 12.",
-     "Serbia, 29–30 Dec",
-     "Сербия, 29–30.12"
+     "Srbija, 31. 12.",
+     "Serbia, 31 Dec",
+     "Сербия, 31.12"
     ],
-    "mraz ujutru",
+    "oblačenje",
     [
-     "RHMZ (Novosti): hladna jutra sa slabim mrazom, danju pretežno sunčano i toplije.",
-     "RHMZ (Novosti): cold mornings with slight frost, mostly sunny and milder by day.",
-     "RHMZ (Novosti): холодные утра со слабым морозом, днём преимущественно солнечно и теплее."
+     "RHMZ (Novosti): jači južni i jugoistočni vetar i postepeno naoblačenje, uveče moguća kiša na severu.",
+     "RHMZ (Novosti): stronger south and south-east wind and gradual clouding, possible rain in the north in the evening.",
+     "RHMZ (Novosti): усиление южного и юго-восточного ветра, постепенное увеличение облачности, вечером возможен дождь на севере."
     ]
    ],
    [
     [
-     "Srbija, 31. 12 – 3. 1.",
-     "Serbia, 31 Dec – 3 Jan",
-     "Сербия, 31.12–3.01"
+     "Srbija, 1–2. 1.",
+     "Serbia, 1–2 Jan",
+     "Сербия, 1–2.01"
     ],
-    "toplije",
+    "kiša",
     [
-     "RHMZ (Novosti): pretežno oblačno, povremeno kiša, nešto toplije, uz jačanje južnog i jugoistočnog vetra.",
-     "RHMZ (Novosti): mostly cloudy, occasional rain, slightly warmer, with strengthening south and south-east wind.",
-     "RHMZ (Novosti): преимущественно облачно, временами дождь, немного теплее, усиление южного и юго-восточного ветра."
+     "RHMZ (Novosti): pretežno do potpuno oblačno, mestimično kiša.",
+     "RHMZ (Novosti): mostly to fully cloudy, rain in places.",
+     "RHMZ (Novosti): преимущественно облачно и пасмурно, местами дождь."
+    ]
+   ],
+   [
+    [
+     "Srbija, 3. 1.",
+     "Serbia, 3 Jan",
+     "Сербия, 3.01"
+    ],
+    "zahlađenje",
+    [
+     "RHMZ (Novosti): osetan pad temperature, kiša prelazi u sneg, prvo na jugozapadu i zapadu; početkom nedelje sneg i u ostalim krajevima.",
+     "RHMZ (Novosti): a marked drop in temperature, rain turning to snow, first in the south-west and west; snow elsewhere early next week.",
+     "RHMZ (Novosti): заметное похолодание, дождь переходит в снег, сначала на юго-западе и западе; в начале недели снег и в остальных районах."
     ]
    ]
   ],
-  "weatherSrc": "Pressek (28. 12. 2026) i RHMZ preko Večernjih novosti (26. 12. 2026)",
+  "weatherSrc": "RHMZ preko Večernjih novosti (28. 12. 2026)",
   "air": [
    [
     [
@@ -2996,20 +3324,10 @@
    "out of season",
    "не сезон"
   ],
-  "outages": [
-   [
-    [
-     "Knić: Balosave – Radakovići, Masno Polje, Vrbeta",
-     "Knić: Balosave – Radakovići, Masno Polje, Vrbeta",
-     "Книч: Балосаве – Радаковичи, Масно-Поле, Врбета"
-    ],
-    "power",
-    "29.12. · 08–16"
-   ]
-  ],
-  "outSrc": "Elektrodistribucija Kragujevac preko RTK (27. 12. 2026). Za Kragujevac nismo našli objavljena isključenja struje ni vode za 29. i 30. decembar.",
-  "rate": "117,6486",
-  "rateDate": "2026-12-28",
+  "outages": [],
+  "outSrc": "Za Kragujevac i Šumadiju nismo našli objavljena planirana isključenja struje ni vode za 30. i 31. decembar (provereno 30. 12. ujutru).",
+  "rate": "117,4581",
+  "rateDate": "2026-12-30",
   "countdown": {
    "d": "2027-01-24",
    "sr": [
@@ -3549,12 +3867,6 @@
     "KFC",
     "2026-12-30",
     "Kragujevac + 8 mesta"
-   ],
-   [
-    "Saradnik za upravljanje gotovinom",
-    "OTP banka Srbija",
-    "2026-12-29",
-    "Kragujevac, Novi Sad, Užice"
    ]
   ],
   "programs": [
@@ -3912,6 +4224,44 @@
   "items": [
    {
     "lang": "EN",
+    "outlet": "Arab News",
+    "country": "Pakistan",
+    "d": "2026-12-29",
+    "url": "https://www.arabnews.pk/world/serbias-incoming-pm-open-to-russian-help-in-blast-probe-he-tells-times-of-london-3011394",
+    "sr": [
+     "Arab News: budući premijer Srbije otvoren za rusku pomoć u istrazi eksplozije u Bariču",
+     "List piše da je Dejan Šoškić londonskom „Tajmsu“ rekao da bi razmotrio rusku pomoć u istrazi eksplozije u fabrici municije u Bariču od 12. decembra, u kojoj je poginulo 20 ljudi, i da je rusku ponudu nazvao zanimljivom. Prema listu, EU je već poslala svoje istražitelje, a „Njujork tajms“ je pisao da američki obaveštajci napad povezuju sa ruskim GRU, što Moskva negira."
+    ],
+    "en": [
+     "Arab News: Serbia’s incoming PM open to Russian help in Barič blast probe",
+     "The paper writes that Dejan Šoškić told The Times of London he would consider Russian help in investigating the 12 December blast at the Barič munitions plant, which killed 20 people, and called the Russian offer interesting. According to the paper, the EU has already sent investigators, and the New York Times reported that US intelligence links the attack to Russia’s GRU, which Moscow denies."
+    ],
+    "ru": [
+     "Arab News: будущий премьер Сербии открыт для российской помощи в расследовании взрыва в Бариче",
+     "Издание пишет, что Деян Шошкич сказал лондонской The Times, что рассмотрел бы российскую помощь в расследовании взрыва 12 декабря на заводе боеприпасов в Бариче, где погибли 20 человек, и назвал российское предложение интересным. По данным издания, ЕС уже направил своих следователей, а The New York Times писала, что американская разведка связывает нападение с российским ГРУ, что Москва отрицает."
+    ]
+   },
+   {
+    "lang": "EN",
+    "outlet": "TASS",
+    "country": "Rusija",
+    "d": "2026-12-29",
+    "url": "https://tass.com/world/2242609",
+    "sr": [
+     "TASS: kandidat za premijera Srbije sumnja u tvrdnje o ruskim sabotažama u Evropi",
+     "Ruska agencija, pozivajući se na „Tajms“, piše da Dejan Šoškić nije uveren u zapadne tvrdnje o ruskoj hibridnoj kampanji sabotaža u Evropi i da upozorava na propagandu. Prema agenciji, on se zalaže za međunarodne istrage koje bi vodila multinacionalna tela visokog autoriteta."
+    ],
+    "en": [
+     "TASS: Serbian PM candidate doubts claims of Russian sabotage in Europe",
+     "The Russian agency, citing The Times, writes that Dejan Šoškić is not convinced by Western claims of a Russian hybrid sabotage campaign in Europe and warns of propaganda. According to the agency, he favours international investigations led by highly authoritative multinational bodies."
+    ],
+    "ru": [
+     "ТАСС: кандидат в премьеры Сербии сомневается в обвинениях России в диверсиях в Европе",
+     "Российское агентство со ссылкой на The Times пишет, что Деян Шошкич не убеждён западными утверждениями о гибридной диверсионной кампании России в Европе и предупреждает о пропаганде. По данным агентства, он выступает за международные расследования силами авторитетных многонациональных органов."
+    ]
+   },
+   {
+    "lang": "EN",
     "outlet": "Reuters (SBS News)",
     "country": "Velika Britanija",
     "d": "2026-12-28",
@@ -4007,25 +4357,6 @@
    },
    {
     "lang": "DE",
-    "outlet": "t-online",
-    "country": "Nemačka",
-    "d": "2026-12-27",
-    "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101594048/ergebnisse-der-serbien-wahl-saicic-sichert-sich-erdrutschsieg-in-prognose.html",
-    "sr": [
-     "t-online: ubedljiva pobeda Saičića zapečatila smenu vlasti u Beogradu",
-     "Nemački portal piše da je, prema izlaznoj anketi CRTA, Saičić dobio 83,7 odsto glasova i izbegao drugi krug, uz izlaznost od oko 33 odsto. Prema portalu, SNS je bojkotovao izbore posle Vučićeve septembarske ostavke, a inauguracija se očekuje sredinom januara."
-    ],
-    "en": [
-     "t-online: Saičić’s landslide seals change of power in Belgrade",
-     "The German portal writes that according to the CRTA exit poll Saičić won 83.7 per cent and avoided a run-off, on turnout of about 33 per cent. According to the portal, SNS boycotted the vote after Vučić’s resignation in September, and the inauguration is expected in mid-January."
-    ],
-    "ru": [
-     "t-online: убедительная победа Саичича закрепила смену власти в Белграде",
-     "Немецкий портал пишет, что, по экзитполу CRTA, Саичич получил 83,7% и избежал второго тура при явке около 33%. По данным портала, СНП бойкотировала выборы после сентябрьской отставки Вучича, а инаугурация ожидается в середине января."
-    ]
-   },
-   {
-    "lang": "DE",
     "outlet": "ORF",
     "country": "Austrija",
     "d": "2026-12-27",
@@ -4041,25 +4372,6 @@
     "ru": [
      "ORF: уверенная победа Саичича на президентских выборах в Сербии",
      "Австрийская общественная телерадиокомпания пишет, что кандидат «Студенческого списка», по частичным данным CRTA, победил в первом туре с 83,7%. ORF отмечает, что явка 33,2% была намного ниже октябрьских 69%, так как СНС не выдвинула кандидата и бойкотировала голосование."
-    ]
-   },
-   {
-    "lang": "EN",
-    "outlet": "Euronews",
-    "country": "EU",
-    "d": "2026-12-26",
-    "url": "https://www.euronews.com/2026/12/26/serbia-holds-presidential-elections-after-factory-blast-and-political-shift",
-    "sr": [
-     "Euronews: Srbija bira predsednika posle eksplozije u fabrici i promene vlasti",
-     "Evropska televizija, pozivajući se na AP i AFP, piše da SNS bojkotuje izbore navodeći „revolucionarni teror“ zbog hapšenja i istraga protiv svojih članova. Kao favorita navodi Radomira Saičića, a analitičar Bojan Vranić, kako prenosi AP, očekuje izlaznost znatno nižu od oktobarskih 70 odsto."
-    ],
-    "en": [
-     "Euronews: Serbia elects a president after factory blast and political shift",
-     "The European broadcaster, citing AP and AFP, writes that the SNS is boycotting the vote, citing “revolutionary terror” over arrests and investigations of its members. It names Radomir Saičić as the front-runner, and analyst Bojan Vranić, quoted by AP, expects turnout well below October's 70 per cent."
-    ],
-    "ru": [
-     "Euronews: Сербия выбирает президента после взрыва на заводе и смены власти",
-     "Европейский телеканал со ссылкой на AP и AFP пишет, что СНС бойкотирует выборы, ссылаясь на «революционный террор» из-за арестов и расследований против её членов. Фаворитом назван Радомир Саичич, а аналитик Боян Вранич, которого цитирует AP, ожидает явку заметно ниже октябрьских 70%."
     ]
    }
   ]
