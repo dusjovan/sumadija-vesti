@@ -1,53 +1,375 @@
 {
  "updated": {
-  "iso": "2026-12-30T06:40",
-  "sr": "sreda, 30. decembar 2026, 06:40",
-  "en": "Wednesday, 30 December 2026, 06:40",
-  "ru": "среда, 30 декабря 2026 г., 06:40"
+  "iso": "2026-12-31T06:50",
+  "sr": "četvrtak, 31. decembar 2026, 06:50",
+  "en": "Thursday, 31 December 2026, 06:50",
+  "ru": "четверг, 31 декабря 2026 г., 06:50"
  },
  "stories": [
   {
-   "id": "pol-kg-studenti-bia-ukidanje",
-   "sec": "pol",
+   "id": "kg-zastava-sindikat-knjizice-akontacija",
+   "sec": "kg",
    "place": "Kragujevac",
    "tag": [
-    "Studentski pokret",
-    "Student movement",
-    "Студенческое движение"
+    "Zastava oružje",
+    "Zastava Arms",
+    "«Застава оружие»"
    ],
-   "d": "2026-12-29",
+   "d": "2026-12-30",
    "src": [
     [
      "Glas Šumadije",
-     "https://www.glassumadije.rs/predlog-kragujevackih-studenata-glogov-kolac-sada-i-zvanicno-stav-studentskog-pokreta/"
+     "https://www.glassumadije.rs/sindikalna-organizacija-zastava-oruzja-overene-knjizice-i-akontaciju-suprotnom-radnici-da-ocekuju-poziv/"
+    ],
+    [
+     "RTK",
+     "https://rtk.co.rs/dalje-delovanje-sindikata-zastava-oruzje-zavisi-od-dinamike-ispunjavanja-zahteva/"
     ]
    ],
-   "title": "Predlog kragujevačkih studenata postao stav Studentskog pokreta: ukinuti BIA i otvoriti dosijee",
-   "summary": "Plenumi kragujevačkih fakulteta predložili su da se BIA ukine umesto da se reformiše, a Studentski pokret je to usvojio kao zvaničan stav. Traže smenu rukovodstva na prvoj sednici nove vlade, novu službu u roku od godinu dana i prenos dosijea u Državni arhiv.",
+   "title": "Sindikat „Zastave oružja“: overene knjižice 1. januara i akontacija 5. januara, inače radnici da čekaju poziv",
+   "summary": "Sindikalna organizacija u „Zastavi oružju“ kaže da poverenje u rukovodstvo više nema i da dalje akcije zavise od dva roka. Ako ne budu ispunjeni, radnici treba da budu spremni za novi poziv.",
    "body": [
-    "Plenumi više fakulteta Univerziteta u Kragujevcu potpisali su predlog da Studentski pokret javno podrži ukidanje Bezbednosno-informativne agencije (BIA) i otvaranje njenih dosijea, umesto reforme te službe. Kako piše Glas Šumadije, Studentski pokret je 29. decembra uveče na sajtu „Studenti pobeđuju“ objavio saopštenje kojim je predlog postao njegov zvaničan stav.",
-    "U saopštenju se navodi da tužilaštvo za organizovani kriminal razmatra krivičnu prijavu po kojoj su pripadnici BIA dobijali naloge da prikupljaju „sigurne glasove“ za SNS, kao i da postoje sumnje da su načelnici centara BIA u Kragujevcu, Paraćinu i Smederevu skupljali potpise za tu stranku. Studenti tvrde i da zahtevi skupštinskog odbora za kontrolu službe nisu dobijali odgovor, te da se njena suštinska struktura nije promenila ni posle 5. oktobra. Reč je o navodima iz saopštenja koje nadležni nisu potvrdili.",
-    "Predlaže se da nova vlada na prvoj sednici smeni direktora BIA, njegove zamenike i načelnike regionalnih centara, da novo rukovodstvo radi najviše 12 meseci i da potom zakonom bude ukinuta BIA i osnovana nova služba. Jedinice koje su, prema saopštenju, sprovodile represiju bile bi rasformirane, a ljudi i sredstva prebačeni u MUP, Ministarstvo odbrane i druge organe.",
-    "Dosijei BIA i službi koje su joj prethodile (RDB, SDB, UDB, OZNA) prešli bi u Državni arhiv i postepeno bili otvarani javnosti, uz zaštitu osetljivih podataka i nadzor istoričara, pravnika i drugih stručnjaka. Glas Šumadije ne prenosi reakciju Vlade ni BIA, a saopštenje predlog povezuje sa programom Studentske liste."
+    "Sindikalna organizacija „Zastave oružja“ saopštila je na kraju godine da će njeni dalji koraci zavisiti od toga da li će uprava ispuniti dva zahteva: da zdravstvene knjižice zaposlenih budu overene 1. januara i da akontacija bude isplaćena 5. januara 2027, u skladu sa kolektivnim ugovorom, piše Glas Šumadije.",
+    "Prema saopštenju, poslednju nedelju 2026. obeležio je otpor pokušaju da se isplata novembarske zarade odloži bez roka. Sindikat je akcije pokrenuo 21. decembra, uz solidarnost zaposlenih, i one su, kako navodi, dovele do toga da plate budu isplaćene u celosti 24. decembra.",
+    "Sindikat kaže da je poverenje u rukovodstvo trajno narušeno i da radnici moraju da ostanu oprezni. Najavljuje i da će i dalje tražiti odgovornost za lošu finansijsku situaciju koja je, po njegovim rečima, dovela do najveće krize u najstarijoj fabrici na Balkanu, kako prenosi i RTK.",
+    "Ako rokovi ne budu ispoštovani, radnici treba da budu spremni i da očekuju poziv, te da prate obaveštenja sindikata o narednim akcijama. Koje bi to akcije bile, u saopštenju se ne navodi."
    ],
    "en": [
-    "Kragujevac students’ proposal becomes Student Movement policy: abolish the BIA and open its files",
-    "Plenums of Kragujevac faculties proposed that the BIA security agency be abolished rather than reformed, and the Student Movement adopted this as its official position. They want the leadership replaced at the new government’s first session, a new service within a year and the files moved to the State Archives.",
+    "Zastava Arms union: health cards validated on 1 January and wage advance on 5 January, or workers should await a call",
+    "The union organisation at Zastava Arms says trust in management is gone and that its next moves depend on two deadlines. If they are missed, workers should be ready for a new call.",
     [
-     "Plenums of several faculties of the University of Kragujevac signed a proposal asking the Student Movement to publicly back abolishing the Security Intelligence Agency (BIA) and opening its files, rather than reforming it. As Glas Šumadije reports, on the evening of 29 December the Student Movement published a statement on its “Studenti pobeđuju” website making the proposal its official position.",
-     "The statement says the organised crime prosecutor is examining a criminal complaint alleging that BIA members were ordered to gather “safe votes” for the SNS, and that there are suspicions the heads of BIA centres in Kragujevac, Paraćin and Smederevo collected signatures for that party. The students also claim that requests from the parliamentary oversight committee went unanswered and that the agency’s core structure did not change even after 5 October. These are allegations from the statement and have not been confirmed by the authorities.",
-     "The proposal is for the new government to replace the BIA director, his deputies and the heads of regional centres at its first session, for the new leadership to serve no more than 12 months, and for a law then to abolish the BIA and create a new service. Units that, according to the statement, carried out repression would be disbanded and their staff and resources transferred to the Interior and Defence ministries and other bodies.",
-     "The files of the BIA and its predecessor services (RDB, SDB, UDB, OZNA) would go to the State Archives and gradually be opened to the public, with protection for sensitive data and oversight by historians, lawyers and other experts. Glas Šumadije reports no response from the government or the BIA, and the statement links the proposal to the Student List’s programme."
+     "The union organisation at Zastava Arms said at the end of the year that its next steps will depend on whether management meets two demands: that employees’ health insurance cards are validated on 1 January and that the wage advance is paid on 5 January 2027, in line with the collective agreement, Glas Šumadije reports.",
+     "According to the statement, the last week of 2026 was marked by resistance to an attempt to postpone November wages with no deadline. The union launched its actions on 21 December with the solidarity of employees, and they led, it says, to wages being paid in full on 24 December.",
+     "The union says trust in management has been permanently damaged and that workers must remain cautious. It also says it will keep demanding accountability for the poor financial situation which, in its words, led to the biggest crisis in the oldest factory in the Balkans, as RTK also reports.",
+     "If the deadlines are not met, workers should be ready and expect a call, and should follow union notices about further actions. The statement does not say what those actions would be."
     ]
    ],
    "ru": [
-    "Предложение студентов Крагуеваца стало позицией Студенческого движения: упразднить BIA и открыть досье",
-    "Пленумы факультетов Крагуеваца предложили упразднить спецслужбу BIA, а не реформировать её, и Студенческое движение приняло это как официальную позицию. Они требуют сменить руководство на первом заседании нового правительства, создать новую службу в течение года и передать досье в Государственный архив.",
+    "Профсоюз «Заставы оружие»: заверить медицинские книжки 1 января и выплатить аванс 5 января, иначе рабочим ждать сигнала",
+    "Профсоюзная организация «Заставы оружие» заявляет, что доверия к руководству больше нет и что дальнейшие действия зависят от двух сроков. Если они будут сорваны, рабочие должны быть готовы к новому призыву.",
     [
-     "Пленумы нескольких факультетов Крагуевацкого университета подписали предложение, чтобы Студенческое движение публично поддержало упразднение Агентства безопасности и информации (BIA) и открытие его досье вместо реформы службы. Как пишет «Глас Шумадии», вечером 29 декабря Студенческое движение опубликовало на сайте «Studenti pobeđuju» заявление, сделавшее это предложение его официальной позицией.",
-     "В заявлении говорится, что прокуратура по делам организованной преступности рассматривает заявление о преступлении, согласно которому сотрудники BIA получали указания собирать «надёжные голоса» для СПП, а также что есть подозрения, будто начальники центров BIA в Крагуеваце, Парачине и Смедереве собирали подписи для этой партии. Студенты утверждают также, что запросы парламентского комитета по надзору оставались без ответа и что суть структуры службы не изменилась и после 5 октября. Это утверждения из заявления, не подтверждённые властями.",
-     "Предлагается, чтобы новое правительство на первом заседании сменило директора BIA, его заместителей и начальников региональных центров, чтобы новое руководство работало не более 12 месяцев, а затем законом BIA была упразднена и создана новая служба. Подразделения, которые, по заявлению, занимались репрессиями, были бы расформированы, а люди и ресурсы переданы МВД, Министерству обороны и другим органам.",
-     "Досье BIA и предшествовавших ей служб (RDB, SDB, UDB, OZNA) перешли бы в Государственный архив и постепенно открывались бы для общественности при защите чувствительных данных и под надзором историков, юристов и других экспертов. «Глас Шумадии» не приводит реакции правительства или BIA, а заявление связывает предложение с программой Студенческого списка."
+     "Профсоюзная организация «Заставы оружие» заявила в конце года, что её дальнейшие шаги будут зависеть от того, выполнит ли руководство два требования: чтобы медицинские книжки сотрудников были заверены 1 января и чтобы аванс был выплачен 5 января 2027 года в соответствии с коллективным договором, пишет «Глас Шумадии».",
+     "Согласно заявлению, последняя неделя 2026 года прошла под знаком сопротивления попытке отложить выплату ноябрьской зарплаты без срока. Профсоюз начал акции 21 декабря при солидарности сотрудников, и они, по его словам, привели к тому, что зарплата была выплачена полностью 24 декабря.",
+     "Профсоюз считает, что доверие к руководству подорвано навсегда и рабочие должны оставаться настороже. Он также намерен и дальше требовать ответственности за тяжёлое финансовое положение, которое, по его словам, привело к крупнейшему кризису старейшей фабрики на Балканах, как сообщает и RTK.",
+     "Если сроки не будут соблюдены, рабочие должны быть готовы и ждать сигнала, а также следить за объявлениями профсоюза о следующих акциях. Какие это будут акции, в заявлении не уточняется."
+    ]
+   ]
+  },
+  {
+   "id": "kg-sport-66-miliona-60-klubova",
+   "sec": "kg",
+   "place": "Kragujevac",
+   "tag": [
+    "Sport",
+    "Sport",
+    "Спорт"
+   ],
+   "d": "2026-12-30",
+   "src": [
+    [
+     "SNM",
+     "https://snm.rs/kragujevac-izdvojio-66-miliona-dinara-za-sportske-programe-u-2027-godini/"
+    ],
+    [
+     "RTK",
+     "https://rtk.co.rs/razvoj-sporta-podrska-klubovima-i-stvaranje-boljih-uslova-vazni-ciljevi-grada-kragujevca/"
+    ]
+   ],
+   "title": "Grad za sportske programe u 2027. izdvaja 66 miliona dinara, ugovore potpisalo 60 klubova i udruženja",
+   "summary": "U Gradskoj kući potpisani su ugovori o finansiranju godišnjih sportskih programa za 2027. Član Gradskog veća Predrag Stevović kaže da je veća podrška usmerena na neprofitni sport i mlade sportiste.",
+   "body": [
+    "Grad Kragujevac je iz budžeta izdvojio 66 miliona dinara za finansiranje i sufinansiranje godišnjih programa u sportu u 2027. godini, piše SNM. Ugovore su 30. decembra u Gradskoj kući potpisali predstavnici 60 sportskih klubova, organizacija i udruženja, a programi počinju da se sprovode od 1. januara.",
+    "Član Gradskog veća zadužen za sport i omladinu Predrag Stevović rekao je da je, pored velikih klubova i saveza, podrška otišla i streljačkim klubovima, klubovima borilačkih sportova i amaterskom fudbalu. Veći deo pomoći, kako je naveo, usmeren je na neprofitni sport i mlade sportiste kojima je pomoć grada potrebna da bi nastavili da treniraju.",
+    "Stevović je kao važan cilj naveo zadržavanje dece u sportu, jer devojčice, prema njegovim rečima, često prestaju da treniraju u osmom razredu, a dečaci oko druge godine srednje škole. Dušan Vučićević iz Karate kluba „Zastava“ zahvalio je gradu na sredstvima, a Slađana Kovačević iz Gimnastičkog udruženja „Kraguj“ rekla je da će udruženje posle nabavljenog dvovisinskog razboja iduće godine kupiti još jednu spravu i strunjače.",
+    "RTK navodi da su razvoj sporta, podrška klubovima i stvaranje boljih uslova za bavljenje sportom i dalje među važnim ciljevima grada, a među potpisnicima je i Sportski savez Kragujevca."
+   ],
+   "en": [
+    "City sets aside 66 million dinars for sport programmes in 2027; 60 clubs and associations sign contracts",
+    "Contracts funding annual sport programmes for 2027 were signed at City Hall. City Council member Predrag Stevović says more support goes to non-profit sport and young athletes.",
+    [
+     "The City of Kragujevac has allocated 66 million dinars from its budget to fund and co-fund annual sport programmes in 2027, SNM reports. Representatives of 60 sports clubs, organisations and associations signed the contracts at City Hall on 30 December, and the programmes start on 1 January.",
+     "City Council member for sport and youth Predrag Stevović said that, besides large clubs and federations, support also went to shooting clubs, martial arts clubs and amateur football. A larger share, he said, goes to non-profit sport and young athletes who need the city’s help to keep training.",
+     "Stevović named keeping children in sport as a key goal, because girls, he said, often stop training in eighth grade and boys around the second year of secondary school. Dušan Vučićević of Karate Club Zastava thanked the city for the funds, and Slađana Kovačević of the Kraguj gymnastics association said that after buying uneven bars it plans to buy another apparatus and mats next year.",
+     "RTK says developing sport, supporting clubs and creating better conditions for sport remain among the city’s main goals; the Kragujevac Sports Association is among the signatories."
+    ]
+   ],
+   "ru": [
+    "Город выделяет 66 млн динаров на спортивные программы 2027 года, договоры подписали 60 клубов и объединений",
+    "В городской ратуше подписаны договоры о финансировании годовых спортивных программ на 2027 год. Член городского вече Предраг Стевович говорит, что больше поддержки получат некоммерческий спорт и молодые спортсмены.",
+    [
+     "Город Крагуевац выделил из бюджета 66 млн динаров на финансирование и софинансирование годовых спортивных программ в 2027 году, пишет SNM. Договоры 30 декабря в городской ратуше подписали представители 60 спортивных клубов, организаций и объединений, а программы начнут реализовываться с 1 января.",
+     "Член городского вече по вопросам спорта и молодёжи Предраг Стевович сказал, что помимо крупных клубов и федераций поддержку получили стрелковые клубы, клубы единоборств и любительский футбол. Большая часть помощи, по его словам, направлена на некоммерческий спорт и молодых спортсменов, которым помощь города нужна, чтобы продолжать тренироваться.",
+     "Важной целью Стевович назвал удержание детей в спорте: девочки, по его словам, часто бросают тренировки в восьмом классе, а мальчики — примерно на втором курсе средней школы. Душан Вучичевич из каратэ-клуба «Застава» поблагодарил город за средства, а Слаждана Ковачевич из гимнастического объединения «Крагуй» рассказала, что после покупки брусьев разной высоты в следующем году объединение купит ещё один снаряд и маты.",
+     "RTK отмечает, что развитие спорта, поддержка клубов и создание лучших условий для занятий спортом остаются среди важных целей города; среди подписантов — Спортивный союз Крагуеваца."
+    ]
+   ]
+  },
+  {
+   "id": "e-kg-budzet-2027-investicije-kn",
+   "sec": "eko",
+   "place": "Kragujevac",
+   "tag": [
+    "Gradski budžet",
+    "City budget",
+    "Городской бюджет"
+   ],
+   "d": "2026-12-30",
+   "fig": [
+    "15,2 mlrd.",
+    "15.2bn",
+    "15,2 млрд"
+   ],
+   "figLabel": [
+    "gradski budžet za 2027.",
+    "city budget for 2027",
+    "бюджет города на 2027 год"
+   ],
+   "src": [
+    [
+     "Kragujevačke novine",
+     "https://kragujevacke.rs/aktuelno/novi-budzet-stara-prica-projekti-kao-iz-resavske-skole/"
+    ]
+   ],
+   "title": "Kragujevačke novine: od 2,35 milijardi za investicije u budžetu za 2027. verovatno će biti utrošena tek polovina",
+   "summary": "Gradski budžet za 2027. težak je oko 15,2 milijarde dinara, a za investicije je predviđeno oko 2,35 milijardi. List podseća da su planirani projekti i ranijih godina ostajali nezavršeni ili nezapočeti.",
+   "body": [
+    "Budžet Kragujevca za 2027. godinu iznosi oko 15,2 milijarde dinara, od čega je za investicije predviđeno oko 2,35 milijardi, piše Kragujevačke novine u analizi pod naslovom „Novi budžet, stara priča“. List procenjuje da će u praksi verovatno biti ostvareno tek oko polovine planiranih investicionih ulaganja.",
+    "Procenu zasniva na iskustvu prethodnih godina, kada je, kako navodi, većina planiranih investicija ostajala nezavršena ili nije ni počinjala. Nedovršene faze radova prebacivane su u budžet za narednu godinu, a od nekih projekata se potpuno odustajalo, kao od obnove fasada u centru grada.",
+    "Prema listu, isti obrazac ponavlja se i na kraju tekuće budžetske godine: dva važna i skupa projekta ove godine nisu ni započeta, pa su u celini ili delimično preneta u 2027."
+   ],
+   "en": [
+    "Kragujevačke novine: of 2.35 billion for investment in the 2027 budget, probably only half will be spent",
+    "The city budget for 2027 is about 15.2 billion dinars, with about 2.35 billion planned for investment. The paper notes that planned projects in earlier years were often left unfinished or never started.",
+    [
+     "Kragujevac’s budget for 2027 amounts to about 15.2 billion dinars, of which about 2.35 billion is planned for investment, Kragujevačke novine writes in an analysis headlined “New budget, old story”. The paper estimates that in practice only about half of the planned investment is likely to be carried out.",
+     "It bases the estimate on previous years, when, it says, most planned investments were left unfinished or never started. Unfinished phases of works were carried over into the next year’s budget, and some projects were dropped altogether, such as the renovation of facades in the city centre.",
+     "According to the paper, the same pattern is repeating at the end of the current budget year: two important and expensive projects saw no work this year and have been carried over to 2027 in full or in part."
+    ]
+   ],
+   "ru": [
+    "«Крагуевачке новине»: из 2,35 млрд на инвестиции в бюджете 2027 года, вероятно, будет освоена лишь половина",
+    "Бюджет города на 2027 год составляет около 15,2 млрд динаров, на инвестиции предусмотрено около 2,35 млрд. Газета напоминает, что и в прежние годы запланированные проекты часто оставались незавершёнными или так и не начинались.",
+    [
+     "Бюджет Крагуеваца на 2027 год составляет около 15,2 млрд динаров, из них около 2,35 млрд предусмотрено на инвестиции, пишут «Крагуевачке новине» в аналитическом материале «Новый бюджет, старая история». Газета оценивает, что на практике, вероятно, будет реализована лишь около половины запланированных вложений.",
+     "Оценка основана на опыте прошлых лет, когда, по данным газеты, большинство запланированных инвестиций оставались незавершёнными или вовсе не начинались. Незаконченные этапы работ переносились в бюджет следующего года, а от некоторых проектов отказывались совсем, как от обновления фасадов в центре города.",
+     "По словам газеты, та же картина повторяется и в конце текущего бюджетного года: по двум важным и дорогостоящим проектам в этом году работы так и не начались, и они полностью или частично перенесены на 2027 год."
+    ]
+   ]
+  },
+  {
+   "id": "kg-praznici-dom-zdravlja-apoteke-posta",
+   "sec": "kg",
+   "place": "Kragujevac",
+   "tag": [
+    "Praznici",
+    "Holidays",
+    "Праздники"
+   ],
+   "d": "2026-12-30",
+   "src": [
+    [
+     "Glas Šumadije",
+     "https://www.glassumadije.rs/radno-vreme-u-kragujevcu-za-novogodisnje-i-bozicne-praznike-dom-zdravlja-apoteke-javni-prevoz-prodavnice-i-posta/"
+    ],
+    [
+     "SNM",
+     "https://snm.rs/praznicni-raspored-u-kragujevcu-bez-javnog-prevoza-i-pijaca-1-i-7-januara/"
+    ]
+   ],
+   "title": "Od 1. do 3. januara radi samo apoteka „Bubanj“, Dom zdravlja dežura u Zdravstvenoj stanici broj 4",
+   "summary": "Glas Šumadije objavio je praznično radno vreme zdravstvenih službi, apoteka, pošta i prodavnica. Gradski autobusi ne voze 1. i 7. januara, a pijace su tih dana zatvorene.",
+   "body": [
+    "Tokom novogodišnjih praznika od 1. do 3. januara u Kragujevcu će raditi samo apoteka „Bubanj“ u Ulici Crvenog krsta, i to non-stop, piše Glas Šumadije. Na Staru godinu, 31. decembra, većina gradskih apoteka radi od 7 do 17 časova, a apoteke Bare, Čumić i Toponica do 13 časova.",
+    "Dom zdravlja Kragujevac dežura 1, 6. i 7. januara od 7 do 20 časova, a 2. januara od 8 do 18: opšta medicina u Zdravstvenoj stanici broj 4 u Ulici Svetozara Markovića, služba za školsku decu u centralnom objektu, a služba za predškolsku decu u krugu UKC-a. Kućno lečenje radi u Zdravstvenoj stanici broj 2 u Ratinčevoj ulici.",
+    "Pošte sa celodnevnim radom 31. decembra rade do 17 časova, a 1, 2. i 7. januara rade samo dežurne pošte; 2. januara to su pošte u TC BIG i u objektu „Rode“. Veliki marketi 31. decembra i 6. januara rade do 18 časova, a 1. i 7. januara su zatvoreni.",
+    "Prema saopštenju JKP „Šumadija“ koje prenosi SNM, gradski autobusi 1. i 7. januara ne saobraćaju, 31. decembra voze po radnom redu vožnje do 19 časova, a 2. januara po nedeljnom. Pijace 1. i 7. januara ne rade."
+   ],
+   "en": [
+    "From 1 to 3 January only the Bubanj pharmacy is open; the Health Centre is on duty at Health Station No. 4",
+    "Glas Šumadije has published holiday hours for health services, pharmacies, post offices and shops. City buses do not run on 1 and 7 January, and markets are closed on those days.",
+    [
+     "During the New Year holidays from 1 to 3 January, only the Bubanj pharmacy in Crvenog krsta Street will be open in Kragujevac, round the clock, Glas Šumadije reports. On New Year’s Eve, 31 December, most city pharmacies are open from 7 a.m. to 5 p.m., and the Bare, Čumić and Toponica pharmacies until 1 p.m.",
+     "The Kragujevac Health Centre is on duty on 1, 6 and 7 January from 7 a.m. to 8 p.m. and on 2 January from 8 a.m. to 6 p.m.: general practice at Health Station No. 4 in Svetozara Markovića Street, the school children’s service in the main building and the pre-school children’s service within the University Clinical Centre grounds. Home care operates from Health Station No. 2 in Ratinčeva Street.",
+     "Full-day post offices close at 5 p.m. on 31 December, and only duty post offices open on 1, 2 and 7 January; on 2 January these are the ones at BIG shopping centre and in the Roda building. Large supermarkets close at 6 p.m. on 31 December and 6 January and are shut on 1 and 7 January.",
+     "According to JKP Šumadija, as reported by SNM, city buses do not run on 1 and 7 January, run the weekday timetable until 7 p.m. on 31 December and the Sunday timetable on 2 January. Markets are closed on 1 and 7 January."
+    ]
+   ],
+   "ru": [
+    "С 1 по 3 января работает только аптека «Бубань», поликлиника дежурит в здравпункте № 4",
+    "«Глас Шумадии» опубликовал праздничный график работы медицинских служб, аптек, почты и магазинов. Городские автобусы 1 и 7 января не ходят, рынки в эти дни закрыты.",
+    [
+     "Во время новогодних праздников с 1 по 3 января в Крагуеваце будет работать только аптека «Бубань» на улице Црвеног Крста, круглосуточно, пишет «Глас Шумадии». В канун Нового года, 31 декабря, большинство городских аптек работают с 7 до 17 часов, а аптеки Баре, Чумич и Топоница — до 13 часов.",
+     "Поликлиника Крагуеваца дежурит 1, 6 и 7 января с 7 до 20 часов, а 2 января — с 8 до 18: общая практика — в здравпункте № 4 на улице Светозара Марковича, служба для школьников — в центральном здании, служба для дошкольников — на территории Университетского клинического центра. Служба помощи на дому работает в здравпункте № 2 на улице Ратинчевой.",
+     "Почтовые отделения с полным рабочим днём 31 декабря работают до 17 часов, а 1, 2 и 7 января открыты только дежурные отделения; 2 января это отделения в ТЦ BIG и в здании «Рода». Крупные супермаркеты 31 декабря и 6 января работают до 18 часов, а 1 и 7 января закрыты.",
+     "По данным JKP «Шумадия», которые приводит SNM, городские автобусы 1 и 7 января не ходят, 31 декабря работают по будничному расписанию до 19 часов, а 2 января — по воскресному. Рынки 1 и 7 января не работают."
+    ]
+   ]
+  },
+  {
+   "id": "kg-druga-gimnazija-humanitarno",
+   "sec": "kg",
+   "place": "Kragujevac",
+   "tag": [
+    "Škole",
+    "Schools",
+    "Школы"
+   ],
+   "d": "2026-12-30",
+   "src": [
+    [
+     "Glas Šumadije",
+     "https://www.glassumadije.rs/humano-srce-druge-kragujevacke-gimnazije/"
+    ]
+   ],
+   "title": "Učenici Druge kragujevačke gimnazije poslednji školski dan posvetili deci na pedijatriji i porodicama u Bariču",
+   "summary": "Gimnazijalci su tokom decembra skupljali novogodišnje poklone za decu koja praznike provode na lečenju i pomoć za ugrožene porodice u Bariču. Škola im je pomogla u organizaciji.",
+   "body": [
+    "Učenici Druge kragujevačke gimnazije obeležili su poslednji školski dan u 2026. humanitarnim akcijama, piše Glas Šumadije. Tokom decembra organizovali su prikupljanje novogodišnjih poklona za decu koja će praznike provesti na pedijatrijskom odeljenju, kao i pomoći za socijalno ugrožene porodice u Bariču.",
+    "U prvom polugodištu đaci su skupljali i igračke za decu na lečenju, a od priloženog novca dokupili su slatkiše za novogodišnje paketiće. Uprava škole pomogla je akcije organizaciono i logistički.",
+    "Učenici su, kako prenosi list, poručili da se nadaju da će pokloni i pažnja ulepšati praznike najmlađima i biti podrška porodicama kojima je pomoć potrebna."
+   ],
+   "en": [
+    "Second Kragujevac Grammar School pupils devote last school day to children in hospital and families in Barič",
+    "During December the pupils collected New Year gifts for children spending the holidays in hospital and aid for vulnerable families in Barič. The school helped organise the drives.",
+    [
+     "Pupils of the Second Kragujevac Grammar School marked the last school day of 2026 with charity drives, Glas Šumadije reports. During December they collected New Year gifts for children who will spend the holidays on the paediatric ward, as well as aid for socially vulnerable families in Barič.",
+     "In the first term the pupils also collected toys for children in treatment, and used the money donated to add sweets to the New Year packages. The school management supported the drives with organisation and logistics.",
+     "The pupils said, according to the paper, that they hope the gifts and attention will brighten the holidays for the youngest and support families in need."
+    ]
+   ],
+   "ru": [
+    "Ученики Второй крагуевацкой гимназии посвятили последний учебный день детям в больнице и семьям в Бариче",
+    "В декабре гимназисты собирали новогодние подарки для детей, которые проведут праздники на лечении, и помощь нуждающимся семьям в Бариче. Школа помогла с организацией.",
+    [
+     "Ученики Второй крагуевацкой гимназии отметили последний учебный день 2026 года благотворительными акциями, пишет «Глас Шумадии». В декабре они собирали новогодние подарки для детей, которые проведут праздники в педиатрическом отделении, а также помощь социально незащищённым семьям в Бариче.",
+     "В первом полугодии ученики собирали и игрушки для детей на лечении, а на пожертвованные деньги докупили сладости для новогодних подарков. Администрация школы поддержала акции организационно и логистически.",
+     "Ученики, как передаёт газета, выразили надежду, что подарки и внимание скрасят праздники самым маленьким и поддержат семьи, которым нужна помощь."
+    ]
+   ]
+  },
+  {
+   "id": "s-gm-pu-sunce-baric-1-3-miliona",
+   "sec": "sum",
+   "place": "Gornji Milanovac",
+   "tag": [
+    "Humanitarno",
+    "Charity",
+    "Благотворительность"
+   ],
+   "d": "2026-12-30",
+   "src": [
+    [
+     "GMinfo",
+     "https://gminfo.rs/milovic-roditelji-i-zaposleni-pu-sunce-prikupili-vise-od-13-miliona-dinara-za-decu-iz-barica/"
+    ]
+   ],
+   "title": "Roditelji i zaposleni u vrtiću „Sunce“ prikupili više od 1,3 miliona dinara za decu iz Bariča",
+   "summary": "Novac je namenjen deci iz predškolske ustanove u Bariču. Direktorka Maja Milović kaže da će sredstva biti potrošena u dogovoru sa Savetom roditelja, a računi prikazani javno.",
+   "body": [
+    "Roditelji i zaposleni u Predškolskoj ustanovi „Sunce“ u Gornjem Milanovcu prikupili su 1.301.900 dinara i 395 evra za decu iz vrtića u Bariču, piše GMinfo. Roditelji su u grupama skupili 1.134.400 dinara i 395 evra, zaposleni 117.500 dinara, a sindikat je dodatnih 50.000 dinara uplatio na namenski račun Saveza samostalnih sindikata Srbije.",
+    "Direktorka Maja Milović zahvalila je predstavnicima Saveta roditelja koji su organizovali akciju i rekla da saradnja roditelja i ustanove traje i u dobrim i u teškim vremenima.",
+    "Prema njenim rečima, novac će biti potrošen u dogovoru sa Savetom roditelja i vrtićem u Bariču, na neophodna sredstva, a računi će biti prikazani zbirno kako bi svi znali gde je novac otišao."
+   ],
+   "en": [
+    "Parents and staff of Sunce kindergarten raise more than 1.3 million dinars for children from Barič",
+    "The money is for children at the pre-school in Barič. Director Maja Milović says it will be spent in agreement with the parents’ council and the receipts made public.",
+    [
+     "Parents and staff of the Sunce pre-school institution in Gornji Milanovac raised 1,301,900 dinars and 395 euros for children at the kindergarten in Barič, GMinfo reports. Parents collected 1,134,400 dinars and 395 euros in their groups, staff 117,500 dinars, and the union paid a further 50,000 dinars into a dedicated account of the Confederation of Autonomous Trade Unions of Serbia.",
+     "Director Maja Milović thanked the parents’ council representatives who organised the drive and said cooperation between parents and the institution holds in good times and hard ones.",
+     "She said the money will be spent on necessary supplies in agreement with the parents’ council and the Barič kindergarten, and that receipts will be presented in summary so that everyone knows where the money went."
+    ]
+   ],
+   "ru": [
+    "Родители и сотрудники детского сада «Сунце» собрали более 1,3 млн динаров для детей из Барича",
+    "Деньги предназначены детям из дошкольного учреждения в Бариче. Директор Майя Милович говорит, что средства потратят по согласованию с родительским советом, а чеки опубликуют.",
+    [
+     "Родители и сотрудники дошкольного учреждения «Сунце» в Горни-Милановаце собрали 1 301 900 динаров и 395 евро для детей из детского сада в Бариче, пишет GMinfo. Родители собрали в группах 1 134 400 динаров и 395 евро, сотрудники — 117 500 динаров, а профсоюз перечислил ещё 50 000 динаров на целевой счёт Союза самостоятельных профсоюзов Сербии.",
+     "Директор Майя Милович поблагодарила представителей родительского совета, организовавших акцию, и сказала, что сотрудничество родителей и учреждения сохраняется и в хорошие, и в трудные времена.",
+     "По её словам, деньги будут потрачены на необходимые вещи по согласованию с родительским советом и детским садом в Бариче, а чеки будут представлены в сводном виде, чтобы все знали, куда ушли средства."
+    ]
+   ]
+  },
+  {
+   "id": "s-gm-jkp-cisterna-15-miliona",
+   "sec": "sum",
+   "place": "Gornji Milanovac",
+   "tag": [
+    "Komunalno",
+    "Utilities",
+    "ЖКХ"
+   ],
+   "d": "2026-12-30",
+   "src": [
+    [
+     "GMinfo",
+     "https://gminfo.rs/jkp-gornji-milanovac-nabavilo-novu-cisternu-za-vodu/"
+    ]
+   ],
+   "title": "JKP „Gornji Milanovac“ za 15 miliona dinara nabavilo novu cisternu za vodu",
+   "summary": "Cisterna će dovoziti vodu građanima i firmama kada je redovno snabdevanje prekinuto, a koristiće se i za vatrogasne potrebe. Pre nje preduzeće je kupilo kamion podizač za velike kontejnere.",
+   "body": [
+    "JKP „Gornji Milanovac“ nabavilo je novu cisternu za vodu vrednu 15.059.084,80 dinara, piše GMinfo pozivajući se na saopštenje preduzeća. Kupovinu dva nova vozila putem lizinga odobrio je Nadzorni odbor odlukom od 30. aprila 2026.",
+    "Cisterna će služiti za dopremanje vode građanima i privredi kada je redovno vodosnabdevanje prekinuto, za komercijalne isporuke, održavanje higijene i snabdevanje vatrogasnih službi u hitnim situacijama.",
+    "Pre cisterne preduzeće je nabavilo kamion podizač za pražnjenje i prevoz kontejnera od pet do sedam kubika. U JKP-u kažu da će ova ulaganja poboljšati uslove rada na terenu i efikasnost komunalnih usluga."
+   ],
+   "en": [
+    "JKP Gornji Milanovac buys a new water tanker for 15 million dinars",
+    "The tanker will deliver water to residents and businesses when regular supply is cut and will also be used for firefighting needs. Before it, the company bought a hook-lift truck for large containers.",
+    [
+     "JKP Gornji Milanovac has bought a new water tanker worth 15,059,084.80 dinars, GMinfo reports, citing the company’s statement. The purchase of two new vehicles through leasing was approved by the Supervisory Board in a decision of 30 April 2026.",
+     "The tanker will deliver water to residents and businesses when the regular supply is interrupted, and will be used for commercial deliveries, hygiene maintenance and supplying fire services in emergencies.",
+     "Before the tanker, the company bought a hook-lift truck for emptying and transporting containers of five to seven cubic metres. The utility says these investments will improve field working conditions and the efficiency of its services."
+    ]
+   ],
+   "ru": [
+    "JKP «Горни-Милановац» купило новую автоцистерну для воды за 15 млн динаров",
+    "Цистерна будет доставлять воду жителям и предприятиям при перебоях в водоснабжении, а также использоваться для нужд пожарных. До неё предприятие купило мусоровоз-мультилифт для больших контейнеров.",
+    [
+     "JKP «Горни-Милановац» приобрело новую автоцистерну для воды стоимостью 15 059 084,80 динара, пишет GMinfo со ссылкой на заявление предприятия. Покупку двух новых машин в лизинг одобрил наблюдательный совет решением от 30 апреля 2026 года.",
+     "Цистерна будет доставлять воду жителям и предприятиям при перебоях в водоснабжении, использоваться для коммерческих поставок, поддержания гигиены и снабжения пожарных служб в чрезвычайных ситуациях.",
+     "До цистерны предприятие купило грузовик-подъёмник для опорожнения и перевозки контейнеров объёмом от пяти до семи кубометров. В JKP считают, что эти вложения улучшат условия работы и эффективность коммунальных услуг."
+    ]
+   ]
+  },
+  {
+   "id": "d-dijaspora-otvoreno-pismo-pluralizam",
+   "sec": "dij",
+   "place": "Brisel",
+   "tag": [
+    "Dijaspora",
+    "Diaspora",
+    "Диаспора"
+   ],
+   "d": "2026-12-30",
+   "src": [
+    [
+     "Glas Šumadije",
+     "https://www.glassumadije.rs/otvoreno-pismo-dijaspore-studentskom-pokretu-studentskoj-listi-i-javnosti-srbije-za-pluralizam-razlicitost-i-jednakost/"
+    ]
+   ],
+   "title": "Dvadeset pet grupa iz dijaspore u otvorenom pismu traži od Studentskog pokreta pluralizam i doslednost",
+   "summary": "Grupe Srba iz gradova od Majamija i Montreala do Brisela, Beča i Melburna pozivaju pokret da neslaganja rešava dijalogom i jednako štiti slobodu izražavanja svih. Povod su slučajevi dvoje poslanika.",
+   "body": [
+    "Dvadeset pet neformalnih grupa građana iz dijaspore koje podržavaju studentski pokret uputilo je otvoreno pismo Studentskom pokretu, Studentskoj listi i javnosti Srbije, piše Glas Šumadije. Potpisnici su grupe iz Severne Amerike, među njima Majami, Montreal, Čikago, Sijetl, Vankuver i Otava, iz Evrope, među njima Brisel, Pariz, Berlin, Beč, Budimpešta i Atina, kao i iz Melburna i Katara.",
+    "Povod su, kako navode, dva skorašnja slučaja: ostavka poslanika Zorana Đajića posle njegovih izjava o građanima desnih uverenja, od kojih se pokret brzo ogradio, i napadi na poslanicu Marinu Petrović Jilih posle njenog govora o diskriminaciji i pravima LGBT osoba, kada pokret, po mišljenju potpisnika, nije jasno stao u njenu odbranu.",
+    "Grupe traže jasna i dosledna načela u rešavanju neslaganja, unutrašnji dijalog pre javnog ograđivanja ili ostavki i jednaku zaštitu slobode izražavanja i dostojanstva za sve. Pokret bi, prema pismu, trebalo da ostavi prostor liberalnim, konzervativnim, nacionalnim, verskim i manjinskim glasovima, a ljudska i manjinska prava ne bi smela da zavise od političkog stava ili popularnosti."
+   ],
+   "en": [
+    "Twenty-five diaspora groups call on the Student Movement for pluralism and consistency in an open letter",
+    "Groups of Serbs from cities from Miami and Montreal to Brussels, Vienna and Melbourne urge the movement to settle disagreements through dialogue and protect everyone’s free expression equally. The cases of two MPs prompted the letter.",
+    [
+     "Twenty-five informal citizens’ groups from the diaspora that support the student movement have sent an open letter to the Student Movement, the Student List and the Serbian public, Glas Šumadije reports. The signatories are groups from North America, including Miami, Montreal, Chicago, Seattle, Vancouver and Ottawa, from Europe, including Brussels, Paris, Berlin, Vienna, Budapest and Athens, as well as from Melbourne and Qatar.",
+     "They cite two recent cases: the resignation of MP Zoran Đajić after his remarks about right-leaning citizens, which the movement quickly distanced itself from, and attacks on MP Marina Petrović Jilih after her speech on discrimination and LGBT rights, when, in the signatories’ view, the movement did not clearly defend her.",
+     "The groups ask for clear and consistent principles in handling disagreements, internal dialogue before public distancing or resignations, and equal protection of free expression and dignity for all. According to the letter, the movement should leave room for liberal, conservative, nationalist, religious and minority voices, and human and minority rights should not depend on political views or popularity."
+    ]
+   ],
+   "ru": [
+    "Двадцать пять групп диаспоры в открытом письме призвали Студенческое движение к плюрализму и последовательности",
+    "Группы сербов из городов от Майами и Монреаля до Брюсселя, Вены и Мельбурна призывают движение решать разногласия через диалог и одинаково защищать свободу слова для всех. Поводом стали случаи двух депутатов.",
+    [
+     "Двадцать пять неформальных групп граждан из диаспоры, поддерживающих студенческое движение, направили открытое письмо Студенческому движению, Студенческому списку и общественности Сербии, пишет «Глас Шумадии». Подписанты — группы из Северной Америки, среди них Майами, Монреаль, Чикаго, Сиэтл, Ванкувер и Оттава, из Европы, среди них Брюссель, Париж, Берлин, Вена, Будапешт и Афины, а также из Мельбурна и Катара.",
+     "Поводом, по их словам, стали два недавних случая: отставка депутата Зорана Джаича после его высказываний о гражданах правых взглядов, от которых движение быстро отмежевалось, и нападки на депутата Марину Петрович Йилих после её выступления о дискриминации и правах ЛГБТ, когда движение, по мнению подписантов, не встало чётко на её защиту.",
+     "Группы требуют ясных и последовательных принципов при разрешении разногласий, внутреннего диалога до публичного дистанцирования или отставок и равной защиты свободы выражения и достоинства для всех. Движение, говорится в письме, должно оставлять место либеральным, консервативным, национальным, религиозным и меньшинственным голосам, а права человека и меньшинств не должны зависеть от политических взглядов или популярности."
     ]
    ]
   },
@@ -169,6 +491,93 @@
     [
      "В ректорате Крагуевацкого университета вручены дипломы студентам, окончившим магистратуру с отличием в период с сентября 2025 по октябрь 2026 года, пишет «Глас Шумадии». Дипломы получили 25 студентов, от имени выпускников выступила Анастасия Делич.",
      "Среди учебных программ — информационные технологии, разработка компьютерных игр, искусственный интеллект, веб-дизайн и психология."
+    ]
+   ]
+  },
+  {
+   "id": "kg-zastava-tervo-pozar-krov",
+   "sec": "kg",
+   "place": "Kragujevac",
+   "tag": [
+    "Industrija",
+    "Industry",
+    "Промышленность"
+   ],
+   "d": "2026-12-29",
+   "src": [
+    [
+     "Kragujevačke novine",
+     "https://kragujevacke.rs/aktuelno/pozar-u-zastava-tervo-izbegnuta-steta-a-mogla-je-da-bude-velika/"
+    ]
+   ],
+   "title": "Požar na krovu „Zastave TERVO“ ugašen bez veće štete, uzrok još nije zvanično poznat",
+   "summary": "Kragujevačke novine pišu da je vatra primećena u 9.20, na neradni dan kada je u fabrici bio samo portir. Vatrogasci su stigli sa devet vozila i požar lokalizovali za dva sata.",
+   "body": [
+    "U fabrici „Zastava TERVO“ izbio je požar, ali je veća šteta izbegnuta, piše Kragujevačke novine. Požar se dogodio istog dana kada i tragedija u „Prvoj iskri“ u Bariču, a zvanični podaci o uzroku još nisu objavljeni.",
+    "Prema listu, svedoka nije bilo jer je bio neradni dan i u fabrici je bio samo portir. Tragovi vatre na krovu primećeni su u 9.20, a vatrogasci su brzo stigli sa devet vozila.",
+    "Požar je lokalizovan za dva sata, a potpuno ugašen za šest. I posle gašenja radnici su dobrovoljno još nekoliko sati obilazili fabriku po uputstvima vatrogasaca, navodi list, koji je o događaju razgovarao i sa predsednikom Samostalnog sindikata Filipom Ristovićem."
+   ],
+   "en": [
+    "Roof fire at Zastava TERVO put out without major damage; cause not yet officially known",
+    "Kragujevačke novine writes that the fire was spotted at 9.20 a.m. on a non-working day, when only the porter was in the factory. Firefighters arrived with nine vehicles and contained it within two hours.",
+    [
+     "A fire broke out at the Zastava TERVO factory, but major damage was avoided, Kragujevačke novine reports. It happened on the same day as the tragedy at Prva Iskra in Barič, and no official information on the cause has been released yet.",
+     "According to the paper, there were no witnesses because it was a non-working day and only the porter was in the factory. Signs of fire on the roof were noticed at 9.20 a.m., and firefighters arrived quickly with nine vehicles.",
+     "The fire was contained within two hours and fully extinguished within six. Even after that, workers volunteered to walk through the factory for several more hours following firefighters’ instructions, the paper says; it also spoke to Filip Ristović, president of the Independent Union."
+    ]
+   ],
+   "ru": [
+    "Пожар на крыше «Заставы TERVO» потушен без серьёзного ущерба, причина официально пока не известна",
+    "«Крагуевачке новине» пишут, что огонь заметили в 9:20 в нерабочий день, когда на заводе был только вахтёр. Пожарные прибыли на девяти машинах и локализовали пожар за два часа.",
+    [
+     "На заводе «Застава TERVO» произошёл пожар, но серьёзного ущерба удалось избежать, пишут «Крагуевачке новине». Пожар случился в тот же день, что и трагедия на «Првой искре» в Бариче, официальных данных о причине пока нет.",
+     "По данным газеты, свидетелей не было: день был нерабочий, и на заводе находился только вахтёр. Следы огня на крыше заметили в 9:20, пожарные быстро прибыли на девяти машинах.",
+     "Пожар локализовали за два часа и полностью потушили за шесть. И после этого рабочие добровольно ещё несколько часов обходили завод по указаниям пожарных, отмечает газета, которая говорила о случившемся и с председателем Самостоятельного профсоюза Филипом Ристовичем."
+    ]
+   ]
+  },
+  {
+   "id": "pol-kg-studenti-bia-ukidanje",
+   "sec": "pol",
+   "place": "Kragujevac",
+   "tag": [
+    "Studentski pokret",
+    "Student movement",
+    "Студенческое движение"
+   ],
+   "d": "2026-12-29",
+   "src": [
+    [
+     "Glas Šumadije",
+     "https://www.glassumadije.rs/predlog-kragujevackih-studenata-glogov-kolac-sada-i-zvanicno-stav-studentskog-pokreta/"
+    ]
+   ],
+   "title": "Predlog kragujevačkih studenata postao stav Studentskog pokreta: ukinuti BIA i otvoriti dosijee",
+   "summary": "Plenumi kragujevačkih fakulteta predložili su da se BIA ukine umesto da se reformiše, a Studentski pokret je to usvojio kao zvaničan stav. Traže smenu rukovodstva na prvoj sednici nove vlade, novu službu u roku od godinu dana i prenos dosijea u Državni arhiv.",
+   "body": [
+    "Plenumi više fakulteta Univerziteta u Kragujevcu potpisali su predlog da Studentski pokret javno podrži ukidanje Bezbednosno-informativne agencije (BIA) i otvaranje njenih dosijea, umesto reforme te službe. Kako piše Glas Šumadije, Studentski pokret je 29. decembra uveče na sajtu „Studenti pobeđuju“ objavio saopštenje kojim je predlog postao njegov zvaničan stav.",
+    "U saopštenju se navodi da tužilaštvo za organizovani kriminal razmatra krivičnu prijavu po kojoj su pripadnici BIA dobijali naloge da prikupljaju „sigurne glasove“ za SNS, kao i da postoje sumnje da su načelnici centara BIA u Kragujevcu, Paraćinu i Smederevu skupljali potpise za tu stranku. Studenti tvrde i da zahtevi skupštinskog odbora za kontrolu službe nisu dobijali odgovor, te da se njena suštinska struktura nije promenila ni posle 5. oktobra. Reč je o navodima iz saopštenja koje nadležni nisu potvrdili.",
+    "Predlaže se da nova vlada na prvoj sednici smeni direktora BIA, njegove zamenike i načelnike regionalnih centara, da novo rukovodstvo radi najviše 12 meseci i da potom zakonom bude ukinuta BIA i osnovana nova služba. Jedinice koje su, prema saopštenju, sprovodile represiju bile bi rasformirane, a ljudi i sredstva prebačeni u MUP, Ministarstvo odbrane i druge organe.",
+    "Dosijei BIA i službi koje su joj prethodile (RDB, SDB, UDB, OZNA) prešli bi u Državni arhiv i postepeno bili otvarani javnosti, uz zaštitu osetljivih podataka i nadzor istoričara, pravnika i drugih stručnjaka. Glas Šumadije ne prenosi reakciju Vlade ni BIA, a saopštenje predlog povezuje sa programom Studentske liste."
+   ],
+   "en": [
+    "Kragujevac students’ proposal becomes Student Movement policy: abolish the BIA and open its files",
+    "Plenums of Kragujevac faculties proposed that the BIA security agency be abolished rather than reformed, and the Student Movement adopted this as its official position. They want the leadership replaced at the new government’s first session, a new service within a year and the files moved to the State Archives.",
+    [
+     "Plenums of several faculties of the University of Kragujevac signed a proposal asking the Student Movement to publicly back abolishing the Security Intelligence Agency (BIA) and opening its files, rather than reforming it. As Glas Šumadije reports, on the evening of 29 December the Student Movement published a statement on its “Studenti pobeđuju” website making the proposal its official position.",
+     "The statement says the organised crime prosecutor is examining a criminal complaint alleging that BIA members were ordered to gather “safe votes” for the SNS, and that there are suspicions the heads of BIA centres in Kragujevac, Paraćin and Smederevo collected signatures for that party. The students also claim that requests from the parliamentary oversight committee went unanswered and that the agency’s core structure did not change even after 5 October. These are allegations from the statement and have not been confirmed by the authorities.",
+     "The proposal is for the new government to replace the BIA director, his deputies and the heads of regional centres at its first session, for the new leadership to serve no more than 12 months, and for a law then to abolish the BIA and create a new service. Units that, according to the statement, carried out repression would be disbanded and their staff and resources transferred to the Interior and Defence ministries and other bodies.",
+     "The files of the BIA and its predecessor services (RDB, SDB, UDB, OZNA) would go to the State Archives and gradually be opened to the public, with protection for sensitive data and oversight by historians, lawyers and other experts. Glas Šumadije reports no response from the government or the BIA, and the statement links the proposal to the Student List’s programme."
+    ]
+   ],
+   "ru": [
+    "Предложение студентов Крагуеваца стало позицией Студенческого движения: упразднить BIA и открыть досье",
+    "Пленумы факультетов Крагуеваца предложили упразднить спецслужбу BIA, а не реформировать её, и Студенческое движение приняло это как официальную позицию. Они требуют сменить руководство на первом заседании нового правительства, создать новую службу в течение года и передать досье в Государственный архив.",
+    [
+     "Пленумы нескольких факультетов Крагуевацкого университета подписали предложение, чтобы Студенческое движение публично поддержало упразднение Агентства безопасности и информации (BIA) и открытие его досье вместо реформы службы. Как пишет «Глас Шумадии», вечером 29 декабря Студенческое движение опубликовало на сайте «Studenti pobeđuju» заявление, сделавшее это предложение его официальной позицией.",
+     "В заявлении говорится, что прокуратура по делам организованной преступности рассматривает заявление о преступлении, согласно которому сотрудники BIA получали указания собирать «надёжные голоса» для СПП, а также что есть подозрения, будто начальники центров BIA в Крагуеваце, Парачине и Смедереве собирали подписи для этой партии. Студенты утверждают также, что запросы парламентского комитета по надзору оставались без ответа и что суть структуры службы не изменилась и после 5 октября. Это утверждения из заявления, не подтверждённые властями.",
+     "Предлагается, чтобы новое правительство на первом заседании сменило директора BIA, его заместителей и начальников региональных центров, чтобы новое руководство работало не более 12 месяцев, а затем законом BIA была упразднена и создана новая служба. Подразделения, которые, по заявлению, занимались репрессиями, были бы расформированы, а люди и ресурсы переданы МВД, Министерству обороны и другим органам.",
+     "Досье BIA и предшествовавших ей служб (RDB, SDB, UDB, OZNA) перешли бы в Государственный архив и постепенно открывались бы для общественности при защите чувствительных данных и под надзором историков, юристов и других экспертов. «Глас Шумадии» не приводит реакции правительства или BIA, а заявление связывает предложение с программой Студенческого списка."
     ]
    ]
   },
@@ -535,6 +944,84 @@
      "Депутаты Скупщины общины Горни-Милановац 29 декабря провели 17-е очередное заседание, примерно с 10:00 до 18:46, с 31 пунктом повестки, сообщает GMinfo. Большинством голосов приняты программа работы ЖКП на 2027 год, программа субсидий предприятию (38 голосов) и его среднесрочная стратегия на 2027–2031 годы, а также планы строительного предприятия, Дома культуры «Мия Алексич», туристической организации, библиотеки, музея, спортивного центра, Центра социальной работы и детского сада «Сунце».",
      "Приняты также изменения решения о финансовой поддержке новорождённых, а поправка о выравнивании числа выплат отклонена. В муниципальный совет избраны Саша Глишич, Велько Вуйович и Славица Михаилович — каждый 26 голосами из 37, а директор туристической организации Невена Обрадович была освобождена от должности и вновь назначена как единственный кандидат.",
      "Оппозиционные депутаты, в основном от UZINAT и Демократической партии, критиковали планирование водоснабжения, финансовые отчёты ЖКП и, по их словам, приём на работу партийных кадров; депутат Евтович сказал, что пятью миллионами динаров нельзя заменить большую часть водопроводной сети. Глава общины заявил, что работы на плотине Сврачково не возобновятся в начале 2027 года, поскольку правительство исполняет обязанности, а заседание после бурной дискуссии прерывалось на десять минут."
+    ]
+   ]
+  },
+  {
+   "id": "s-arandjelovac-izbori-saicic-82",
+   "sec": "sum",
+   "place": "Aranđelovac",
+   "tag": [
+    "Izbori",
+    "Election",
+    "Выборы"
+   ],
+   "d": "2026-12-28",
+   "src": [
+    [
+     "Glas Šumadije",
+     "https://www.glassumadije.rs/kako-je-glasala-sumadija/"
+    ]
+   ],
+   "title": "Aranđelovac: Saičiću 82,65 odsto glasova, izlaznost 36,55 odsto",
+   "summary": "Na predsedničkim izborima u opštini Aranđelovac pobedio je Radomir Saičić, kandidat grupe građana „Studenti“. Drugi je bio Ivica Dačić, treći Bogoljub Karić.",
+   "body": [
+    "U opštini Aranđelovac na predsedničkim izborima 27. decembra izašlo je 36,55 odsto birača, piše Glas Šumadije u pregledu rezultata po šumadijskim opštinama. Radomir Saičić, kandidat grupe građana „Studenti“, osvojio je 82,65 odsto glasova.",
+    "Ivica Dačić dobio je 9,6 odsto, a Bogoljub Karić 4,69 odsto glasova. Prema pregledu lista, Saičić je pobedio u svim opštinama Šumadije i u Kragujevcu, dok su Dačić i Karić svuda bili drugi i treći."
+   ],
+   "en": [
+    "Aranđelovac: Saičić wins 82.65% of the vote, turnout 36.55%",
+    "Radomir Saičić, candidate of the Studenti citizens’ group, won the presidential vote in Aranđelovac. Ivica Dačić came second and Bogoljub Karić third.",
+    [
+     "Turnout in Aranđelovac municipality in the 27 December presidential election was 36.55%, Glas Šumadije reports in its overview of results across Šumadija. Radomir Saičić, candidate of the Studenti citizens’ group, won 82.65% of the vote.",
+     "Ivica Dačić received 9.6% and Bogoljub Karić 4.69%. According to the paper’s overview, Saičić won every municipality in Šumadija and Kragujevac, with Dačić and Karić second and third everywhere."
+    ]
+   ],
+   "ru": [
+    "Аранджеловац: у Саичича 82,65% голосов, явка 36,55%",
+    "На президентских выборах в общине Аранджеловац победил Радомир Саичич, кандидат группы граждан «Студенты». Вторым стал Ивица Дачич, третьим — Боголюб Карич.",
+    [
+     "Явка в общине Аранджеловац на президентских выборах 27 декабря составила 36,55%, пишет «Глас Шумадии» в обзоре результатов по общинам Шумадии. Радомир Саичич, кандидат группы граждан «Студенты», получил 82,65% голосов.",
+     "Ивица Дачич получил 9,6%, Боголюб Карич — 4,69%. Согласно обзору газеты, Саичич победил во всех общинах Шумадии и в Крагуеваце, а Дачич и Карич везде заняли второе и третье места."
+    ]
+   ]
+  },
+  {
+   "id": "s-batocina-izbori-saicic-74",
+   "sec": "sum",
+   "place": "Batočina",
+   "tag": [
+    "Izbori",
+    "Election",
+    "Выборы"
+   ],
+   "d": "2026-12-28",
+   "src": [
+    [
+     "Glas Šumadije",
+     "https://www.glassumadije.rs/kako-je-glasala-sumadija/"
+    ]
+   ],
+   "title": "Batočina: Saičiću 74,41 odsto glasova, izlaznost 31,85 odsto",
+   "summary": "Na predsedničkim izborima u opštini Batočina pobedio je Radomir Saičić, kandidat grupe građana „Studenti“. Drugi je bio Ivica Dačić, treći Bogoljub Karić.",
+   "body": [
+    "U opštini Batočina na predsedničkim izborima 27. decembra izašlo je 31,85 odsto birača, piše Glas Šumadije u pregledu rezultata po šumadijskim opštinama. Radomir Saičić, kandidat grupe građana „Studenti“, osvojio je 74,41 odsto glasova.",
+    "Ivica Dačić dobio je 13,43 odsto, a Bogoljub Karić 6,96 odsto glasova. Prema pregledu lista, Saičić je pobedio u svim opštinama Šumadije i u Kragujevcu, dok su Dačić i Karić svuda bili drugi i treći."
+   ],
+   "en": [
+    "Batočina: Saičić wins 74.41% of the vote, turnout 31.85%",
+    "Radomir Saičić, candidate of the Studenti citizens’ group, won the presidential vote in Batočina. Ivica Dačić came second and Bogoljub Karić third.",
+    [
+     "Turnout in Batočina municipality in the 27 December presidential election was 31.85%, Glas Šumadije reports in its overview of results across Šumadija. Radomir Saičić, candidate of the Studenti citizens’ group, won 74.41% of the vote.",
+     "Ivica Dačić received 13.43% and Bogoljub Karić 6.96%. According to the paper’s overview, Saičić won every municipality in Šumadija and Kragujevac, with Dačić and Karić second and third everywhere."
+    ]
+   ],
+   "ru": [
+    "Баточина: у Саичича 74,41% голосов, явка 31,85%",
+    "На президентских выборах в общине Баточина победил Радомир Саичич, кандидат группы граждан «Студенты». Вторым стал Ивица Дачич, третьим — Боголюб Карич.",
+    [
+     "Явка в общине Баточина на президентских выборах 27 декабря составила 31,85%, пишет «Глас Шумадии» в обзоре результатов по общинам Шумадии. Радомир Саичич, кандидат группы граждан «Студенты», получил 74,41% голосов.",
+     "Ивица Дачич получил 13,43%, Боголюб Карич — 6,96%. Согласно обзору газеты, Саичич победил во всех общинах Шумадии и в Крагуеваце, а Дачич и Карич везде заняли второе и третье места."
     ]
    ]
   },
@@ -2746,153 +3233,6 @@
    ]
   },
   {
-   "id": "e-privremeno-finansiranje-2027",
-   "sec": "eko",
-   "place": "Srbija",
-   "tag": [
-    "Budžet",
-    "Budget",
-    "Бюджет"
-   ],
-   "d": "2026-12-20",
-   "fig": [
-    "3 meseca",
-    "3 months",
-    "3 мес."
-   ],
-   "figLabel": [
-    "privremenog finansiranja, do 31. marta",
-    "of interim financing, to 31 March",
-    "временного финансирования, до 31 марта"
-   ],
-   "src": [
-    [
-     "RTK",
-     "https://rtk.co.rs/istekao-rok-za-usvajanje-budzeta-srbija-ulazi-u-privremeno-finansiranje/"
-    ],
-    [
-     "Telegraf Biznis",
-     "https://biznis.telegraf.rs/info-biz/4455182-istekao-rok-za-usvajanje-budzeta-srbija-ulazi-u-privremeno-finansiranje"
-    ],
-    [
-     "Vreme",
-     "https://vreme.com/en/vesti/budzet-2027-privremeno-finansiranje/"
-    ]
-   ],
-   "title": "Istekao rok za budžet za 2027, Srbija od 1. januara na privremenom finansiranju",
-   "summary": "Vlada u tehničkom mandatu do kraja decembra treba da donese uredbu; država će tri meseca smeti da troši četvrtinu prošlogodišnjih rashoda, a plate i penzije isplaćivaće se redovno.",
-   "body": [
-    "Rok za usvajanje republičkog budžeta za 2027. godinu istekao je 20. decembra, pa Srbija od 1. januara ulazi u privremeno finansiranje, javljaju RTK i Telegraf Biznis. Vlada u tehničkom mandatu trebalo bi do kraja decembra da usvoji uredbu o privremenom finansiranju; ministar finansija Siniša Mali ranije je za Tanjug rekao da će ona biti doneta između 20. i 31. decembra.",
-    "Prema Zakonu o budžetskom sistemu, privremeno finansiranje traje od 1. januara do 31. marta, a ako budžet ne bude usvojen do 15. marta, produžava se za još tri meseca, do 30. juna. U tom periodu država može da troši najviše četvrtinu prošlogodišnjih rashoda.",
-    "Plate i penzije isplaćivaće se redovno, kao i novac za projekte koji su u toku i otplata dugova, ali država ne može da uzima nove projektne kredite. Nedeljnik Vreme ranije je preneo procenu urednika Radara Milana Ćulibrka da država do 31. marta sme da potroši najviše 721 milijardu dinara."
-   ],
-   "en": [
-    "2027 budget deadline passes, Serbia on interim financing from 1 January",
-    "The caretaker government is due to adopt a decree by the end of December; for three months the state may spend a quarter of last year’s outlays, while wages and pensions will be paid as normal.",
-    [
-     "The deadline for adopting the national budget for 2027 expired on 20 December, so Serbia moves to interim financing from 1 January, RTK and Telegraf Biznis report. The caretaker government is expected to adopt an interim financing decree by the end of December; Finance Minister Siniša Mali earlier told Tanjug it would be passed between 20 and 31 December.",
-     "Under the Budget System Law, interim financing runs from 1 January to 31 March; if no budget is adopted by 15 March, it is extended by three more months to 30 June. During that period the state may spend at most a quarter of the previous year’s expenditure.",
-     "Wages and pensions will be paid as normal, as will money for ongoing projects and debt repayments, but the state cannot take on new project loans. The weekly Vreme earlier carried an estimate by Radar economics editor Milan Ćulibrk that the state may spend at most 721 billion dinars until 31 March."
-    ]
-   ],
-   "ru": [
-    "Срок принятия бюджета на 2027 год истёк, Сербия с 1 января на временном финансировании",
-    "Правительство в техническом мандате должно до конца декабря принять постановление; три месяца государство сможет тратить четверть прошлогодних расходов, зарплаты и пенсии будут выплачиваться в срок.",
-    [
-     "Срок принятия республиканского бюджета на 2027 год истёк 20 декабря, поэтому с 1 января Сербия переходит на временное финансирование, сообщают RTK и Telegraf Biznis. Правительство в техническом мандате должно до конца декабря принять постановление о временном финансировании; министр финансов Синиша Мали ранее сообщил Танюгу, что оно будет принято между 20 и 31 декабря.",
-     "По закону о бюджетной системе временное финансирование действует с 1 января по 31 марта, а если бюджет не будет принят до 15 марта, продлевается ещё на три месяца, до 30 июня. В этот период государство может тратить не более четверти прошлогодних расходов.",
-     "Зарплаты и пенсии будут выплачиваться в обычном режиме, как и средства на текущие проекты и обслуживание долга, но новые проектные кредиты брать нельзя. Еженедельник Vreme ранее приводил оценку экономического редактора Radar Милана Чулибрка, согласно которой до 31 марта государство может потратить не более 721 млрд динаров."
-    ]
-   ]
-  },
-  {
-   "id": "s-batocina-putevi-2026",
-   "sec": "sum",
-   "place": "Batočina",
-   "tag": [
-    "Infrastruktura",
-    "Infrastructure",
-    "Инфраструктура"
-   ],
-   "d": "2026-12-18",
-   "src": [
-    [
-     "RTK",
-     "https://rtk.co.rs/batocina-i-ove-godine-ulaze-u-putnu-infrastrukturu/"
-    ]
-   ],
-   "title": "Batočina završava puteve: obnovljena Ulica kneza Miloša, put Kijevo – Dobrovodica posle više od 30 godina",
-   "summary": "Opština je ove godine za održavanje puteva izdvojila više od 50 miliona dinara, a deonicu do Kijeva i Dobrovodice gradi donacijom od 120 miliona dinara.",
-   "body": [
-    "Opština Batočina i ove godine ulaže u putnu infrastrukturu, javlja RTK. Završena je rekonstrukcija Ulice kneza Miloša Obrenovića na potezu od Straževice do Lavirinta, koja je proširena i dobila pešačke staze, pametnu javnu rasvetu i zelenilo, a zamenjene su i stare azbestne vodovodne cevi i izmeštene gasne instalacije.",
-    "Straževička ulica gradi se novcem iz opštinskog budžeta; javna nabavka je okončana, a završetak radova očekuje se do kraja 2026. godine.",
-    "Put Kijevo – Dobrovodica – Batočina gradi se donacijom azerbejdžanske kompanije Azvirt od 120 miliona dinara. Kako navodi RTK, to su prvi radovi na tom pravcu posle više od 30 godina i bliže se kraju, pa će dva sela dobiti pravi put do Batočine.",
-    "Lokalni, nekategorisani i seoski putevi nasipaju se tucanikom iz opštinskog budžeta, a za održavanje puteva ove godine izdvojeno je više od 50 miliona dinara."
-   ],
-   "en": [
-    "Batočina completes road works: Kneza Miloša Street rebuilt, Kijevo–Dobrovodica road after more than 30 years",
-    "The municipality set aside more than 50 million dinars for road maintenance this year and is building the road to Kijevo and Dobrovodica with a 120-million-dinar donation.",
-    [
-     "Batočina municipality is again investing in roads this year, RTK reports. Reconstruction of Kneza Miloša Obrenovića Street between Straževica and Lavirint has been completed: the road was widened and gained footpaths, smart street lighting and greenery, while old asbestos water pipes were replaced and gas lines moved.",
-     "Straževička Street is being built with money from the municipal budget; the tender has been completed and the work is expected to finish by the end of 2026.",
-     "The Kijevo–Dobrovodica–Batočina road is being built with a 120-million-dinar donation from the Azerbaijani company Azvirt. According to RTK, it is the first work on the route in more than 30 years and is nearly finished, giving the two villages a proper road to Batočina.",
-     "Local, unclassified and village roads are being covered with crushed stone from the municipal budget, and more than 50 million dinars has been allocated for road maintenance this year."
-    ]
-   ],
-   "ru": [
-    "Баточина завершает дороги: обновлена улица Князя Милоша, дорога Киево – Добоводица впервые за 30 с лишним лет",
-    "Община выделила в этом году более 50 млн динаров на содержание дорог, а участок до Киева и Добоводицы строит на пожертвование в 120 млн динаров.",
-    [
-     "Община Баточина и в этом году вкладывает средства в дороги, сообщает RTK. Завершена реконструкция улицы Князя Милоша Обреновича от Стражевицы до Лавиринта: её расширили, обустроили пешеходные дорожки, «умное» освещение и озеленение, заменили старые асбестовые водопроводные трубы и перенесли газовые сети.",
-     "Стражевичка улица строится на средства общинного бюджета; закупка завершена, окончание работ ожидается до конца 2026 года.",
-     "Дорога Киево – Добоводица – Баточина строится на пожертвование азербайджанской компании Azvirt в размере 120 млн динаров. По данным RTK, это первые работы на этом направлении более чем за 30 лет, они близки к завершению, и два села получат нормальную дорогу до Баточины.",
-     "Местные, неклассифицированные и сельские дороги отсыпаются щебнем за счёт общинного бюджета, а на содержание дорог в этом году выделено более 50 млн динаров."
-    ]
-   ]
-  },
-  {
-   "id": "s-arandjelovac-klizaliste-bukovicka-banja",
-   "sec": "sum",
-   "place": "Aranđelovac",
-   "tag": [
-    "Rekreacija",
-    "Leisure",
-    "Досуг"
-   ],
-   "d": "2026-12-18",
-   "src": [
-    [
-     "RTK",
-     "https://rtk.co.rs/klizaliste-u-arandjelovcu-pravo-mesto-za-kvalitetno-vreme-na-vazduhu/"
-    ]
-   ],
-   "title": "Klizalište u parku Bukovičke banje radi svakog dana od 10 do 22 časa",
-   "summary": "Sportsko-rekreativni centar „Šumadija“ otvorio je klizalište na otvorenom, za koje RTK navodi da je prvo u Srbiji ove sezone.",
-   "body": [
-    "U parku Bukovičke banje u Aranđelovcu radi klizalište na otvorenom, kojim upravlja Sportsko-rekreativni centar „Šumadija“, javlja RTK. Prema navodima televizije, to je prvo otvoreno klizalište u Srbiji ove sezone.",
-    "Klizalište je otvoreno svakog dana od 10 do 22 časa. Iz centra „Šumadija“ navode da su sve tehničke i bezbednosne pripreme završene na vreme i da su obezbeđeni uslovi za bezbedno klizanje.",
-    "Klizalište je namenjeno deci iz Aranđelovca, ali i posetiocima iz okolnih mesta, kako iskusnim klizačima tako i početnicima."
-   ],
-   "en": [
-    "Ice rink in Bukovička Banja park open daily from 10 a.m. to 10 p.m.",
-    "The Šumadija sports and recreation centre has opened an outdoor rink, which RTK describes as the first in Serbia this season.",
-    [
-     "An outdoor ice rink run by the Šumadija Sports and Recreation Centre is open in Bukovička Banja park in Aranđelovac, RTK reports. According to the broadcaster, it is the first outdoor rink in Serbia this season.",
-     "The rink is open every day from 10 a.m. to 10 p.m. The centre says all technical and safety preparations were completed on time and conditions for safe skating are in place.",
-     "The rink is meant for children from Aranđelovac as well as visitors from nearby towns, both experienced skaters and beginners."
-    ]
-   ],
-   "ru": [
-    "Каток в парке Буковичка-Баня работает ежедневно с 10 до 22 часов",
-    "Спортивно-рекреационный центр «Шумадия» открыл каток под открытым небом, который RTK называет первым в Сербии в этом сезоне.",
-    [
-     "В парке Буковичка-Баня в Аранджеловаце работает открытый каток, которым управляет спортивно-рекреационный центр «Шумадия», сообщает RTK. По данным телеканала, это первый открытый каток в Сербии в этом сезоне.",
-     "Каток открыт ежедневно с 10 до 22 часов. В центре «Шумадия» сообщают, что все технические подготовительные работы и меры безопасности завершены вовремя и условия для безопасного катания обеспечены.",
-     "Каток рассчитан на детей из Аранджеловаца и гостей из соседних городов — как опытных конькобежцев, так и новичков."
-    ]
-   ]
-  },
-  {
    "id": "d-cikago-koncert-ujedinjeni-za-baric",
    "sec": "dij",
    "place": "Čikago",
@@ -2973,48 +3313,6 @@
      "Сербские общины Австралии, США и Канады начали сбор помощи после взрыва в Бариче, сообщает RTS. Акции проходят под лозунгами «Объединённые ради Барича» и «Вместе ради Барича».",
      "Сербский спортивный центр в Кисборо, Мельбурн, объявил о благотворительном вечере. Пострадавшим посвятят и встречу Нового года 31 декабря, где выступят Миломир Милянич и Рашка Спасоевич.",
      "В Чикаго помощь собирает община при сербском кафедральном храме, присоединились и приходы в округе, в Висконсине и Индиане. В Канаде YouTube-каналы диаспоры провели благотворительные прямые эфиры. Собранные суммы не указаны."
-    ]
-   ]
-  },
-  {
-   "id": "d-dinara-superkup-cikago",
-   "sec": "dij",
-   "place": "Čikago",
-   "tag": [
-    "Fudbal",
-    "Football",
-    "Футбол"
-   ],
-   "d": "2026-12-16",
-   "src": [
-    [
-     "RTS",
-     "https://rts.rs/rts/dijaspora/vesti/6107087/fudbal-solidarnost-i-secanje-na-stradale-u-baricu.html"
-    ]
-   ],
-   "title": "Srpski klub Dinara osvojio Superkup u Čikagu i najavio pomoć Bariču",
-   "summary": "Tim srpske zajednice iz Indijane pobedio je poljsku Visloku 6:2, a pre utakmice je održan minut ćutanja.",
-   "body": [
-    "Fudbaleri Dinare, kluba srpske zajednice iz severozapadne Indijane, pobedili su poljski tim Visloka 6:2 i osvojili evropski Superkup u Čikagu, javlja RTS. Vodili su tokom cele utakmice.",
-    "Pre početka je održan minut ćutanja za stradale u Bariču, a intonirane su himne Poljske, Srbije i SAD. Predsednik Dinare Vasil Kolar zahvalio je ligi i protivničkom klubu na podršci i najavio da će klub organizovati pomoć postradalima.",
-    "Član kluba Dejan Ranković rekao je da dijaspora u ovom trenutku može da pomogne samo novcem i da je uz ljude u otadžbini. Među okupljenima su bili i oni koji poznaju ljude iz Bariča koji su povređeni ili ostali bez doma."
-   ],
-   "en": [
-    "Serbian club Dinara win Super Cup in Chicago and pledge help for Barič",
-    "The Serbian community side from Indiana beat Poland’s Wisłoka 6–2 after a minute’s silence.",
-    [
-     "Dinara, a football club of the Serbian community in north-west Indiana, beat the Polish side Wisłoka 6–2 to win the European Super Cup in Chicago, RTS reports. They led throughout the match.",
-     "A minute’s silence was held beforehand for the Barič victims, and the anthems of Poland, Serbia and the US were played. Dinara president Vasil Kolar thanked the league and the opposing club for their support and said the club will organise help for those affected.",
-     "Club member Dejan Ranković said the diaspora can currently help only with money and that it stands with people at home. Some of those present know people from Barič who were injured or lost their homes."
-    ]
-   ],
-   "ru": [
-    "Сербский клуб «Динара» выиграл Суперкубок в Чикаго и пообещал помощь Баричу",
-    "Команда сербской общины из Индианы победила польскую «Вислоку» 6:2, перед матчем прошла минута молчания.",
-    [
-     "Футболисты «Динары», клуба сербской общины северо-запада Индианы, обыграли польскую «Вислоку» 6:2 и завоевали европейский Суперкубок в Чикаго, сообщает RTS. Они вели в счёте весь матч.",
-     "Перед игрой прошла минута молчания в память о погибших в Бариче, прозвучали гимны Польши, Сербии и США. Президент «Динары» Васил Колар поблагодарил лигу и клуб соперников за поддержку и сообщил, что клуб организует помощь пострадавшим.",
-     "Член клуба Деян Ранкович сказал, что диаспора сейчас может помочь только деньгами и что она рядом с людьми на родине. Некоторые из собравшихся знают жителей Барича, которые пострадали или лишились дома."
     ]
    ]
   }
@@ -3168,33 +3466,18 @@
  },
  "events": [
   {
-   "d": "2026-12-30",
+   "d": "2027-01-01",
    "sr": [
-    "„Deca deci“: humanitarni bazar (11 h) i koncert (12 h) za decu Bariča",
-    "Dom kulture, Toponica"
+    "Rok sindikata „Zastave oružja“ za overu zdravstvenih knjižica",
+    "Zastava oružje, Kragujevac"
    ],
    "en": [
-    "“Children for Children”: charity bazaar (11 a.m.) and concert (noon) for Barič’s children",
-    "Community centre, Toponica"
+    "Zastava Arms union deadline for validating health insurance cards",
+    "Zastava Arms, Kragujevac"
    ],
    "ru": [
-    "«Дети — детям»: благотворительный базар (11:00) и концерт (12:00) для детей Барича",
-    "Дом культуры, Топоница"
-   ]
-  },
-  {
-   "d": "2026-12-30",
-   "sr": [
-    "Davide Martelo svira za Barič (17 h)",
-    "Trg Radomira Putnika, Kragujevac"
-   ],
-   "en": [
-    "Davide Martello plays for Barič (5 p.m.)",
-    "Radomir Putnik Square, Kragujevac"
-   ],
-   "ru": [
-    "Давиде Мартелло играет для Барича (17:00)",
-    "Площадь Радомира Путника, Крагуевац"
+    "Срок профсоюза «Заставы оружие» для заверения медицинских книжек",
+    "«Застава оружие», Крагуевац"
    ]
   },
   {
@@ -3210,6 +3493,21 @@
    "ru": [
     "Срок стачечного комитета «Застава оружие» для выплаты аванса",
     "«Застава оружие», Крагуевац"
+   ]
+  },
+  {
+   "d": "2027-01-12",
+   "sr": [
+    "„Na tragu“ Nikole Milojevića, režija Aleksandar Lukač (20 h)",
+    "Knjaževsko-srpski teatar, Kragujevac"
+   ],
+   "en": [
+    "“Na tragu” by Nikola Milojević, dir. Aleksandar Lukač (8 p.m.)",
+    "Knjaževsko-srpski teatar, Kragujevac"
+   ],
+   "ru": [
+    "«На следу» Николы Милоевича, реж. Александр Лукач (20:00)",
+    "Княжевско-сербский театр, Крагуевац"
    ]
   },
   {
@@ -3245,65 +3543,65 @@
  ],
  "services": {
   "stamp": [
-   "Stanje: 30. decembar 2026.",
-   "As of 30 December 2026",
-   "На 30 декабря 2026 г."
+   "Stanje: 31. decembar 2026.",
+   "As of 31 December 2026",
+   "На 31 декабря 2026 г."
   ],
   "weather": [
-   [
-    [
-     "Srbija, 30. 12.",
-     "Serbia, 30 Dec",
-     "Сербия, 30.12"
-    ],
-    "sunčano",
-    [
-     "RHMZ (Novosti, 28. 12): još jedan pretežno sunčan dan; u utorak je jutro bilo od 0 do 5°, a dan od 8 do 13°.",
-     "RHMZ (Novosti, 28 Dec): another mostly sunny day; on Tuesday mornings were 0 to 5° and daytime 8 to 13°.",
-     "RHMZ (Novosti, 28.12): ещё один преимущественно солнечный день; во вторник утром 0–5°, днём 8–13°."
-    ]
-   ],
    [
     [
      "Srbija, 31. 12.",
      "Serbia, 31 Dec",
      "Сербия, 31.12"
     ],
-    "oblačenje",
+    "13° do 17°",
     [
-     "RHMZ (Novosti): jači južni i jugoistočni vetar i postepeno naoblačenje, uveče moguća kiša na severu.",
-     "RHMZ (Novosti): stronger south and south-east wind and gradual clouding, possible rain in the north in the evening.",
-     "RHMZ (Novosti): усиление южного и юго-восточного ветра, постепенное увеличение облачности, вечером возможен дождь на севере."
+     "RHMZ (Danas, 30. 12): pretežno sunčano, toplo za ovo doba godine, slab do umeren južni vetar; u novogodišnjoj noći naoblačenje i kiša prvo na severu i zapadu.",
+     "RHMZ (Danas, 30 Dec): mostly sunny and warm for the season, light to moderate south wind; clouding over on New Year’s night with rain first in the north and west.",
+     "RHMZ (Danas, 30.12): преимущественно солнечно, тепло для этого времени года, слабый и умеренный южный ветер; в новогоднюю ночь облачность и дождь сначала на севере и западе."
     ]
    ],
    [
     [
-     "Srbija, 1–2. 1.",
-     "Serbia, 1–2 Jan",
-     "Сербия, 1–2.01"
+     "Srbija, 1. 1.",
+     "Serbia, 1 Jan",
+     "Сербия, 1.01"
     ],
     "kiša",
     [
-     "RHMZ (Novosti): pretežno do potpuno oblačno, mestimično kiša.",
-     "RHMZ (Novosti): mostly to fully cloudy, rain in places.",
-     "RHMZ (Novosti): преимущественно облачно и пасмурно, местами дождь."
+     "RHMZ (Danas): kiša sa severa i zapada, posle podne i u centralnim krajevima; sneg samo na visokim planinama.",
+     "RHMZ (Danas): rain from the north and west, reaching central areas in the afternoon; snow only on high mountains.",
+     "RHMZ (Danas): дождь с севера и запада, после полудня и в центральных районах; снег только в высокогорье."
     ]
    ],
    [
     [
-     "Srbija, 3. 1.",
-     "Serbia, 3 Jan",
-     "Сербия, 3.01"
+     "Srbija, 2–3. 1.",
+     "Serbia, 2–3 Jan",
+     "Сербия, 2–3.01"
+    ],
+    "kiša",
+    [
+     "RHMZ (Danas): umereno do potpuno oblačno, česta kiša.",
+     "RHMZ (Danas): moderately to fully cloudy, frequent rain.",
+     "RHMZ (Danas): от умеренной до сплошной облачности, частые дожди."
+    ]
+   ],
+   [
+    [
+     "Srbija, 4. 1.",
+     "Serbia, 4 Jan",
+     "Сербия, 4.01"
     ],
     "zahlađenje",
     [
-     "RHMZ (Novosti): osetan pad temperature, kiša prelazi u sneg, prvo na jugozapadu i zapadu; početkom nedelje sneg i u ostalim krajevima.",
-     "RHMZ (Novosti): a marked drop in temperature, rain turning to snow, first in the south-west and west; snow elsewhere early next week.",
-     "RHMZ (Novosti): заметное похолодание, дождь переходит в снег, сначала на юго-западе и западе; в начале недели снег и в остальных районах."
+     "RHMZ (Danas): pad temperature, u nižim krajevima kiša može preći u susnežicu i sneg.",
+     "RHMZ (Danas): temperatures fall; in lower areas rain may turn to sleet and snow.",
+     "RHMZ (Danas): похолодание, в низинах дождь может перейти в мокрый снег и снег."
     ]
    ]
   ],
-  "weatherSrc": "RHMZ preko Večernjih novosti (28. 12. 2026)",
+  "weatherSrc": "RHMZ preko lista Danas (30. 12. 2026)",
   "air": [
    [
     [
@@ -3325,9 +3623,9 @@
    "не сезон"
   ],
   "outages": [],
-  "outSrc": "Za Kragujevac i Šumadiju nismo našli objavljena planirana isključenja struje ni vode za 30. i 31. decembar (provereno 30. 12. ujutru).",
-  "rate": "117,4581",
-  "rateDate": "2026-12-30",
+  "outSrc": "Za Kragujevac i Šumadiju nismo našli objavljena planirana isključenja struje ni vode za 31. decembar i 1. januar (provereno 31. 12. ujutru).",
+  "rate": "117,4335",
+  "rateDate": "2026-12-31",
   "countdown": {
    "d": "2027-01-24",
    "sr": [
@@ -3855,18 +4153,6 @@
     "Walter BBQ d.o.o.",
     "2027-01-01",
     "Kragujevac + 22 mesta"
-   ],
-   [
-    "Prodavac – kasir",
-    "Aman d.o.o.",
-    "2026-12-30",
-    "Kragujevac + 21 mesto"
-   ],
-   [
-    "KFC Team Member",
-    "KFC",
-    "2026-12-30",
-    "Kragujevac + 8 mesta"
    ]
   ],
   "programs": [
@@ -4010,14 +4296,14 @@
    ],
    [
     "Apoteka „Bubanj“ (Apoteka Kragujevac)",
-    "Bubanj, Kragujevac",
+    "Crvenog krsta bb, Bubanj, Kragujevac",
     "",
     [
-     "0–24 (državna apoteka)",
-     "24 h (state pharmacy)",
-     "круглосуточно (гос. аптека)"
+     "0–24; od 1. do 3. januara jedina otvorena apoteka u gradu",
+     "24 h; the only pharmacy open in the city from 1 to 3 January",
+     "круглосуточно; с 1 по 3 января единственная открытая аптека в городе"
     ],
-    "https://www.b92.net/lokal/kragujevac/servisne-informacije/75838/ovako-ce-raditi-prodavnice-pijace-trzni-centri-u-kragujevcu-tokom-drzavnog-praznika/vest"
+    "https://www.glassumadije.rs/radno-vreme-u-kragujevcu-za-novogodisnje-i-bozicne-praznike-dom-zdravlja-apoteke-javni-prevoz-prodavnice-i-posta/"
    ],
    [
     "Oto Medicalpharm 3",
@@ -4318,25 +4604,6 @@
     ]
    },
    {
-    "lang": "EN",
-    "outlet": "Al Jazeera",
-    "country": "Katar",
-    "d": "2026-12-28",
-    "url": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president",
-    "sr": [
-     "Al Jazeera: Srbija za predsednika izabrala profesora kog podržavaju studenti",
-     "Katarska televizija, pozivajući se na AFP i Reuters, piše da je profesor organske hemije Radomir Saičić, bez ranijeg političkog iskustva, po podacima izborne komisije osvojio 84,7 odsto glasova. Prema listu, SNS nije imao kandidata i bojkotovao je izbore, a Studentska lista od oktobra ima 140 od 250 poslaničkih mesta."
-    ],
-    "en": [
-     "Al Jazeera: Serbia elects student-backed professor as president",
-     "The Qatari broadcaster, citing AFP and Reuters, writes that organic chemistry professor Radomir Saičić, who has no prior political experience, won 84.7 per cent of the vote according to the electoral commission. It reports that SNS fielded no candidate and boycotted the vote, and that the Student List has held 140 of 250 parliamentary seats since October."
-    ],
-    "ru": [
-     "Al Jazeera: Сербия избрала президентом профессора, которого поддерживают студенты",
-     "Катарский телеканал со ссылкой на AFP и Reuters пишет, что профессор органической химии Радомир Саичич, не имевший политического опыта, по данным избиркома получил 84,7% голосов. По его данным, СНП не выдвигала кандидата и бойкотировала выборы, а «Студенческий список» с октября имеет 140 из 250 мест в парламенте."
-    ]
-   },
-   {
     "lang": "RU",
     "outlet": "Kommersant",
     "country": "Rusija",
@@ -4356,22 +4623,41 @@
     ]
    },
    {
-    "lang": "DE",
-    "outlet": "ORF",
-    "country": "Austrija",
-    "d": "2026-12-27",
-    "url": "https://orf.at/stories/3452158/",
+    "lang": "EN",
+    "outlet": "European Western Balkans",
+    "country": "EU",
+    "d": "2026-12-28",
+    "url": "https://europeanwesternbalkans.com/2026/12/28/new-step-in-serbias-political-transition-as-radomir-saicic-wins-presidency/",
     "sr": [
-     "ORF: jasna pobeda Saičića na predsedničkim izborima u Srbiji",
-     "Austrijski javni servis piše da je kandidat Studentske liste, prema delimičnim podacima CRTA, pobedio u prvom krugu sa 83,7 odsto. ORF navodi da je izlaznost od 33,2 odsto bila daleko ispod oktobarskih 69 odsto jer SNS nije imala kandidata i bojkotovala je glasanje."
+     "European Western Balkans: pobeda Saičića novi korak u političkoj tranziciji Srbije",
+     "Portal piše da je Radomir Saičić, koga podržava studentski pokret, na izborima 27. decembra osvojio oko 85 odsto glasova, uz rekordno nisku izlaznost od 33 odsto posle bojkota SNS-a. Prema portalu, Saičić bi trebalo da položi zakletvu u januaru, kada se očekuje i nova vlada mandatara Dejana Šoškića."
     ],
     "en": [
-     "ORF: clear win for Saičić in Serbia’s presidential election",
-     "The Austrian public broadcaster writes that the Student List candidate won in the first round with 83.7 per cent, according to partial CRTA data. ORF notes that turnout of 33.2 per cent was far below October’s 69 per cent because the SNS fielded no candidate and boycotted the vote."
+     "European Western Balkans: Saičić’s win a new step in Serbia’s political transition",
+     "The portal writes that Radomir Saičić, backed by the student movement, won about 85% of the vote on 27 December on a record-low 33% turnout after the SNS boycott. According to the portal, Saičić is expected to be sworn in in January, along with a new government led by prime minister-designate Dejan Šoškić."
     ],
     "ru": [
-     "ORF: уверенная победа Саичича на президентских выборах в Сербии",
-     "Австрийская общественная телерадиокомпания пишет, что кандидат «Студенческого списка», по частичным данным CRTA, победил в первом туре с 83,7%. ORF отмечает, что явка 33,2% была намного ниже октябрьских 69%, так как СНС не выдвинула кандидата и бойкотировала голосование."
+     "European Western Balkans: победа Саичича — новый шаг в политическом переходе Сербии",
+     "Портал пишет, что Радомир Саичич, которого поддерживает студенческое движение, получил на выборах 27 декабря около 85% голосов при рекордно низкой явке 33% после бойкота СНС. По данным портала, Саичич должен принести присягу в январе, тогда же ожидается новое правительство во главе с кандидатом в премьеры Деяном Шошкичем."
+    ]
+   },
+   {
+    "lang": "DE",
+    "outlet": "Berliner Zeitung",
+    "country": "Nemačka",
+    "d": "2026-12-28",
+    "url": "https://www.berliner-zeitung.de/article/erdrutschsieg-in-serbien-kandidat-der-studentenbewegung-gewinnt-mit-knapp-85-prozent-10738449",
+    "sr": [
+     "Berliner Zeitung: ubedljiva pobeda kandidata studentskog pokreta sa skoro 85 odsto",
+     "List piše da je 65-godišnji profesor hemije Radomir Saičić prema preliminarnim rezultatima osvojio oko 84,75 odsto glasova, uz izlaznost od 33,2 odsto zbog bojkota Vučićeve SNS. Prema listu, Saičić preuzima dužnost sredinom januara, a do formiranja vlade Šoškića sadašnja vlada ostaje u tehničkom mandatu."
+    ],
+    "en": [
+     "Berliner Zeitung: landslide for the student movement’s candidate with almost 85%",
+     "The paper writes that 65-year-old chemistry professor Radomir Saičić won about 84.75% of the vote according to preliminary results, on a 33.2% turnout due to the boycott by Vučić’s SNS. According to the paper, Saičić takes office in mid-January, and the current government stays on in a caretaker role until Šoškić forms a cabinet."
+    ],
+    "ru": [
+     "Berliner Zeitung: убедительная победа кандидата студенческого движения — почти 85%",
+     "Газета пишет, что 65-летний профессор химии Радомир Саичич, по предварительным данным, получил около 84,75% голосов при явке 33,2% из-за бойкота СНС Вучича. По данным газеты, Саичич вступает в должность в середине января, а до формирования правительства Шошкича нынешний кабинет остаётся исполняющим обязанности."
     ]
    }
   ]
