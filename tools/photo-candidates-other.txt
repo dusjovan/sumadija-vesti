@@ -1,0 +1,9 @@
+# Free photos of Šumadija from sources other than Wikimedia Commons, usable without asking permission.
+# One photo per line: page URL | photographer | licence | direct image URL | what it shows
+# Checked 2027-01-01. Before use, open the page again and confirm the licence and the place.
+# Pexels License and Unsplash License allow free use, but they are not CC licences: credit the
+# photographer and the site anyway ("Foto: <name> / Pexels"), and do not use a photo in a way that
+# suggests the person in it endorses something.
+# Searched with little result: Unsplash (no photos of Šumadija found), Flickr (the photos found were
+# "All rights reserved"; Flickr search cannot be filtered by licence from here), Pixabay (not reachable).
+https://www.pexels.com/photo/silhouette-of-human-with-sunset-background-804172/ | Rakicevic Nenad | Pexels License | https://images.pexels.com/photos/804172/pexels-photo-804172.jpeg | Silhouette of a man against a sunset sky, Kragujevac (5519×2489)
