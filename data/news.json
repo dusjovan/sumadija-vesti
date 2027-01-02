@@ -1,11 +1,265 @@
 {
  "updated": {
-  "iso": "2027-01-01T07:10",
-  "sr": "petak, 1. januar 2027, 07:10",
-  "en": "Friday, 1 January 2027, 07:10",
-  "ru": "пятница, 1 января 2027 г., 07:10"
+  "iso": "2027-01-02T06:50",
+  "sr": "subota, 2. januar 2027, 06:50",
+  "en": "Saturday, 2 January 2027, 06:50",
+  "ru": "суббота, 2 января 2027 г., 06:50"
  },
  "stories": [
+  {
+   "id": "kg-iskra-prva-beba-2027",
+   "sec": "kg",
+   "place": "Kragujevac",
+   "tag": [
+    "Nova godina",
+    "New Year",
+    "Новый год"
+   ],
+   "d": "2027-01-01",
+   "src": [
+    [
+     "SNM",
+     "https://snm.rs/iskra-je-prva-beba-rodjena-u-kragujevcu-u-2027-godini/"
+    ],
+    [
+     "Tanjug",
+     "https://www.tanjug.rs/srbija/drustvo/311205/iskra-prva-beba-rodena-u-kragujevcu-u-2027-godini-11-minuta-nakon-ponoci/vest"
+    ],
+    [
+     "RTK",
+     "https://rtk.co.rs/iskra-scekic-prva-beba-rodjena-u-kragujevcu-u-2027-godini/"
+    ]
+   ],
+   "title": "Iskra Šćekić prva Kragujevčanka rođena u 2027: devojčica je došla na svet 11 minuta posle ponoći",
+   "summary": "Prva beba rođena u 2027. u kragujevačkom porodilištu je devojčica Iskra, četvrto dete porodice Šćekić. Grad je porodici uručio čestitku od 150.000 dinara, a majka i beba su dobro.",
+   "body": [
+    "Prva beba rođena u Novoj 2027. godini u porodilištu Univerzitetskog kliničkog centra Kragujevac je devojčica Iskra, koja je na svet došla 11 minuta posle ponoći. Imala je 3.740 grama i 49 centimetara, a četvrto je dete porodice Šćekić iz Kragujevca, prenose SNM i Tanjug pozivajući se na Grad.",
+    "Porodilište je posetio predsednik Skupštine grada Ivica Momčilović, a grad je, po dugogodišnjem običaju, porodici uručio čestitku vrednu 150.000 dinara. Otac Danijel Šćekić rekao je, prema pisanju SNM-a, da je porođaj protekao dobro i da bebu kod kuće čekaju brat i dve sestre.",
+    "Načelnica Klinike za ginekologiju i akušerstvo prof. dr Aleksandra Dimitrijević navela je da je porođaj prošao bez komplikacija, da su majka i beba dobro i da se otpust očekuje 2. januara. Ona je, kako piše SNM, dodala da je u porodilištu 2026. rođeno dvadesetak beba manje nego godinu ranije."
+   ],
+   "en": [
+    "Iskra Šćekić is Kragujevac’s first baby of 2027, born 11 minutes after midnight",
+    "The first baby born in 2027 at the Kragujevac maternity ward is a girl named Iskra, the fourth child of the Šćekić family. The city gave the family a 150,000-dinar gift, and mother and baby are well.",
+    [
+     "The first baby born in 2027 at the maternity ward of the University Clinical Centre Kragujevac is a girl named Iskra, who arrived 11 minutes after midnight. She weighed 3,740 grams and measured 49 centimetres, and is the fourth child of the Šćekić family from Kragujevac, SNM and Tanjug report, citing the city.",
+     "City Assembly President Ivica Momčilović visited the ward and, in keeping with a long-standing custom, the city gave the family a congratulatory gift worth 150,000 dinars. The father, Danijel Šćekić, said the birth went well and that a brother and two sisters are waiting for the baby at home, according to SNM.",
+     "The head of the Clinic for Gynaecology and Obstetrics, Prof. Aleksandra Dimitrijević, said the delivery had no complications, that mother and baby are well and that they are expected to go home on 2 January. She added, SNM writes, that the ward recorded about twenty fewer births in 2026 than the year before."
+    ]
+   ],
+   "ru": [
+    "Искра Шчекич — первый ребёнок, родившийся в Крагуеваце в 2027 году, через 11 минут после полуночи",
+    "Первым ребёнком 2027 года в крагуевацком роддоме стала девочка Искра, четвёртый ребёнок в семье Шчекич. Город вручил семье подарок в 150 000 динаров, мама и малышка чувствуют себя хорошо.",
+    [
+     "Первым ребёнком, родившимся в 2027 году в роддоме Университетского клинического центра Крагуеваца, стала девочка Искра, появившаяся на свет через 11 минут после полуночи. Её вес — 3740 граммов, рост — 49 сантиметров; это четвёртый ребёнок семьи Шчекич из Крагуеваца, сообщают SNM и Танюг со ссылкой на город.",
+     "Роддом посетил председатель Скупщины города Ивица Момчилович, и по давней традиции город вручил семье поздравительный подарок в 150 000 динаров. Отец Даниел Шчекич рассказал, что роды прошли хорошо и что дома малышку ждут брат и две сестры, пишет SNM.",
+     "Заведующая Клиникой гинекологии и акушерства проф. Александра Димитриевич сообщила, что роды прошли без осложнений, мама и ребёнок чувствуют себя хорошо, выписка ожидается 2 января. По её словам, которые приводит SNM, в 2026 году в роддоме родилось примерно на двадцать детей меньше, чем годом ранее."
+    ]
+   ]
+  },
+  {
+   "id": "kg-novogodisnja-noc-mirna-policija-zum",
+   "sec": "kg",
+   "place": "Kragujevac",
+   "tag": [
+    "Bezbednost",
+    "Safety",
+    "Безопасность"
+   ],
+   "d": "2027-01-01",
+   "src": [
+    [
+     "RTK",
+     "https://rtk.co.rs/novogodisnja-noc-u-kragujevcu-protekla-mirno-i-bezbedno/"
+    ],
+    [
+     "RTK",
+     "https://rtk.co.rs/u-zavodu-za-urgentnu-medicinu-novogodisnja-noc-nije-bila-potpuno-mirna/"
+    ]
+   ],
+   "title": "Policija: novogodišnja noć u Kragujevcu mirna, bez povređenih od pirotehnike; Hitna imala 30 terenskih intervencija",
+   "summary": "Policijska uprava zabeležila je jedan prekršaj javnog reda i dve saobraćajne nezgode, bez krivičnih dela. Zavod za urgentnu medicinu imao je 30 intervencija na terenu i 40 u ambulanti.",
+   "body": [
+    "Doček Nove godine u Kragujevcu protekao je mirno i bezbedno, javlja RTK pozivajući se na Policijsku upravu. Policija je tokom noći zabeležila jedan prekršaj protiv javnog reda i mira i dve saobraćajne nezgode, od kojih je u jednoj bilo lakše povređenih, dok krivičnih dela i povreda od pirotehnike nije bilo.",
+    "U policiji takav ishod pripisuju planiranju i organizaciji rada, pojačanom prisustvu policajaca na javnim mestima i odgovornom ponašanju građana.",
+    "Za Zavod za urgentnu medicinu noć ipak nije bila sasvim mirna: ekipe su imale 30 intervencija na terenu, 40 u ambulanti i osam na javnim mestima, piše RTK. Javljali su se uglavnom hronični bolesnici sa povišenim pritiskom i visokom temperaturom, kao i alkoholisane osobe, a iz Zavoda savetuju umerenost u hrani i piću do kraja praznika i tokom Božića."
+   ],
+   "en": [
+    "Police: quiet New Year’s night in Kragujevac, no fireworks injuries; ambulance service had 30 call-outs",
+    "The police directorate recorded one public-order offence and two traffic accidents, with no criminal offences. The Emergency Medicine Institute handled 30 field call-outs and 40 patients at its clinic.",
+    [
+     "New Year’s Eve in Kragujevac passed calmly and safely, RTK reports, citing the police directorate. During the night police recorded one public-order offence and two traffic accidents, one of them with minor injuries, while there were no criminal offences and no injuries from fireworks.",
+     "Police credit planning and organisation, a stronger police presence in public places and responsible behaviour by citizens.",
+     "For the Emergency Medicine Institute the night was not entirely quiet: teams handled 30 field call-outs, 40 patients at the clinic and eight interventions in public places, RTK writes. Most patients were chronically ill people with high blood pressure and high fever, as well as intoxicated people, and the institute advises moderation in food and drink for the rest of the holidays and over Christmas."
+    ]
+   ],
+   "ru": [
+    "Полиция: новогодняя ночь в Крагуеваце прошла спокойно, пострадавших от пиротехники нет; у скорой — 30 выездов",
+    "Полицейское управление зафиксировало одно нарушение общественного порядка и два ДТП, уголовных преступлений не было. Институт неотложной медицины выполнил 30 выездов и принял 40 пациентов в амбулатории.",
+    [
+     "Встреча Нового года в Крагуеваце прошла спокойно и безопасно, сообщает RTK со ссылкой на полицейское управление. За ночь полиция зафиксировала одно нарушение общественного порядка и два ДТП, в одном из которых были легко пострадавшие; уголовных преступлений и травм от пиротехники не было.",
+     "В полиции объясняют это планированием и организацией работы, усиленным присутствием полицейских в общественных местах и ответственным поведением граждан.",
+     "Для Института неотложной медицины ночь была не совсем спокойной: бригады выполнили 30 выездов, приняли 40 пациентов в амбулатории и восемь раз помогали в общественных местах, пишет RTK. Обращались в основном хронические больные с повышенным давлением и высокой температурой, а также люди в состоянии опьянения; в институте советуют умеренность в еде и напитках до конца праздников и на Рождество."
+    ]
+   ]
+  },
+  {
+   "id": "e-minimalac-9-2-odsto-405",
+   "sec": "eko",
+   "place": "Srbija",
+   "tag": [
+    "Zarade",
+    "Wages",
+    "Зарплаты"
+   ],
+   "d": "2027-01-01",
+   "fig": [
+    "9,2%",
+    "9.2%",
+    "9,2%"
+   ],
+   "figLabel": [
+    "rast minimalne zarade od januara",
+    "minimum wage rise from January",
+    "рост минимальной зарплаты с января"
+   ],
+   "src": [
+    [
+     "RTK",
+     "https://rtk.co.rs/minimalna-zarada-u-srbiji-od-danas-veca-za-92-odsto/"
+    ],
+    [
+     "021.rs (Tanjug)",
+     "https://www.021.rs/info/biznis-i-ekonomija/465910/minimalac-od-januara-u-proseku-oko-600-evra-satnica-405-dinara"
+    ]
+   ],
+   "title": "Minimalna zarada od 1. januara veća za 9,2 odsto: 405 dinara po satu, u proseku oko 70.470 dinara mesečno",
+   "summary": "Neto minimalna satnica porasla je sa 371 na 405 dinara, pa prosečni minimalac iznosi oko 600 evra. Od januara stižu i penzije veće za 7,5 odsto.",
+   "body": [
+    "Minimalna zarada u Srbiji od 1. januara 2027. veća je za 9,2 odsto: neto cena rada po satu porasla je sa 371 na 405 dinara, javlja RTK. Prosečna mesečna minimalna zarada tako iznosi 70.470 dinara, odnosno oko 600 evra.",
+    "Iznos zavisi od broja radnih sati u mesecu, navodi Unija poslodavaca Srbije, prenosi 021.rs: za 160 sati (februar) to je 64.800 dinara, za 168 sati (januar, maj, oktobar) 68.040, a za 184 sata (mart, decembar) 74.520 dinara. Za isti procenat, na 37.369 dinara, raste i neoporezivi iznos zarade.",
+    "Prema RTK-u, penzioneri od januara primaju decembarske penzije uvećane za 7,5 odsto, a ženama je za odlazak u penziju potrebno dva meseca života više nego ranije. Počinje i primena sistema „eBolovanje – poslodavac“ za preduzetnike, a rok da prodavci na pijacama uvedu fiskalne kase produžen je do 31. decembra 2027."
+   ],
+   "en": [
+    "Minimum wage up 9.2% from 1 January: 405 dinars an hour, about 70,470 dinars a month on average",
+    "The net hourly minimum rose from 371 to 405 dinars, putting the average monthly minimum wage at about 600 euros. Pensions up 7.5% also arrive from January.",
+    [
+     "Serbia’s minimum wage rose 9.2% on 1 January 2027: the net hourly rate went from 371 to 405 dinars, RTK reports. The average monthly minimum wage is therefore 70,470 dinars, or about 600 euros.",
+     "The amount depends on the number of working hours in a month, the Serbian Employers’ Union says, as reported by 021.rs: for 160 hours (February) it is 64,800 dinars, for 168 hours (January, May, October) 68,040, and for 184 hours (March, December) 74,520 dinars. The non-taxable portion of wages rises by the same percentage, to 37,369 dinars.",
+     "According to RTK, from January pensioners receive December pensions increased by 7.5%, and women need two more months of age than before to retire. The “eBolovanje – employer” e-sick-leave system also starts for entrepreneurs, and the deadline for market sellers to introduce fiscal cash registers has been extended to 31 December 2027."
+    ]
+   ],
+   "ru": [
+    "Минимальная зарплата с 1 января выросла на 9,2%: 405 динаров в час, в среднем около 70 470 динаров в месяц",
+    "Чистая минимальная почасовая ставка выросла с 371 до 405 динаров, средняя минимальная зарплата — около 600 евро. С января пенсии также увеличены на 7,5%.",
+    [
+     "Минимальная зарплата в Сербии с 1 января 2027 года выросла на 9,2%: чистая ставка за час поднялась с 371 до 405 динаров, сообщает RTK. Средняя месячная минимальная зарплата составляет 70 470 динаров, или около 600 евро.",
+     "Сумма зависит от числа рабочих часов в месяце, отмечает Союз работодателей Сербии, как передаёт 021.rs: при 160 часах (февраль) это 64 800 динаров, при 168 часах (январь, май, октябрь) — 68 040, при 184 часах (март, декабрь) — 74 520 динаров. На тот же процент, до 37 369 динаров, растёт и необлагаемая часть зарплаты.",
+     "По данным RTK, с января пенсионеры получают декабрьские пенсии, увеличенные на 7,5%, а женщинам для выхода на пенсию нужно на два месяца возраста больше, чем раньше. Также для предпринимателей начинает работать система «eBolovanje – работодатель», а срок введения фискальных касс для продавцов на рынках продлён до 31 декабря 2027 года."
+    ]
+   ]
+  },
+  {
+   "id": "e-putarina-4-odsto-2027",
+   "sec": "eko",
+   "place": "Srbija",
+   "tag": [
+    "Saobraćaj",
+    "Transport",
+    "Транспорт"
+   ],
+   "d": "2027-01-01",
+   "fig": [
+    "1.220 din",
+    "1,220 RSD",
+    "1220 дин."
+   ],
+   "figLabel": [
+    "putarina Beograd–Niš za automobile",
+    "Belgrade–Niš car toll",
+    "плата Белград–Ниш для легковых"
+   ],
+   "src": [
+    [
+     "Biznis.rs",
+     "https://biznis.rs/vesti/srbija/putarine-od-januara-skuplje-za-oko-cetiri-odsto-od-beograda-do-nisa-za-1-220-dinara/"
+    ],
+    [
+     "RTK",
+     "https://naslovi.net/2027-01-01/rtk/putarina-na-autoputevima-u-srbiji-od-danas-skuplja-za-oko-cetiri-odsto/42816704"
+    ]
+   ],
+   "title": "Putarina na autoputevima od 1. januara skuplja za oko četiri odsto",
+   "summary": "Vlada je nove iznose objavila u Službenom glasniku kao redovno godišnje usklađivanje. Prema računici Biznis.rs, vožnja automobilom od Beograda do Niša košta 1.220 umesto 1.170 dinara.",
+   "body": [
+    "Putarina na autoputevima u Srbiji od 1. januara je skuplja za oko četiri odsto, javlja RTK. Nove iznose Vlada Srbije objavila je u Službenom glasniku kao redovno godišnje usklađivanje, navodi portal Biznis.rs.",
+    "Za putnička vozila cena po kilometru iznosi 5,6065 dinara, za motocikle 2,8031, a za najvišu, četvrtu kategoriju 33,6390 dinara. Prema računici portala, automobilom od Beograda do Niša plaća se 1.220 umesto 1.170 dinara, do Novog Sada 350 umesto 340, a do Preševa 2.140 umesto 2.060 dinara.",
+    "Biznis.rs navodi da se stvarno poskupljenje po deonicama kreće oko 3,9 do 4,3 odsto, uglavnom zbog zaokruživanja na naplatnim stanicama, i da zvanični cenovnik po stanicama u vreme pisanja još nije bio objavljen."
+   ],
+   "en": [
+    "Motorway tolls up about 4% from 1 January",
+    "The government published the new amounts in the Official Gazette as a regular annual adjustment. By Biznis.rs’s calculation, a car trip from Belgrade to Niš now costs 1,220 instead of 1,170 dinars.",
+    [
+     "Motorway tolls in Serbia rose by about four percent on 1 January, RTK reports. The government published the new amounts in the Official Gazette as a regular annual adjustment, the Biznis.rs portal says.",
+     "For passenger cars the rate is 5.6065 dinars per kilometre, for motorcycles 2.8031 and for the highest, fourth category 33.6390 dinars. By the portal’s calculation, a car trip from Belgrade to Niš costs 1,220 instead of 1,170 dinars, to Novi Sad 350 instead of 340, and to Preševo 2,140 instead of 2,060 dinars.",
+     "Biznis.rs says the actual increase per section ranges from about 3.9% to 4.3%, mainly because of rounding at toll stations, and that the official price list by station had not yet been published at the time of writing."
+    ]
+   ],
+   "ru": [
+    "Плата за проезд по автомагистралям с 1 января выросла примерно на 4%",
+    "Правительство опубликовало новые тарифы в «Службени гласник» как регулярную ежегодную индексацию. По расчёту Biznis.rs, поездка на легковом автомобиле из Белграда в Ниш стоит 1220 вместо 1170 динаров.",
+    [
+     "Плата за проезд по автомагистралям Сербии с 1 января выросла примерно на четыре процента, сообщает RTK. Новые суммы правительство Сербии опубликовало в «Службени гласник» в рамках регулярной ежегодной индексации, пишет портал Biznis.rs.",
+     "Для легковых автомобилей тариф составляет 5,6065 динара за километр, для мотоциклов — 2,8031, для высшей, четвёртой категории — 33,6390 динара. По расчёту портала, проезд на автомобиле из Белграда до Ниша стоит 1220 вместо 1170 динаров, до Нови-Сада — 350 вместо 340, до Прешево — 2140 вместо 2060 динаров.",
+     "Biznis.rs отмечает, что фактическое подорожание по участкам составляет примерно от 3,9 до 4,3%, в основном из-за округления на пунктах оплаты, и что официальный прейскурант по пунктам на момент публикации ещё не был опубликован."
+    ]
+   ]
+  },
+  {
+   "id": "srb-saicic-stab-obrenovac-voda-baric",
+   "sec": "srb",
+   "place": "Barič",
+   "tag": [
+    "Barič",
+    "Barič",
+    "Барич"
+   ],
+   "d": "2027-01-01",
+   "src": [
+    [
+     "Nova.rs (Beta)",
+     "https://nova.rs/vesti/drustvo/saicic-prisustvovao-sednici-kriznog-staba-u-obrenovcu"
+    ],
+    [
+     "N1",
+     "https://n1info.rs/english/news/saicic-attends-emergency-staff-meeting-in-obrenovac"
+    ]
+   ],
+   "title": "Saičić na sednici Štaba za vanredne situacije u Obrenovcu: voda iz gradskog vodovoda ispravna, Mala Moštanica za sada samo na tehničkoj vodi",
+   "summary": "Novoizabrani predsednik prisustvovao je na Novu godinu sednici na kojoj je razmatrano stanje posle eksplozije u „Prvoj iskri“. U Bariču, Maloj Moštanici i Dubokom voda za piće i dalje se doprema cisternama i u bocama.",
+   "body": [
+    "Novoizabrani predsednik Srbije Radomir Saičić prisustvovao je 1. januara sednici Štaba za vanredne situacije opštine Obrenovac, na kojoj su razmatrani najnoviji izveštaji sa terena posle eksplozije u fabrici „Prva iskra“ u Bariču, tekuća operativna pitanja i sanacija posledica, javlja Nova.rs pozivajući se na agenciju Beta.",
+    "Prema podacima opštine koje prenosi portal, najnovije analize pokazuju da je voda iz obrenovačkog vodovoda u skladu s propisima. Naselje Mala Moštanica tokom dana je povezano na beogradski vodovod, ali ta voda je za sada samo tehnička, za pranje i kupanje, a ne za piće, kuvanje ili napajanje životinja.",
+    "Građani se mole da provere kućne instalacije i šahte vodomera i da kvarove prijave JKP „Vodovod i kanalizacija“ Obrenovac. U Bariču, Maloj Moštanici i Dubokom voda za piće i sanitarne potrebe i dalje se obezbeđuje cisternama, rezervoarima i flaširanom vodom."
+   ],
+   "en": [
+    "Saičić at Obrenovac emergency staff meeting: mains water safe, Mala Moštanica on non-drinking water for now",
+    "The president-elect attended a New Year’s Day session reviewing the situation after the Prva Iskra explosion. In Barič, Mala Moštanica and Duboko drinking water is still being delivered by tanker and in bottles.",
+    [
+     "Serbia’s president-elect Radomir Saičić attended a session of the Obrenovac municipal emergency staff on 1 January, which reviewed the latest field reports after the explosion at the Prva Iskra factory in Barič, ongoing operational issues and clean-up of the consequences, Nova.rs reports, citing the Beta agency.",
+     "According to municipal data cited by the portal, the latest tests show that water from the Obrenovac mains meets regulations. The settlement of Mala Moštanica was connected to the Belgrade water supply during the day, but that water is for now for technical use only, for washing and bathing, not for drinking, cooking or watering animals.",
+     "Residents are asked to check their home plumbing and meter shafts and report faults to the Obrenovac water utility. In Barič, Mala Moštanica and Duboko, drinking and sanitary water is still supplied by tankers, tanks and bottled water."
+    ]
+   ],
+   "ru": [
+    "Саичич на заседании штаба по ЧС в Обреноваце: вода из водопровода безопасна, Мала-Моштаница пока только на технической воде",
+    "Избранный президент присутствовал в Новый год на заседании, где обсуждалась ситуация после взрыва на «Прва искра». В Бариче, Мала-Моштанице и Дубоко питьевую воду по-прежнему доставляют цистернами и в бутылках.",
+    [
+     "Избранный президент Сербии Радомир Саичич 1 января присутствовал на заседании штаба по чрезвычайным ситуациям общины Обреновац, где рассматривались последние данные с мест после взрыва на заводе «Прва искра» в Бариче, текущие оперативные вопросы и ликвидация последствий, сообщает Nova.rs со ссылкой на агентство Бета.",
+     "По данным общины, которые приводит портал, последние анализы показывают, что вода из обреновацкого водопровода соответствует нормам. Посёлок Мала-Моштаница в течение дня подключили к белградскому водопроводу, но эта вода пока только техническая — для мытья и купания, а не для питья, приготовления пищи или поения животных.",
+     "Жителей просят проверить домашние трубы и колодцы счётчиков и сообщать о неисправностях в коммунальное предприятие «Водовод и канализация» Обреновца. В Бариче, Мала-Моштанице и Дубоко питьевую и санитарную воду по-прежнему обеспечивают цистернами, резервуарами и бутилированной водой."
+    ]
+   ]
+  },
   {
    "id": "kg-zastava-uslovi-knjizice-akontacija-31-12",
    "sec": "kg",
@@ -870,6 +1124,58 @@
     [
      "В ректорате Крагуевацкого университета вручены дипломы студентам, окончившим магистратуру с отличием в период с сентября 2025 по октябрь 2026 года, пишет «Глас Шумадии». Дипломы получили 25 студентов, от имени выпускников выступила Анастасия Делич.",
      "Среди учебных программ — информационные технологии, разработка компьютерных игр, искусственный интеллект, веб-дизайн и психология."
+    ]
+   ]
+  },
+  {
+   "id": "e-mali-354-mlrd-racun-nova-vlada",
+   "sec": "eko",
+   "place": "Srbija",
+   "tag": [
+    "Javne finansije",
+    "Public finances",
+    "Госфинансы"
+   ],
+   "d": "2026-12-29",
+   "fig": [
+    "354 mlrd.",
+    "354bn",
+    "354 млрд"
+   ],
+   "figLabel": [
+    "dinara na računu budžeta",
+    "dinars in the budget account",
+    "динаров на счёте бюджета"
+   ],
+   "src": [
+    [
+     "Kurir (Tanjug)",
+     "https://biznis.kurir.rs/info-biz/10205936/mali-otkrio-koliko-novca-ostavlja-novoj-vladi"
+    ]
+   ],
+   "title": "Mali: na računu budžeta 354 milijarde dinara, toliko predajem novoj vladi",
+   "summary": "Ministar finansija u tehničkom mandatu Siniša Mali izneo je podatke o stanju javnih finansija i rekao da od nove vlade očekuje budžet u periodu privremenog finansiranja.",
+   "body": [
+    "Ministar finansija u tehničkom mandatu Siniša Mali rekao je 29. decembra za Tanjug da država tog dana na računu ima 354 milijarde dinara i da će toliko predati novoj vladi, prenosi Kurir.",
+    "Mali je, kao ocenu stanja privrede, naveo rast BDP-a od 4,4 odsto u trećem kvartalu 2026, odnosno prosečno 3,7 odsto za prva tri kvartala, javni dug od 43,2 odsto BDP-a i nezaposlenost od 7,7 odsto, i uporedio te podatke sa 2012. godinom.",
+    "Prema njegovim rečima, vlada je usvojila uredbu o privremenom finansiranju za naredna tri meseca, a budžet nove vlade očekuje u tom roku. Mali je kazao i da bi bez Ekspa 2027 rast mogao da bude slabiji, a ekonomsku politiku, kako je rekao, prepušta novoj vladi."
+   ],
+   "en": [
+    "Mali: 354 billion dinars in the budget account, which I hand over to the new government",
+    "Caretaker Finance Minister Siniša Mali presented figures on the state of public finances and said he expects the new government to adopt a budget during the period of temporary financing.",
+    [
+     "Caretaker Finance Minister Siniša Mali told Tanjug on 29 December that the state had 354 billion dinars in its account that day and that he would hand this over to the new government, Kurir reports.",
+     "As an assessment of the economy, Mali cited GDP growth of 4.4% in the third quarter of 2026, an average of 3.7% for the first three quarters, public debt of 43.2% of GDP and unemployment of 7.7%, comparing these figures with 2012.",
+     "According to him, the government adopted a decree on temporary financing for the next three months, and he expects the new government’s budget within that period. Mali also said growth could be weaker without Expo 2027, and that he leaves economic policy to the new government."
+    ]
+   ],
+   "ru": [
+    "Мали: на счёте бюджета 354 млрд динаров — столько передаю новому правительству",
+    "Министр финансов во временном мандате Синиша Мали привёл данные о состоянии госфинансов и заявил, что ожидает принятия бюджета новым правительством в период временного финансирования.",
+    [
+     "Министр финансов во временном мандате Синиша Мали заявил 29 декабря агентству Танюг, что на тот день на счёте государства находилось 354 млрд динаров и что именно эту сумму он передаст новому правительству, сообщает Kurir.",
+     "В качестве оценки состояния экономики Мали назвал рост ВВП на 4,4% в третьем квартале 2026 года, в среднем 3,7% за первые три квартала, госдолг в 43,2% ВВП и безработицу в 7,7%, сравнив эти данные с 2012 годом.",
+     "По его словам, правительство приняло постановление о временном финансировании на ближайшие три месяца, и бюджет нового правительства он ожидает в этот срок. Мали также сказал, что без «Экспо 2027» рост может оказаться слабее, а экономическую политику он оставляет новому правительству."
     ]
    ]
   },
@@ -3518,90 +3824,6 @@
    ]
   },
   {
-   "id": "kg-bez-vatrometa-koncerta-nova-godina",
-   "sec": "kg",
-   "place": "Kragujevac",
-   "tag": [
-    "Nova godina",
-    "New Year",
-    "Новый год"
-   ],
-   "d": "2026-12-22",
-   "src": [
-    [
-     "Kurir",
-     "https://kurir.rs/vesti/srbija/10198807/kragujevac-otkazuje-novogodisnji-vatromet-zbog-tragedije"
-    ]
-   ],
-   "title": "Kragujevac bez novogodišnjeg vatrometa i koncerta, grad moli građane da ne koriste pirotehniku",
-   "summary": "Zbog tragedije u Bariču grad je otkazao vatromet i doček na otvorenom, saopštio je zamenik gradonačelnika Dejan Ružić. U Kragujevcu je smešteno i četiri porodice iz Bariča.",
-   "body": [
-    "U Kragujevcu ove godine neće biti novogodišnjeg vatrometa ni koncerta, odlučio je grad posle sednice Gradskog štaba za vanredne situacije, javlja Kurir. Odluku je saopštio zamenik gradonačelnika Dejan Ružić, uz poziv građanima da ne koriste pirotehniku i ne organizuju vatromete.",
-    "Ružić je kao razloge naveo tragediju u Bariču, ali i to što UKC beleži mnogo povreda od pirotehnike, zbog kojih plastični hirurzi imaju sve više intervencija, kao i to da petarde plaše životinje. Roditelje je zamolio da sa decom razgovaraju o opasnostima.",
-    "Kako navodi Kurir, u Kragujevcu su smeštene četiri porodice iz Bariča, a grad želi da izbegne sve što bi ih dodatno uznemirilo. Štab je razmatrao i preporuke za pojačane inspekcijske kontrole tokom praznika."
-   ],
-   "en": [
-    "No New Year fireworks or concert in Kragujevac; city asks residents not to use pyrotechnics",
-    "Because of the Barič tragedy the city has cancelled the fireworks and open-air celebration, Deputy Mayor Dejan Ružić said. Four families from Barič are also housed in Kragujevac.",
-    [
-     "There will be no New Year fireworks or concert in Kragujevac this year, the city decided after a session of the City Emergency Staff, Kurir reports. Deputy Mayor Dejan Ružić announced the decision and urged residents not to use pyrotechnics or organise fireworks.",
-     "Ružić cited the Barič tragedy, as well as the many pyrotechnic injuries recorded at the clinical centre, which are keeping plastic surgeons increasingly busy, and the fact that firecrackers frighten animals. He asked parents to talk to their children about the dangers.",
-     "According to Kurir, four families from Barič are housed in Kragujevac, and the city wants to avoid anything that would distress them further. The staff also considered recommendations for stepped-up inspections over the holidays."
-    ]
-   ],
-   "ru": [
-    "В Крагуеваце не будет новогоднего фейерверка и концерта; город просит жителей не использовать пиротехнику",
-    "Из-за трагедии в Бариче город отменил фейерверк и праздник под открытым небом, сообщил заместитель мэра Деян Ружич. В Крагуеваце также размещены четыре семьи из Барича.",
-    [
-     "В этом году в Крагуеваце не будет новогоднего фейерверка и концерта — такое решение город принял после заседания городского штаба по ЧС, сообщает Kurir. Заместитель мэра Деян Ружич объявил о решении и призвал жителей не использовать пиротехнику и не устраивать фейерверки.",
-     "Ружич назвал причинами трагедию в Бариче, а также множество травм от пиротехники, которые фиксирует клинический центр и из-за которых у пластических хирургов всё больше операций, и то, что петарды пугают животных. Он попросил родителей поговорить с детьми об опасности.",
-     "Как пишет Kurir, в Крагуеваце размещены четыре семьи из Барича, и город хочет избежать всего, что могло бы их ещё больше тревожить. Штаб также рассмотрел рекомендации об усилении инспекционного контроля в праздники."
-    ]
-   ]
-  },
-  {
-   "id": "s-topola-petrova-kuca-oplenac",
-   "sec": "sum",
-   "place": "Topola",
-   "tag": [
-    "Kultura",
-    "Culture",
-    "Культура"
-   ],
-   "d": "2026-12-22",
-   "src": [
-    [
-     "RTK",
-     "https://rtk.co.rs/hronika-regiona-petrova-kuca-cuvar-istorije-na-oplencu/"
-    ]
-   ],
-   "title": "Petrova kuća na Oplencu: jedan od najstarijih muzeja u Srbiji čuva uspomenu na kralja Petra I",
-   "summary": "RTK u „Hronici regiona“ predstavlja kuću sagrađenu 1910. po projektu Koste Jovanovića, odakle je kralj pratio gradnju svoje zadužbine.",
-   "body": [
-    "Petrova kuća u srcu kompleksa na Oplencu kod Topole jedan je od najstarijih muzeja u Srbiji i čuva uspomenu na kralja Petra I Karađorđevića, podseća RTK u emisiji „Hronika regiona“.",
-    "Kuća je sagrađena 1910. godine po projektu arhitekte Koste Jovanovića, prvobitno kao privremeni objekat za graditelje i paroha crkve. Kralj je u njoj boravio, pisao beleške i odatle pratio gradnju svoje zadužbine na Oplencu.",
-    "Kraljeve beleške, navodi RTK, danas su dragoceno svedočanstvo o životu na Oplencu i o vremenu kada je nastajao jedan od najvažnijih kompleksa srpske istorije i kulture."
-   ],
-   "en": [
-    "Peter’s House on Oplenac: one of Serbia’s oldest museums keeps the memory of King Peter I",
-    "In its regional chronicle RTK presents the house built in 1910 to a design by Kosta Jovanović, from which the king followed the construction of his endowment.",
-    [
-     "Peter’s House, at the heart of the Oplenac complex near Topola, is one of the oldest museums in Serbia and preserves the memory of King Peter I Karađorđević, RTK recalls in its programme Hronika regiona.",
-     "The house was built in 1910 to a design by architect Kosta Jovanović, originally as a temporary building for the builders and the church’s parish priest. The king stayed there, wrote notes and followed the construction of his endowment on Oplenac.",
-     "The king’s notes, RTK says, are today valuable testimony to life on Oplenac and to the time when one of the most important complexes of Serbian history and culture was being built."
-    ]
-   ],
-   "ru": [
-    "Дом Петра на Опленаце: один из старейших музеев Сербии хранит память о короле Петре I",
-    "В «Хронике региона» RTK рассказывает о доме, построенном в 1910 году по проекту Косты Йовановича, откуда король следил за строительством своего храма-задужбины.",
-    [
-     "Дом Петра в сердце комплекса на Опленаце возле Тополы — один из старейших музеев Сербии, он хранит память о короле Петре I Карагеоргиевиче, напоминает RTK в программе «Хроника региона».",
-     "Дом построен в 1910 году по проекту архитектора Косты Йовановича, первоначально как временное здание для строителей и приходского священника церкви. Король жил в нём, делал записи и оттуда следил за строительством своей задужбины на Опленаце.",
-     "Записи короля, отмечает RTK, сегодня — ценное свидетельство о жизни на Опленаце и о времени, когда создавался один из важнейших комплексов сербской истории и культуры."
-    ]
-   ]
-  },
-  {
    "id": "d-cikago-koncert-ujedinjeni-za-baric",
    "sec": "dij",
    "place": "Čikago",
@@ -3855,52 +4077,39 @@
  ],
  "services": {
   "stamp": [
-   "Stanje: 1. januar 2027.",
-   "As of 1 January 2027",
-   "На 1 января 2027 г."
+   "Stanje: 2. januar 2027.",
+   "As of 2 January 2027",
+   "На 2 января 2027 г."
   ],
   "weather": [
    [
     [
-     "Srbija, 1. 1.",
-     "Serbia, 1 Jan",
-     "Сербия, 1.01"
+     "Kragujevac, 2. 1.",
+     "Kragujevac, 2 Jan",
+     "Крагуевац, 2.01"
     ],
-    "kiša",
+    "suvo i toplo",
     [
-     "RHMZ (Novosti, 30. 12): kratkotrajno naoblačenje sa kišom sa severa i zapada ka istoku; sneg samo na visokim planinama.",
-     "RHMZ (Novosti, 30 Dec): brief cloud and rain moving from the north and west eastward; snow only on high mountains.",
-     "RHMZ (Novosti, 30.12): кратковременная облачность с дождём с севера и запада на восток; снег только в высокогорье."
+     "RTK (1. 1): posle kratkog naoblačenja sa kišom, u subotu suvo i toplo vreme; brojčane vrednosti nisu navedene.",
+     "RTK (1 Jan): after a brief spell of cloud and rain, dry and mild weather on Saturday; no figures given.",
+     "RTK (1.01): после кратковременной облачности с дождём в субботу сухо и тепло; цифры не приводятся."
     ]
    ],
    [
     [
-     "Srbija, 2–3. 1.",
-     "Serbia, 2–3 Jan",
-     "Сербия, 2–3.01"
+     "Kragujevac, od 4. 1.",
+     "Kragujevac, from 4 Jan",
+     "Крагуевац, с 4.01"
     ],
-    "kiša / sneg",
+    "minus, susnežica",
     [
-     "RHMZ (Novosti, 30. 12): u nižim predelima moguća kiša, u brdsko-planinskim sneg.",
-     "RHMZ (Novosti, 30 Dec): rain possible in lower areas, snow in hills and mountains.",
-     "RHMZ (Novosti, 30.12): в низинах возможен дождь, в горах — снег."
-    ]
-   ],
-   [
-    [
-     "Srbija, 4. 1.",
-     "Serbia, 4 Jan",
-     "Сербия, 4.01"
-    ],
-    "zahlađenje",
-    [
-     "RHMZ (Novosti i Danas, 30. 12): početkom nedelje pad temperature, u nižim krajevima kiša može preći u susnežicu i sneg.",
-     "RHMZ (Novosti and Danas, 30 Dec): temperatures fall early in the week; in lower areas rain may turn to sleet and snow.",
-     "RHMZ (Novosti и Danas, 30.12): в начале недели похолодание, в низинах дождь может перейти в мокрый снег и снег."
+     "RTK (1. 1): početkom sledeće sedmice stižu temperature ispod nule i susnežica, a oko Božića moguć je i tanak snežni pokrivač.",
+     "RTK (1 Jan): sub-zero temperatures and sleet arrive early next week, with a possible thin snow cover around Christmas.",
+     "RTK (1.01): в начале следующей недели ожидаются минусовые температуры и мокрый снег, к Рождеству возможен тонкий снежный покров."
     ]
    ]
   ],
-  "weatherSrc": "RHMZ preko Večernjih novosti i lista Danas (30. 12. 2026)",
+  "weatherSrc": "RTK, prognoza od 1. 1. 2027.",
   "air": [
    [
     [
@@ -3922,7 +4131,7 @@
    "не сезон"
   ],
   "outages": [],
-  "outSrc": "Za Kragujevac i Šumadiju nismo našli objavljena planirana isključenja struje ni vode za 1. i 2. januar (provereno 1. 1. ujutru; praznik).",
+  "outSrc": "Za Kragujevac i Šumadiju nismo našli objavljena planirana isključenja struje ni vode za 2. i 3. januar (provereno 2. 1. ujutru; praznik).",
   "rate": "117,4335",
   "rateDate": "2026-12-31",
   "countdown": {
@@ -4446,12 +4655,6 @@
     "Idea Marketi d.o.o.",
     "2027-01-06",
     "Kragujevac + 15 mesta"
-   ],
-   [
-    "Konobar / konobarica",
-    "Walter BBQ d.o.o.",
-    "2027-01-01",
-    "Kragujevac + 22 mesta"
    ]
   ],
   "programs": [
